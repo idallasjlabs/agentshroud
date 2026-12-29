@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 2018
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.is_suspended()]] - code - gateway/security/progressive_lockdown.py
-- [[.level_of()]] - code - gateway/security/progressive_lockdown.py
-- [[Return True if the principal's session is currently suspended.]] - rationale - gateway/security/progressive_lockdown.py
-- [[Return the principal's current level (decay applied); NORMAL if unknown.]] - rationale - gateway/security/progressive_lockdown.py
+- [[._assess_risk()]] - code - gateway/security/egress_approval.py
+- [[.request_approval()]] - code - gateway/security/egress_approval.py
+- [[Assess risk level for a domainport combination.          Returns             R]] - rationale - gateway/security/egress_approval.py
+- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
+- [[Request approval for egress to a domainport.          Args             domain]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 226]]
-- 1 edge to [[_COMMUNITY_Community 1239]]
-- 1 edge to [[_COMMUNITY_Community 427]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 792]]
 
 ## Top bridge nodes
-- [[.level_of()]] - degree 5, connects to 3 communities
-- [[.is_suspended()]] - degree 3, connects to 1 community
+- [[.request_approval()]] - degree 7, connects to 5 communities
+- [[._assess_risk()]] - degree 5, connects to 2 communities

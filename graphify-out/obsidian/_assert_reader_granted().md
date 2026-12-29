@@ -12,7 +12,7 @@ tags:
 # _assert_reader_granted()
 
 ## Connections
-- [[Path_27]] - `references` [EXTRACTED]
+- [[Path_28]] - `references` [EXTRACTED]
 - [[_mode()]] - `calls` [EXTRACTED]
 - [[test_asb_ephemeral_perms.py]] - `contains` [EXTRACTED]
 - [[test_lock_grants_the_reader_account_read_only()]] - `calls` [EXTRACTED]

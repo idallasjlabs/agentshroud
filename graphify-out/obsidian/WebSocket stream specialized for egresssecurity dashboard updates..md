@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "rationale"
-community: "Community 585"
+community: "Community 848"
 location: "L607"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Community_848
 ---
 
 # WebSocket stream specialized for egress/security dashboard updates.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[egress_websocket()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_585
+#graphify/rationale #graphify/EXTRACTED #community/Community_848

@@ -1,81 +1,59 @@
 ---
 type: community
-members: 68
+members: 46
 ---
 
 # Community 47
 
-**Members:** 68 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[.__init__()_114]] - code - gateway/security/mfa_guard.py
-- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
-- [[._prune_used()]] - code - gateway/security/mfa_guard.py
-- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
-- [[.from_env()_3]] - code - gateway/security/mfa_guard.py
-- [[.is_required()]] - code - gateway/security/mfa_guard.py
-- [[.verify()_1]] - code - gateway/security/mfa_guard.py
-- [[Build an MFAGuard from environment variables  Docker secret file.          Reco]] - rationale - gateway/security/mfa_guard.py
-- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
-- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
-- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
-- [[MFAGuard_2]] - code - gateway/security/mfa_guard.py
-- [[MFAResult]] - code - gateway/security/mfa_guard.py
-- [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - rationale - gateway/security/mfa_guard.py
-- [[Return True if ``action_type`` requires a second factor right now.          Two]] - rationale - gateway/security/mfa_guard.py
-- [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
-- [[Verify a TOTP second factor for high-risk operations (fail-closed).      Args]] - rationale - gateway/security/mfa_guard.py
-- [[Verify the second factor for a high-risk action.          Args             acti]] - rationale - gateway/security/mfa_guard.py
-- [[_queue()]] - code - gateway/tests/test_mfa_guard.py
-- [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
-- [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
-- [[now()_1]] - code - gateway/tests/test_mfa_guard.py
-- [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_invalid_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_decide_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_enabled_no_secret_warns()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_is_required_tool_call_tier_parsing()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
-- [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
-- [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,15 +63,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Community 1239]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 544]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[MFAGuard_2]] - degree 73, connects to 3 communities
-- [[test_mfa_guard.py]] - degree 56, connects to 2 communities
-- [[_queue()]] - degree 11, connects to 2 communities
-- [[_submit_high_risk()]] - degree 9, connects to 1 community
-- [[_submit_tool_call()]] - degree 8, connects to 1 community
+- [[TestMultiTurnTracker_1]] - degree 27, connects to 2 communities
+- [[.test_disabled_tracker()]] - degree 3, connects to 1 community

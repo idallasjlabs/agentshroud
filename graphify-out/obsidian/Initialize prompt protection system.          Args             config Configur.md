@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "Community 451"
+community: "Community 57"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_451
+  - community/Community_57
 ---
 
 # Initialize prompt protection system.          Args:             config: Configur
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_126]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_451
+#graphify/rationale #graphify/EXTRACTED #community/Community_57

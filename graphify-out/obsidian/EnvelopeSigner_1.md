@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "Community 149"
+community: "Community 102"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/Community_102
 ---
 
 # EnvelopeSigner
@@ -91,4 +91,4 @@ tags:
 - [[unwrap_untrusted()]] - `references` [EXTRACTED]
 - [[wrap_untrusted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/Community_102

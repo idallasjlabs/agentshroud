@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 51"
+community: "Community 43"
 location: "L1400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_43
 ---
 
 # JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_caption_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

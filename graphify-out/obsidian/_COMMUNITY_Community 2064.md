@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 2064
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[.test_classifier_flags_payloads()]] - code - gateway/tests/test_adversarial_injection.py
+- [[HeuristicClassifier returns injection or uncertain on known bad payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestHeuristicClassifierDirectly]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +20,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
-- [[.test_format_parameters_with_highlighting()]] - degree 2, connects to 1 community
+- [[TestHeuristicClassifierDirectly]] - degree 5, connects to 3 communities
+- [[.test_classifier_flags_payloads()]] - degree 2, connects to 1 community

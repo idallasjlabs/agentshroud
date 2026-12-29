@@ -1,19 +1,23 @@
 ---
 type: community
-members: 42
+members: 55
 ---
 
 # Community 1406
 
-**Members:** 42 nodes
+**Members:** 55 nodes
 
 ## Members
 - [[.test_auto_revert_restores_enforce()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_critical_logged_when_setting_non_enforce()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_custom_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_default_mode_is_enforce()_3]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_default_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_default_revert_minutes_is_30()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_mode_default_enforce()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_get_observatory_mode_endpoint()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_invalid_mode_returns_400()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_mode_request_defaults()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_no_critical_when_setting_enforce()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_response_includes_previous_mode()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_response_includes_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
@@ -25,14 +29,21 @@ members: 42
 - [[.test_revert_task_created_on_put()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_second_put_cancels_previous_task()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_set_enforce_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_mode_cancels_previous_revert_task()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_clamps_high_revert()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_enforce_revert_task_is_noop()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_invalid_returns_400()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_set_mode_monitor_auto_reverts()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_set_monitor_mode()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_set_observatory_mode()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_set_observatory_mode_endpoint()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_valid_modes_constant()]] - code - gateway/tests/test_observatory_mode.py
 - [[A revert task is created (and is an asyncio.Task).]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Auto-revert task sets mode back to enforce after delay.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[FastAPI_2]] - code - gateway/tests/test_observatory_mode.py
 - [[Integration tests for Observatory Mode API endpoints.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Minimal FastAPI app that mounts the management router with auth bypassed.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[ModeRequest]] - code - gateway/web/api.py
 - [[Reset AGENTSHROUD_MODE and cancel any revert task between tests.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Second PUT cancels the first revert task.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - rationale - gateway/web/api.py
@@ -41,6 +52,8 @@ members: 42
 - [[TestAutoRevert]] - code - gateway/tests/test_observatory_mode.py
 - [[TestCriticalLogging]] - code - gateway/tests/test_observatory_mode.py
 - [[TestGetMode]] - code - gateway/tests/test_observatory_mode.py
+- [[TestMode]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestModeRequestModel]] - code - gateway/tests/test_observatory_mode.py
 - [[TestObservatoryModeAPI]] - code - gateway/tests/test_observatory_mode.py
 - [[TestSetMode]] - code - gateway/tests/test_observatory_mode.py
 - [[_make_app()]] - code - gateway/tests/test_observatory_mode.py
@@ -59,18 +72,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 423]]
-- 13 edges to [[_COMMUNITY_Community 1996]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 585]]
+- 22 edges to [[_COMMUNITY_Community 1996]]
+- 19 edges to [[_COMMUNITY_Community 423]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 220]]
+- 1 edge to [[_COMMUNITY_Community 489]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 752]]
-- 1 edge to [[_COMMUNITY_Community 220]]
-- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[test_observatory_mode.py]] - degree 19, connects to 6 communities
-- [[TestSetMode]] - degree 14, connects to 3 communities
-- [[TestGetMode]] - degree 9, connects to 3 communities
-- [[TestAutoRevert]] - degree 8, connects to 3 communities
-- [[TestObservatoryModeAPI]] - degree 8, connects to 3 communities
+- [[ModeRequest]] - degree 47, connects to 7 communities
+- [[test_observatory_mode.py]] - degree 19, connects to 5 communities
+- [[TestSetMode]] - degree 14, connects to 2 communities
+- [[TestGetMode]] - degree 9, connects to 2 communities
+- [[TestAutoRevert]] - degree 8, connects to 2 communities

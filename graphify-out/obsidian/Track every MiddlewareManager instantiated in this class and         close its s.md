@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 0"
+community: "Community 19"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_19
 ---
 
 # Track every MiddlewareManager instantiated in this class and         close its s
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._close_middleware_after()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/Community_19

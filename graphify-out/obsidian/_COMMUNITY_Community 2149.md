@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
+- [[.test_proxy_allowed_network_default_includes_current_subnets()]] - code - gateway/tests/test_config_validation.py
+- [[Proxy CIDR fallback should include current 10.254 ranges plus legacy compatibili]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[test_dashboard_stats_endpoint()]] - degree 2, connects to 1 community
+- [[.test_proxy_allowed_network_default_includes_current_subnets()]] - degree 2, connects to 1 community

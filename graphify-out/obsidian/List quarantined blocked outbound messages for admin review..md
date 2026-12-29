@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 1"
+community: "Community 2"
 location: "L2200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_2
 ---
 
 # List quarantined blocked outbound messages for admin review.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[list_blocked_outbound_quarantine()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

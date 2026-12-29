@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # Community 626
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[.test_clean_message_passes_through()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_inbound_text_normalized_before_pipeline()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_owner_message_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_prompt_injection_blocked_on_getUpdates()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[BlockingPipeline]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Normal messages must pass through the pipeline unmodified.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner messages must pass even if the pipeline would block them.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Pipeline that blocks any message containing injection keywords.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Prompt injection via getUpdates must be blocked by the pipeline.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Zero-width obfuscation should be normalized before pipeline evaluation.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.teardown_method()_1]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_expected_write_window()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_file_monitoring_new_file()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_hash_computation()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_integrity_database_persistence()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.test_tampering_detection()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[Clean up test environment.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test detection of unauthorized modifications.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test file hash computation.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test integrity database saves and loads correctly.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test memory integrity monitoring.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test monitoring a new file.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Test write grace window prevents false alerts.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[TestMemoryIntegrityMonitor]] - code - gateway/tests/test_memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 456]]
-- 1 edge to [[_COMMUNITY_Community 2152]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Community 886]]
 
 ## Top bridge nodes
-- [[BlockingPipeline]] - degree 13, connects to 7 communities
-- [[.test_prompt_injection_blocked_on_getUpdates()]] - degree 7, connects to 2 communities
-- [[.test_clean_message_passes_through()]] - degree 7, connects to 2 communities
-- [[.test_owner_message_not_blocked()]] - degree 7, connects to 2 communities
-- [[.test_inbound_text_normalized_before_pipeline()]] - degree 7, connects to 2 communities
+- [[TestMemoryIntegrityMonitor]] - degree 17, connects to 6 communities
+- [[.test_integrity_database_persistence()]] - degree 3, connects to 1 community

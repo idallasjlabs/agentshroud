@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
-- [[sync_client()]] - code - gateway/tests/test_dashboard.py
+- [[.test_openclaw_patch_script_seeds_group_allowlist()]] - code - gateway/tests/test_config_validation.py
+- [[openclaw init patch script must seed Telegram group allowlist when policy is all]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[sync_client()]] - degree 2, connects to 1 community
+- [[.test_openclaw_patch_script_seeds_group_allowlist()]] - degree 2, connects to 1 community

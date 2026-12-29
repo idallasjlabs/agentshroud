@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "rationale"
-community: "Community 107"
+community: "Community 22"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_22
 ---
 
 # A kill switch action did not fully take effect.      ``status_code`` is 503 when
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[KillSwitchError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_107
+#graphify/rationale #graphify/EXTRACTED #community/Community_22

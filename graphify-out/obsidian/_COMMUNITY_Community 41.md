@@ -83,15 +83,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 25 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 1239]]
+- 1 edge to [[_COMMUNITY_Community 390]]
+- 1 edge to [[_COMMUNITY_Community 198]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 459]]
 
 ## Top bridge nodes
-- [[PermissionError]] - degree 8, connects to 3 communities
+- [[PermissionError]] - degree 8, connects to 4 communities
 - [[test_soc_services_coverage.py]] - degree 23, connects to 2 communities
 - [[_FakeResponse]] - degree 13, connects to 2 communities
 - [[TestCheckWazuhAgent]] - degree 8, connects to 1 community

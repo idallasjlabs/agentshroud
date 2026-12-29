@@ -61,7 +61,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 585]]
+- 8 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
 - [[AlertStore]] - degree 8, connects to 1 community

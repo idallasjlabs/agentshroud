@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
+- [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[test_dashboard_stats_requires_auth()]] - degree 2, connects to 1 community
+- [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - degree 2, connects to 1 community

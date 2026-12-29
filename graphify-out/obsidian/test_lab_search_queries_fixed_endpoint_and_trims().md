@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Community 88"
+community: "Community 102"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_102
 ---
 
 # test_lab_search_queries_fixed_endpoint_and_trims()
@@ -15,4 +15,4 @@ tags:
 - [[LabSearch]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_102

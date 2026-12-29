@@ -1,20 +1,25 @@
 ---
-source_file: "gateway/security/health_report.py"
+source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 178"
-location: "L116"
+community: "Community 403"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_403
 ---
 
 # Path
 
 ## Connections
-- [[generate_report()]] - `references` [EXTRACTED]
-- [[get_trend()]] - `references` [EXTRACTED]
-- [[init_db()]] - `references` [EXTRACTED]
-- [[save_to_history()]] - `references` [EXTRACTED]
+- [[.__init__()_98]] - `calls` [EXTRACTED]
+- [[._analyze_file_content()]] - `references` [EXTRACTED]
+- [[._analyze_script_file()]] - `references` [EXTRACTED]
+- [[._quarantine_suspicious_files()]] - `calls` [EXTRACTED]
+- [[._scan_git_hooks()]] - `references` [EXTRACTED]
+- [[._scan_package_json()]] - `references` [EXTRACTED]
+- [[._scan_pyproject_toml()]] - `references` [EXTRACTED]
+- [[._scan_setup_py()]] - `references` [EXTRACTED]
+- [[.scan_git_repository()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_403

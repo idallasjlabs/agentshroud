@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 580"
+community: "Community 57"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Community_57
 ---
 
 # configure_rules()
@@ -15,4 +15,4 @@ tags:
 - [[Extend AGENTSHROUD_RULES with bot-specific name prefixes.      Called at gateway]] - `rationale_for` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Community_57

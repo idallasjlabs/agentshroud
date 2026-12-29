@@ -1,20 +1,26 @@
 ---
-source_file: "gateway/tests/test_asb_ephemeral_perms.py"
+source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 1550"
-location: "L30"
+community: "Community 1239"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1550
+  - community/Community_1239
 ---
 
 # Path
 
 ## Connections
-- [[_assert_reader_granted()]] - `references` [EXTRACTED]
-- [[_mode()]] - `references` [EXTRACTED]
-- [[_run_lock()]] - `references` [EXTRACTED]
-- [[_seed()]] - `references` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `uses` [INFERRED]
+- [[ApprovalStore_1]] - `uses` [INFERRED]
+- [[AuditStore_1]] - `uses` [INFERRED]
+- [[store()]] - `references` [EXTRACTED]
+- [[test_audit_store_initialize_is_idempotent()]] - `references` [EXTRACTED]
+- [[test_decide_persists()]] - `references` [EXTRACTED]
+- [[test_expired_items_on_reload()]] - `references` [EXTRACTED]
+- [[test_initialize_is_idempotent()]] - `references` [EXTRACTED]
+- [[test_persist_and_reload()]] - `references` [EXTRACTED]
+- [[test_store_survives_restart()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1550
+#graphify/code #graphify/EXTRACTED #community/Community_1239

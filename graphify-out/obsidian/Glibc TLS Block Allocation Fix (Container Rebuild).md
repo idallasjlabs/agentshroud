@@ -1,11 +1,11 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "rationale"
-community: "Community 658"
+community: "Community 925"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_658
+  - community/Community_925
 ---
 
 # Glibc TLS Block Allocation Fix (Container Rebuild)
@@ -14,4 +14,4 @@ tags:
 - [[Glibc TLS Incompatibility (Trillian)]] - `conceptually_related_to` [INFERRED]
 - [[RUNBOOK]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_658
+#graphify/rationale #graphify/EXTRACTED #community/Community_925

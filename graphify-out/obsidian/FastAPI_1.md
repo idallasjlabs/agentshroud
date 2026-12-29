@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 585"
+community: "Community 57"
 location: "L108"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_585
+  - community/Community_57
 ---
 
 # FastAPI
@@ -24,4 +24,4 @@ tags:
 - [[lifespan()_1]] - `references` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_585
+#graphify/code #graphify/INFERRED #community/Community_57

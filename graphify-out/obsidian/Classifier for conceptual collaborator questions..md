@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 518"
+community: "Community 97"
 location: "L4139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/Community_97
 ---
 
 # Classifier for conceptual collaborator questions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestLooksLikeSafeCollaboratorInfoQuery]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/EXTRACTED #community/Community_97

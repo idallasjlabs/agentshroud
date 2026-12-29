@@ -39,8 +39,9 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 228]]
 - 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 1256]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 1407]]
 - 1 edge to [[_COMMUNITY_Community 989]]
 - 1 edge to [[_COMMUNITY_Community 1010]]
@@ -48,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1386]]
 
 ## Top bridge nodes
-- [[MCPToolResult]] - degree 79, connects to 13 communities
+- [[MCPToolResult]] - degree 79, connects to 14 communities
 - [[TestProxyResultProcessing]] - degree 23, connects to 4 communities
 - [[.test_process_tool_result_redacts_private_data()]] - degree 3, connects to 2 communities
 - [[.test_process_tool_result_handles_none_content()]] - degree 3, connects to 2 communities

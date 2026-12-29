@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 2054
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
-- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Added_7]] - document - CHANGELOG.md
+- [[Fixed_11]] - document - CHANGELOG.md
+- [[Summary_11]] - document - CHANGELOG.md
+- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 2072]]
+- 1 edge to [[_COMMUNITY_Community 532]]
 
 ## Top bridge nodes
-- [[.test_parameter_obfuscation_detection_base64()]] - degree 2, connects to 1 community
+- [[1.2.0 — featesp32-s3-hermes-voice (2026-06-24)]] - degree 7, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 378
+members: 380
 ---
 
 # Community 38
 
-**Members:** 378 nodes
+**Members:** 380 nodes
 
 ## Members
 - [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -13,15 +13,10 @@ members: 378
 - [[.__init__()_5]] - code - gateway/approval_queue/queue.py
 - [[.__init__()_33]] - code - gateway/ingest_api/router.py
 - [[.__init__()_148]] - code - gateway/ssh_proxy/proxy.py
-- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
 - [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
-- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
 - [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
-- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
 - [[.connect()_1]] - code - gateway/approval_queue/queue.py
-- [[.decide()_1]] - code - gateway/approval_queue/queue.py
+- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
 - [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
 - [[.execute()]] - code - gateway/ssh_proxy/proxy.py
@@ -29,21 +24,19 @@ members: 378
 - [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
 - [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
-- [[.get_item()_1]] - code - gateway/approval_queue/queue.py
-- [[.get_pending()_1]] - code - gateway/approval_queue/queue.py
 - [[.health_check()]] - code - gateway/ingest_api/router.py
 - [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
 - [[.list_targets()]] - code - gateway/ingest_api/router.py
 - [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.process_inbound()_3]] - code - gateway/tests/test_forward_routing.py
+- [[.process_outbound()_3]] - code - gateway/tests/test_forward_routing.py
 - [[.register_bots()]] - code - gateway/ingest_api/router.py
 - [[.resolve_target()]] - code - gateway/ingest_api/router.py
-- [[.submit()_1]] - code - gateway/approval_queue/queue.py
 - [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_absolute_path_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_backtick_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
-- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_blocked_outbound_replaced_with_policy_notice()]] - code - gateway/tests/test_forward_routing.py
 - [[.test_content_at_exact_cap_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_content_with_semicolon_backtick_redirect_round_trips_through_full_endpoint()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
@@ -65,19 +58,14 @@ members: 378
 - [[.test_is_auto_approved_unknown_host()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_is_auto_approved_yes()]] - code - gateway/tests/test_ssh_proxy.py
 - [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[.test_mcp_proxy_data_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[.test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_null_byte_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_oversized_content_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_pipe_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_prefix_collision_sibling_dir_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[.test_relative_path_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_relative_path_resolved_under_root_accepted()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_root_itself_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_semicolon_rejected()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
@@ -139,13 +127,10 @@ members: 378
 - [[.test_write_file_timeout()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_write_file_unknown_host_raises()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.test_write_file_valid_round_trip()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
@@ -155,6 +140,7 @@ members: 378
 - [[.validate_command()]] - code - gateway/ssh_proxy/proxy.py
 - [[.validate_cwd()]] - code - gateway/ssh_proxy/proxy.py
 - [[.validate_default_url()]] - code - gateway/ingest_api/config.py
+- [[.validate_source()]] - code - gateway/ingest_api/models.py
 - [[.validate_targets()]] - code - gateway/ingest_api/config.py
 - [[.validate_write_file()]] - code - gateway/ssh_proxy/proxy.py
 - [[.write_file()]] - code - gateway/ssh_proxy/proxy.py
@@ -163,35 +149,27 @@ members: 378
 - [[A sibling directory that merely shares the root as a string prefix         (no ']] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Absolute path outside the approved root is rejected.]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
-- [[Add an action to the approval queue          Args             request Approval]] - rationale - gateway/approval_queue/queue.py
+- [[AgentTarget]] - code - gateway/ingest_api/models.py
 - [[AgentTarget_1]] - code - gateway/ingest_api/router.py
+- [[AgentTarget accepts custom chat_path and health_path.]] - rationale - gateway/tests/test_router.py
+- [[AgentTarget defaults chat_path and health_path correctly.]] - rationale - gateway/tests/test_router.py
 - [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Any_2]] - code - gateway/approval_queue/queue.py
 - [[Any_19]] - code - gateway/ingest_api/router.py
-- [[AppState]] - code - gateway/ingest_api/state.py
 - [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
 - [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
 - [[ApprovalQueueConfig_1]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueItem_1]] - code - gateway/approval_queue/queue.py
-- [[ApprovalRequest_2]] - code - gateway/approval_queue/queue.py
 - [[Auto-approve must be exact match, not prefix (Finding 3)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
 - [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
 - [[Both outcomes append to the SAME audit trail — a denial is not         silently]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Build a fake httpx.Response whose .json() returns body.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
-- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
-- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
-- [[Check all pending items and expire those past timeout          Returns]] - rationale - gateway/approval_queue/queue.py
 - [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
 - [[Check if a command is auto-approved (no human approval needed).          Auto-ap]] - rationale - gateway/ssh_proxy/proxy.py
 - [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
-- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
 - [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
-- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
 - [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
-- [[Create a short-lived WebSocket-only token.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
+- [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
 - [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
 - [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
 - [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
@@ -199,9 +177,12 @@ members: 378
 - [[Denied write attempts are logged to the ledger for audit (no raw         content]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Determine which agent should receive this content          Args             req]] - rationale - gateway/ingest_api/router.py
 - [[Direct unit coverage of validate_write_file()'s own empty-path guard         (th]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Downstream agent target]] - rationale - gateway/ingest_api/models.py
+- [[Empty choices list raises ForwardError.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[Fetch a single queue item by ID          Args             request_id Request U]] - rationale - gateway/approval_queue/queue.py
 - [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
+- [[ForwardError]] - code - gateway/ingest_api/router.py
+- [[ForwardRequest]] - code - gateway/ingest_api/models.py
 - [[ForwardRequest_1]] - code - gateway/ingest_api/router.py
 - [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
 - [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
@@ -215,38 +196,34 @@ members: 378
 - [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
 - [[Gap coverage confirm a real audit-ledger row is created for BOTH a     successf]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Gap coverage prove the 'content is DATA, not a shell string' design     goal ac]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
-- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
-- [[GatewayConfig_4]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[Get all pending (not expired, not decided) items          First expires any stal]] - rationale - gateway/approval_queue/queue.py
 - [[If the remote script exits 0 but its stdout isn't a parseable         integer, b]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[In-memory approval queue with WebSocket notifications      Actions requiring app]] - rationale - gateway/approval_queue/queue.py
+- [[Inbound passes; outbound returns blocked=True with the original text intact.]] - rationale - gateway/tests/test_forward_routing.py
 - [[Initialize approval queue          Args             config Approval queue conf]] - rationale - gateway/approval_queue/queue.py
 - [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
 - [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
-- [[Load and validate configuration from agentshroud.yaml      Search order     1.]] - rationale - gateway/ingest_api/config.py
+- [[Live regression 2026-08-07 Hermes's own internal LLM failover     (Anthropic cr]] - rationale - gateway/tests/test_router_streaming.py
 - [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
-- [[Load the real agentshroud.yaml when present (deployment host), else the     comm]] - rationale - gateway/tests/test_config.py
 - [[MFAGuard_1]] - code - gateway/approval_queue/queue.py
+- [[Malformed OpenAI response (missing choices) raises ForwardError, not KeyError.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[Malformed base64 is rejected at the Pydantic model layer (422),         never si]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
 - [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200         res]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
 - [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
 - [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Persist queue items to disk for restart durability (best effort).          Uses]] - rationale - gateway/approval_queue/queue.py
+- [[Path_30]] - code - gateway/tests/test_config_validation.py
 - [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
-- [[Process an approval decision          Args             request_id Request UUID]] - rationale - gateway/approval_queue/queue.py
+- [[Raised when forwarding to agent fails]] - rationale - gateway/ingest_api/router.py
 - [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
+- [[Regression forward returned out_result.sanitized_message without checking]] - rationale - gateway/tests/test_forward_routing.py
 - [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
-- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.]] - rationale - gateway/approval_queue/queue.py
+- [[Request to forward content through the gateway      Received from iOS Shortcuts,]] - rationale - gateway/ingest_api/models.py
 - [[Result of a structured SSH file-write operation (SSHProxy.write_file())]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
 - [[RouterConfig]] - code - gateway/ingest_api/config.py
 - [[RouterConfig_1]] - code - gateway/ingest_api/router.py
-- [[RouterConfig must accept the Hermes Docker service hostname.]] - rationale - gateway/tests/test_config.py
-- [[RouterConfig should accept single-label Docker service hostnames.]] - rationale - gateway/tests/test_config.py
 - [[RouterError]] - code - gateway/ingest_api/router.py
 - [[Routes content to appropriate agent containers      Routing priority     1. Exp]] - rationale - gateway/ingest_api/router.py
 - [[SSH command proxy with validation and audit support]] - rationale - gateway/ssh_proxy/proxy.py
@@ -260,22 +237,26 @@ members: 378
 - [[SSHProxy_1]] - code - gateway/tests/test_ssh_proxy.py
 - [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
 - [[SSHWriteResult]] - code - gateway/ssh_proxy/proxy.py
-- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
-- [[Send a JSON message to all connected WebSocket clients          Silently removes]] - rationale - gateway/approval_queue/queue.py
 - [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
 - [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
-- [[Test PII entity type mapping]] - rationale - gateway/tests/test_config.py
 - [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
-- [[Test loading configuration from agentshroud.yaml (or the committed example).]] - rationale - gateway/tests/test_config.py
+- [[Test forwarding handles HTTP error responses]] - rationale - gateway/tests/test_router.py
+- [[Test forwarding handles timeout exception]] - rationale - gateway/tests/test_router.py
+- [[Test forwarding handles unexpected exceptions]] - rationale - gateway/tests/test_router.py
+- [[Test forwarding to offline agent raises ForwardError]] - rationale - gateway/tests/test_router.py
+- [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
+- [[Test health check for single target]] - rationale - gateway/tests/test_router.py
+- [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
+- [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
 - [[Test newline-based injection attempts (Finding 11)]] - rationale - gateway/tests/test_ssh_proxy.py
 - [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
+- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
+- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
 - [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[Test that configuration has sensible defaults]] - rationale - gateway/tests/test_config.py
-- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
-- [[Test that load_config() populates bots — from YAML or backward-compat default.]] - rationale - gateway/tests/test_config.py
 - [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
 - [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
 - [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
@@ -285,8 +266,8 @@ members: 378
 - [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
 - [[TestInjectionNewline]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestIsAutoApproved]] - code - gateway/tests/test_ssh_proxy.py
-- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
+- [[TestOutboundBlockedNotDelivered]] - code - gateway/tests/test_forward_routing.py
 - [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
 - [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
@@ -304,6 +285,7 @@ members: 378
 - [[TestValidateCommand]] - code - gateway/tests/test_ssh_proxy.py
 - [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
 - [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
+- [[The OpenAI payload must include a non-empty model field.]] - rationale - gateway/tests/test_router_openai_translation.py
 - [[The remote command string must not vary with request content —         proving i]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
 - [[Unit tests for SSHProxy.validate_cwd().]] - rationale - gateway/tests/test_ssh_endpoints.py
@@ -318,74 +300,94 @@ members: 378
 - [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
 - [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
 - [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
 - [[WS wsapprovals rejects the master auth token -- R3-L4 removed the         mast]] - rationale - gateway/tests/test_security_fixes.py
 - [[WebSocket_1]] - code - gateway/approval_queue/queue.py
 - [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
-- [[When agentshroud.yaml declares hermes, load_config() populates it in bots.]] - rationale - gateway/tests/test_config.py
 - [[When require_approval=false, non-auto-approved commands execute directly.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Write file content to a remote host via structured (non-shell-string) transport.]] - rationale - gateway/ssh_proxy/proxy.py
+- [[_BlockedOutboundPipeline]] - code - gateway/tests/test_forward_routing.py
 - [[__init__.py_13]] - code - gateway/ssh_proxy/__init__.py
 - [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[_create_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_entity_type_mapping()]] - code - gateway/ingest_api/config.py
-- [[_load_config()]] - code - gateway/tests/test_config.py
 - [[_mock_response()]] - code - gateway/tests/test_router_openai_translation.py
-- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[_mock_stream_response()]] - code - gateway/tests/test_router_streaming.py
+- [[_sse_lines()]] - code - gateway/tests/test_router_streaming.py
+- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
 - [[auth_headers()_3]] - code - gateway/tests/test_ssh_endpoints.py
 - [[auth_headers()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[client()_13]] - code - gateway/tests/test_security_fixes.py
 - [[client()_17]] - code - gateway/tests/test_ssh_endpoints.py
 - [[client()_18]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[cwd is validated and passed to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
-- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
-- [[load_config()]] - code - gateway/ingest_api/config.py
-- [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[forward_to_agent builds URL from target.chat_path.]] - rationale - gateway/tests/test_router.py
+- [[forward_to_agent extracts choices0.message.content and returns a string.]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[forward_to_agent passes response.json() through unchanged for chat targets.]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[forward_to_agent sends the generic {content, ledger_id, ...} body for chat targ]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[forward_to_agent sends {model, messages} when chat_path ends v1chatcompleti]] - rationale - gateway/tests/test_router_openai_translation.py
+- [[health_check builds URL from target.health_path.]] - rationale - gateway/tests/test_router.py
 - [[proxy()_2]] - code - gateway/tests/test_ssh_proxy.py
 - [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
-- [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
+- [[router()_1]] - code - gateway/tests/test_router.py
 - [[router()_2]] - code - gateway/tests/test_router_openai_translation.py
 - [[router()_3]] - code - gateway/tests/test_router_streaming.py
+- [[router.py]] - code - gateway/ingest_api/router.py
+- [[router_config()]] - code - gateway/tests/test_router.py
 - [[ssh binary missing  spawn failure surfaces as exit_code=-1 with         the OSE]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
 - [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
 - [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
-- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[test_config.py]] - code - gateway/tests/test_config.py
-- [[test_config_defaults()]] - code - gateway/tests/test_config.py
+- [[test_agent_target_custom_paths()]] - code - gateway/tests/test_router.py
+- [[test_agent_target_default_paths()]] - code - gateway/tests/test_router.py
 - [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
 - [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[test_entity_type_mapping()]] - code - gateway/tests/test_config.py
+- [[test_forward_to_agent_http_error()]] - code - gateway/tests/test_router.py
+- [[test_forward_to_agent_offline()]] - code - gateway/tests/test_router.py
+- [[test_forward_to_agent_timeout()]] - code - gateway/tests/test_router.py
+- [[test_forward_to_agent_unexpected_error()]] - code - gateway/tests/test_router.py
+- [[test_forward_uses_chat_path()]] - code - gateway/tests/test_router.py
+- [[test_generic_target_returns_json_as_is()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_generic_target_sends_content_body()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
+- [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
+- [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
+- [[test_health_check_uses_health_path()]] - code - gateway/tests/test_router.py
 - [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
-- [[test_load_config()]] - code - gateway/tests/test_config.py
-- [[test_load_config_has_bots()]] - code - gateway/tests/test_config.py
-- [[test_load_config_registers_hermes()]] - code - gateway/tests/test_config.py
-- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_list_targets()]] - code - gateway/tests/test_router.py
+- [[test_openai_empty_choices_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_openai_malformed_response_raises_forward_error()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_openai_payload_includes_model()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_openai_target_returns_content_string()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_openai_target_sends_messages_body()]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
+- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
+- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
 - [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
-- [[test_router_config_accepts_docker_service_hostname()]] - code - gateway/tests/test_config.py
-- [[test_router_config_accepts_hermes_hostname()]] - code - gateway/tests/test_config.py
+- [[test_router.py]] - code - gateway/tests/test_router.py
 - [[test_router_openai_translation.py]] - code - gateway/tests/test_router_openai_translation.py
+- [[test_router_streaming.py]] - code - gateway/tests/test_router_streaming.py
 - [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
 - [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
 - [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
 - [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[test_stream_ignores_lines_without_data_prefix()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_payload_sets_stream_true()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_raises_forward_error_on_connect_failure()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_raises_forward_error_on_http_status_error()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_raises_forward_error_on_malformed_json()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_rejects_non_openai_compat_target()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - code - gateway/tests/test_router_streaming.py
+- [[test_stream_yields_content_deltas_in_order()]] - code - gateway/tests/test_router_streaming.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -395,44 +397,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_Community 585]]
-- 54 edges to [[_COMMUNITY_Community 26]]
-- 43 edges to [[_COMMUNITY_Community 19]]
-- 37 edges to [[_COMMUNITY_Community 1239]]
-- 29 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 123]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 515]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 208]]
+- 47 edges to [[_COMMUNITY_Community 585]]
+- 42 edges to [[_COMMUNITY_Community 26]]
+- 39 edges to [[_COMMUNITY_Community 1239]]
+- 35 edges to [[_COMMUNITY_Community 19]]
+- 20 edges to [[_COMMUNITY_Community 96]]
+- 15 edges to [[_COMMUNITY_Community 93]]
+- 11 edges to [[_COMMUNITY_Community 515]]
+- 10 edges to [[_COMMUNITY_Community 208]]
+- 9 edges to [[_COMMUNITY_Community 390]]
+- 9 edges to [[_COMMUNITY_Community 123]]
+- 7 edges to [[_COMMUNITY_Community 57]]
 - 5 edges to [[_COMMUNITY_Community 489]]
+- 5 edges to [[_COMMUNITY_Community 2116]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 373]]
+- 4 edges to [[_COMMUNITY_Community 52]]
 - 4 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 1030]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 298]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 1158]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
-- 1 edge to [[_COMMUNITY_Community 444]]
-- 1 edge to [[_COMMUNITY_Community 1310]]
-- 1 edge to [[_COMMUNITY_Community 2116]]
-- 1 edge to [[_COMMUNITY_Community 2117]]
-- 1 edge to [[_COMMUNITY_Community 2122]]
-- 1 edge to [[_COMMUNITY_Community 2118]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 372]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 2 edges to [[_COMMUNITY_Community 1680]]
+- 1 edge to [[_COMMUNITY_Community 1030]]
 
 ## Top bridge nodes
-- [[load_config()]] - degree 51, connects to 12 communities
+- [[ForwardRequest]] - degree 56, connects to 9 communities
 - [[RouterConfig]] - degree 66, connects to 7 communities
-- [[GatewayConfig_1]] - degree 63, connects to 7 communities
-- [[_create_ws_token()]] - degree 15, connects to 7 communities
-- [[SSHConfig]] - degree 60, connects to 5 communities
+- [[AgentTarget]] - degree 61, connects to 6 communities
+- [[SSHConfig]] - degree 60, connects to 6 communities
+- [[TestSSHProxyValidateWriteFile]] - degree 28, connects to 4 communities

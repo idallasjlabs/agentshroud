@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "Community 300"
+community: "Community 45"
 location: "L265"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_45
 ---
 
 # Best-effort canonicalization of alternate IPv4 encodings that     ``ipaddress.ip
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_canonicalize_ip_literal()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_300
+#graphify/rationale #graphify/EXTRACTED #community/Community_45

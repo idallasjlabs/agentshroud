@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 436"
+community: "Community 1007"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/Community_1007
 ---
 
 # TestAuditStoreBotId
@@ -26,4 +26,4 @@ tags:
 - [[Verify per-bot filtering in AuditStore (v1.1.0 multi-bot support).]] - `rationale_for` [EXTRACTED]
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/Community_1007

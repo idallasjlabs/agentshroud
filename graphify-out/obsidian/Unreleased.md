@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1063"
+community: "Community 840"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1063
+  - community/Community_840
 ---
 
 # [Unreleased]
@@ -18,4 +18,4 @@ tags:
 - [[Fixed]] - `contains` [EXTRACTED]
 - [[Known issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1063
+#graphify/document #graphify/EXTRACTED #community/Community_840

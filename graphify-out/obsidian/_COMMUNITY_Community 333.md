@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 23
 ---
 
 # Community 333
 
-**Members:** 29 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[10. Troubleshooting]] - document - firmware/voice-terminal/SETUP.md
@@ -26,12 +26,6 @@ members: 29
 - [[MCP Troubleshooting_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[Opening serial monitor resets the device]] - document - firmware/voice-terminal/SETUP.md
 - [[PSRAM shows 0 KB in logs]] - document - firmware/voice-terminal/SETUP.md
-- [[Role_55]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Role_236]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[SKILL_35]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[SKILL_108]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[Troubleshooting_5]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
 - [[Undeclared symbol `lv_font_montserrat_28`]] - document - firmware/voice-terminal/SETUP.md
 - [[WebSocket connect times out forever (handshake reaches HTTP 101, then dies)]] - document - firmware/voice-terminal/SETUP.md
@@ -47,14 +41,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 781]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 1804]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 1834]]
+- 2 edges to [[_COMMUNITY_Community 1804]]
+- 2 edges to [[_COMMUNITY_Community 1834]]
 - 1 edge to [[_COMMUNITY_Community 633]]
 
 ## Top bridge nodes
-- [[10. Troubleshooting]] - degree 23, connects to 2 communities
-- [[Skill MCP Tools Usage (MCP-TOOLS)_1]] - degree 6, connects to 2 communities
-- [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - degree 6, connects to 2 communities
+- [[10. Troubleshooting]] - degree 23, connects to 4 communities
 - [[Troubleshooting_5]] - degree 6, connects to 1 community
+- [[MCP Troubleshooting_1]] - degree 3, connects to 1 community
+- [[MCP Troubleshooting_6]] - degree 3, connects to 1 community

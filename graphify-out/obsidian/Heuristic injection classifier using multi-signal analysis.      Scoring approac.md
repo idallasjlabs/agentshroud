@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "rationale"
-community: "Community 199"
+community: "Community 148"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_148
 ---
 
 # Heuristic injection classifier using multi-signal analysis.      Scoring approac
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[HeuristicClassifier]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_199
+#graphify/rationale #graphify/EXTRACTED #community/Community_148

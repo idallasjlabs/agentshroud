@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 1260
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[4. Function Call Exposure (XML Leak)]] - document - docs/project/REPORTED_ISSUES.md
-- [[5. ContextGuard False Positives (Collaborator Block)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[5. `main.py` Async Bug in Email Module]] - document - docs/project/REPORTED_ISSUES.md
-- [[6. SSH Bypass in `is_auto_approved`]] - document - docs/project/REPORTED_ISSUES.md
-- [[6. iMessage Integration Permissions]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[7. CI Safety Issue Pytest Exit Codes Swallowed]] - document - docs/project/REPORTED_ISSUES.md
-- [[7. SMTP Port Blocks (Email Failures)]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[8. ForwardResponse Type Mismatch]] - document - docs/project/REPORTED_ISSUES.md
-- [[🟠 HIGH Security & Core Logic Issues]] - document - docs/project/REPORTED_ISSUES.md
-- [[🟠 HIGH Security & Logic Issues]] - document - docs/project/TELEGRAM_ISSUES.md
+- [[.test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
+- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
+- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
+- [[client.py]] - code - gateway/cli/client.py
+- [[client_from_env()]] - code - gateway/cli/client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 614]]
-- 1 edge to [[_COMMUNITY_Community 960]]
+- 4 edges to [[_COMMUNITY_Community 270]]
+- 2 edges to [[_COMMUNITY_Community 273]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[🟠 HIGH Security & Logic Issues]] - degree 10, connects to 2 communities
-- [[🟠 HIGH Security & Core Logic Issues]] - degree 6, connects to 1 community
+- [[client_from_env()]] - degree 9, connects to 2 communities
+- [[TestClientFromEnv]] - degree 6, connects to 2 communities
+- [[client.py]] - degree 3, connects to 2 communities

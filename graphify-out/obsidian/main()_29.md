@@ -12,7 +12,7 @@ tags:
 # main()
 
 ## Connections
-- [[Path_60]] - `calls` [EXTRACTED]
+- [[Path_61]] - `calls` [EXTRACTED]
 - [[_run_nvd_sync()]] - `calls` [EXTRACTED]
 - [[run_ghsa_sync()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]

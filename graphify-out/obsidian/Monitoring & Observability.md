@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 909"
+community: "Community 604"
 location: "L565"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/Community_604
 ---
 
 # Monitoring & Observability
@@ -15,4 +15,4 @@ tags:
 - [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 - [[Metrics to Track]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/Community_604

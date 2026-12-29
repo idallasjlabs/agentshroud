@@ -1,39 +1,29 @@
 ---
 type: community
-members: 26
+members: 16
 ---
 
 # Community 451
 
-**Members:** 26 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[.__init__()_126]] - code - gateway/security/prompt_protection.py
-- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
-- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
-- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
-- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
-- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
-- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
-- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
-- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
-- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
-- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
-- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
-- [[Any_60]] - code - gateway/security/prompt_protection.py
-- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
-- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
-- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
-- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
-- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
-- [[PromptProtection]] - code - gateway/security/prompt_protection.py
-- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
-- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
-- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
-- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
-- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[._rule_to_dict()]] - code - gateway/security/egress_approval.py
+- [[._save_rules()]] - code - gateway/security/egress_approval.py
+- [[.add_rule()]] - code - gateway/security/egress_approval.py
+- [[.cleanup_expired()_2]] - code - gateway/security/egress_approval.py
+- [[.matches()]] - code - gateway/security/egress_approval.py
+- [[.remove_rule()]] - code - gateway/security/egress_approval.py
+- [[.revoke_decision()]] - code - gateway/security/egress_approval.py
+- [[.to_dict()_8]] - code - gateway/security/egress_approval.py
+- [[Add or modify an egress rule.          Args             domain Target domain]] - rationale - gateway/security/egress_approval.py
+- [[Defines who an egress rule applies to.      kind values       all   — applies]] - rationale - gateway/security/egress_approval.py
+- [[EgressScope]] - code - gateway/security/egress_approval.py
+- [[Remove an egress rule.          Args             domain Domain to remove rule]] - rationale - gateway/security/egress_approval.py
+- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
+- [[Return True if this scope applies to the given user context.]] - rationale - gateway/security/egress_approval.py
+- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,9 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 585]]
+- 7 edges to [[_COMMUNITY_Community 176]]
+- 3 edges to [[_COMMUNITY_Community 792]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes
-- [[PromptProtection]] - degree 20, connects to 3 communities
+- [[EgressScope]] - degree 10, connects to 3 communities
+- [[.add_rule()]] - degree 6, connects to 3 communities
+- [[._save_rules()]] - degree 10, connects to 2 communities
+- [[._rule_to_dict()]] - degree 4, connects to 1 community
+- [[.revoke_decision()]] - degree 3, connects to 1 community

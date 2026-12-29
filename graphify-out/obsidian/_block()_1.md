@@ -12,7 +12,7 @@ tags:
 # _block()
 
 ## Connections
-- [[Path_33]] - `references` [EXTRACTED]
+- [[Path_34]] - `references` [EXTRACTED]
 - [[_lock_script()]] - `calls` [EXTRACTED]
 - [[_run_apply_guard()]] - `calls` [EXTRACTED]
 - [[test_docker_output_and_exit_code_pass_through()]] - `calls` [EXTRACTED]

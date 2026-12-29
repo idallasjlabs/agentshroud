@@ -25,8 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[TestHermesDashboardProxyHeaders]] - degree 9, connects to 2 communities
+- [[TestHermesDashboardProxyHeaders]] - degree 9, connects to 3 communities

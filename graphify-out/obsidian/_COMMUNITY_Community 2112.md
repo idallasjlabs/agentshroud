@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_admin_private_service_data_redacted()]] - code - gateway/tests/test_outbound_filter.py
-- [[Admin-private service references should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_query_events()]] - code - gateway/tests/test_audit_export.py
+- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 436]]
 
 ## Top bridge nodes
-- [[.test_admin_private_service_data_redacted()]] - degree 2, connects to 1 community
+- [[.test_query_events()]] - degree 2, connects to 1 community

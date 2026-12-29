@@ -1,45 +1,40 @@
 ---
 type: community
-members: 32
+members: 27
 ---
 
 # Community 101
 
-**Members:** 32 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_63]] - code - gateway/runtime/apple_engine.py
-- [[._cmd()]] - code - gateway/runtime/apple_engine.py
-- [[.build()]] - code - gateway/runtime/apple_engine.py
-- [[.compose_down()]] - code - gateway/runtime/apple_engine.py
-- [[.compose_up()]] - code - gateway/runtime/apple_engine.py
-- [[.exec()]] - code - gateway/runtime/apple_engine.py
-- [[.health_check()_2]] - code - gateway/runtime/apple_engine.py
-- [[.inspect()]] - code - gateway/runtime/apple_engine.py
-- [[.logs()]] - code - gateway/runtime/apple_engine.py
-- [[.network_create()]] - code - gateway/runtime/apple_engine.py
-- [[.network_rm()]] - code - gateway/runtime/apple_engine.py
-- [[.pause()]] - code - gateway/runtime/apple_engine.py
-- [[.pull()]] - code - gateway/runtime/apple_engine.py
-- [[.push()]] - code - gateway/runtime/apple_engine.py
-- [[.rm()]] - code - gateway/runtime/apple_engine.py
-- [[.run()_6]] - code - gateway/runtime/apple_engine.py
-- [[.setup_method()_25]] - code - gateway/tests/test_runtime_engines.py
-- [[.stop()_5]] - code - gateway/runtime/apple_engine.py
-- [[.test_compose_not_supported()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_health_check()_1]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_inspect_non_json()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_network_graceful_fail()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_pause_fallback()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_ps_text_parse()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_run_ignores_seccomp()]] - code - gateway/tests/test_runtime_engines.py
-- [[.unpause()]] - code - gateway/runtime/apple_engine.py
-- [[.volume_create()]] - code - gateway/runtime/apple_engine.py
-- [[.volume_rm()]] - code - gateway/runtime/apple_engine.py
-- [[Any_35]] - code - gateway/runtime/apple_engine.py
-- [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
-- [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
-- [[TestAppleContainerEngine]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_blocked_non_owner_drops_update_and_increments_stats()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_blocked_owner_message_allowed_through_with_sanitized_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_no_pipeline_falls_back_to_direct_sanitizer()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_outbound_blocked_replaces_text()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_allows_owner_through()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_exception_fails_closed_for_non_owner()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_inbound_called_with_skip_context_guard()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_pipeline_process_outbound_called_for_send_message()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[.test_send_message_draft_also_runs_outbound_filtering()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[Build a TelegramAPIProxy with mocked RBAC and rate limiter.      RBACConfig and]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[PipelineResult]] - code - gateway/proxy/pipeline.py
+- [[PipelineResult_1]] - code - gateway/tests/test_telegram_pipeline.py
+- [[Result of running a message through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
+- [[TestInboundFallbackToDirectSanitizer]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineBlockedOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionNonOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineExceptionOwner]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestInboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineBlocked]] - code - gateway/tests/test_telegram_pipeline.py
+- [[TestOutboundPipelineWired]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_getUpdates_response()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_pipeline_result()]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_proxy()_4]] - code - gateway/tests/test_telegram_pipeline.py
+- [[_make_update()_1]] - code - gateway/tests/test_telegram_pipeline.py
+- [[sendMessageDraft must be suppressed to prevent draft flicker leaks.]] - rationale - gateway/tests/test_telegram_pipeline.py
+- [[test_telegram_pipeline.py]] - code - gateway/tests/test_telegram_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,13 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 191]]
-- 11 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 279]]
-- 1 edge to [[_COMMUNITY_Community 358]]
-- 1 edge to [[_COMMUNITY_Community 431]]
+- 20 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[AppleContainerEngine]] - degree 43, connects to 5 communities
-- [[TestAppleContainerEngine]] - degree 14, connects to 2 communities
-- [[Any_35]] - degree 3, connects to 1 community
+- [[PipelineResult]] - degree 24, connects to 3 communities
+- [[test_telegram_pipeline.py]] - degree 15, connects to 2 communities
+- [[TestOutboundPipelineWired]] - degree 6, connects to 2 communities
+- [[TestInboundPipelineWired]] - degree 5, connects to 2 communities
+- [[TestInboundPipelineBlockedNonOwner]] - degree 5, connects to 2 communities

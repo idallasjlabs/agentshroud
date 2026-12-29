@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 580]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
 - [[TestAlertDispatcher]] - degree 14, connects to 2 communities

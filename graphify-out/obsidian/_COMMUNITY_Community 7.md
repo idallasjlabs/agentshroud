@@ -1,81 +1,40 @@
 ---
 type: community
-members: 220
+members: 151
 ---
 
 # Community 7
 
-**Members:** 220 nodes
+**Members:** 151 nodes
 
 ## Members
+- [[.__init__()_146]] - code - gateway/soc/services.py
 - [[.__init__()_147]] - code - gateway/soc/websocket.py
 - [[._describe_service()]] - code - gateway/soc/services.py
-- [[._event_fan_out()]] - code - gateway/soc/websocket.py
-- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
-- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
-- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
-- [[._send_event()]] - code - gateway/soc/websocket.py
 - [[.get_service()]] - code - gateway/soc/services.py
 - [[.list_services()]] - code - gateway/soc/services.py
-- [[.run()_10]] - code - gateway/soc/websocket.py
 - [[.score_response_consistency()]] - code - gateway/security/multi_turn_tracker.py
-- [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_approved_status()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_confirmation_required()]] - code - gateway/tests/test_soc_models.py
 - [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_construction()]] - code - gateway/tests/test_soc_models.py
 - [[.test_construction()_1]] - code - gateway/tests/test_soc_models.py
 - [[.test_construction()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
 - [[.test_destructive_requires_confirmation()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
 - [[.test_error_model()]] - code - gateway/tests/test_soc_models.py
-- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
 - [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_pending_status_default()]] - code - gateway/tests/test_soc_egress.py
 - [[.test_permission_denied_error()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
 - [[.test_red_risk_high_threat()]] - code - gateway/tests/test_soc_egress.py
-- [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
+- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
 - [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
 - [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[A single gateway event]] - rationale - gateway/ingest_api/event_bus.py
 - [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
 - [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
 - [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
@@ -90,7 +49,6 @@ members: 220
 - [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
 - [[ConsistencyScore]] - code - gateway/security/multi_turn_tracker.py
 - [[ContributorRecord_1]] - code - gateway/soc/models.py
-- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
 - [[Coverage]] - code - scripts/triage-cve-mitigations.py
 - [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
@@ -100,14 +58,11 @@ members: 220
 - [[Enum]] - code
 - [[FindingSeverity]] - code - gateway/proxy/web_content_scanner.py
 - [[Fixed taxonomy of advisory vulnerability classes.]] - rationale - scripts/triage-cve-mitigations.py
-- [[GatewayEvent]] - code - gateway/ingest_api/event_bus.py
 - [[HealthStatus]] - code - gateway/soc/models.py
 - [[HealthStatus_1]] - code - gateway/soc/services.py
 - [[Heuristic consistency score between a query and its response.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
-- [[Manages a single wssoc client connection.]] - rationale - gateway/soc/websocket.py
 - [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
-- [[Path_61]] - code - scripts/triage-cve-mitigations.py
+- [[Path_62]] - code - scripts/triage-cve-mitigations.py
 - [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
 - [[Platform]] - code - gateway/soc/models.py
 - [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
@@ -116,7 +71,6 @@ members: 220
 - [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
 - [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
 - [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
-- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
 - [[ResourceUsage_1]] - code - gateway/soc/models.py
 - [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
 - [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
@@ -128,56 +82,32 @@ members: 220
 - [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
 - [[RiskLevel_5]] - code - gateway/soc/models.py
 - [[SCLError]] - code - gateway/soc/models.py
-- [[SOCWebSocketHandler]] - code - gateway/soc/websocket.py
-- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
+- [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
+- [[ServiceDescriptor]] - code - gateway/soc/models.py
 - [[ServiceDescriptor_1]] - code - gateway/soc/services.py
 - [[ServiceStatus]] - code - gateway/soc/models.py
 - [[ServiceStatus_1]] - code - gateway/soc/services.py
 - [[Severity_2]] - code - gateway/soc/models.py
-- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
-- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
-- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that disabled tracker doesn't track or score.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
-- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
 - [[TestConfirmationModel]] - code - gateway/tests/test_soc_egress.py
 - [[TestContributorRecord]] - code - gateway/tests/test_soc_models.py
 - [[TestEgressRequest]] - code - gateway/tests/test_soc_models.py
 - [[TestEgressRequestModel]] - code - gateway/tests/test_soc_egress.py
-- [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[TestSCLError]] - code - gateway/tests/test_soc_models.py
-- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
-- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
+- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
 - [[TestWSEvent]] - code - gateway/tests/test_soc_models.py
 - [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
 - [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
+- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
 - [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
 - [[TriageResult]] - code - scripts/triage-cve-mitigations.py
 - [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
+- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
 - [[UserRole]] - code - gateway/soc/contributors.py
 - [[UserRole_1]] - code - gateway/soc/models.py
+- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
 - [[VulnClass]] - code - scripts/triage-cve-mitigations.py
 - [[WSEvent]] - code - gateway/soc/models.py
 - [[WSEvent_1]] - code - gateway/soc/websocket.py
@@ -188,7 +118,6 @@ members: 220
 - [[_check_fluent_bit()]] - code - gateway/soc/services.py
 - [[_check_openscap()]] - code - gateway/soc/services.py
 - [[_check_wazuh_agent()]] - code - gateway/soc/services.py
-- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
 - [[_consume_field]] - code - scripts/triage-cve-mitigations.py
 - [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
 - [[_engine_health_to_health()]] - code - gateway/soc/services.py
@@ -220,12 +149,14 @@ members: 220
 - [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[test_soc_egress.py]] - code - gateway/tests/test_soc_egress.py
 - [[test_soc_models.py]] - code - gateway/tests/test_soc_models.py
+- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
 - [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
 - [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
 - [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
 - [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
 - [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
 - [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
 - [[web_content_scanner.py]] - code - gateway/proxy/web_content_scanner.py
 - [[websocket.py]] - code - gateway/soc/websocket.py
 
@@ -237,76 +168,71 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 58 edges to [[_COMMUNITY_Community 1]]
-- 35 edges to [[_COMMUNITY_Community 489]]
-- 11 edges to [[_COMMUNITY_Community 140]]
-- 8 edges to [[_COMMUNITY_Community 0]]
+- 41 edges to [[_COMMUNITY_Community 489]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 35]]
+- 10 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 149]]
 - 8 edges to [[_COMMUNITY_Community 855]]
-- 7 edges to [[_COMMUNITY_Community 278]]
 - 7 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 392]]
 - 5 edges to [[_COMMUNITY_Community 714]]
-- 5 edges to [[_COMMUNITY_Community 367]]
-- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 29]]
 - 5 edges to [[_COMMUNITY_Community 108]]
 - 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 278]]
 - 4 edges to [[_COMMUNITY_Community 6]]
 - 4 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 585]]
 - 4 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 367]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 403]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 662]]
 - 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 252]]
 - 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 585]]
-- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 392]]
 - 2 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 128]]
 - 2 edges to [[_COMMUNITY_Community 1236]]
 - 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 227]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 1608]]
+- 2 edges to [[_COMMUNITY_Community 403]]
 - 2 edges to [[_COMMUNITY_Community 182]]
-- 2 edges to [[_COMMUNITY_Community 1239]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 881]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 132]]
 - 2 edges to [[_COMMUNITY_Community 1248]]
 - 2 edges to [[_COMMUNITY_Community 1159]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 444]]
-- 2 edges to [[_COMMUNITY_Community 29]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 662]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 881]]
+- 1 edge to [[_COMMUNITY_Community 450]]
+- 1 edge to [[_COMMUNITY_Community 308]]
 - 1 edge to [[_COMMUNITY_Community 427]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 1090]]
+- 1 edge to [[_COMMUNITY_Community 683]]
 - 1 edge to [[_COMMUNITY_Community 1092]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 183]]
 
 ## Top bridge nodes
-- [[Enum]] - degree 105, connects to 48 communities
-- [[str]] - degree 43, connects to 22 communities
-- [[SOCWebSocketHandler]] - degree 49, connects to 4 communities
-- [[models.py_1]] - degree 27, connects to 4 communities
-- [[ServiceStatus]] - degree 13, connects to 4 communities
+- [[Enum]] - degree 105, connects to 43 communities
+- [[str]] - degree 43, connects to 20 communities
+- [[websocket.py]] - degree 13, connects to 4 communities
+- [[models.py_1]] - degree 27, connects to 3 communities
+- [[Severity_2]] - degree 15, connects to 3 communities

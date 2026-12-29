@@ -1,11 +1,11 @@
 ---
 type: community
-members: 92
+members: 93
 ---
 
 # Community 29
 
-**Members:** 92 nodes
+**Members:** 93 nodes
 
 ## Members
 - [[._make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
@@ -67,6 +67,7 @@ members: 92
 - [[Return egress decision history (approvedenytimeout) (CC-40).]] - rationale - gateway/soc/router.py
 - [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
 - [[Return the tracked advisory registry for the wrapped AI agent.      When bot_id]] - rationale - gateway/soc/router.py
+- [[SCLCaller_2]] - code - gateway/tests/test_soc_bots.py
 - [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
 - [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
 - [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
@@ -113,18 +114,16 @@ SORT file.name ASC
 - 30 edges to [[_COMMUNITY_Community 1]]
 - 9 edges to [[_COMMUNITY_Community 15]]
 - 5 edges to [[_COMMUNITY_Community 855]]
-- 3 edges to [[_COMMUNITY_Community 140]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 1097]]
 - 2 edges to [[_COMMUNITY_Community 489]]
-- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 1097]]
-- 1 edge to [[_COMMUNITY_Community 684]]
 - 1 edge to [[_COMMUNITY_Community 233]]
 - 1 edge to [[_COMMUNITY_Community 2069]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 38, connects to 6 communities
-- [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
+- [[test_soc_bots.py]] - degree 38, connects to 5 communities
 - [[.test_filters_egress_log_by_bot_id()]] - degree 6, connects to 3 communities
-- [[_make_owner_caller()]] - degree 29, connects to 2 communities
+- [[compute_bot_scorecard()]] - degree 21, connects to 2 communities
 - [[get_security_events()]] - degree 9, connects to 2 communities
+- [[get_security_scorecard()]] - degree 9, connects to 2 communities

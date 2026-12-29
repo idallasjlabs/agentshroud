@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[GET dashboard with valid cookie serves HTML]] - rationale - gateway/tests/test_dashboard.py
-- [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
+- [[.test_openclaw_patch_script_emits_per_chat_group_agents()]] - code - gateway/tests/test_config_validation.py
+- [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[test_dashboard_serves_html()]] - degree 2, connects to 1 community
+- [[.test_openclaw_patch_script_emits_per_chat_group_agents()]] - degree 2, connects to 1 community

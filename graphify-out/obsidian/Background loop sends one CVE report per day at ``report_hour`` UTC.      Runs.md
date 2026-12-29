@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "rationale"
-community: "Community 103"
+community: "Community 513"
 location: "L402"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_513
 ---
 
 # Background loop: sends one CVE report per day at ``report_hour`` UTC.      Runs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cve_report_scheduler()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_103
+#graphify/rationale #graphify/EXTRACTED #community/Community_513

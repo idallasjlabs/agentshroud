@@ -1,16 +1,16 @@
 ---
 type: community
-members: 40
+members: 36
 ---
 
 # Community 2069
 
-**Members:** 40 nodes
+**Members:** 36 nodes
 
 ## Members
 - [[._all_not_run_patches()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_all_domains_have_required_fields()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compliance_new_keys_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compute_weighted_subscore_full_score()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_compute_weighted_subscore_zero_for_empty_map()]] - code - gateway/tests/test_scanner_integration.py
@@ -25,7 +25,6 @@ members: 40
 - [[.test_scorecard_domain_ids_are_sequential()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_secrets_management_baseline_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_standard_basis_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_timestamp_present()_1]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_totals_present()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_version_is_v090()]] - code - gateway/tests/test_scanner_integration.py
@@ -38,15 +37,12 @@ members: 40
 - [[NIST CSF domain map references only valid domain IDs.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[New compliance sub-scores (EU AI Act, ISO 42001, NIST CSF, DISA STIG) appear in]] - rationale - gateway/tests/test_scanner_integration.py
 - [[Return weighted sub-score as 0.0–100.0 percentage.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 11 Secure Development (0-5).      1=Trivy in build, 2=semgrep conf]] - rationale - gateway/security/scanner_integration.py
 - [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
 - [[_compute_weighted_subscore returns 0.0 for an empty domain map.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[_compute_weighted_subscore returns 100.0 when all domains score 5.]] - rationale - gateway/tests/test_scanner_integration.py
 - [[_compute_weighted_subscore()]] - code - gateway/security/scanner_integration.py
 - [[_determine_compliance_level()]] - code - gateway/security/scanner_integration.py
 - [[_determine_iec_sl()]] - code - gateway/security/scanner_integration.py
-- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 - [[compute_scorecard()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
@@ -57,19 +53,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 1097]]
+- 28 edges to [[_COMMUNITY_Community 1097]]
 - 18 edges to [[_COMMUNITY_Community 233]]
-- 3 edges to [[_COMMUNITY_Community 684]]
+- 2 edges to [[_COMMUNITY_Community 996]]
 - 2 edges to [[_COMMUNITY_Community 272]]
 - 2 edges to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 490]]
+- 1 edge to [[_COMMUNITY_Community 1524]]
+- 1 edge to [[_COMMUNITY_Community 684]]
 - 1 edge to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 2019]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[compute_scorecard()]] - degree 61, connects to 9 communities
-- [[_score_secure_development()]] - degree 7, connects to 2 communities
+- [[compute_scorecard()]] - degree 61, connects to 11 communities
 - [[_compute_weighted_subscore()]] - degree 6, connects to 2 communities
 - [[TestComputeScorecard]] - degree 21, connects to 1 community
 - [[._all_not_run_patches()]] - degree 18, connects to 1 community
+- [[.test_clean_tools_improve_score()]] - degree 8, connects to 1 community

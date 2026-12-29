@@ -1,18 +1,17 @@
 ---
-source_file: "gateway/tests/test_wazuh_watchdog.py"
+source_file: "gateway/tests/test_update_conduit_push.py"
 type: "code"
-community: "Community 349"
-location: "L51"
+community: "Community 590"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_590
 ---
 
 # Path
 
 ## Connections
-- [[_run()_6]] - `references` [EXTRACTED]
-- [[_run_4b()]] - `references` [EXTRACTED]
+- [[_versions_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_590

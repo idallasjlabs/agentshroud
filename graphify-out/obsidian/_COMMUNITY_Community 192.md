@@ -1,21 +1,37 @@
 ---
 type: community
-members: 8
+members: 24
 ---
 
 # Community 192
 
-**Members:** 8 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[.__aenter__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__aexit__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.__init__()_198]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[.aread()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[Hermes's dashboard chat streams, so the streaming path must apply the shim too.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_FakeStreamResponse_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.setup_method()_16]] - code - gateway/tests/test_network_validator.py
+- [[.test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
+- [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_missing_internal_network()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_multiple_violations()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_openclaw_isolation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_privileged_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_valid_config_passes()]] - code - gateway/tests/test_network_validator.py
+- [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of invalidnon-existent files.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that OpenClaw container isolation is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that a valid docker-compose configuration passes.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that gateway service network bridging is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +41,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[_FakeStreamResponse_1]] - degree 11, connects to 3 communities
-- [[test_fieldflare_route_strips_unsupported_fields_streaming()]] - degree 4, connects to 1 community
+- [[TestNetworkValidator]] - degree 15, connects to 1 community
+- [[.test_network_security_finding_structure()]] - degree 3, connects to 1 community
+- [[.setup_method()_16]] - degree 2, connects to 1 community

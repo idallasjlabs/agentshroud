@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "Community 31"
+community: "Community 3"
 location: "L177"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_3
 ---
 
 # Initialize the scanner with optional custom rules.          Args:             cu
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_138]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

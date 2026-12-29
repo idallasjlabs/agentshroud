@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[.allowlist_config()]] - code - gateway/tests/test_web_proxy.py
-- [[.allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
-- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
-- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
-- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
+- [[._append_decision()]] - code - gateway/security/egress_approval.py
+- [[._check_existing_rule()]] - code - gateway/security/egress_approval.py
+- [[.approve()]] - code - gateway/security/egress_approval.py
+- [[.deny()]] - code - gateway/security/egress_approval.py
+- [[.preload_permanent_rules()]] - code - gateway/security/egress_approval.py
+- [[Append an entry to the capped decision audit log (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Approve a pending egress request.          Args             request_id ID of r]] - rationale - gateway/security/egress_approval.py
+- [[Check if domain matches an existing rule.]] - rationale - gateway/security/egress_approval.py
+- [[Deny a pending egress request.          Args             request_id ID of requ]] - rationale - gateway/security/egress_approval.py
+- [[EgressRule]] - code - gateway/security/egress_approval.py
+- [[Pre-approve known service domains at startup without interactive prompts.]] - rationale - gateway/security/egress_approval.py
+- [[Represents an egress allowdeny rule.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 714]]
+- 6 edges to [[_COMMUNITY_Community 176]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 451]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 2018]]
 
 ## Top bridge nodes
-- [[TestAllowlistMode]] - degree 17, connects to 4 communities
-- [[.allowlist_config()]] - degree 2, connects to 1 community
-- [[.allowlist_proxy()]] - degree 2, connects to 1 community
-- [[.test_default_mode_is_denylist()]] - degree 2, connects to 1 community
+- [[.approve()]] - degree 7, connects to 4 communities
+- [[.deny()]] - degree 7, connects to 4 communities
+- [[EgressRule]] - degree 8, connects to 3 communities
+- [[._check_existing_rule()]] - degree 5, connects to 2 communities
+- [[.preload_permanent_rules()]] - degree 4, connects to 1 community

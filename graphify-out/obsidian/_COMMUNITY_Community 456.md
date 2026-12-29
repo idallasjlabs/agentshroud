@@ -42,7 +42,7 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_Community 19]]
 - 10 edges to [[_COMMUNITY_Community 50]]
 - 10 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 626]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
 - [[.test_multipart_pipeline_block_non_owner()]] - degree 6, connects to 4 communities

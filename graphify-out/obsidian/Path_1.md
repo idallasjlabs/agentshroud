@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 88"
+community: "Community 752"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_752
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[test_command_center_has_agents_and_edge_tabs()]] - `calls` [EXTRACTED]
 - [[test_command_center_shows_deployment_and_connection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_752

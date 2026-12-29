@@ -1,12 +1,12 @@
 ---
 source_file: "dashboard/README.md"
 type: "document"
-community: "Community 1235"
+community: "Community 480"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/Community_480
 ---
 
 # README.md
@@ -19,4 +19,4 @@ tags:
 - [[MemoryViewer Component (MEMORY.md Browser)]] - `references` [EXTRACTED]
 - [[NetworkInspector Component (Outbound Request Monitor)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1235
+#graphify/document #graphify/EXTRACTED #community/Community_480

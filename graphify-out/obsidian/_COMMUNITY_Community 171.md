@@ -67,10 +67,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 482]]
-- 2 edges to [[_COMMUNITY_Community 480]]
+- 1 edge to [[_COMMUNITY_Community 480]]
 - 1 edge to [[_COMMUNITY_Community 787]]
+- 1 edge to [[_COMMUNITY_Community 518]]
 - 1 edge to [[_COMMUNITY_Community 726]]
 - 1 edge to [[_COMMUNITY_Community 352]]
 
 ## Top bridge nodes
-- [[AgentShroud Security Architecture]] - degree 32, connects to 5 communities
+- [[AgentShroud Security Architecture]] - degree 32, connects to 6 communities

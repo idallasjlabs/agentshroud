@@ -2,7 +2,7 @@
 source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
 community: "Community 84"
-location: "L54"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,6 +15,7 @@ tags:
 - [[._dispatch_aggregate()]] - `references` [EXTRACTED]
 - [[._episode_id()]] - `references` [EXTRACTED]
 - [[._evaluate()]] - `references` [EXTRACTED]
+- [[._record_run()]] - `references` [EXTRACTED]
 - [[._safe_dispatch()]] - `references` [EXTRACTED]
 - [[.parse_store()]] - `references` [EXTRACTED]
 - [[Normalized view of one bot cron job.]] - `rationale_for` [EXTRACTED]

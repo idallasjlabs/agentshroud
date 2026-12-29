@@ -1,22 +1,17 @@
 ---
-source_file: "docs/vault/00 - START HERE/Home.md"
-type: "document"
-community: "Architecture Overview.md"
-location: "L1"
+source_file: "tests/startup_smoke/test_run_logs.sh"
+type: "code"
+community: "Community 1709"
+location: "L27"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Architecture_Overviewmd
+  - community/Community_1709
 ---
 
-# Home.md
+# HOME
 
 ## Connections
-- [[AgentShroud — Vault Home]] - `contains` [EXTRACTED]
-- [[Architecture Overview_2]] - `references` [EXTRACTED]
-- [[Data Flow]] - `references` [EXTRACTED]
-- [[Quick Reference_14]] - `references` [EXTRACTED]
-- [[Shutdown & Recovery]] - `references` [EXTRACTED]
-- [[Startup Sequence_1]] - `references` [EXTRACTED]
+- [[test_run_logs.sh]] - `defines` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Architecture_Overviewmd
+#graphify/code #graphify/EXTRACTED #community/Community_1709

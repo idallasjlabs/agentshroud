@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 227"
+community: "Community 58"
 location: "L445"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_227
+  - community/Community_58
 ---
 
 # _Event
@@ -23,4 +23,4 @@ tags:
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_227
+#graphify/code #graphify/INFERRED #community/Community_58

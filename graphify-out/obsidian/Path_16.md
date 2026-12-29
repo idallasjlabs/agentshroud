@@ -1,19 +1,20 @@
 ---
-source_file: "gateway/security/intel_report.py"
+source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 107"
-location: "L205"
+community: "Community 178"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_178
 ---
 
 # Path
 
 ## Connections
-- [[.__init__()_103]] - `references` [EXTRACTED]
-- [[._load_latest_file()]] - `references` [EXTRACTED]
-- [[.save()_1]] - `references` [EXTRACTED]
+- [[generate_report()]] - `references` [EXTRACTED]
+- [[get_trend()]] - `references` [EXTRACTED]
+- [[init_db()]] - `references` [EXTRACTED]
+- [[save_to_history()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_178

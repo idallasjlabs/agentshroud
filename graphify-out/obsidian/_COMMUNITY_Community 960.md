@@ -32,7 +32,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 925]]
-- 1 edge to [[_COMMUNITY_Community 1260]]
+- 1 edge to [[_COMMUNITY_Community 614]]
 
 ## Top bridge nodes
 - [[AgentShroud™ Telegram-Reported Issues]] - degree 5, connects to 2 communities

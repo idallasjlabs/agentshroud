@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 675
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[.test_backslash_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_or_backslash_in_query_still_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_path_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_slash_in_query_value_is_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_traversal_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_login_redirect_query_is_forwarded()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_mixed_case_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_safe_path_passes()]] - code - gateway/tests/test_main_endpoints.py
-- [[TestHermesDashboardPathTraversal]] - code - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in path.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in query string.]] - rationale - gateway/tests/test_main_endpoints.py
+- [[Build normalized scanner summary for SOCdashboard telemetry.]] - rationale - gateway/ingest_api/main.py
+- [[Persist last scanner result and emit live event-bus telemetry.]] - rationale - gateway/ingest_api/main.py
+- [[Return normalized scanner state + latest results for SOCdashboard views.]] - rationale - gateway/ingest_api/main.py
+- [[Run ClamAV antivirus scan. Tries clamdscan (daemon) first, falls back to clamsca]] - rationale - gateway/ingest_api/main.py
+- [[Run OpenSCAP XCCDF evaluation against the running container.]] - rationale - gateway/ingest_api/main.py
+- [[Run Trivy vulnerability scan.]] - rationale - gateway/ingest_api/main.py
+- [[Run all locally available security scanners and return consolidated results.]] - rationale - gateway/ingest_api/main.py
+- [[_record_scanner_result()]] - code - gateway/ingest_api/main.py
+- [[_scanner_summary()]] - code - gateway/ingest_api/main.py
+- [[run_all_scanners()]] - code - gateway/ingest_api/main.py
+- [[run_clamav_scan()]] - code - gateway/ingest_api/main.py
+- [[run_openscap_scan()]] - code - gateway/ingest_api/main.py
+- [[run_trivy_scan()]] - code - gateway/ingest_api/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 198]]
 
 ## Top bridge nodes
-- [[TestHermesDashboardPathTraversal]] - degree 14, connects to 2 communities
-- [[.test_proxy_returns_400_on_traversal()]] - degree 3, connects to 1 community
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - degree 3, connects to 1 community
+- [[run_trivy_scan()]] - degree 6, connects to 3 communities
+- [[run_clamav_scan()]] - degree 5, connects to 3 communities
+- [[run_openscap_scan()]] - degree 5, connects to 3 communities
+- [[_record_scanner_result()]] - degree 8, connects to 2 communities
+- [[_scanner_summary()]] - degree 6, connects to 2 communities

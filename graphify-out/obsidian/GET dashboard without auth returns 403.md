@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "Community 2144"
+community: "Community 298"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2144
+  - community/Community_298
 ---
 
 # GET /dashboard without auth returns 403
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_requires_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2144
+#graphify/rationale #graphify/EXTRACTED #community/Community_298

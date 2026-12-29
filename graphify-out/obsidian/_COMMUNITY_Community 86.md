@@ -19,7 +19,7 @@ members: 30
 - [[Any_83]] - code - scripts/auto_remediate_cves.py
 - [[Bump the pin, run the gated upgrade, revert the pin if it does not hold.      Re]] - rationale - scripts/auto_remediate_cves.py
 - [[Import the committed OpenClaw registry.]] - rationale - scripts/auto_remediate_cves.py
-- [[Path_52]] - code - scripts/auto_remediate_cves.py
+- [[Path_53]] - code - scripts/auto_remediate_cves.py
 - [[Read one ``KEY=value`` pin from a versions.env-style file.]] - rationale - scripts/auto_remediate_cves.py
 - [[Reading and rewriting dockerversions.env.]] - rationale - gateway/tests/test_auto_remediate_cves.py
 - [[RemediationPlan]] - code - scripts/auto_remediate_cves.py

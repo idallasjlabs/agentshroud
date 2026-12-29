@@ -34,7 +34,7 @@ members: 40
 - [[Generate a full health report.      Args         summaries Dict mapping tool n]] - rationale - gateway/security/health_report.py
 - [[Get score trend for the last N days.      Args         days Number of days to]] - rationale - gateway/security/health_report.py
 - [[Initialize the SQLite database for history tracking.      Args         db_path]] - rationale - gateway/security/health_report.py
-- [[Path_15]] - code - gateway/security/health_report.py
+- [[Path_16]] - code - gateway/security/health_report.py
 - [[Save a health report to history.      Args         score Overall score.]] - rationale - gateway/security/health_report.py
 - [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
 - [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
@@ -57,10 +57,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 580]]
-- 3 edges to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 9 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
 - [[TestHealthScoring]] - degree 12, connects to 2 communities

@@ -37,14 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_Community 1996]]
+- 2 edges to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[TestObservatoryMode]] - degree 15, connects to 4 communities
+- [[TestObservatoryMode]] - degree 15, connects to 3 communities
 - [[.test_get_module_mode_respect_global_override()]] - degree 3, connects to 1 community
 - [[.test_security_pipeline_set_global_mode()]] - degree 3, connects to 1 community
 - [[.test_security_pipeline_set_global_mode_missing_components()]] - degree 3, connects to 1 community

@@ -54,7 +54,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 367]]
 
 ## Top bridge nodes
 - [[TestMultilingualInjection]] - degree 20, connects to 1 community

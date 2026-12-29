@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "Community 17"
+community: "Community 149"
 location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_149
 ---
 
 # Verify that direct connection to OpenClaw internal port fails.      In Docker pr
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_direct_bypass_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_17
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

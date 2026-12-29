@@ -1,27 +1,21 @@
 ---
 type: community
-members: 24
+members: 18
 ---
 
 # Community 1235
 
-**Members:** 24 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[ActionFeed Component (Live Action Stream)]] - concept - dashboard/README.md
 - [[DOCKER-VPN-NETWORKING]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[DataLedger Component (Forwarded Content Viewer)]] - concept - dashboard/README.md
 - [[Docker Desktop Network Settings — Cisco AnyConnect VPN Compatibility]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[How to Apply]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[If It Stops Working After a VPN Reconnect]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[KillSwitch Component (Emergency Halt)]] - concept - dashboard/README.md
-- [[MemoryViewer Component (MEMORY.md Browser)]] - concept - dashboard/README.md
 - [[Network Architecture (unchanged)]] - document - docker/DOCKER-VPN-NETWORKING.md
-- [[NetworkInspector Component (Outbound Request Monitor)]] - concept - dashboard/README.md
 - [[Primary gVisor networking mode]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[Problem_1]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[Python IPv6 Fallback Red Herring (ENETUNREACH masking ETIMEDOUT)]] - concept - docker/DOCKER-VPN-NETWORKING.md
-- [[README_40]] - document - dashboard/README.md
 - [[Related Files]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[Root Cause_1]] - document - docker/DOCKER-VPN-NETWORKING.md
 - [[Secondary Python IPv6 fallback (misleading error)]] - document - docker/DOCKER-VPN-NETWORKING.md
@@ -44,4 +38,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 480]]
 
 ## Top bridge nodes
-- [[README_40]] - degree 6, connects to 1 community
+- [[DOCKER-VPN-NETWORKING]] - degree 6, connects to 1 community

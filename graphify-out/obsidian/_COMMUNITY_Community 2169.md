@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_internal_url_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that internal URLs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
+- [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[.test_internal_url_filtering()]] - degree 2, connects to 1 community
+- [[.test_chat_console_script_uses_repo_relative_exec()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "Community 9"
+community: "Community 662"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_662
 ---
 
 # Return True if this role is permitted to REQUEST high-risk tools.          OWNER
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.can_use_high_risk()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_9
+#graphify/rationale #graphify/EXTRACTED #community/Community_662

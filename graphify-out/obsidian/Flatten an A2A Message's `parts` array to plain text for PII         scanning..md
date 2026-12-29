@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "rationale"
-community: "Community 227"
+community: "Community 1608"
 location: "L256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/Community_1608
 ---
 
 # Flatten an A2A Message's `parts` array to plain text for PII         scanning.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.extract_text_for_pii_scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/Community_1608

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "rationale"
-community: "Community 36"
+community: "Community 149"
 location: "L248"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_149
 ---
 
 # Propagation to a peer with no registered TrustManager must not raise.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_bot_without_registered_trust_manager_is_skipped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/Community_149

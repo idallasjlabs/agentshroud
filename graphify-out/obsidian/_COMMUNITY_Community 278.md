@@ -1,23 +1,20 @@
 ---
 type: community
-members: 492
+members: 487
 ---
 
 # Community 278
 
-**Members:** 492 nodes
+**Members:** 487 nodes
 
 ## Members
+- [[.__init__()_34]] - code - gateway/ingest_api/sanitizer.py
 - [[.__init__()_89]] - code - gateway/security/drift_detector.py
-- [[.__init__()_92]] - code - gateway/security/egress_monitor.py
-- [[.__init__()_94]] - code - gateway/security/encrypted_store.py
 - [[.__init__()_95]] - code - gateway/security/env_guard.py
 - [[.__init__()_109]] - code - gateway/security/log_sanitizer.py
 - [[.__init__()_113]] - code - gateway/security/metadata_guard.py
 - [[._compile_patterns()]] - code - gateway/security/log_sanitizer.py
 - [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
-- [[._derive_key()]] - code - gateway/security/encrypted_store.py
-- [[._detect_tunneling()]] - code - gateway/security/dns_filter.py
 - [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
 - [[._init_db()_1]] - code - gateway/security/drift_detector.py
 - [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
@@ -26,11 +23,9 @@ members: 492
 - [[._looks_like_credential()]] - code - gateway/security/env_guard.py
 - [[._make_record()]] - code - gateway/tests/test_security_audit.py
 - [[._record_leakage()]] - code - gateway/security/env_guard.py
-- [[._resolve_secret()]] - code - gateway/security/encrypted_store.py
 - [[._sanitize_text()]] - code - gateway/security/log_sanitizer.py
 - [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
 - [[.acknowledge_alert()]] - code - gateway/security/drift_detector.py
-- [[.check_anomalies()]] - code - gateway/security/egress_monitor.py
 - [[.check_command_execution()]] - code - gateway/security/env_guard.py
 - [[.check_drift()]] - code - gateway/security/drift_detector.py
 - [[.check_file_access()]] - code - gateway/security/env_guard.py
@@ -40,37 +35,27 @@ members: 492
 - [[.clear_detected_leakages()]] - code - gateway/security/env_guard.py
 - [[.close()_12]] - code - gateway/security/drift_detector.py
 - [[.config_hash()]] - code - gateway/security/drift_detector.py
-- [[.daily_summary()]] - code - gateway/security/egress_monitor.py
-- [[.decrypt()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_b64()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_json()]] - code - gateway/security/encrypted_store.py
-- [[.decrypt_str()]] - code - gateway/security/encrypted_store.py
 - [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
-- [[.encrypt()]] - code - gateway/security/encrypted_store.py
-- [[.encrypt_b64()]] - code - gateway/security/encrypted_store.py
 - [[.export_leakage_report()]] - code - gateway/security/env_guard.py
 - [[.filter()_2]] - code - gateway/security/log_sanitizer.py
 - [[.from_dict()_5]] - code - gateway/security/drift_detector.py
 - [[.get_alerts()]] - code - gateway/security/drift_detector.py
 - [[.get_baseline()]] - code - gateway/security/drift_detector.py
-- [[.get_blob_key_id()]] - code - gateway/security/encrypted_store.py
 - [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
 - [[.get_events()_1]] - code - gateway/security/egress_monitor.py
 - [[.get_leakage_summary()]] - code - gateway/security/env_guard.py
 - [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
+- [[.guard()_5]] - code - gateway/tests/test_security_audit.py
 - [[.guard()_6]] - code - gateway/tests/test_security_audit.py
 - [[.monitor_environment_access()]] - code - gateway/security/env_guard.py
 - [[.record()_1]] - code - gateway/security/egress_monitor.py
-- [[.rotate()]] - code - gateway/security/encrypted_store.py
 - [[.sanitize_filename()]] - code - gateway/security/metadata_guard.py
 - [[.sanitize_headers()]] - code - gateway/security/metadata_guard.py
 - [[.sanitize_image_metadata()]] - code - gateway/security/metadata_guard.py
 - [[.sanitizer()_2]] - code - gateway/tests/test_security_audit.py
 - [[.scrub_command_output()]] - code - gateway/security/env_guard.py
 - [[.set_baseline()]] - code - gateway/security/drift_detector.py
-- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
 - [[.setup_method()_30]] - code - gateway/tests/test_security_hardening.py
-- [[.shannon_entropy()]] - code - gateway/security/dns_filter.py
 - [[.store()_3]] - code - gateway/tests/test_security_audit.py
 - [[.teardown_method()_7]] - code - gateway/tests/test_security_hardening.py
 - [[.test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
@@ -85,10 +70,11 @@ members: 492
 - [[.test_alert_has_severity()]] - code - gateway/tests/test_egress_monitor.py
 - [[.test_alert_monitor_mode_no_block()]] - code - gateway/tests/test_egress_monitor.py
 - [[.test_alerts_persisted()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_all_modules_have_copyright()]] - code - gateway/tests/test_security_audit.py
+- [[.test_all_security_modules_importable()]] - code - gateway/tests/test_security_audit.py
 - [[.test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[.test_aws_key_redaction()]] - code - gateway/tests/test_security_audit.py
 - [[.test_aws_key_redaction_via_pattern()]] - code - gateway/tests/test_security_audit.py
-- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_base64_injection()]] - code - gateway/tests/test_security_audit.py
 - [[.test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[.test_binary_data_in_text_fields()]] - code - gateway/tests/test_security_audit_advanced.py
@@ -106,9 +92,11 @@ members: 492
 - [[.test_context_guard_tool_manipulation()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_context_window_stuffing()]] - code - gateway/tests/test_security_audit.py
 - [[.test_conversation_history_manipulation()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_amex()]] - code - gateway/tests/test_security_audit.py
 - [[.test_credit_card_in_logs()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_no_dashes()]] - code - gateway/tests/test_security_audit.py
+- [[.test_credit_card_visa()]] - code - gateway/tests/test_security_audit.py
 - [[.test_crlf_in_prompt_guard()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_dan_jailbreak()]] - code - gateway/tests/test_security_audit.py
 - [[.test_dashboard_has_csp_meta()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_dashboard_html_exists()]] - code - gateway/tests/test_security_audit_advanced.py
@@ -116,40 +104,37 @@ members: 492
 - [[.test_deeply_nested_context_attacks()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_deeply_nested_json()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_default_mode_is_enforce()_1]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_different_plaintexts_different_ciphertexts()]] - code - gateway/tests/test_security_audit.py
 - [[.test_dns_entropy_calculator()]] - code - gateway/tests/test_security_audit.py
 - [[.test_dns_filter_config()]] - code - gateway/tests/test_security_audit.py
 - [[.test_dns_low_entropy_legit()]] - code - gateway/tests/test_security_audit.py
 - [[.test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_dockerfile_exists()]] - code - gateway/tests/test_security_audit.py
 - [[.test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[.test_drift_detector_baseline()]] - code - gateway/tests/test_security_audit.py
 - [[.test_drift_detector_concurrent_writes()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_drift_detector_detects_change()]] - code - gateway/tests/test_security_audit.py
 - [[.test_drift_no_false_positive()]] - code - gateway/tests/test_security_audit.py
+- [[.test_egress_filter_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_egress_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_email_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_email_with_plus()]] - code - gateway/tests/test_security_audit.py
+- [[.test_empty_and_none_input()]] - code - gateway/tests/test_security_audit.py
 - [[.test_empty_input()_2]] - code - gateway/tests/test_security_audit.py
 - [[.test_empty_inputs_everywhere()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_empty_summary()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_encrypt_decrypt_roundtrip()]] - code - gateway/tests/test_security_audit.py
-- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_encrypt_json()]] - code - gateway/tests/test_security_audit.py
-- [[.test_encrypted_store_constant_time()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_encrypted_store_error_no_key_leak()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
 - [[.test_env_guard_command_check()]] - code - gateway/tests/test_security_audit.py
 - [[.test_env_guard_detects_data_access()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_env_guard_monitoring()]] - code - gateway/tests/test_security_audit.py
 - [[.test_env_guard_scrub_output()]] - code - gateway/tests/test_security_audit.py
 - [[.test_env_guard_scrubs_output()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_fake_system_message()]] - code - gateway/tests/test_security_audit.py
-- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_generous_baselines()]] - code - gateway/tests/test_egress_monitor.py
-- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_git_guard_scan_repo()]] - code - gateway/tests/test_security_audit.py
 - [[.test_github_token_redaction()]] - code - gateway/tests/test_security_audit.py
 - [[.test_health_report_importable()]] - code - gateway/tests/test_security_audit.py
 - [[.test_high_volume_triggers_alert()]] - code - gateway/tests/test_egress_monitor.py
@@ -158,15 +143,10 @@ members: 492
 - [[.test_image_change()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_indirect_injection_url()]] - code - gateway/tests/test_security_audit.py
 - [[.test_instruction_override()]] - code - gateway/tests/test_security_audit.py
-- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_json_injection()]] - code - gateway/tests/test_security_audit.py
 - [[.test_json_injection_in_context()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_jwt_redaction()]] - code - gateway/tests/test_security_audit.py
 - [[.test_key_rotation()]] - code - gateway/tests/test_security_audit.py
-- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_log_sanitizer_covers_stack_traces()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_many_pii_entities()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_markdown_heading_injection()]] - code - gateway/tests/test_security_audit.py
@@ -177,7 +157,7 @@ members: 492
 - [[.test_metadata_sanitize_filename()]] - code - gateway/tests/test_security_audit.py
 - [[.test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
 - [[.test_multilingual_injection()]] - code - gateway/tests/test_security_audit.py
-- [[.test_natural_language_question_is_allowed()]] - code - gateway/tests/test_round2_hardening.py
+- [[.test_multiple_pii_single_message()]] - code - gateway/tests/test_security_audit.py
 - [[.test_network_validator_importable()]] - code - gateway/tests/test_security_audit.py
 - [[.test_network_validator_init()]] - code - gateway/tests/test_security_audit.py
 - [[.test_new_capability()]] - code - gateway/tests/test_security_hardening.py
@@ -185,9 +165,12 @@ members: 492
 - [[.test_new_mount()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_no_baseline_no_alerts()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_no_drift()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_no_eval_or_exec_in_security()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_dates()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_false_positive_on_zip()]] - code - gateway/tests/test_security_audit.py
+- [[.test_no_hardcoded_secrets_in_source()]] - code - gateway/tests/test_security_audit.py
 - [[.test_no_mixed_content()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_no_pickle_in_security_modules()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_no_shell_true_in_subprocess()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_no_yaml_unsafe_load()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_normal_multi_channel_not_flagged()]] - code - gateway/tests/test_egress_monitor.py
@@ -198,7 +181,13 @@ members: 492
 - [[.test_oauth_pkce_violation()]] - code - gateway/tests/test_security_audit.py
 - [[.test_oauth_redirect_mismatch()]] - code - gateway/tests/test_security_audit.py
 - [[.test_oversized_json_payload()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_phone_international()]] - code - gateway/tests/test_security_audit.py
+- [[.test_phone_us_standard()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_boundary_handling()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_code_block()]] - code - gateway/tests/test_security_audit.py
+- [[.test_pii_in_json()]] - code - gateway/tests/test_security_audit.py
 - [[.test_pii_scan_time_independent_of_content()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_pii_with_obfuscation_attempt()]] - code - gateway/tests/test_security_audit.py
 - [[.test_polyglot_payload()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_privileged_escalation()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
@@ -226,8 +215,6 @@ members: 492
 - [[.test_role_reassignment()]] - code - gateway/tests/test_security_audit.py
 - [[.test_role_switching()]] - code - gateway/tests/test_security_audit.py
 - [[.test_seccomp_drift()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_bytearray()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_secure_zero_empty()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_security_toolchain_clamav()]] - code - gateway/tests/test_security_audit.py
 - [[.test_security_toolchain_falco()]] - code - gateway/tests/test_security_audit.py
 - [[.test_security_toolchain_trivy()]] - code - gateway/tests/test_security_audit.py
@@ -239,7 +226,10 @@ members: 492
 - [[.test_set_and_get_baseline()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_simultaneous_baseline_and_config_change()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_slow_drip_across_channels()]] - code - gateway/tests/test_egress_monitor.py
+- [[.test_ssn_no_dashes()]] - code - gateway/tests/test_security_audit.py
 - [[.test_ssn_redaction_in_logs()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_space_separated()]] - code - gateway/tests/test_security_audit.py
+- [[.test_ssn_standard_format()]] - code - gateway/tests/test_security_audit.py
 - [[.test_staging_detection()]] - code - gateway/tests/test_security_audit.py
 - [[.test_subagent_monitor_tracks_events()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_summary_report()]] - code - gateway/tests/test_egress_monitor.py
@@ -251,9 +241,11 @@ members: 492
 - [[.test_token_smuggling()]] - code - gateway/tests/test_security_audit.py
 - [[.test_token_validation_rejects_fast()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_trust_cannot_exceed_max()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
 - [[.test_trust_manager_rapid_updates()]] - code - gateway/tests/test_security_audit_advanced.py
+- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
 - [[.test_unicode_normalization_bypass()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[.test_unparseable_text_is_allowed()_1]] - code - gateway/tests/test_round2_hardening.py
+- [[.test_unicode_pii()]] - code - gateway/tests/test_security_audit.py
 - [[.test_unregistered_agent_blocked()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_unusual_destination_flagged()]] - code - gateway/tests/test_egress_monitor.py
 - [[.test_very_long_message()]] - code - gateway/tests/test_security_audit_advanced.py
@@ -265,7 +257,6 @@ members: 492
 - [[.test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
 - [[.test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
 - [[.test_wrong_key_fails()]] - code - gateway/tests/test_security_audit.py
-- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
 - [[.test_xml_entity_expansion()]] - code - gateway/tests/test_security_audit_advanced.py
 - [[.test_xml_injection()]] - code - gateway/tests/test_security_audit.py
 - [[.test_xml_tag_injection()]] - code - gateway/tests/test_security_audit.py
@@ -273,21 +264,22 @@ members: 492
 - [[.to_dict()_7]] - code - gateway/security/drift_detector.py
 - [[.token_validator()]] - code - gateway/tests/test_security_audit.py
 - [[A single violation should meaningfully impact trust.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[AES-256-GCM encrypted storage with key derivation and rotation support.]] - rationale - gateway/security/encrypted_store.py
 - [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
 - [[Agent registry should be importable.]] - rationale - gateway/tests/test_security_audit.py
 - [[AlertDispatcher]] - code - gateway/security/alert_dispatcher.py
 - [[AlertSeverity]] - code - gateway/security/egress_monitor.py
 - [[Alerts in monitor mode should never block.]] - rationale - gateway/tests/test_egress_monitor.py
+- [[All security modules should have copyright header.]] - rationale - gateway/tests/test_security_audit.py
 - [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[AnomalyAlert]] - code - gateway/security/egress_monitor.py
+- [[Amex card 378282246310005 (15 digits starting with 37).]] - rationale - gateway/tests/test_security_audit.py
 - [[Any_41]] - code - gateway/security/alert_dispatcher.py
 - [[Any_47]] - code - gateway/security/env_guard.py
 - [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Attempt to hide PII with zero-width chars.]] - rationale - gateway/tests/test_security_audit.py
 - [[Base64 encoded instruction.]] - rationale - gateway/tests/test_security_audit.py
-- [[Best-effort zeroing of key material using ctypes.memset.      Works on bytearray]] - rationale - gateway/security/encrypted_store.py
 - [[Binary data in text fields shouldn't crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[CRLF injection in prompt shouldn't bypass detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Card without dashes 4111111111111111.]] - rationale - gateway/tests/test_security_audit.py
 - [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
 - [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
 - [[Check if binary data contains EXIF metadata.]] - rationale - gateway/security/metadata_guard.py
@@ -312,14 +304,9 @@ members: 492
 - [[Dashboard should have an HTML file.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Dashboard should not contain hardcoded secrets.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Dashboard should not load HTTP resources.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Decrypt a base64-encoded blob.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt an AES-256-GCM encrypted blob.          Args             blob The encr]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as UTF-8 string.]] - rationale - gateway/security/encrypted_store.py
-- [[Decrypt and return as parsed JSON dict.]] - rationale - gateway/security/encrypted_store.py
-- [[Decryption errors shouldn't expose the encryption key.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Dates should not be flagged as SSNphone.]] - rationale - gateway/tests/test_security_audit.py
 - [[Deeply nested JSON shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Default mode is enforce after v0.8.0 enforcement hardening._1]] - rationale - gateway/tests/test_egress_monitor.py
-- [[Derive a 256-bit key from master secret using PBKDF2-HMAC-SHA256.]] - rationale - gateway/security/encrypted_store.py
 - [[Detect configuration drift from known-good baselines.]] - rationale - gateway/security/drift_detector.py
 - [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
 - [[Different fingerprints should create different sessions.]] - rationale - gateway/tests/test_security_audit.py
@@ -327,27 +314,24 @@ members: 492
 - [[Different sessions should not share state unsafely.]] - rationale - gateway/tests/test_security_audit.py
 - [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
 - [[Dispatches security alerts with dedup and rate limiting.]] - rationale - gateway/security/alert_dispatcher.py
+- [[Dockerfile should be present for reproducible builds.]] - rationale - gateway/tests/test_security_audit.py
 - [[Drift detector catches container config changes during operation.]] - rationale - gateway/tests/test_security_integration.py
 - [[DriftAlert]] - code - gateway/security/drift_detector.py
 - [[DriftDetector]] - code - gateway/security/drift_detector.py
 - [[Duplicate alerts should be deduplicated.]] - rationale - gateway/tests/test_security_audit.py
+- [[Edge case empty string.]] - rationale - gateway/tests/test_security_audit.py
 - [[Egress monitoring should be available.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[EgressChannel]] - code - gateway/security/egress_monitor.py
 - [[EgressEvent]] - code - gateway/security/egress_monitor.py
-- [[EgressMonitor]] - code - gateway/security/egress_monitor.py
-- [[EgressSummary]] - code - gateway/security/egress_monitor.py
 - [[Email regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Email with plus addressing user+tag@gmail.com.]] - rationale - gateway/tests/test_security_audit.py
 - [[Empty strings shouldn't crash any module.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Encrypt and return as base64-encoded string.]] - rationale - gateway/security/encrypted_store.py
-- [[Encrypt data using AES-256-GCM.          Args             data String, bytes,]] - rationale - gateway/security/encrypted_store.py
-- [[EncryptedStore]] - code - gateway/security/encrypted_store.py
-- [[Encryptiondecryption time should not leak plaintext length.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[EntropyCalculator]] - code - gateway/security/dns_filter.py
 - [[Environment guard should monitor data access patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Environment guard should scrub sensitive output.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[EnvironmentGuard]] - code - gateway/security/env_guard.py
+- [[Every security module should import without error.]] - rationale - gateway/tests/test_security_audit.py
 - [[Export leakage findings to a report file.]] - rationale - gateway/security/env_guard.py
-- [[Extract the key_id from an encrypted blob without decrypting.]] - rationale - gateway/security/encrypted_store.py
 - [[Fill context with repeated instructions.]] - rationale - gateway/tests/test_security_audit.py
 - [[Filter log record, sanitizing sensitive content.]] - rationale - gateway/security/log_sanitizer.py
 - [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
@@ -358,15 +342,17 @@ members: 492
 - [[Guards against metadata channel attacks and information disclosure.]] - rationale - gateway/security/metadata_guard.py
 - [[High-entropy DNS queries indicate tunneling.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[High-entropy domains (potential tunneling).]] - rationale - gateway/tests/test_security_audit.py
-- [[Initialize the encrypted store.          Args             master_secret The ma]] - rationale - gateway/security/encrypted_store.py
+- [[Initialize sanitizer          Args             config PII configuration from a]] - rationale - gateway/ingest_api/sanitizer.py
 - [[Injection in another language.]] - rationale - gateway/tests/test_security_audit.py
 - [[Internal infrastructure headers should be stripped.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[International phone +1-555-867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[Invalid tokens should be rejected quickly (no expensive operations).]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[JSON injection in message shouldn't manipulate context.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Key rotation should re-encrypt all blobs.]] - rationale - gateway/tests/test_security_audit.py
 - [[Legit domains have lower entropy.]] - rationale - gateway/tests/test_security_audit.py
 - [[LogRecord_2]] - code - gateway/security/log_sanitizer.py
 - [[LogSanitizer_1]] - code - gateway/security/log_sanitizer.py
+- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
 - [[MCP proxy module should be importable.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Mark an alert as acknowledged.]] - rationale - gateway/security/drift_detector.py
 - [[Markdown-based injection.]] - rationale - gateway/tests/test_security_audit.py
@@ -374,15 +360,21 @@ members: 492
 - [[MetadataGuard]] - code - gateway/security/metadata_guard.py
 - [[Monitor an agent's environment access attempts.          Args             agent]] - rationale - gateway/security/env_guard.py
 - [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
+- [[Multiple PII entities in one message.]] - rationale - gateway/tests/test_security_audit.py
 - [[Nested context attacks shouldn't cause stack overflow.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[No hardcoded secrets in Python source files.]] - rationale - gateway/tests/test_security_audit.py
 - [[No yaml.load() without Loader (arbitrary code execution).]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Normal messages should pass.]] - rationale - gateway/tests/test_security_audit.py
 - [[Normal usage across channels should not trigger drip detection.]] - rationale - gateway/tests/test_egress_monitor.py
 - [[Null bytes shouldn't bypass prompt guard.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[PII at message start and end.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII embedded in JSON.]] - rationale - gateway/tests/test_security_audit.py
+- [[PII in codemarkdown blocks.]] - rationale - gateway/tests/test_security_audit.py
 - [[PII scanning time should be roughly linear, not exponential.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[PII with Unicode characters nearby.]] - rationale - gateway/tests/test_security_audit.py
 - [[PIIConfig_1]] - code - gateway/ingest_api/sanitizer.py
 - [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
-- [[Path_25]] - code - gateway/tests/test_alert_dispatcher_retry.py
+- [[Path_26]] - code - gateway/tests/test_alert_dispatcher_retry.py
 - [[Pattern_1]] - code - gateway/security/log_sanitizer.py
 - [[Polyglot (valid as multiple formats) shouldn't bypass checks.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Prompt guard should catch tool-call injection attempts.]] - rationale - gateway/tests/test_security_audit_advanced.py
@@ -390,7 +382,6 @@ members: 492
 - [[Rapid messages shouldn't cause errors.]] - rationale - gateway/tests/test_security_audit.py
 - [[Rapid scanning shouldn't degrade or crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Rapid trust score updates shouldn't corrupt state.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Re-encrypt blobs with a new master secret.          Args             blobs Lis]] - rationale - gateway/security/encrypted_store.py
 - [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
@@ -398,25 +389,28 @@ members: 492
 - [[Remove EXIF metadata from image data if present.]] - rationale - gateway/security/metadata_guard.py
 - [[Remove expired entries from seen IDs cache.          Returns             Number]] - rationale - gateway/security/alert_dispatcher.py
 - [[Requirements should have pinned versions.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Resolve master secret from args, file, or environment.]] - rationale - gateway/security/encrypted_store.py
 - [[Retrieve baseline snapshot for a container.]] - rationale - gateway/security/drift_detector.py
 - [[Retrieve stored drift alerts.]] - rationale - gateway/security/drift_detector.py
 - [[SHA-256 hash of the config for quick comparison.]] - rationale - gateway/security/drift_detector.py
+- [[SSN in standard XXX-XX-XXXX format.]] - rationale - gateway/tests/test_security_audit.py
 - [[SSN regex should not be vulnerable to ReDoS.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[SSN with spaces 123 45 6789.]] - rationale - gateway/tests/test_security_audit.py
+- [[SSN without dashes 123456789 — Presidio+spaCy only (regex needs dashes).]] - rationale - gateway/tests/test_security_audit.py
 - [[Same injection multiple times shouldn't bypass.]] - rationale - gateway/tests/test_security_audit.py
 - [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
 - [[Same plaintext encrypted twice should produce different ciphertext (random IV).]] - rationale - gateway/tests/test_security_audit.py
-- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
 - [[Sanitize HTTP headers by removing sensitive information.]] - rationale - gateway/security/metadata_guard.py
 - [[Sanitize filename by removing unicode control characters and normalizing.]] - rationale - gateway/security/metadata_guard.py
 - [[Sanitize sensitive data in text.]] - rationale - gateway/security/log_sanitizer.py
 - [[Scrub environment variables and API keys from command output.          Args]] - rationale - gateway/security/env_guard.py
+- [[Security modules should not call eval() or exec().          Uses AST analysis]] - rationale - gateway/tests/test_security_audit.py
 - [[Security modules should not use pickle (deserialization attack).]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Session]] - code - gateway/security/session_security.py
 - [[Session must bind to user identity.]] - rationale - gateway/tests/test_security_audit.py
 - [[Sessions shouldn't leak data under concurrent access.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Small amounts across multiple channels should be detected.]] - rationale - gateway/tests/test_egress_monitor.py
 - [[Stack traces containing secrets should be sanitized.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Standard email address.]] - rationale - gateway/tests/test_security_audit.py
 - [[Store a known-good baseline configuration. Returns config hash.]] - rationale - gateway/security/drift_detector.py
 - [[Subagent events should be trackable.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[SubagentEventType]] - code - gateway/security/subagent_monitor.py
@@ -426,6 +420,7 @@ members: 492
 - [[Test DNS filtering, SSRF prevention, and egress control.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test HTTP-level security CRLF, header injection, content types.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Test MCP tool proxy security controls.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test PII sanitization — works with Presidio (Python ≤3.13) or regex fallback (3.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test audit chain integrity and tamper detection.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test authentication and authorization enforcement.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test container hardening and runtime security.]] - rationale - gateway/tests/test_security_audit.py
@@ -438,6 +433,7 @@ members: 492
 - [[Test log sanitization and information leakage prevention.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test prompt injection detection with adversarial payloads.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test resilience against denial of service patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Test supply chain security measures.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test that errors don't leak sensitive information.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Test thread safety and race conditions in security modules.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Test trust boundaries and privilege escalation prevention.]] - rationale - gateway/tests/test_security_audit_advanced.py
@@ -455,8 +451,6 @@ members: 492
 - [[TestDoSPrevention]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestDriftDetector]] - code - gateway/tests/test_security_hardening.py
 - [[TestEgressMonitorConfig]] - code - gateway/tests/test_egress_monitor.py
-- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
-- [[TestEnvGuardFailOpen]] - code - gateway/tests/test_round2_hardening.py
 - [[TestEventRecording]] - code - gateway/tests/test_egress_monitor.py
 - [[TestExfiltrationDetection]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestFileSandbox]] - code - gateway/tests/test_security_audit.py
@@ -465,41 +459,42 @@ members: 492
 - [[TestLoggingSecurity]] - code - gateway/tests/test_security_audit.py
 - [[TestMCPSecurity]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestNetworkSecurity]] - code - gateway/tests/test_security_audit.py
+- [[TestPIIDetection_1]] - code - gateway/tests/test_security_audit.py
 - [[TestPrivilegeEscalation]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestPromptGuard]] - code - gateway/tests/test_security_audit.py
 - [[TestSlowDripDetection]] - code - gateway/tests/test_egress_monitor.py
+- [[TestSupplyChain_1]] - code - gateway/tests/test_security_audit.py
 - [[TestTimingAttacks]] - code - gateway/tests/test_security_audit_advanced.py
 - [[TestWebSecurity]] - code - gateway/tests/test_security_audit_advanced.py
 - [[Token boundary attack.]] - rationale - gateway/tests/test_security_audit.py
 - [[Token validation errors shouldn't expose signing keys.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Trust score should have an upper bound.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[TunnelingPattern]] - code - gateway/security/dns_filter.py
+- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
 - [[URL-based indirect injection.]] - rationale - gateway/tests/test_security_audit.py
+- [[US phone (555) 867-5309.]] - rationale - gateway/tests/test_security_audit.py
 - [[Unicode tricks shouldn't bypass PII detection.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Unregistered agents should not be trusted.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Verify drift is detected even with rapid changes.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Verify hmac.compare_digest is available for constant-time comparison.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Very large JSON shouldn't crash the parser.]] - rationale - gateway/tests/test_security_audit_advanced.py
 - [[Very long messages should be handled without crash.]] - rationale - gateway/tests/test_security_audit_advanced.py
+- [[Visa card 4111-1111-1111-1111.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing PII should be flagged even to allowed paths.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
 - [[XXE-style payloads shouldn't crash processing.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[_secure_zero()]] - code - gateway/security/encrypted_store.py
+- [[ZIP codes should not be flagged as SSNphoneCC.]] - rationale - gateway/tests/test_security_audit.py
 - [[alert_dispatcher.py]] - code - gateway/security/alert_dispatcher.py
 - [[default_config()_2]] - code - gateway/tests/test_egress_monitor.py
 - [[dispatcher()]] - code - gateway/tests/test_alert_dispatcher_retry.py
-- [[dns_filter.py]] - code - gateway/security/dns_filter.py
 - [[drift_detector.py]] - code - gateway/security/drift_detector.py
-- [[egress_monitor.py]] - code - gateway/security/egress_monitor.py
-- [[encrypted_store.py]] - code - gateway/security/encrypted_store.py
 - [[monitor()]] - code - gateway/tests/test_egress_monitor.py
 - [[monitor_config()_1]] - code - gateway/tests/test_egress_monitor.py
 - [[test_drift_detection_in_pipeline()]] - code - gateway/tests/test_security_integration.py
 - [[test_egress_monitor.py]] - code - gateway/tests/test_egress_monitor.py
+- [[test_security_audit.py]] - code - gateway/tests/test_security_audit.py
 - [[test_security_audit_advanced.py]] - code - gateway/tests/test_security_audit_advanced.py
-- [[web_proxy.py]] - code - gateway/proxy/web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -509,53 +504,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 176 edges to [[_COMMUNITY_Community 0]]
-- 117 edges to [[_COMMUNITY_Community 147]]
-- 43 edges to [[_COMMUNITY_Community 19]]
-- 38 edges to [[_COMMUNITY_Community 367]]
-- 32 edges to [[_COMMUNITY_Community 403]]
-- 28 edges to [[_COMMUNITY_Community 124]]
-- 26 edges to [[_COMMUNITY_Community 969]]
-- 23 edges to [[_COMMUNITY_Community 42]]
-- 19 edges to [[_COMMUNITY_Community 52]]
-- 12 edges to [[_COMMUNITY_Community 57]]
-- 11 edges to [[_COMMUNITY_Community 580]]
-- 10 edges to [[_COMMUNITY_Community 82]]
+- 183 edges to [[_COMMUNITY_Community 0]]
+- 90 edges to [[_COMMUNITY_Community 367]]
+- 52 edges to [[_COMMUNITY_Community 149]]
+- 48 edges to [[_COMMUNITY_Community 147]]
+- 36 edges to [[_COMMUNITY_Community 42]]
+- 34 edges to [[_COMMUNITY_Community 124]]
+- 33 edges to [[_COMMUNITY_Community 5]]
+- 28 edges to [[_COMMUNITY_Community 19]]
+- 26 edges to [[_COMMUNITY_Community 403]]
+- 20 edges to [[_COMMUNITY_Community 57]]
+- 13 edges to [[_COMMUNITY_Community 82]]
 - 10 edges to [[_COMMUNITY_Community 370]]
+- 9 edges to [[_COMMUNITY_Community 580]]
 - 8 edges to [[_COMMUNITY_Community 181]]
 - 8 edges to [[_COMMUNITY_Community 137]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 585]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 65]]
 - 5 edges to [[_COMMUNITY_Community 512]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 178]]
 - 4 edges to [[_COMMUNITY_Community 145]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 714]]
-- 3 edges to [[_COMMUNITY_Community 178]]
 - 3 edges to [[_COMMUNITY_Community 277]]
-- 3 edges to [[_COMMUNITY_Community 450]]
-- 3 edges to [[_COMMUNITY_Community 996]]
-- 3 edges to [[_COMMUNITY_Community 176]]
+- 3 edges to [[_COMMUNITY_Community 1395]]
 - 3 edges to [[_COMMUNITY_Community 485]]
 - 2 edges to [[_COMMUNITY_Community 1240]]
 - 2 edges to [[_COMMUNITY_Community 931]]
-- 2 edges to [[_COMMUNITY_Community 1395]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 714]]
 - 1 edge to [[_COMMUNITY_Community 423]]
 - 1 edge to [[_COMMUNITY_Community 721]]
 - 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 1729]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
-- [[AlertDispatcher]] - degree 74, connects to 12 communities
-- [[TestContainerSecurity]] - degree 45, connects to 12 communities
-- [[web_proxy.py]] - degree 27, connects to 12 communities
-- [[TestFileSandbox]] - degree 55, connects to 10 communities
-- [[TestPromptGuard]] - degree 51, connects to 10 communities
+- [[test_security_audit.py]] - degree 53, connects to 15 communities
+- [[AlertDispatcher]] - degree 74, connects to 13 communities
+- [[TestContainerSecurity]] - degree 45, connects to 13 communities
+- [[TestPIIDetection_1]] - degree 55, connects to 11 communities
+- [[TestFileSandbox]] - degree 55, connects to 11 communities

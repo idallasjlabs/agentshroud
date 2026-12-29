@@ -14,5 +14,7 @@ tags:
 ## Connections
 - [[CronStateMonitor]] - `contains` [EXTRACTED]
 - [[JobState]] - `contains` [EXTRACTED]
+- [[_clean()]] - `contains` [EXTRACTED]
+- [[_run_stamp()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84

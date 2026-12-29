@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 33
 ---
 
 # Community 222
 
-**Members:** 35 nodes
+**Members:** 33 nodes
 
 ## Members
 - [[Abstract]] - document - docs/papers/agentshroud-ieee-paper.md
@@ -29,19 +29,17 @@ members: 35
 - [[References_3]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[TABLE II Unsafe Control Action Distribution]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[TABLE III STPA-Sec Requirement Tiers]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[TABLE IV Test Coverage by Defense Layer]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[TABLE V Phase 8.5 E2E Verification Scenarios]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[TABLE VI Post-Remediation Coverage Summary]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[TABLE VII Security Module Comparison]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-A. Methodology]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-B. Findings]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI-C. Requirements]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[VI. STPA-Sec Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VIII-A. Test Coverage]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VIII-B. Enforcement Verification]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VIII-C. Module Coverage Matrix]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VIII-D. Competitive Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[VIII. Evaluation]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-A. Enforce-by-Default (R-02, R-03)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-B. Outbound Information Filter (R-01)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-C. Per-User Session Isolation (R-04, R-05)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-D. Separation of Privilege (R-06, R-07)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-E. Human-in-the-Loop (R-08, R-09)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII-F. Credential Isolation (R-10, R-11, R-12)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VII. v0.8.0 Remediation]] - document - docs/papers/agentshroud-ieee-paper.md
 - [[X. Conclusion and Future Work]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
@@ -54,7 +52,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 507]]
 - 1 edge to [[_COMMUNITY_Community 1435]]
-- 1 edge to [[_COMMUNITY_Community 1524]]
+- 1 edge to [[_COMMUNITY_Community 1202]]
 
 ## Top bridge nodes
 - [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 13, connects to 3 communities

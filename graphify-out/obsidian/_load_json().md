@@ -12,7 +12,7 @@ tags:
 # _load_json()
 
 ## Connections
-- [[Path_53]] - `references` [EXTRACTED]
+- [[Path_54]] - `references` [EXTRACTED]
 - [[Return the parsed dict, or None after printing why it could not be loaded.]] - `rationale_for` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[check_benchmark_regression.py]] - `contains` [EXTRACTED]

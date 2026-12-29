@@ -1,15 +1,21 @@
 ---
 type: community
-members: 70
+members: 95
 ---
 
 # Community 57
 
-**Members:** 70 nodes
+**Members:** 95 nodes
 
 ## Members
+- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
 - [[.__init__()_117]] - code - gateway/security/network_validator.py
+- [[.__init__()_126]] - code - gateway/security/prompt_protection.py
+- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
+- [[._compile_detection_patterns()_1]] - code - gateway/security/prompt_protection.py
+- [[._load_protected_content()]] - code - gateway/security/prompt_protection.py
 - [[._parse_service_network_config()]] - code - gateway/security/network_validator.py
+- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
 - [[._validate_container_runtime_config()]] - code - gateway/security/network_validator.py
 - [[._validate_dns_configuration()]] - code - gateway/security/network_validator.py
 - [[._validate_network_definitions()]] - code - gateway/security/network_validator.py
@@ -17,50 +23,55 @@ members: 70
 - [[._validate_port_exposure()]] - code - gateway/security/network_validator.py
 - [[._validate_privileged_containers()]] - code - gateway/security/network_validator.py
 - [[._validate_service_network_isolation()]] - code - gateway/security/network_validator.py
+- [[.add_protected_content()]] - code - gateway/security/prompt_protection.py
+- [[.get_protection_stats()]] - code - gateway/security/prompt_protection.py
 - [[.get_security_report()]] - code - gateway/security/network_validator.py
-- [[.setup_method()_16]] - code - gateway/tests/test_network_validator.py
+- [[.register_bot_hostnames()]] - code - gateway/security/prompt_protection.py
+- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
 - [[.test_clean_compose_yields_zero_critical()]] - code - gateway/tests/test_network_validator_gate.py
-- [[.test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
 - [[.test_get_security_report_shape()]] - code - gateway/tests/test_network_validator_gate.py
-- [[.test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
-- [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
 - [[.test_privileged_service_is_critical()]] - code - gateway/tests/test_network_validator_gate.py
-- [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_missing_internal_network()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_multiple_violations()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_openclaw_isolation()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_privileged_flagged()]] - code - gateway/tests/test_network_validator.py
-- [[.test_validate_docker_compose_config_valid_config_passes()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validator_knows_the_two_real_networks()]] - code - gateway/tests/test_network_validator_gate.py
 - [[.validate_docker_compose_config()]] - code - gateway/security/network_validator.py
 - [[.validate_runtime_configuration()]] - code - gateway/security/network_validator.py
 - [[A network security finding.]] - rationale - gateway/security/network_validator.py
+- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
 - [[A privileged container is the textbook escape-the-sandbox finding —         vali]] - rationale - gateway/tests/test_network_validator_gate.py
+- [[Add bot container hostnames to the infrastructure detection patterns.          C]] - rationale - gateway/security/prompt_protection.py
+- [[Add content to the protected registry.          Args             name Identifi]] - rationale - gateway/security/prompt_protection.py
 - [[Any_57]] - code - gateway/security/network_validator.py
+- [[Any_60]] - code - gateway/security/prompt_protection.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[Compile regex patterns for detecting disclosure attempts.]] - rationale - gateway/security/prompt_protection.py
 - [[Container network configuration.]] - rationale - gateway/security/network_validator.py
 - [[Convenience function to validate network security.]] - rationale - gateway/security/network_validator.py
+- [[Extend AGENTSHROUD_RULES with bot-specific name prefixes.      Called at gateway]] - rationale - gateway/security/falco_monitor.py
+- [[FastAPI_1]] - code - gateway/ingest_api/lifespan.py
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
 - [[Get comprehensive network security report.]] - rationale - gateway/security/network_validator.py
+- [[Get statistics about the protection system.]] - rationale - gateway/security/prompt_protection.py
+- [[Initialize prompt protection system.          Args             config Configur]] - rationale - gateway/security/prompt_protection.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Load protected content from configured sources.]] - rationale - gateway/security/prompt_protection.py
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - rationale - gateway/security/prompt_protection.py
 - [[NetworkConfiguration]] - code - gateway/security/network_validator.py
 - [[NetworkSecurityFinding]] - code - gateway/security/network_validator.py
 - [[NetworkValidator]] - code - gateway/security/network_validator.py
 - [[Parse network configuration for a service.]] - rationale - gateway/security/network_validator.py
-- [[Path_40]] - code - gateway/tests/test_network_validator_gate.py
-- [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test handling of invalidnon-existent files.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that OpenClaw container isolation is validated.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that a valid docker-compose configuration passes.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that gateway service network bridging is validated.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
-- [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Path_41]] - code - gateway/tests/test_network_validator_gate.py
+- [[PromptProtection]] - code - gateway/security/prompt_protection.py
+- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
+- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
+- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
 - [[TestExpectedNetworksAllowlist]] - code - gateway/tests/test_network_validator_gate.py
 - [[TestGateScope]] - code - gateway/tests/test_network_validator_gate.py
-- [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
 - [[TestValidatorAPI]] - code - gateway/tests/test_network_validator_gate.py
 - [[Validate DNS configuration for security.]] - rationale - gateway/security/network_validator.py
 - [[Validate a single container's runtime network configuration.]] - rationale - gateway/security/network_validator.py
@@ -72,12 +83,26 @@ members: 70
 - [[Validate runtime network configuration using Docker API.]] - rationale - gateway/security/network_validator.py
 - [[Validate service network isolation.]] - rationale - gateway/security/network_validator.py
 - [[Validate that no containers are running in privileged mode.]] - rationale - gateway/security/network_validator.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
+- [[configure_rules()]] - code - gateway/security/falco_monitor.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[falco_monitor.py]] - code - gateway/security/falco_monitor.py
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
+- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
 - [[network_validator.py]] - code - gateway/security/network_validator.py
 - [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - rationale - gateway/tests/test_network_validator_gate.py
+- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[test_network_validator.py]] - code - gateway/tests/test_network_validator.py
 - [[test_network_validator_gate.py]] - code - gateway/tests/test_network_validator_gate.py
 - [[tmp_compose()]] - code - gateway/tests/test_network_validator_gate.py
+- [[trivy_report.py]] - code - gateway/security/trivy_report.py
 - [[validate_network_security()]] - code - gateway/security/network_validator.py
+- [[wazuh_client.py]] - code - gateway/security/wazuh_client.py
+- [[web_config.py]] - code - gateway/proxy/web_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,12 +112,84 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 278]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 585]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 37 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 278]]
+- 13 edges to [[_COMMUNITY_Community 149]]
+- 11 edges to [[_COMMUNITY_Community 367]]
+- 9 edges to [[_COMMUNITY_Community 585]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 272]]
+- 8 edges to [[_COMMUNITY_Community 452]]
+- 7 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 1239]]
+- 5 edges to [[_COMMUNITY_Community 372]]
+- 5 edges to [[_COMMUNITY_Community 192]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 1012]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 153]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 444]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 513]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 423]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 881]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 544]]
+- 2 edges to [[_COMMUNITY_Community 198]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 1236]]
+- 2 edges to [[_COMMUNITY_Community 425]]
+- 2 edges to [[_COMMUNITY_Community 714]]
+- 2 edges to [[_COMMUNITY_Community 436]]
+- 2 edges to [[_COMMUNITY_Community 306]]
+- 2 edges to [[_COMMUNITY_Community 580]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 802]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 176]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 301]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 450]]
+- 2 edges to [[_COMMUNITY_Community 308]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 1234]]
+- 2 edges to [[_COMMUNITY_Community 277]]
+- 1 edge to [[_COMMUNITY_Community 540]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 336]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 596]]
+- 1 edge to [[_COMMUNITY_Community 226]]
+- 1 edge to [[_COMMUNITY_Community 996]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 969]]
+- 1 edge to [[_COMMUNITY_Community 1339]]
+- 1 edge to [[_COMMUNITY_Community 1395]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[NetworkValidator]] - degree 53, connects to 5 communities
-- [[network_validator.py]] - degree 5, connects to 1 community
+- [[lifespan.py]] - degree 133, connects to 66 communities
+- [[lifespan()_1]] - degree 83, connects to 51 communities
+- [[FastAPI_1]] - degree 11, connects to 9 communities
+- [[trivy_report.py]] - degree 8, connects to 5 communities
+- [[NetworkValidator]] - degree 53, connects to 4 communities

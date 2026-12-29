@@ -12,7 +12,7 @@ tags:
 # _seed()
 
 ## Connections
-- [[Path_27]] - `references` [EXTRACTED]
+- [[Path_28]] - `references` [EXTRACTED]
 - [[test_asb_ephemeral_perms.py]] - `contains` [EXTRACTED]
 - [[test_lock_grants_the_reader_account_read_only()]] - `calls` [EXTRACTED]
 - [[test_lock_ignores_a_reader_account_that_does_not_exist()]] - `calls` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "gateway/tests/test_credential_injector.py"
+source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 805"
-location: "L209"
+community: "Community 804"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_805
+  - community/Community_804
 ---
 
 # Path
 
 ## Connections
-- [[._make_anthropic_injector()]] - `references` [EXTRACTED]
+- [[_block()]] - `references` [EXTRACTED]
+- [[_run()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_805
+#graphify/code #graphify/EXTRACTED #community/Community_804

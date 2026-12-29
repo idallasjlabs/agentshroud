@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 140
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[.mgr_with_engine()]] - code - gateway/tests/test_soc_services.py
-- [[.test_defaults()_2]] - code - gateway/tests/test_soc_models.py
-- [[.test_get_logs_module_filter_case_insensitive()]] - code - gateway/tests/test_soc_services.py
-- [[.test_get_logs_module_filter_empty_returns_all()]] - code - gateway/tests/test_soc_services.py
-- [[.test_get_logs_module_filter_excludes_non_matching()]] - code - gateway/tests/test_soc_services.py
-- [[.test_get_logs_module_filter_keeps_matching_lines()]] - code - gateway/tests/test_soc_services.py
-- [[.test_get_logs_no_engine_returns_empty()]] - code - gateway/tests/test_soc_services.py
-- [[.test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
-- [[.test_import()]] - code - gateway/tests/test_soc_services.py
-- [[.test_instantiate_without_engine()]] - code - gateway/tests/test_soc_services.py
-- [[.test_running_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_standby_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_stopped_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
-- [[.test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
-- [[STANDBY = binary installed but cannot run in this environment; should be healthy]] - rationale - gateway/tests/test_soc_services.py
-- [[ServiceDescriptor]] - code - gateway/soc/models.py
-- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
-- [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
-- [[TestServiceManagerImport]] - code - gateway/tests/test_soc_services.py
-- [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
-- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
-- [[Verify ServiceManager can be imported without a running container engine.]] - rationale - gateway/tests/test_soc_services.py
-- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
+- [[.mock_auth()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_add_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_approve_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_deny_endpoint_logic()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_get_egress_rules_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_pending_requests_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[.test_remove_egress_rule_endpoint()]] - code - gateway/tests/test_egress_approval.py
+- [[Approval modes for rules.]] - rationale - gateway/security/egress_approval.py
+- [[ApprovalMode]] - code - gateway/security/egress_approval.py
+- [[EgressRequest]] - code - gateway/security/egress_approval.py
+- [[Mock authentication dependency.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Represents a pending egress approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Risk assessment levels for egress requests.]] - rationale - gateway/security/egress_approval.py
+- [[RiskLevel_3]] - code - gateway/security/egress_approval.py
+- [[Test DELETE manageegressrules{domain} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test GET manageegresspending endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test GET manageegressrules endpoint.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressapprove{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressdeny{request_id} endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test POST manageegressrules endpoint logic.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test cleanup of expired pending requests.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Test suite for egress approval API endpoints.]] - rationale - gateway/tests/test_egress_approval.py
+- [[TestEgressApprovalAPI]] - code - gateway/tests/test_egress_approval.py
+- [[egress_approval.py]] - code - gateway/security/egress_approval.py
+- [[test_egress_approval.py]] - code - gateway/tests/test_egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +43,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 489]]
-- 3 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 176]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 792]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 451]]
+- 2 edges to [[_COMMUNITY_Community 2018]]
+- 1 edge to [[_COMMUNITY_Community 198]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[ServiceDescriptor]] - degree 19, connects to 3 communities
-- [[test_soc_services.py]] - degree 7, connects to 2 communities
-- [[TestServiceManagerGetLogs]] - degree 10, connects to 1 community
-- [[TestServiceDescriptorDefaults]] - degree 7, connects to 1 community
-- [[TestServiceManagerImport]] - degree 5, connects to 1 community
+- [[ApprovalMode]] - degree 31, connects to 14 communities
+- [[egress_approval.py]] - degree 10, connects to 6 communities
+- [[RiskLevel_3]] - degree 7, connects to 3 communities
+- [[test_egress_approval.py]] - degree 7, connects to 3 communities
+- [[TestEgressApprovalAPI]] - degree 15, connects to 2 communities

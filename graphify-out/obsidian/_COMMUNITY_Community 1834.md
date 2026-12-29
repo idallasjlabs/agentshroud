@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 1834
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
 - [[1. GitHub MCP_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[2. Atlassian MCP (Jira + Confluence)_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[3. AWS API MCP_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 - [[Available MCP Servers_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
+- [[Role_236]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
+- [[SKILL_108]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
+- [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 333]]
+- 2 edges to [[_COMMUNITY_Community 333]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[Available MCP Servers_6]] - degree 4, connects to 1 community
+- [[Skill MCP Tools Usage (MCP-TOOLS)_6]] - degree 6, connects to 2 communities

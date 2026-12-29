@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 490"
+community: "Community 1524"
 location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/Community_1524
 ---
 
 # get_clamav_summary()
@@ -16,7 +16,7 @@ tags:
 - [[.test_infected_report()]] - `calls` [EXTRACTED]
 - [[.test_not_run_when_no_report()]] - `calls` [EXTRACTED]
 - [[Any_64]] - `references` [EXTRACTED]
-- [[Path_19]] - `calls` [EXTRACTED]
+- [[Path_20]] - `calls` [EXTRACTED]
 - [[Return latest ClamAV scan summary from saved reports.      When ClamAV is instal]] - `rationale_for` [EXTRACTED]
 - [[_is_clamd_running()]] - `calls` [EXTRACTED]
 - [[_load_latest_json()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 - [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_490
+#graphify/code #graphify/EXTRACTED #community/Community_1524

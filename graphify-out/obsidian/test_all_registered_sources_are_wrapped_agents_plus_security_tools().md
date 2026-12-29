@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "Community 711"
+community: "Community 37"
 location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_711
+  - community/Community_37
 ---
 
 # test_all_registered_sources_are_wrapped_agents_plus_security_tools()
@@ -15,4 +15,4 @@ tags:
 - [[list_cve_agents()]] - `calls` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_711
+#graphify/code #graphify/EXTRACTED #community/Community_37

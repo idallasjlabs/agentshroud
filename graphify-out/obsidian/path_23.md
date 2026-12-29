@@ -1,21 +1,17 @@
 ---
-source_file: "gateway/skills/manifest.py"
+source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 1662"
-location: "L62"
+community: "Community 272"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1662
+  - community/Community_272
 ---
 
 # Path
 
 ## Connections
-- [[.from_file()]] - `references` [EXTRACTED]
-- [[.from_source()]] - `references` [EXTRACTED]
-- [[deploy_manifest()]] - `references` [EXTRACTED]
-- [[plan_deploy()]] - `references` [EXTRACTED]
-- [[validate_manifest()]] - `references` [EXTRACTED]
+- [[read_alerts()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1662
+#graphify/code #graphify/EXTRACTED #community/Community_272

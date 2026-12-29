@@ -1,26 +1,25 @@
 ---
 type: community
-members: 92
+members: 88
 ---
 
 # Community 6
 
-**Members:** 92 nodes
+**Members:** 88 nodes
 
 ## Members
-- [[.__init__()_142]] - code - gateway/security/trust_manager.py
-- [[.__post_init__()_9]] - code - gateway/security/trust_manager.py
-- [[._force_demotion()]] - code - gateway/security/trust_manager.py
+- [[.check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
+- [[.enforcer()]] - code - gateway/tests/test_tool_acl.py
+- [[.get_denial_counts()]] - code - gateway/security/tool_acl.py
 - [[.get_next_trust_level()]] - code - gateway/security/progressive_trust_config.py
 - [[.get_previous_trust_level()]] - code - gateway/security/progressive_trust_config.py
 - [[.get_trust_level_order()]] - code - gateway/security/progressive_trust_config.py
 - [[.is_tool_allowed()]] - code - gateway/security/progressive_trust_config.py
-- [[.record_violation()]] - code - gateway/security/trust_manager.py
-- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
 - [[.test_default_mode_is_enforce()_4]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_default_penalties_cover_all_violation_types()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_enforcer_without_trust_manager_unchanged()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_everything_else_fails_closed_to_enforce()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
@@ -33,13 +32,13 @@ members: 92
 - [[.test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_monitor_token_resolves_monitor()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_next_and_previous_levels()]] - code - gateway/tests/test_progressive_trust_integration.py
+- [[.test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
 - [[.test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
 - [[.test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[.test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
@@ -52,7 +51,7 @@ members: 92
 - [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[Check if a tool is allowed for the given trust level.]] - rationale - gateway/security/progressive_trust_config.py
 - [[Configuration for the progressive trust system.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Drop an agent one trust level immediately (severe violations).]] - rationale - gateway/security/trust_manager.py
+- [[Enforces tool-level access control based on user role and group membership.]] - rationale - gateway/security/tool_acl.py
 - [[Fail-closed resolver for the enforcement-mode env var (SCRUM-78).      Returns]] - rationale - gateway/security/progressive_trust_config.py
 - [[First-ever unit tests for the config object itself.]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[Get the next trust level for promotion, or None if already at max.]] - rationale - gateway/security/progressive_trust_config.py
@@ -64,15 +63,13 @@ members: 92
 - [[ProgressiveTrustConfig_1]] - code - gateway/security/trust_manager.py
 - [[ProgressiveTrustConfig_2]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
-- [[Record a security violation, significantly decreasing trust.          With a pro]] - rationale - gateway/security/trust_manager.py
+- [[Return True if the user is within rate limits for the given tool.          Side-]] - rationale - gateway/security/tool_acl.py
+- [[Return per-user tool denial counts since last restart (V9-2 SOC correlation).]] - rationale - gateway/security/tool_acl.py
 - [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[SCRUM-78 — the env-var resolver must fail CLOSED (enforce).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[SecurityPipeline_1]] - code - gateway/tests/test_redteam_probes.py
 - [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
 - [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
 - [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[TestEnforcementModeResolver]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
@@ -82,11 +79,10 @@ members: 92
 - [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
+- [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
 - [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
 - [[Trust levels from untrusted to verified.]] - rationale - gateway/security/progressive_trust_config.py
-- [[TrustConfig]] - code - gateway/security/trust_manager.py
 - [[TrustLevel]] - code - gateway/security/progressive_trust_config.py
-- [[TrustLevel_1]] - code - gateway/security/trust_manager.py
 - [[TrustLevel_2]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[TrustManager_4]] - code - gateway/tests/test_progressive_trust_integration.py
 - [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
@@ -109,37 +105,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_Community 969]]
-- 27 edges to [[_COMMUNITY_Community 19]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 18 edges to [[_COMMUNITY_Community 36]]
-- 16 edges to [[_COMMUNITY_Community 1608]]
-- 13 edges to [[_COMMUNITY_Community 149]]
-- 12 edges to [[_COMMUNITY_Community 367]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 585]]
-- 5 edges to [[_COMMUNITY_Community 227]]
-- 5 edges to [[_COMMUNITY_Community 75]]
+- 42 edges to [[_COMMUNITY_Community 149]]
+- 22 edges to [[_COMMUNITY_Community 1608]]
+- 22 edges to [[_COMMUNITY_Community 9]]
+- 19 edges to [[_COMMUNITY_Community 969]]
+- 9 edges to [[_COMMUNITY_Community 662]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 252]]
+- 5 edges to [[_COMMUNITY_Community 1252]]
 - 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 278]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 450]]
-- 2 edges to [[_COMMUNITY_Community 996]]
-- 2 edges to [[_COMMUNITY_Community 176]]
-- 2 edges to [[_COMMUNITY_Community 1006]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 4 edges to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 1157]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 585]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 
 ## Top bridge nodes
-- [[TrustLevel_1]] - degree 62, connects to 14 communities
-- [[TrustConfig]] - degree 102, connects to 12 communities
-- [[ViolationType]] - degree 39, connects to 7 communities
-- [[SecurityPipeline_1]] - degree 14, connects to 6 communities
-- [[trust_manager.py]] - degree 10, connects to 4 communities
+- [[ToolACLEnforcer]] - degree 71, connects to 6 communities
+- [[trust_manager.py]] - degree 10, connects to 6 communities
+- [[ViolationType]] - degree 39, connects to 5 communities
+- [[ProgressiveTrustConfig]] - degree 40, connects to 4 communities
+- [[TrustLevel]] - degree 26, connects to 3 communities

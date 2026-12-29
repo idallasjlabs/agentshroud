@@ -16,7 +16,7 @@ tags:
 - [[.test_not_run_when_no_alert_dir()]] - `calls` [EXTRACTED]
 - [[.test_returns_summary_for_empty_dir()]] - `calls` [EXTRACTED]
 - [[Any_64]] - `references` [EXTRACTED]
-- [[Path_19]] - `calls` [EXTRACTED]
+- [[Path_20]] - `calls` [EXTRACTED]
 - [[Return latest Falco alert summary from the local alert directory.      CC-20 If]] - `rationale_for` [EXTRACTED]
 - [[_is_falco_running()]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/tests/test_generate_cve_page.py"
+source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 139"
-location: "L249"
+community: "Community 76"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_76
 ---
 
 # Path
 
 ## Connections
-- [[._run_generate()]] - `references` [EXTRACTED]
+- [[_load()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_76

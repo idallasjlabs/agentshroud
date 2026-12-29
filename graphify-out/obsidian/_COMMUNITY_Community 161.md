@@ -57,7 +57,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
 - [[CollaboratorGreeter]] - degree 21, connects to 1 community

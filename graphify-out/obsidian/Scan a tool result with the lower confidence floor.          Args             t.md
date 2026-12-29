@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "rationale"
-community: "Community 1687"
+community: "Community 34"
 location: "L372"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1687
+  - community/Community_34
 ---
 
 # Scan a tool result with the lower confidence floor.          Args:             t
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_tool_result()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1687
+#graphify/rationale #graphify/EXTRACTED #community/Community_34

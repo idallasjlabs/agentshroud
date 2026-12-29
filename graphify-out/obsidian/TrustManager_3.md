@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 36"
+community: "Community 149"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_149
 ---
 
 # TrustManager
@@ -38,4 +38,4 @@ tags:
 - [[hermes_tm()]] - `references` [EXTRACTED]
 - [[openclaw_tm()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_149

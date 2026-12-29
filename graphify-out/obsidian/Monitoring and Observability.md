@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "document"
-community: "Community 909"
+community: "Community 604"
 location: "L218"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/Community_604
 ---
 
 # Monitoring and Observability
@@ -16,4 +16,4 @@ tags:
 - [[Metrics to Track]] - `contains` [EXTRACTED]
 - [[Technology Stack_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/Community_604

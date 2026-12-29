@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 109"
+community: "Community 221"
 location: "L72"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_109
+  - community/Community_221
 ---
 
 # SkillScanError
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.scan_file()_1]] - `calls` [EXTRACTED]
 - [[CompletedProcess_8]] - `uses` [INFERRED]
-- [[Path_46]] - `uses` [INFERRED]
+- [[Path_47]] - `uses` [INFERRED]
 - [[Raised when SkillGuard is handed content it cannot scan.]] - `rationale_for` [EXTRACTED]
 - [[ScanResult_4]] - `uses` [INFERRED]
 - [[SkillGuard_1]] - `uses` [INFERRED]
@@ -37,4 +37,4 @@ tags:
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 - [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_109
+#graphify/code #graphify/INFERRED #community/Community_221

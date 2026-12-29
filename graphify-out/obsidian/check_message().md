@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "Community 914"
+community: "Community 802"
 location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_914
+  - community/Community_802
 ---
 
 # check_message()
@@ -24,4 +24,4 @@ tags:
 - [[get_context_guard()]] - `calls` [EXTRACTED]
 - [[test_context_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_914
+#graphify/code #graphify/EXTRACTED #community/Community_802

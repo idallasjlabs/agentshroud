@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 1331
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[.guard()]] - code - gateway/tests/test_context_guard.py
-- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
-- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
-- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
+- [[1. Clone]] - document - README.md
+- [[2. Store credentials]] - document - README.md
+- [[3. Start the stack]] - document - README.md
+- [[4. Verify]] - document - README.md
+- [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - document - README.md
+- [[Prerequisites]] - document - README.md
+- [[Quickstart]] - document - README.md
+- [[`asb` reference]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 802]]
-- 1 edge to [[_COMMUNITY_Community 914]]
+- 1 edge to [[_COMMUNITY_Community 1283]]
 
 ## Top bridge nodes
-- [[TestSourceTagging]] - degree 9, connects to 3 communities
-- [[.guard()]] - degree 2, connects to 1 community
+- [[Quickstart]] - degree 8, connects to 1 community

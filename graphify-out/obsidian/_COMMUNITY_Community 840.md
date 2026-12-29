@@ -1,27 +1,24 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Community 840
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[._detect_hidden_instructions()]] - code - gateway/security/context_guard.py
-- [[._detect_instruction_injection()]] - code - gateway/security/context_guard.py
-- [[._detect_rapid_context_growth()]] - code - gateway/security/context_guard.py
-- [[._detect_repetition_attacks()]] - code - gateway/security/context_guard.py
-- [[.analyze_message()]] - code - gateway/security/context_guard.py
-- [[Analyze a message for context poisoning attempts.          Args             ses]] - rationale - gateway/security/context_guard.py
-- [[Context tracking for a session.]] - rationale - gateway/security/context_guard.py
-- [[ContextAttack]] - code - gateway/security/context_guard.py
-- [[Detect hidden instructions buried in large text blocks.]] - rationale - gateway/security/context_guard.py
-- [[Detect instruction injection attempts.]] - rationale - gateway/security/context_guard.py
-- [[Detect rapid context window filling.]] - rationale - gateway/security/context_guard.py
-- [[Detect repetition-based context stuffing attacks.]] - rationale - gateway/security/context_guard.py
-- [[Detected context window attack attempt.]] - rationale - gateway/security/context_guard.py
-- [[SessionContext]] - code - gateway/security/context_guard.py
+- [[Added_5]] - document - CHANGELOG.md
+- [[Changed]] - document - CHANGELOG.md
+- [[Changed_2]] - document - CHANGELOG.md
+- [[Changed_4]] - document - CHANGELOG.md
+- [[Fixed_6]] - document - CHANGELOG.md
+- [[Fixed_9]] - document - CHANGELOG.md
+- [[Summary_6]] - document - CHANGELOG.md
+- [[Summary_9]] - document - CHANGELOG.md
+- [[1.2.2 — releasev1.2.2 (2026-06-28)]] - document - CHANGELOG.md
+- [[1.3.0 Reliability (2026-07-21)]] - document - CHANGELOG.md
+- [[Unreleased]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 914]]
-- 1 edge to [[_COMMUNITY_Community 423]]
-- 1 edge to [[_COMMUNITY_Community 199]]
+- 5 edges to [[_COMMUNITY_Community 250]]
+- 4 edges to [[_COMMUNITY_Community 532]]
+- 3 edges to [[_COMMUNITY_Community 2072]]
+- 2 edges to [[_COMMUNITY_Community 1063]]
+- 2 edges to [[_COMMUNITY_Community 487]]
+- 1 edge to [[_COMMUNITY_Community 2016]]
+- 1 edge to [[_COMMUNITY_Community 1632]]
+- 1 edge to [[_COMMUNITY_Community 839]]
 
 ## Top bridge nodes
-- [[.analyze_message()]] - degree 11, connects to 4 communities
-- [[ContextAttack]] - degree 7, connects to 1 community
-- [[._detect_rapid_context_growth()]] - degree 5, connects to 1 community
-- [[SessionContext]] - degree 4, connects to 1 community
-- [[._detect_instruction_injection()]] - degree 4, connects to 1 community
+- [[Changed]] - degree 10, connects to 6 communities
+- [[1.3.0 Reliability (2026-07-21)]] - degree 10, connects to 4 communities
+- [[Unreleased]] - degree 5, connects to 4 communities
+- [[1.2.2 — releasev1.2.2 (2026-06-28)]] - degree 7, connects to 2 communities

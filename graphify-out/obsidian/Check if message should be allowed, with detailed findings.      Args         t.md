@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "Community 914"
+community: "Community 802"
 location: "L486"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_914
+  - community/Community_802
 ---
 
 # Check if message should be allowed, with detailed findings.      Args:         t
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_914
+#graphify/rationale #graphify/EXTRACTED #community/Community_802

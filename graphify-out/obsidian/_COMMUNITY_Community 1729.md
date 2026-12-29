@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 1729
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[daily_calls]] - code - config/inbound-edge/schema.json
-- [[maximum_3]] - code - config/inbound-edge/schema.json
-- [[minimum_3]] - code - config/inbound-edge/schema.json
-- [[type_18]] - code - config/inbound-edge/schema.json
+- [[.test_common_services_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_long_but_legitimate_domain()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_monitor_mode_never_blocks()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_normal_domain_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[.test_subdomain_allowed()]] - code - gateway/tests/test_dns_filter.py
+- [[Even suspicious queries pass in monitor mode.]] - rationale - gateway/tests/test_dns_filter.py
+- [[TestNormalDNSResolution]] - code - gateway/tests/test_dns_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 663]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 278]]
 
 ## Top bridge nodes
-- [[daily_calls]] - degree 4, connects to 1 community
+- [[TestNormalDNSResolution]] - degree 9, connects to 2 communities

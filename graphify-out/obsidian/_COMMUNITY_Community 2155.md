@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Test that credential paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
+- [[Primary compose stack should bind OpenClaw gateway to lan by default for host Co]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[.test_credential_path_filtering()]] - degree 2, connects to 1 community
+- [[.test_main_compose_sets_openclaw_bind_lan_default()]] - degree 2, connects to 1 community

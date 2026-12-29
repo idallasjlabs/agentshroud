@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[.process_inbound()_6]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_attach_lockdown_replaces_instance()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_falco_critical_escalates_instance_shared_with_telegram()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_lifespan_sets_one_shared_instance_for_telegram_and_falco()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_proxy_falls_back_to_private_instance_when_standalone()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[.test_proxy_uses_injected_instance()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[FakePipelineResult]] - code - gateway/tests/test_progressive_lockdown.py
-- [[PassthroughPipeline]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TelegramAPIProxy_1]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestLifespanWiring]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestTelegramProxyInjection]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.__post_init__()_6]] - code - gateway/security/memory_lifecycle.py
+- [[.sanitize_content()]] - code - gateway/security/memory_lifecycle.py
+- [[.scan_content_for_threats()]] - code - gateway/security/memory_lifecycle.py
+- [[.test_threat_cleanup()]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.validate_memory_write()]] - code - gateway/security/memory_lifecycle.py
+- [[ContentThreat]] - code - gateway/security/memory_lifecycle.py
+- [[Detected threat in memory file content.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Sanitize content by removingredacting threats.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Scan memory file content for security threats.]] - rationale - gateway/security/memory_lifecycle.py
+- [[Test cleanup of old threat records.]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[Validate content before writing to memory file.]] - rationale - gateway/security/memory_lifecycle.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 226]]
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 6 edges to [[_COMMUNITY_Community 301]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 1239]]
+- 5 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 308]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1663]]
+- 1 edge to [[_COMMUNITY_Community 626]]
 
 ## Top bridge nodes
-- [[PassthroughPipeline]] - degree 11, connects to 5 communities
-- [[TelegramAPIProxy_1]] - degree 11, connects to 5 communities
-- [[TestTelegramProxyInjection]] - degree 8, connects to 5 communities
-- [[TestLifespanWiring]] - degree 7, connects to 5 communities
-- [[FakePipelineResult]] - degree 6, connects to 5 communities
+- [[ContentThreat]] - degree 14, connects to 4 communities
+- [[.validate_memory_write()]] - degree 5, connects to 2 communities
+- [[.scan_content_for_threats()]] - degree 5, connects to 1 community
+- [[.sanitize_content()]] - degree 4, connects to 1 community
+- [[.test_threat_cleanup()]] - degree 3, connects to 1 community

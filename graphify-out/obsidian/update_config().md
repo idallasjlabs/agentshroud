@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ConfigUpdate]] - `references` [EXTRACTED]
 - [[HTTPException]] - `calls` [INFERRED]
-- [[Path_51]] - `calls` [EXTRACTED]
+- [[Path_52]] - `calls` [EXTRACTED]
 - [[Update configuration (writes YAML and optionally restarts).]] - `rationale_for` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
 - [[import_config()]] - `calls` [EXTRACTED]

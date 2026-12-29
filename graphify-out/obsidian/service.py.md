@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Community 88"
+community: "Community 198"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_198
 ---
 
 # service.py
@@ -43,4 +43,4 @@ tags:
 - [[test_edge_service_routes.py]] - `imports_from` [EXTRACTED]
 - [[verify_shipped_descriptors()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_198

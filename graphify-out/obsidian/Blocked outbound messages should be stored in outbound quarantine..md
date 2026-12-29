@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 2308"
+community: "Community 51"
 location: "L309"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2308
+  - community/Community_51
 ---
 
 # Blocked outbound messages should be stored in outbound quarantine.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_long_outbound_message_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2308
+#graphify/rationale #graphify/EXTRACTED #community/Community_51

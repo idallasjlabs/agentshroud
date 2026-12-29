@@ -28,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 969]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 969]]
 
 ## Top bridge nodes
 - [[TestTrustProgression]] - degree 11, connects to 2 communities

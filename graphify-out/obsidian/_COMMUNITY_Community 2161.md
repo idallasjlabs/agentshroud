@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_workspace_internal_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
-- [[Workspace runtime paths should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[.test_hermes_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
+- [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content]] - rationale - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 208]]
 
 ## Top bridge nodes
-- [[.test_workspace_internal_path_filtering()]] - degree 2, connects to 1 community
+- [[.test_hermes_startup_telegram_calls_use_system_header()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "code"
-community: "Community 390"
+community: "Community 367"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/Community_367
 ---
 
 # test_prompt_guard.py
@@ -23,4 +23,4 @@ tags:
 - [[test_benign_message()]] - `contains` [EXTRACTED]
 - [[test_prompt_guard_init()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_390
+#graphify/code #graphify/EXTRACTED #community/Community_367
