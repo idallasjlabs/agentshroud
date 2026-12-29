@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
 type: "document"
-community: "Community 808"
+community: "_DummyTargetWriter"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_808
+  - community/_DummyTargetWriter
 ---
 
 # event_bus.py
@@ -19,9 +19,9 @@ tags:
 - [[Imports From  Exports To_1]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_1]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes_1]] - `contains` [EXTRACTED]
-- [[Purpose_112]] - `contains` [EXTRACTED]
-- [[Related_2]] - `contains` [EXTRACTED]
+- [[Purpose_1]] - `contains` [EXTRACTED]
+- [[Related_7]] - `contains` [EXTRACTED]
 - [[Responsibilities_1]] - `contains` [EXTRACTED]
 - [[event_bus.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_808
+#graphify/document #graphify/EXTRACTED #community/_DummyTargetWriter

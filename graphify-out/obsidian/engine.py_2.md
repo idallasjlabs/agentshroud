@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/engine.py.md"
 type: "document"
-community: "Community 1073"
+community: "Pre-commit hook strategy (framework vs manual)"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1073
+  - community/Pre-commit_hook_strategy_framework_vs_manual
 ---
 
 # engine.py
@@ -16,9 +16,9 @@ tags:
 - [[Configuration  Environment Variables_17]] - `contains` [EXTRACTED]
 - [[Function Details_23]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_26]] - `contains` [EXTRACTED]
-- [[Purpose_144]] - `contains` [EXTRACTED]
-- [[Related_30]] - `contains` [EXTRACTED]
+- [[Purpose_33]] - `contains` [EXTRACTED]
+- [[Related_35]] - `contains` [EXTRACTED]
 - [[Responsibilities_28]] - `contains` [EXTRACTED]
 - [[engine.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1073
+#graphify/document #graphify/EXTRACTED #community/Pre-commit_hook_strategy_framework_vs_manual

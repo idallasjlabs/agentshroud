@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/background.js"
 type: "code"
-community: "Community 605"
+community: "_handle()"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_605
+  - community/_handle
 ---
 
 # extractPageContent()
@@ -15,4 +15,4 @@ tags:
 - [[background.js]] - `contains` [EXTRACTED]
 - [[clipPage()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_605
+#graphify/code #graphify/EXTRACTED #community/_handle

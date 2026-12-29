@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-openapi.sh"
 type: "code"
-community: "Community 2331"
+community: "GSDE&G Development Master Checklist"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2331
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # export-openapi.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[export-openapi.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2331
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist
