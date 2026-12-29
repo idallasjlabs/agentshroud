@@ -5,7 +5,8 @@
 #
 # /etc/cont-init.d/00-agentshroud-secrets.sh
 #
-# s6-overlay cont-init script — runs as root before any supervised service starts.
+# s6-overlay cont-init script — runs before any supervised service starts, as the
+# hermes user (UID 10000) since SCRUM-846.
 # Reads Docker secret files from /run/secrets/ and writes their values to
 # /run/s6/container_environment/ so all supervised processes (dashboard, CMD) inherit
 # them automatically via the with-contenv mechanism.
@@ -20,6 +21,13 @@ S6_ENV="/run/s6/container_environment"
 inject() {
     local var="$1" file="$2"
     if [ -f "$file" ] && [ -s "$file" ]; then
+        # Non-root (SCRUM-846): a secret file hermes cannot read must never be
+        # injected as an empty value — `printf "$(cat ...)"` exits 0 even when
+        # cat fails. Log it loudly and leave the variable unset instead.
+        if ! [ -r "$file" ]; then
+            echo "[agentshroud-secrets] ERROR: $var: $file exists but is not readable by uid $(id -u); not injected" >&2
+            return 0
+        fi
         # Write value without trailing newline (s6 env values must not have trailing \n)
         printf '%s' "$(cat "$file")" > "$S6_ENV/$var"
         echo "[agentshroud-secrets] Injected $var"

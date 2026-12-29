@@ -1,4 +1,3 @@
 #!/command/execlineb -P
 with-contenv
-s6-setuidgid root
 python3 /usr/local/bin/agentshroud-docker-relay.py

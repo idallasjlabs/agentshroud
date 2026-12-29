@@ -353,6 +353,8 @@ cmd_up() {
     -e API_SERVER_PORT="8642" \
     -e DOCKER_HOST="tcp://127.0.0.1:12375" \
     --security-opt "seccomp=${REPO_DIR}/docker/seccomp/agentshroud-seccomp.json" \
+    --cap-drop ALL \
+    --security-opt no-new-privileges:true \
     --tmpfs /tmp:size=128m,mode=1777 \
     --memory "${HERMES_MEMORY}" \
     --cpus "${HERMES_CPUS}" \
