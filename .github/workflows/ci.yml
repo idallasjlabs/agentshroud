@@ -278,3 +278,34 @@ jobs:
             exit 1
           fi
           echo "Version consistency: OK"
+
+  voice-lock-resolves:
+    # SCRUM-866: the 2026-12-29 promotion failed three builds on
+    # "No matching distribution found for torch==2.16.0+cpu" because the lock
+    # carried "--index-url", which makes pip drop the Dockerfile's
+    # --extra-index-url. This resolves voice_gateway/requirements.lock exactly
+    # as voice_gateway/Dockerfile installs it (same indexes, hashes required,
+    # Python 3.12, linux/aarch64 wheels), so an unresolvable pin fails here,
+    # on the PR, instead of in a promotion.
+    name: Voice lock resolves (Dockerfile indexes, aarch64, py3.12)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Lock carries no index options
+        run: |
+          if grep -nE '^[[:space:]]*--(index-url|extra-index-url|find-links|no-index)' voice_gateway/requirements.lock; then
+            echo "::error::voice_gateway/requirements.lock sets an index option; pip would drop the Dockerfile's --extra-index-url (SCRUM-866). Recompile without --emit-index-url."
+            exit 1
+          fi
+      - name: Every pin resolves with its hash from the Dockerfile's indexes
+        run: |
+          python -m pip download --no-deps --require-hashes --quiet \
+            --platform manylinux_2_28_aarch64 --python-version 3.12 \
+            --index-url https://pypi.org/simple \
+            --extra-index-url https://download.pytorch.org/whl/cpu \
+            -r voice_gateway/requirements.lock -d "$RUNNER_TEMP/voice-wheels"
+          echo "voice lock: $(ls "$RUNNER_TEMP/voice-wheels" | wc -l) files resolved and hash-verified"
