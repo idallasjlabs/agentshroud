@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "Community 38"
+community: "TestEgressTelegramNotify"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/TestEgressTelegramNotify
 ---
 
 # Test routing to default target
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resolve_target_default()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

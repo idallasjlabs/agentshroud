@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 227"
+community: "FileSandbox"
 location: "L154"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/FileSandbox
 ---
 
 # Test that session prompts include isolation instructions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_session_prompt_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

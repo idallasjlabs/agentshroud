@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "Community 198"
+community: "_w()"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_w
 ---
 
 # TestEnrollment
@@ -19,4 +19,4 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/_w

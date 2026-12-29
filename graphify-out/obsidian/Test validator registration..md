@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "rationale"
-community: "Community 299"
+community: "AgentShroud Operations Cheat Sheet"
 location: "L190"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/AgentShroud_Operations_Cheat_Sheet
 ---
 
 # Test validator registration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_register_validator()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_299
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Operations_Cheat_Sheet

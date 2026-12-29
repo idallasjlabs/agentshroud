@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/access-control-matrix.md"
 type: "document"
-community: "Community 136"
+community: "rbac_config.py"
 location: "L170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/rbac_configpy
 ---
 
 # Trust Level Progression Rules
@@ -16,4 +16,4 @@ tags:
 - [[Automatic Progression Criteria]] - `contains` [EXTRACTED]
 - [[Trust Degradation Rules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_136
+#graphify/document #graphify/EXTRACTED #community/rbac_configpy

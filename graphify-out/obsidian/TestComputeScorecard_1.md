@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 310"
+community: "is_overloaded()"
 location: "L1112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/is_overloaded
 ---
 
 # TestComputeScorecard
@@ -16,4 +16,4 @@ tags:
 - [[.test_rich_environment()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/is_overloaded

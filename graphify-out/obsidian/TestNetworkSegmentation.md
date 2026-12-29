@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 159"
+community: "SCLClient"
 location: "L649"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/SCLClient
 ---
 
 # TestNetworkSegmentation
@@ -16,4 +16,4 @@ tags:
 - [[.test_icc_disabled_with_validator()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/SCLClient

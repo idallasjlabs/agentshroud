@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator.py"
 type: "code"
-community: "Community 192"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_192
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # TestNetworkValidator
@@ -28,4 +28,4 @@ tags:
 - [[NetworkValidator]] - `uses` [INFERRED]
 - [[test_network_validator.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_192
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 1499"
+community: "6. System Updates"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1499
+  - community/6_System_Updates
 ---
 
 # TestPickLatestHermesTag
@@ -20,4 +20,4 @@ tags:
 - [[Hermes publishes date-based image tags (vYYYY.M.D).]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1499
+#graphify/code #graphify/EXTRACTED #community/6_System_Updates

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 374"
+community: "TrustManager"
 location: "L283"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/TrustManager
 ---
 
 # Test getting user permissions summary.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_user_permissions_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_374
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

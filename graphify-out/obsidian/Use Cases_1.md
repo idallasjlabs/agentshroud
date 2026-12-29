@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/v0.8.0-egress-firewall.md"
 type: "document"
-community: "Community 825"
+community: "Athena — Knowledge Distiller"
 location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_825
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Use Cases
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Feature Global Monitor-Only Mode (Observatory Mode)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_825
+#graphify/document #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

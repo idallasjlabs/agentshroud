@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "Community 116"
+community: "LOW — Informational"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/LOW__Informational
 ---
 
 # TestIsBlocked
@@ -25,4 +25,4 @@ tags:
 - [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - `rationale_for` [EXTRACTED]
 - [[test_dns_blocklist.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/LOW__Informational

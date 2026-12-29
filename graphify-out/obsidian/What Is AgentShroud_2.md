@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1147"
+community: "test_listen_offset_resumes_partial_upload()"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1147
+  - community/test_listen_offset_resumes_partial_upload
 ---
 
 # What is AgentShroud?
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1147
+#graphify/document #graphify/EXTRACTED #community/test_listen_offset_resumes_partial_upload

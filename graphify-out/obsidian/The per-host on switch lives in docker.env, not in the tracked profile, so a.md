@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "rationale"
-community: "Community 157"
+community: "_seed_cron"
 location: "L232"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_seed_cron
 ---
 
 # The per-host on switch lives in docker/.env, not in the tracked profile, so a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnableFromEnvironment]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_157
+#graphify/rationale #graphify/EXTRACTED #community/_seed_cron

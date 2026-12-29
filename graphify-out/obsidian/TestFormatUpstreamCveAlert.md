@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 676"
+community: "telegram_proxy.py"
 location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_676
+  - community/telegram_proxypy
 ---
 
 # TestFormatUpstreamCveAlert
@@ -27,4 +27,4 @@ tags:
 - [[.test_summary_under_telegram_limit_for_100_cves()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_676
+#graphify/code #graphify/EXTRACTED #community/telegram_proxypy

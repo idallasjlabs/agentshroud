@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/aws/README.md"
+source_file: "docs/vault/04 - Environment Variables/AGENTSHROUD_MODE.md"
 type: "document"
-community: "Community 1425"
-location: "L10"
+community: "AgentShroud v0.8.0 — Blue Team Security Assessme"
+location: "L50"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1425
+  - community/AgentShroud_v080__Blue_Team_Security_Assessme
 ---
 
 # Usage
 
 ## Connections
-- [[AWS Cloud Management & FinOps]] - `contains` [EXTRACTED]
+- [[AGENTSHROUD_MODE_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1425
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v080__Blue_Team_Security_Assessme

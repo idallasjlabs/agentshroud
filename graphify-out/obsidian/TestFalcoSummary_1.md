@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 65"
+community: "DNSFilterConfig"
 location: "L623"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/DNSFilterConfig
 ---
 
 # TestFalcoSummary
@@ -19,4 +19,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 1338"
+community: "macOS System Administrator (MAC)"
 location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1338
+  - community/macOS_System_Administrator_MAC
 ---
 
 # TestNvdAppend
@@ -20,4 +20,4 @@ tags:
 - [[The NVD source appends to the OpenClaw  Hermes lists through the same locator.]] - `rationale_for` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1338
+#graphify/code #graphify/EXTRACTED #community/macOS_System_Administrator_MAC

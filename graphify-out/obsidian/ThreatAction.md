@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # ThreatAction
@@ -43,8 +43,5 @@ tags:
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_prompt_guard.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

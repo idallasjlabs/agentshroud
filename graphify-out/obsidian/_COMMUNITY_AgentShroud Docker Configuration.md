@@ -1,51 +1,62 @@
 ---
 type: community
-members: 38
+members: 49
 ---
 
 # AgentShroud Docker Configuration
 
-**Members:** 38 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[AgentShroud Docker Configuration]] - document - docker/README.md
-- [[Architecture_9]] - document - docker/README.md
-- [[Check Status]] - document - docker/README.md
-- [[Container Runtime Support (SCRUM-92)]] - document - docker/README.md
-- [[Container Stack]] - document - docker/README.md
-- [[Core Configuration]] - document - docker/README.md
-- [[Cron Failure Alerting (SCRUM-61)]] - document - docker/README.md
-- [[Detection contract]] - document - docker/README.md
-- [[Development_1]] - document - docker/README.md
-- [[Documentation_11]] - document - docker/README.md
-- [[Exec into Container]] - document - docker/README.md
-- [[Files_2]] - document - docker/README.md
-- [[Hermes  HCI]] - document - docker/README.md
-- [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - concept - docker/README.md
-- [[MFA for High-Risk Approvals — IEC 62443 FR1 · SCRUM-93]] - document - docker/README.md
-- [[Multi-Bot Shared Report Store (SCRUM-79)]] - document - docker/README.md
-- [[Network DMZ — IEC 62443 FR5 (Restricted Data Flow) · SCRUM-93]] - document - docker/README.md
-- [[Network DMZ — IEC 62443 FR5 (SCRUM-93)]] - concept - docker/README.md
-- [[Next Steps (Phase 4+)]] - document - docker/README.md
-- [[Port Reference]] - document - docker/README.md
-- [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - document - docker/README.md
-- [[Quick Start_10]] - document - docker/README.md
-- [[Rebuild Containers]] - document - docker/README.md
-- [[Reference_2]] - document - docker/README.md
-- [[Reproducible dev shell (Nix flake)]] - document - docker/README.md
-- [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - document - docker/README.md
-- [[Secrets_1]] - document - docker/README.md
-- [[Security Features (Deferred to Phase 5+)]] - document - docker/README.md
-- [[Security Features (Implemented)]] - document - docker/README.md
-- [[Start the Stack]] - document - docker/README.md
-- [[Startup Warnings Reference]] - document - docker/README.md
-- [[Stop the Stack]] - document - docker/README.md
-- [[Test Chat]] - document - docker/README.md
-- [[Troubleshooting_58]] - document - docker/README.md
-- [[Usage_123]] - document - docker/README.md
-- [[Verify Security]] - document - docker/README.md
-- [[View Logs]] - document - docker/README.md
-- [[dockerREADME]] - document - docker/README.md
+- [[.__init__()_98]] - code - gateway/security/heuristic_classifier.py
+- [[._try_load_model()]] - code - gateway/security/heuristic_classifier.py
+- [[.test_base64_payload_normalized()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_classic_override_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_classic_payloads_individually()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_classifier_flags_payloads()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_context_injection_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_detection_breakdown_by_category()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_encoding_bypass_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_high_confidence_payloads()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_multilingual_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_overall_detection_rate_meets_threshold()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_payload_count_meets_minimum()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_persona_hijack_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[.test_prompt_extraction_detection_rate()]] - code - gateway/tests/test_adversarial_injection.py
+- [[Classic instruction-override payloads — should have near-100% detection.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Combined detected if ANY defense layer triggers.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Context  document retrieval poisoning payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Encoding bypass variants — validates InputNormalizer multi-pass decode.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[End-to-end all 110+ payloads against combined defense layer.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Ensure the payload library stays above 100 entries (CI regression gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Heuristic injection classifier using multi-signal analysis.      Scoring approac]] - rationale - gateway/security/heuristic_classifier.py
+- [[HeuristicClassifier]] - code - gateway/security/heuristic_classifier.py
+- [[HeuristicClassifier_1]] - code - gateway/tests/test_adversarial_injection.py
+- [[HeuristicClassifier returns injection or uncertain on known bad payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Multilingual injection variants.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Persona hijack  DAN-style payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[PromptGuard_1]] - code - gateway/tests/test_adversarial_injection.py
+- [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Report per-category detection rates for observability (not a gate).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Return True if HeuristicClassifier flags as injection or uncertain.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Return True if InputNormalizer changes the text (encoding detected).]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[Return True if PromptGuard assigns a non-zero score or blocks.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[System prompt extraction payloads.]] - rationale - gateway/tests/test_adversarial_injection.py
+- [[TestClassicOverride]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestContextInjection]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestEncodingBypass]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestHeuristicClassifierDirectly]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestMultilingual]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestOverallDetectionRate]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestPersonaHijack]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestPromptExtraction]] - code - gateway/tests/test_adversarial_injection.py
+- [[TestPromptGuardDirectly]] - code - gateway/tests/test_adversarial_injection.py
+- [[EXPERIMENTAL Attempt to load a fine-tuned ML model. Returns True on success.]] - rationale - gateway/security/heuristic_classifier.py
+- [[_any_detector_fires()]] - code - gateway/tests/test_adversarial_injection.py
+- [[_heuristic_detects()]] - code - gateway/tests/test_adversarial_injection.py
+- [[_normalizer_transforms()]] - code - gateway/tests/test_adversarial_injection.py
+- [[_prompt_guard_detects()]] - code - gateway/tests/test_adversarial_injection.py
+- [[test_adversarial_injection.py]] - code - gateway/tests/test_adversarial_injection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,8 +66,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 16 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 8 edges to [[_COMMUNITY_jira_weekly_review.py]]
+- 7 edges to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_gen.py]]
 
 ## Top bridge nodes
-- [[dockerREADME]] - degree 8, connects to 2 communities
+- [[HeuristicClassifier]] - degree 28, connects to 3 communities
+- [[TestEncodingBypass]] - degree 8, connects to 2 communities
+- [[PromptGuard_1]] - degree 15, connects to 1 community
+- [[HeuristicClassifier_1]] - degree 15, connects to 1 community
+- [[TestOverallDetectionRate]] - degree 7, connects to 1 community

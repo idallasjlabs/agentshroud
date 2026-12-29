@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "Community 510"
+community: "SessionManager"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_510
+  - community/SessionManager
 ---
 
 # TextIO
@@ -16,4 +16,4 @@ tags:
 - [[AuditEvent_1]] - `uses` [INFERRED]
 - [[AuditStore_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_510
+#graphify/code #graphify/INFERRED #community/SessionManager

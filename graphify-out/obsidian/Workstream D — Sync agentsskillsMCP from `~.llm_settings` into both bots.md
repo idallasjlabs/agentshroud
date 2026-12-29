@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 826"
+community: "pending (bot submits action requiring approval)"
 location: "L148"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_826
+  - community/pending_bot_submits_action_requiring_approval
 ---
 
 # Workstream D — Sync agents/skills/MCP from `~/.llm_settings` into both bots
@@ -24,4 +24,4 @@ tags:
 - [[Tests to add]] - `contains` [EXTRACTED]
 - [[Tests to add_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_826
+#graphify/document #graphify/EXTRACTED #community/pending_bot_submits_action_requiring_approval

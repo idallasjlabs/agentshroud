@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "Community 11"
+community: "CronStateMonitor"
 location: "L267"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_11
+  - community/CronStateMonitor
 ---
 
 # TestHermesTrustSeeding
@@ -20,4 +20,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/INFERRED #community/CronStateMonitor

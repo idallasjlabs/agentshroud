@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
 type: "document"
-community: "Community 1056"
+community: "AgentShroud Hermes — System Identity"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1056
+  - community/AgentShroud_Hermes__System_Identity
 ---
 
 # Trust Levels (0-4)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Decision_9]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1056
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Hermes__System_Identity

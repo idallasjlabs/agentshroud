@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "Community 90"
+community: "BotConfig"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/BotConfig
 ---
 
 # Test cases for ToolChainAnalyzer class.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestToolChainAnalyzer_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_90
+#graphify/rationale #graphify/EXTRACTED #community/BotConfig

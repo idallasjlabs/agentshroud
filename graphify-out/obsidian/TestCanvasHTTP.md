@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 571"
+community: "TestLooksLikeSafeCollaboratorInfoQuery"
 location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_571
+  - community/TestLooksLikeSafeCollaboratorInfoQuery
 ---
 
 # TestCanvasHTTP
@@ -20,4 +20,4 @@ tags:
 - [[DNSForwarderProtocol]] - `uses` [INFERRED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_571
+#graphify/code #graphify/EXTRACTED #community/TestLooksLikeSafeCollaboratorInfoQuery

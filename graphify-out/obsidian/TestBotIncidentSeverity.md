@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L432"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # TestBotIncidentSeverity
@@ -24,4 +24,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_credential_injector.py"
 type: "code"
-community: "Community 1086"
+community: "init-openclaw-config.sh"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1086
+  - community/init-openclaw-configsh
 ---
 
 # TestCredentialInjection
@@ -21,4 +21,4 @@ tags:
 - [[.test_strip_headers_removes_conflicting_header()]] - `method` [EXTRACTED]
 - [[test_credential_injector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1086
+#graphify/code #graphify/EXTRACTED #community/init-openclaw-configsh

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/deployment-diagram.md"
 type: "document"
-community: "Community 529"
+community: "Skill: Project Management (PM)"
 location: "L220"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_529
+  - community/Skill_Project_Management_PM
 ---
 
 # Three-Network Architecture
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Network Topology]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_529
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

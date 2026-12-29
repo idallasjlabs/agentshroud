@@ -1,22 +1,22 @@
 ---
-source_file: ".cursor/agents/i-mcpm-auth-reset.md"
+source_file: "docs/runbooks/RUNBOOK.md"
 type: "document"
-community: "Community 210"
-location: "L163"
+community: "CredentialInjector"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/CredentialInjector
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_2]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_2]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_2]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_2]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_2]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_2]] - `contains` [EXTRACTED]
+- [[Fatal glibc error Cannot allocate TLS block]] - `contains` [EXTRACTED]
+- [[AgentShroud Deployment & Troubleshooting Runbook]] - `contains` [EXTRACTED]
+- [[Colima won't start]] - `contains` [EXTRACTED]
+- [[Container starts but unhealthy]] - `contains` [EXTRACTED]
+- [[Docker says Cannot connect to Docker daemon]] - `contains` [EXTRACTED]
+- [[Tests failing after deploy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_210
+#graphify/document #graphify/EXTRACTED #community/CredentialInjector

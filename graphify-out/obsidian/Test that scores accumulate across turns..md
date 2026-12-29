@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "Community 47"
+community: "ConsentFramework"
 location: "L168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/ConsentFramework
 ---
 
 # Test that scores accumulate across turns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_cumulative_scoring()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/ConsentFramework

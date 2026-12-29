@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 1239"
+community: "_t()"
 location: "L488"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/_t
 ---
 
 # TestMonitorMode
@@ -34,4 +34,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/_t

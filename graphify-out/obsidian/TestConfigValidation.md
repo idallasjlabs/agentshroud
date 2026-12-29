@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 208"
+community: "TestEgressTelegramNotify"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_208
+  - community/TestEgressTelegramNotify
 ---
 
 # TestConfigValidation
@@ -58,4 +58,4 @@ tags:
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[test_config_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_208
+#graphify/code #graphify/EXTRACTED #community/TestEgressTelegramNotify

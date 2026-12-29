@@ -1,16 +1,13 @@
 ---
 source_file: "docker/DOCKER-VPN-NETWORKING.md"
 type: "concept"
-community: "Community 1235"
+community: "Atlas — Curriculum Architect"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1235
+  - community/Atlas__Curriculum_Architect
 ---
 
 # VpnKitTransparentProxy Setting
 
-## Connections
-- [[DOCKER-VPN-NETWORKING]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1235
+#graphify/concept #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

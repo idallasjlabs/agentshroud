@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 11"
+community: "FileSandbox"
 location: "L121"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_11
+  - community/FileSandbox
 ---
 
 # UserSessionManager
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_62]] - `calls` [EXTRACTED]
-- [[.__init__()_131]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_59]] - `calls` [EXTRACTED]
+- [[.__init__()_128]] - `method` [EXTRACTED]
 - [[._load_sessions()]] - `method` [EXTRACTED]
 - [[._save_sessions()]] - `method` [EXTRACTED]
 - [[._session_key()]] - `method` [EXTRACTED]
@@ -128,11 +128,8 @@ tags:
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[_DropInvalidHTTPRequestFilter]] - `uses` [INFERRED]
 - [[_FakeRBAC]] - `uses` [INFERRED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[mgr()_2]] - `calls` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[session_manager()]] - `calls` [EXTRACTED]
 - [[session_manager()_1]] - `calls` [EXTRACTED]
@@ -141,18 +138,6 @@ tags:
 - [[session_manager()_4]] - `calls` [EXTRACTED]
 - [[session_manager.py]] - `contains` [EXTRACTED]
 - [[session_mgr()]] - `calls` [EXTRACTED]
-- [[shared_memory.py]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_file_sandbox_message_gate.py]] - `imports` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports` [EXTRACTED]
-- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
-- [[test_middleware_coverage.py]] - `imports` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
-- [[test_session_isolation.py]] - `imports` [EXTRACTED]
-- [[test_session_manager.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory.py]] - `imports` [EXTRACTED]
-- [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 - [[usm()]] - `calls` [EXTRACTED]
-- [[webhook_receiver.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/INFERRED #community/FileSandbox

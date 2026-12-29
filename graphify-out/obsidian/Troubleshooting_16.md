@@ -1,21 +1,21 @@
 ---
-source_file: ".github/agents/i-mcpm-aws-profile.agent.md"
+source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 165"
-location: "L252"
+community: "A2AGovernanceProxy"
+location: "L356"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/A2AGovernanceProxy
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_3]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_3]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_3]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_3]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_3]] - `contains` [EXTRACTED]
+- [[Control UI Not Accessible]] - `contains` [EXTRACTED]
+- [[Gateway Can't Reach OpenClaw]] - `contains` [EXTRACTED]
+- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - `contains` [EXTRACTED]
+- [[OpenClaw Won't Start]] - `contains` [EXTRACTED]
+- [[SSH Not Working]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_165
+#graphify/document #graphify/EXTRACTED #community/A2AGovernanceProxy

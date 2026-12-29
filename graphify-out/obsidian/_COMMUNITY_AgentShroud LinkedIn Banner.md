@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # AgentShroud LinkedIn Banner
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud LinkedIn Banner]] - image - branding/social/linkedin-banner-1584x396.png
+- [[_fmt()]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[daily-checkin.sh]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
+- [[daily-checkin.sh script]] - code - docker/config/openclaw/cron/scripts/daily-checkin.sh
 
 ## Live Query (requires Dataview plugin)
 

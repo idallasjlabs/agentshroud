@@ -1,12 +1,12 @@
 ---
 source_file: "branding/colors/palette.md"
 type: "document"
-community: "Community 563"
+community: ".dispatch()"
 location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_563
+  - community/dispatch
 ---
 
 # Usage Guidelines
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud Color Palette]] - `contains` [EXTRACTED]
 - [[Applications]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_563
+#graphify/document #graphify/EXTRACTED #community/dispatch

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "Community 0"
+community: "api.py"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/apipy
 ---
 
 # Test ** wildcard patterns work correctly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_wildcard_pattern_matching()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_0
+#graphify/rationale #graphify/EXTRACTED #community/apipy

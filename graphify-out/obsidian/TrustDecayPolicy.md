@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/cross_bot_trust_ledger.py"
 type: "code"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # TrustDecayPolicy
 
 ## Connections
-- [[.__init__()_84]] - `references` [EXTRACTED]
+- [[.__init__()_81]] - `references` [EXTRACTED]
 - [[.__post_init__()_3]] - `method` [EXTRACTED]
 - [[.build_full_mesh()]] - `references` [EXTRACTED]
 - [[Configuration for how incidents decay peer trust scores.      Attributes]] - `rationale_for` [EXTRACTED]
@@ -28,6 +28,5 @@ tags:
 - [[TrustManager_3]] - `uses` [INFERRED]
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

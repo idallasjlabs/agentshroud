@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "rationale"
-community: "Community 198"
+community: "Quick Reference Commands"
 location: "L78"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Quick_Reference_Commands
 ---
 
 # The validated vendor profiles the pipeline enforces (read by the Command Center)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.profiles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation_internals.py"
 type: "code"
-community: "Community 23"
+community: "start-agentshroud.sh"
 location: "L109"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_23
+  - community/start-agentshroudsh
 ---
 
 # TestGenerateAndValidate
@@ -22,4 +22,4 @@ tags:
 - [[RotationStatus]] - `uses` [INFERRED]
 - [[test_key_rotation_internals.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/INFERRED #community/start-agentshroudsh

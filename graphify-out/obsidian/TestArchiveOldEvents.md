@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_archive.py"
 type: "code"
-community: "Community 146"
+community: "TestConfigValidation"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/TestConfigValidation
 ---
 
 # TestArchiveOldEvents
@@ -24,4 +24,4 @@ tags:
 - [[.test_waits_out_a_concurrent_writer_lock_instead_of_failing()]] - `method` [EXTRACTED]
 - [[test_audit_archive.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/TestConfigValidation

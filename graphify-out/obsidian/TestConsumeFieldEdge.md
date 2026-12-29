@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "Community 62"
+community: "openclaw/skills/i-cr/SKILL.md"
 location: "L656"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # TestConsumeFieldEdge
@@ -17,4 +17,4 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[test_triage_cve_mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

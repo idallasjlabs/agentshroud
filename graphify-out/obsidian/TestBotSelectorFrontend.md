@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "code"
-community: "Community 29"
+community: "Kill Switch"
 location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Kill_Switch
 ---
 
 # TestBotSelectorFrontend
@@ -24,4 +24,4 @@ tags:
 - [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - `rationale_for` [EXTRACTED]
 - [[test_soc_bots.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Kill_Switch

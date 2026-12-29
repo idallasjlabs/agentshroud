@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "code"
-community: "Community 145"
+community: "SecureBrowser"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/SecureBrowser
 ---
 
 # TestScrubOutput
@@ -19,4 +19,4 @@ tags:
 - [[.test_scrubs_openai_key()]] - `method` [EXTRACTED]
 - [[test_env_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

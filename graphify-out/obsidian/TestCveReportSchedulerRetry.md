@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "iCloud Services"
 location: "L1764"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # TestCveReportSchedulerRetry
@@ -17,4 +17,4 @@ tags:
 - [[.test_successful_send_marks_sent_immediately_no_retry()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

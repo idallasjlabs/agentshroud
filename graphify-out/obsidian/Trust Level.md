@@ -1,17 +1,16 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 787"
+community: "get_trivy_summary()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_787
+  - community/get_trivy_summary
 ---
 
 # Trust Level
 
 ## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
 - [[WS-E Security Audit — AgentShroud v1.2 (Gateway + OpenClaw + Hermes)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_787
+#graphify/concept #graphify/EXTRACTED #community/get_trivy_summary

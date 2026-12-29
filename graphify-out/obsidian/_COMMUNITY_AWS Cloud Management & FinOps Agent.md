@@ -1,45 +1,40 @@
 ---
 type: community
-members: 32
+members: 27
 ---
 
 # AWS Cloud Management & FinOps Agent
 
-**Members:** 32 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-agentsagentsaws]] - document - .agents/agents/aws.md
-- [[AWS Cloud Management & FinOps Agent]] - document - .agents/agents/aws.md
-- [[Cost Optimization Priority]] - document - .agents/agents/aws.md
-- [[Cross-Account & Future Proofing]] - document - .agents/agents/aws.md
-- [[Decision Framework]] - document - .agents/agents/aws.md
-- [[Deliverables_1]] - document - .agents/agents/aws.md
-- [[EBS Performance Analysis (Critical Pattern)]] - document - .agents/agents/aws.md
-- [[Expertise]] - document - .agents/agents/aws.md
-- [[FY26 Cost Reduction Context]] - document - .agents/agents/aws.md
-- [[Guardrails_4]] - document - .agents/agents/aws.md
-- [[Identity_5]] - document - .agents/agents/aws.md
-- [[In-Scope Departments (Cost Reduction)]] - document - .agents/agents/aws.md
-- [[Infrastructure You Must Know]] - document - .agents/agents/aws.md
-- [[Operating Rules (Non-Negotiable)_4]] - document - .agents/agents/aws.md
-- [[Out-of-Scope Departments (Inventory & Tag Only)]] - document - .agents/agents/aws.md
-- [[Reports (`.reports`)]] - document - .agents/agents/aws.md
-- [[Required Tags (All Resources)]] - document - .agents/agents/aws.md
-- [[Resource Inventory CSV Schema]] - document - .agents/agents/aws.md
-- [[Rightsizing Logic]] - document - .agents/agents/aws.md
-- [[Rule 1 All Regions, Every Time]] - document - .agents/agents/aws.md
-- [[Rule 2 Default Read-Only]] - document - .agents/agents/aws.md
-- [[Rule 3 Script Everything]] - document - .agents/agents/aws.md
-- [[Rule 4 Evidence-First Recommendations]] - document - .agents/agents/aws.md
-- [[Rule 5 Safe Tagging]] - document - .agents/agents/aws.md
-- [[Rule 6 Never Delete Automatically]] - document - .agents/agents/aws.md
-- [[Savings Levers (Ranked by Impact)]] - document - .agents/agents/aws.md
-- [[Script Templates]] - document - .agents/agents/aws.md
-- [[Scripts (`.scripts`)]] - document - .agents/agents/aws.md
-- [[Tag Audit Process]] - document - .agents/agents/aws.md
-- [[Tagging Standard]] - document - .agents/agents/aws.md
-- [[Target 40% Full-Year Reduction on Global Services Resources]] - document - .agents/agents/aws.md
-- [[Workflow_4]] - document - .agents/agents/aws.md
+- [[APPLE-SERVICES-SETUP]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Access Pattern]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[App-Specific Password (if 2FA enabled)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple ID Creation]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Apple Services Setup Guide]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CalDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[CardDAV Server]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Credential Storage]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[IMAP Settings (Incoming Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Notes Access Options]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 1 Email]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 2 Calendar]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Phase 3 Contacts]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[SMTP Settings (Outgoing Mail)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Test Access]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[Two-Factor Authentication]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[iCloud Services]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🎯 Next Steps]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📅 Calendar (CalDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📋 Setup Checklist]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📚 Documentation Links]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📝 Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📞 Contacts (CardDAV)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[📧 Apple Mail (IMAPSMTP)]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🔐 App-Specific Passwords]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🚨 Security Notes]] - document - docs/setup/APPLE-SERVICES-SETUP.md
+- [[🤖 Bot Integration Plan]] - document - docs/setup/APPLE-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

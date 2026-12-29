@@ -1,17 +1,16 @@
 ---
 source_file: "docs/diagrams/04-security.md"
 type: "concept"
-community: "Community 335"
+community: "Apple Services Setup Guide"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_335
+  - community/Apple_Services_Setup_Guide
 ---
 
 # Trust Boundary Diagram
 
 ## Connections
-- [[04-security]] - `conceptually_related_to` [EXTRACTED]
 - [[AgentShroud Gateway (Trust Zone 1) holds 1Password service account, enforces policy, signs ledger entries, controls approval queue, HMACJWT validation]] - `conceptually_related_to` [EXTRACTED]
 - [[BlockedUntrusted (LAN RFC1918, unlisted domains)]] - `conceptually_related_to` [EXTRACTED]
 - [[Shared-Nothing Isolation Design Principle]] - `semantically_similar_to` [INFERRED]
@@ -20,4 +19,4 @@ tags:
 - [[Trust Zone 3 — External Services (OpenAI, Anthropic, Telegram, GitHub, 1Password; allowlisted HTTPS only)]] - `conceptually_related_to` [EXTRACTED]
 - [[Trust Zone 4 — Infrastructure Nodes (raspberrypi, marvin, trillian; SSH-gated)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_335
+#graphify/concept #graphify/EXTRACTED #community/Apple_Services_Setup_Guide

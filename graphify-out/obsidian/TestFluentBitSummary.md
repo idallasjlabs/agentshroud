@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1711"
+community: "approval_queue/__init__.py"
 location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1711
+  - community/approval_queue/__init__py
 ---
 
 # TestFluentBitSummary
@@ -17,4 +17,4 @@ tags:
 - [[.test_running_without_logs()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1711
+#graphify/code #graphify/EXTRACTED #community/approval_queue/__init__py

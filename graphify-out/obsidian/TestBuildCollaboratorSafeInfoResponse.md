@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 519"
+community: "MultiHostResult"
 location: "L4251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_519
+  - community/MultiHostResult
 ---
 
 # TestBuildCollaboratorSafeInfoResponse
@@ -37,4 +37,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_519
+#graphify/code #graphify/EXTRACTED #community/MultiHostResult

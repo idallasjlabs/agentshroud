@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "Community 278"
+community: "ReportStore"
 location: "L148"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/ReportStore
 ---
 
 # TestSlowDripDetection
@@ -21,4 +21,4 @@ tags:
 - [[EgressMonitorConfig]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/ReportStore

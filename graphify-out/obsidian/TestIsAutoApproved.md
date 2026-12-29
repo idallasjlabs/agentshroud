@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "Community 38"
+community: "DelegationManager"
 location: "L106"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/DelegationManager
 ---
 
 # TestIsAutoApproved
@@ -21,4 +21,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/DelegationManager

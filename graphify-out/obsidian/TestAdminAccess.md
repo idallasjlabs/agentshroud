@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "code"
-community: "Community 9"
+community: "SOCWebSocketHandler"
 location: "L78"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_9
+  - community/SOCWebSocketHandler
 ---
 
 # TestAdminAccess
@@ -23,4 +23,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

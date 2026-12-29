@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: "Integration Guide"
 location: "L464"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Integration_Guide
 ---
 
 # What AgentShroud DOES NOT Protect Against
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Limitations & Residual Risks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/Integration_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "Community 7"
+community: "KeyRotationManager"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/KeyRotationManager
 ---
 
 # TestWSEvent
@@ -15,4 +15,4 @@ tags:
 - [[.test_construction()_2]] - `method` [EXTRACTED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Community 1027"
+community: "Implement gateway-level outbound information fil"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1027
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # TestRunMultiHost
@@ -23,4 +23,4 @@ tags:
 - [[MultiHostResult]] - `uses` [INFERRED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1027
+#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil

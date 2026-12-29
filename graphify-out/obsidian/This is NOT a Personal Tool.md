@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md"
 type: "document"
-community: "Community 319"
+community: "test_cli_coverage.py"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/test_cli_coveragepy
 ---
 
 # This is NOT a Personal Tool
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Critical Context (What I Missed)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_319
+#graphify/document #graphify/EXTRACTED #community/test_cli_coveragepy

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt"
 type: "rationale"
-community: "Community 1144"
+community: "TestSpawnAuthorization"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1144
+  - community/TestSpawnAuthorization
 ---
 
 # Telegram Formatting Rule (bold only, no headers or tables)
@@ -18,4 +18,4 @@ tags:
 - [[Prompt Weekly Hermes Stability Report]] - `implements` [EXTRACTED]
 - [[Prompt Weekly Kaizen Review]] - `implements` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1144
+#graphify/rationale #graphify/EXTRACTED #community/TestSpawnAuthorization

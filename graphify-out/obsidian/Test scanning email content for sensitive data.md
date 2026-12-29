@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Community 19"
+community: "Canvas Skill"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Canvas_Skill
 ---
 
 # Test scanning email content for sensitive data
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_email_content_scanning()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

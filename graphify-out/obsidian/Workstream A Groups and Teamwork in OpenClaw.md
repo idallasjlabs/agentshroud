@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "concept"
-community: "Community 826"
+community: "Mnemosyne — Retention Engineer"
 location: "Workstream A"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_826
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Workstream A: Groups and Teamwork in OpenClaw
@@ -20,4 +20,4 @@ tags:
 - [[SharedMemoryManager Per-User Per-Bot Memory Isolation]] - `references` [EXTRACTED]
 - [[Tests to add]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_826
+#graphify/concept #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 1719"
+community: "AgentShroud Docker Configuration"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1719
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # TestOverallDetectionRate
@@ -20,4 +20,4 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1719
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

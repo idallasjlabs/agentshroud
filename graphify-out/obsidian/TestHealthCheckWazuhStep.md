@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "code"
-community: "Community 349"
+community: "record_decision"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/record_decision
 ---
 
 # TestHealthCheckWazuhStep
@@ -22,4 +22,4 @@ tags:
 - [[.test_restart_that_does_not_recover_is_a_failure()]] - `method` [EXTRACTED]
 - [[test_wazuh_watchdog.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/record_decision

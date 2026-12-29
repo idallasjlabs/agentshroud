@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 516"
+community: "TestParanoidConfig"
 location: "L781"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_516
+  - community/TestParanoidConfig
 ---
 
 # TestPerAgentUpstreamChecks
@@ -24,4 +24,4 @@ tags:
 - [[.test_zero_report_send_failure_is_swallowed()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_516
+#graphify/code #graphify/EXTRACTED #community/TestParanoidConfig

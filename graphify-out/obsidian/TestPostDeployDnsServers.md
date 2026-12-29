@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 804"
+community: "🎯 High-Value Features (Justify the Effort)"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_804
+  - community/_High-Value_Features_Justify_the_Effort
 ---
 
 # TestPostDeployDnsServers
@@ -17,4 +17,4 @@ tags:
 - [[.test_probe_matches_the_health_check()]] - `method` [EXTRACTED]
 - [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_804
+#graphify/code #graphify/EXTRACTED #community/_High-Value_Features_Justify_the_Effort

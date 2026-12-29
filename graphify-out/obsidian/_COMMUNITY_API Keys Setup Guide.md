@@ -1,42 +1,24 @@
 ---
 type: community
-members: 29
+members: 11
 ---
 
 # API Keys Setup Guide
 
-**Members:** 29 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Missing auth for a provider]] - document - docs/setup/SETUP_API_KEYS.md
-- [[API Keys Setup Guide]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Bot not responding on Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Change Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Check Telegram Channel Status]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Container won't start after adding Anthropic secret]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Create the Anthropic OAuth Token File]] - document - docs/setup/SETUP_API_KEYS.md
-- [[List Available Models]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 1 Use Anthropic Claude (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Overview_26]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Quick Reference_15]] - document - docs/setup/SETUP_API_KEYS.md
-- [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Security Notes_4]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 2 Restart OpenClaw Container]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 3 Configure API Keys in OpenClaw]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 4 Set Default Model]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 5 Verify Configuration]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 6 Add Telegram Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Step 7 Test the Bot]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Troubleshooting_41]] - document - docs/setup/SETUP_API_KEYS.md
-- [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
-- [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
+- [[10. Troubleshooting]] - document - firmware/voice-terminal/SETUP.md
+- [[Boot loop — abort() in i2c.c before app_main]] - document - firmware/voice-terminal/SETUP.md
+- [[Button component v4.x API error at build time]] - document - firmware/voice-terminal/SETUP.md
+- [[First reply is slow (~5-7 s extra thinking)]] - document - firmware/voice-terminal/SETUP.md
+- [[LVGL compile error — undefined symbol `lv_screen_active` or `.rotate` field]] - document - firmware/voice-terminal/SETUP.md
+- [[Opening serial monitor resets the device]] - document - firmware/voice-terminal/SETUP.md
+- [[PSRAM shows 0 KB in logs]] - document - firmware/voice-terminal/SETUP.md
+- [[Undeclared symbol `lv_font_montserrat_28`]] - document - firmware/voice-terminal/SETUP.md
+- [[WebSocket connect times out forever (handshake reaches HTTP 101, then dies)]] - document - firmware/voice-terminal/SETUP.md
+- [[WiFi won't connect — reason=201 NO_AP_FOUND]] - document - firmware/voice-terminal/SETUP.md
+- [[sdkconfig.defaults SSID change doesn't take]] - document - firmware/voice-terminal/SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,3 +26,9 @@ members: 29
 TABLE source_file, type FROM #community/API_Keys_Setup_Guide
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_wazuh_client.py]]
+
+## Top bridge nodes
+- [[10. Troubleshooting]] - degree 11, connects to 1 community

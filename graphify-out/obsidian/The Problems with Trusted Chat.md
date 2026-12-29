@@ -1,12 +1,12 @@
 ---
 source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
 type: "document"
-community: "Community 426"
+community: "GSDE&G Development Master Checklist Skill"
 location: "L241"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_426
+  - community/GSDEG_Development_Master_Checklist_Skill
 ---
 
 # The Problems with "Trusted" Chat
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🎓 Why No Exceptions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_426
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_Skill

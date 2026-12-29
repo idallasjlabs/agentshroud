@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 157"
+community: "_seed_cron"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_seed_cron
 ---
 
 # TestEnableFromEnvironment
@@ -23,4 +23,4 @@ tags:
 - [[The per-host on switch lives in docker.env, not in the tracked profile, so a]] - `rationale_for` [EXTRACTED]
 - [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/_seed_cron

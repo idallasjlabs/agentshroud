@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 97"
+community: "llm_proxy.py"
 location: "L4677"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/llm_proxypy
 ---
 
 # TestInternalBannerMatcher
@@ -26,4 +26,4 @@ tags:
 - [[_contains_internal_approval_banner must only fire on real egress banners.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/llm_proxypy

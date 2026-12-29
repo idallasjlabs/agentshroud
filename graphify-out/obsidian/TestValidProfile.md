@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_profiles.py"
 type: "code"
-community: "Community 157"
+community: "_seed_cron"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/_seed_cron
 ---
 
 # TestValidProfile
@@ -18,4 +18,4 @@ tags:
 - [[PIIConfig]] - `uses` [INFERRED]
 - [[test_edge_profiles.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/_seed_cron

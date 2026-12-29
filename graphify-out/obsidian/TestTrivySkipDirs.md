@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 513"
+community: "skill.json"
 location: "L1231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/skilljson
 ---
 
 # TestTrivySkipDirs
@@ -17,4 +17,4 @@ tags:
 - [[.test_skip_dirs_added_to_command()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_513
+#graphify/code #graphify/EXTRACTED #community/skilljson

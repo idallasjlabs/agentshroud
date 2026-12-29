@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 19"
+community: "test_voice_stt_model_ab.py"
 location: "L197"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/test_voice_stt_model_abpy
 ---
 
 # TestE2E05CanaryTripwire
@@ -28,4 +28,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/test_voice_stt_model_abpy

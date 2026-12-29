@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # AgentShroud Branding Assets Index
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AgentShroud Branding Assets Index]] - document - branding/INDEX.md
-- [[Assets Needed]] - document - branding/INDEX.md
-- [[Documentation Needed]] - document - branding/INDEX.md
-- [[Documentation Status]] - document - branding/INDEX.md
-- [[Icon Sets]] - document - branding/INDEX.md
-- [[Logo Formats Available]] - document - branding/INDEX.md
-- [[Social Media]] - document - branding/INDEX.md
-- [[💡 Usage Tips]] - document - branding/INDEX.md
-- [[📁 Directory Overview]] - document - branding/INDEX.md
-- [[📊 Asset Summary]] - document - branding/INDEX.md
-- [[📝 To-Do]] - document - branding/INDEX.md
-- [[📞 Contact]] - document - branding/INDEX.md
+- [[3. Secret Management]] - document - docs/security/container-policy.md
+- [[3.1 Hierarchy]] - document - docs/security/container-policy.md
+- [[3.2 Rules]] - document - docs/security/container-policy.md
+- [[3.3 Secret Rotation]] - document - docs/security/container-policy.md
+- [[5. Runtime Monitoring]] - document - docs/security/container-policy.md
+- [[5.1 Health Checks]] - document - docs/security/container-policy.md
+- [[5.2 Logging]] - document - docs/security/container-policy.md
+- [[5.3 Monitoring Checklist]] - document - docs/security/container-policy.md
+- [[6. Incident Response (Container-Specific)]] - document - docs/security/container-policy.md
+- [[Container Security Policy — AgentShroud]] - document - docs/security/container-policy.md
+- [[container-policy]] - document - docs/security/container-policy.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +28,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Primary Logo]]
-- 1 edge to [[_COMMUNITY_🎨 Quick Access]]
+- 1 edge to [[_COMMUNITY_TestDNSForwarderProtocol]]
+- 1 edge to [[_COMMUNITY_router.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ Communication Templates]]
 
 ## Top bridge nodes
-- [[AgentShroud Branding Assets Index]] - degree 7, connects to 2 communities
+- [[Container Security Policy — AgentShroud]] - degree 7, connects to 3 communities

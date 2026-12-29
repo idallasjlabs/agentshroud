@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-11-trust-boundary.svg"
 type: "concept"
-community: "Community 1301"
+community: "TestRunUpstreamCveCheck"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1301
+  - community/TestRunUpstreamCveCheck
 ---
 
 # Trust Zone 4 — Infrastructure Nodes (SSH-gated)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud Gateway (holds 1Password service account)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1301
+#graphify/concept #graphify/EXTRACTED #community/TestRunUpstreamCveCheck

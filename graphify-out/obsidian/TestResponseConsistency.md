@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "code"
-community: "Community 7"
+community: "is_quota_exhausted()"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/is_quota_exhausted
 ---
 
 # TestResponseConsistency
@@ -22,4 +22,4 @@ tags:
 - [[MultiTurnTracker]] - `uses` [INFERRED]
 - [[test_multi_turn_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/is_quota_exhausted

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/user-guide.md"
 type: "document"
-community: "Community 388"
+community: "main.py"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_388
+  - community/mainpy
 ---
 
 # Why Approvals Exist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Understanding Approval Requests]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_388
+#graphify/document #graphify/EXTRACTED #community/mainpy

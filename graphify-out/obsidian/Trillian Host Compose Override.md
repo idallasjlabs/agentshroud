@@ -10,7 +10,4 @@ tags:
 
 # Trillian Host Compose Override
 
-## Connections
-- [[upgrade.sh]] - `references` [EXTRACTED]
-
 #graphify/document #graphify/EXTRACTED #community/Community_1974

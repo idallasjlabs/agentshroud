@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 7"
+community: "MCPServerConfig"
 location: "L1084"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MCPServerConfig
 ---
 
 # Triage every ``under_review`` entry for *agent_id* (per-agent isolated).      Re
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[triage_agent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "Community 57"
+community: "AlertTelegramRelay"
 location: "L73"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/AlertTelegramRelay
 ---
 
 # Validate docker-compose network configuration.          Args:             compos
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.validate_docker_compose_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_57
+#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay

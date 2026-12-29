@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/TEST_STRATEGY.md"
 type: "document"
-community: "Community 385"
+community: "OpenClaw Bot Container"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_385
+  - community/OpenClaw_Bot_Container
 ---
 
 # Test Strategy (docs/governance/TEST_STRATEGY.md)
@@ -13,9 +13,8 @@ tags:
 ## Connections
 - [[Coverage Thresholds]] - `conceptually_related_to` [EXTRACTED]
 - [[Incident → Test Backfill Rule (R3 extension) every postmortem must add a regression test in the same PR as the fix, not deferred]] - `conceptually_related_to` [EXTRACTED]
-- [[PULL_REQUEST_TEMPLATE]] - `references` [EXTRACTED]
 - [[Required status checks test, lint, smoke-static]] - `conceptually_related_to` [INFERRED]
 - [[Test-Type Decision Matrix (pytest vs static smoke vs live smoke vs data validation vs browser automation vs chaos drill)]] - `conceptually_related_to` [EXTRACTED]
 - [[testsstartup_smoke suite (static grep assertions for Dockerfile, entry scripts, JS patches, compose, secret scripts)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_385
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_Container

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_toolchain.py"
 type: "code"
-community: "Community 931"
+community: "SSH Proxy Threat Model (6 threats)"
 location: "L878"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_931
+  - community/SSH_Proxy_Threat_Model_6_threats
 ---
 
 # TestAlertDispatcher
@@ -27,4 +27,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[test_security_toolchain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_931
+#graphify/code #graphify/EXTRACTED #community/SSH_Proxy_Threat_Model_6_threats

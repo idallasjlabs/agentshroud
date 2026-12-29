@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-11-trust-boundary.svg"
 type: "concept"
-community: "Community 1301"
+community: "TestRunUpstreamCveCheck"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1301
+  - community/TestRunUpstreamCveCheck
 ---
 
 # Trust Zone 0 — Owner (Highest Trust)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Isaiah Jefferson (full control)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1301
+#graphify/concept #graphify/EXTRACTED #community/TestRunUpstreamCveCheck

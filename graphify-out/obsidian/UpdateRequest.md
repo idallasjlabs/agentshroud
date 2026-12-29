@@ -37,7 +37,6 @@ tags:
 - [[TestWsLogs]] - `uses` [INFERRED]
 - [[TestWsUpdates]] - `uses` [INFERRED]
 - [[api.py]] - `contains` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `references` [EXTRACTED]
 - [[upgrade_bot()_1]] - `references` [EXTRACTED]
 - [[upgrade_openclaw()]] - `references` [EXTRACTED]

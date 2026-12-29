@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1534"
+community: "Mnemosyne — Retention Engineer"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1534
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Workstream B — Security features from competitive intel
@@ -19,4 +19,4 @@ tags:
 - [[Source of truth_1]] - `contains` [EXTRACTED]
 - [[Tests to add_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1534
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

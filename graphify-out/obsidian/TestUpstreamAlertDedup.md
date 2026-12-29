@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 1245"
+community: "MultiHostResult"
 location: "L549"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1245
+  - community/MultiHostResult
 ---
 
 # TestUpstreamAlertDedup
@@ -21,4 +21,4 @@ tags:
 - [[The 0605 check and the 0700 GHSA ingest share one diff; an advisory     still]] - `rationale_for` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1245
+#graphify/code #graphify/EXTRACTED #community/MultiHostResult

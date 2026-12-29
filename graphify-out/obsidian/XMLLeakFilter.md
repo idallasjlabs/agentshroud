@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # XMLLeakFilter
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_143]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_140]] - `method` [EXTRACTED]
 - [[.filter_function_calls_only()]] - `method` [EXTRACTED]
 - [[.filter_response()_2]] - `method` [EXTRACTED]
 - [[.scan_command_injection()]] - `method` [EXTRACTED]
@@ -31,12 +31,8 @@ tags:
 - [[TestCommandInjectionScan]] - `uses` [INFERRED]
 - [[TestXMLLeakFilter]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1121"
+community: "Atlas — Curriculum Architect (SKILL)"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1121
+  - community/Atlas__Curriculum_Architect_SKILL
 ---
 
 # Writing Style
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Brand Personality]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1121
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect_SKILL

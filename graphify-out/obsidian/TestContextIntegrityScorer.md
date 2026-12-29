@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "compute_scorecard()"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/compute_scorecard
 ---
 
 # TestContextIntegrityScorer
@@ -24,4 +24,4 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_context_integrity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/compute_scorecard

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "rationale"
-community: "Community 198"
+community: "PrivacyPolicyEnforcer"
 location: "L371"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/PrivacyPolicyEnforcer
 ---
 
 # The MCP ``Tool`` view of a descriptor (internal fields stripped).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mcp_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_198
+#graphify/rationale #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

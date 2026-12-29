@@ -1,45 +1,55 @@
 ---
 type: community
-members: 32
+members: 42
 ---
 
 # ADR-006: Multi-Runtime Container Support
 
-**Members:** 32 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[4. Verify_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Consequences_6]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Context_10]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Decision_9]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Docker Desktop (network topology diagram)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
-- [[Fix (Colima)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Fix (Docker Desktop)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Mitigation_4]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Multi-Runtime Support (DockerPodmanApple Containers)]] - concept - docs/architecture/deployment-diagram.md
-- [[Negative]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Per-Host Runtime Selection]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Positive]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Problem_3]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Roadmap]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Runtime Abstraction Layer]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Status_7]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Supported Runtimes]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Tailscale (encrypted overlay network)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
-- [[Tailscale Overlay Network (tail240ea8.ts.net)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[macOS Host (Development Machine)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[marvin (100.90.175.83, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[trillian (100.94.68.61, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_capped_at_five()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_tools_improve_score()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_four_when_sbom_and_clean_trivy()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_initial_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_managed_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_one_when_no_tools()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_one_when_no_wazuh_no_fluent()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_one_when_sbom_exists()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_optimizing_when_clean_zero_findings()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_three_when_both_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_falco_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_no_sbom_no_trivy()]] - code - gateway/tests/test_scanner_integration.py
+- [[Any_78]] - code - gateway/tests/test_scanner_integration.py
+- [[Score domain 12 Incident Response (0-5).      1=SOC exists, 2=Falco running, 3=]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 1 Image Integrity (0-5).      1=SBOM exists, 2=Trivy ran, 3=zero c]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 5 Runtime Protection (0-5).      1=module exists, 2=running with c]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 9 Logging & Monitoring (0-5).      1=SOC exists, 2=Wazuh running,]] - rationale - gateway/security/scanner_integration.py
+- [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreIncidentResponse]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreLoggingMonitoring]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
+- [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
+- [[_falco_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_falco_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[_falco_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_openscap_warn()]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_image_integrity()]] - code - gateway/security/scanner_integration.py
+- [[_score_incident_response()]] - code - gateway/security/scanner_integration.py
+- [[_score_logging_monitoring()]] - code - gateway/security/scanner_integration.py
+- [[_score_runtime_protection()]] - code - gateway/security/scanner_integration.py
+- [[_trivy_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_trivy_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[_trivy_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,7 +59,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud (system, C4 context)]]
+- 12 edges to [[_COMMUNITY_app_main.c]]
+- 12 edges to [[_COMMUNITY_Community 2069]]
+- 11 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 8 edges to [[_COMMUNITY_AgentShroud User Guide]]
+- 7 edges to [[_COMMUNITY_Mac App Discovery Skill]]
+- 7 edges to [[_COMMUNITY_TestPromptProtection]]
+- 2 edges to [[_COMMUNITY_ControlCenter]]
+- 2 edges to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
+- 2 edges to [[_COMMUNITY_.scan()]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
 
 ## Top bridge nodes
-- [[Tailscale (encrypted overlay network)]] - degree 2, connects to 1 community
+- [[test_scanner_integration.py]] - degree 38, connects to 10 communities
+- [[_score_image_integrity()]] - degree 9, connects to 3 communities
+- [[_score_incident_response()]] - degree 9, connects to 3 communities
+- [[_score_logging_monitoring()]] - degree 8, connects to 3 communities
+- [[_score_runtime_protection()]] - degree 7, connects to 3 communities

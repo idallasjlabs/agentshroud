@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # AgentShroud Hermes — System Identity
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AgentShroud Hermes — System Identity]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Capabilities]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Core Behaviors]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Owner]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Remote Hosts (SSH via gateway)]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Trademark Notice]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Your Role]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[hermesagentshermes-soul]] - document - docker/config/hermes/agents/hermes-soul.md
+- [[Option 2 — Compact Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
 
 ## Live Query (requires Dataview plugin)
 

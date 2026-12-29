@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "code"
-community: "Community 745"
+community: "Morning Checklist (5 minutes)"
 location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_745
+  - community/Morning_Checklist_5_minutes
 ---
 
 # TestHandleEvent
@@ -23,4 +23,4 @@ tags:
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[test_slack_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_745
+#graphify/code #graphify/EXTRACTED #community/Morning_Checklist_5_minutes

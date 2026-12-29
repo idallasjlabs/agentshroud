@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # AgentShroud Development Team — Agile Structure
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AgentShroud Development Team — Agile Structure]] - document - docs/TEAM.md
-- [[Collaborators (Advisory — Read-Only)]] - document - docs/TEAM.md
-- [[Communication & Tooling]] - document - docs/TEAM.md
-- [[Container Architecture_2]] - document - docs/TEAM.md
-- [[Data Engineers  Analysts]] - document - docs/TEAM.md
-- [[DevOps  Platform Engineer — CICD, Infrastructure, Reliability]] - document - docs/TEAM.md
-- [[Development Environment_1]] - document - docs/TEAM.md
-- [[Development Team]] - document - docs/TEAM.md
-- [[Development Workflow_1]] - document - docs/TEAM.md
-- [[Engineers (Backend, Frontend, Full-Stack)]] - document - docs/TEAM.md
-- [[Hardware_1]] - document - docs/TEAM.md
-- [[How It Works_2]] - document - docs/TEAM.md
-- [[Key Principles]] - document - docs/TEAM.md
-- [[Product Owner]] - document - docs/TEAM.md
-- [[QA  Test Engineers — Embedded, Not a Separate Gate]] - document - docs/TEAM.md
-- [[Scrum Master  Agile Coach]] - document - docs/TEAM.md
-- [[Sprint Cadence]] - document - docs/TEAM.md
-- [[TEAM]] - document - docs/TEAM.md
-- [[UX  Design — One Sprint Ahead]] - document - docs/TEAM.md
+- [[1. Purpose and Scope]] - document - docs/requirements/system-requirements.md
+- [[1.1 Purpose]] - document - docs/requirements/system-requirements.md
+- [[1.2 Scope]] - document - docs/requirements/system-requirements.md
+- [[1.3 Intended Audience]] - document - docs/requirements/system-requirements.md
+- [[2. Functional Requirements]] - document - docs/requirements/system-requirements.md
+- [[2.1 Core Security Modules]] - document - docs/requirements/system-requirements.md
+- [[3. Non-Functional Requirements]] - document - docs/requirements/system-requirements.md
+- [[4. Constraints and Assumptions]] - document - docs/requirements/system-requirements.md
+- [[4.1 Technical Constraints]] - document - docs/requirements/system-requirements.md
+- [[4.2 Operational Constraints]] - document - docs/requirements/system-requirements.md
+- [[4.3 Assumptions]] - document - docs/requirements/system-requirements.md
+- [[5. Compliance Requirements]] - document - docs/requirements/system-requirements.md
+- [[5.1 Security Standards]] - document - docs/requirements/system-requirements.md
+- [[5.2 Audit Requirements]] - document - docs/requirements/system-requirements.md
+- [[6. Risk Assessment]] - document - docs/requirements/system-requirements.md
+- [[6.1 Security Risks]] - document - docs/requirements/system-requirements.md
+- [[6.2 Operational Risks]] - document - docs/requirements/system-requirements.md
+- [[AgentShroud v0.9.0_1]] - document - docs/requirements/system-requirements.md
+- [[System Requirements Specification (SRS)]] - document - docs/requirements/system-requirements.md
+- [[system-requirements]] - document - docs/requirements/system-requirements.md
 
 ## Live Query (requires Dataview plugin)
 

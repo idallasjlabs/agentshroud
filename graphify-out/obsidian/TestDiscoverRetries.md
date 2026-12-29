@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 589"
+community: "Shutdown & Recovery"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_589
+  - community/Shutdown__Recovery
 ---
 
 # TestDiscoverRetries
@@ -20,4 +20,4 @@ tags:
 - [[discover() applies the retry to both sources, independently.]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_589
+#graphify/code #graphify/EXTRACTED #community/Shutdown__Recovery

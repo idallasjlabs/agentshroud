@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory.py"
 type: "code"
-community: "Community 11"
+community: "Enum"
 location: "L223"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_11
+  - community/Enum
 ---
 
 # TestTopicScopedMemory
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_shared_memory.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/INFERRED #community/Enum

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_TRADEMARK_APPLICATION.md"
 type: "document"
-community: "Community 1734"
+community: "AgentShroud Badge Icon 60x60"
 location: "L267"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1734
+  - community/AgentShroud_Badge_Icon_60x60
 ---
 
 # Why Standard Character Mark First
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SECTION 9 IMPORTANT NOTES]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1734
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Badge_Icon_60x60

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 227"
+community: "FileSandbox"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/FileSandbox
 ---
 
 # Test that trust levels are tracked per user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_trust_level_per_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/FileSandbox

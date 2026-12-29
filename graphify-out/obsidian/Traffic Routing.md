@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Network Topology.md"
 type: "document"
-community: "Community 1355"
+community: "Red Team Finding 02: No Human Approval for High-"
 location: "L83"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1355
+  - community/Red_Team_Finding_02_No_Human_Approval_for_High-
 ---
 
 # Traffic Routing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Network Topology_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1355
+#graphify/document #graphify/EXTRACTED #community/Red_Team_Finding_02_No_Human_Approval_for_High-

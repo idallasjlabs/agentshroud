@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "code"
-community: "Community 671"
+community: "AgentShroud Recovery Plan v0.4.0"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_671
+  - community/AgentShroud_Recovery_Plan_v040
 ---
 
 # TestParseDomainName
@@ -20,4 +20,4 @@ tags:
 - [[DNSForwarderProtocol]] - `uses` [INFERRED]
 - [[test_dns_canvas_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_671
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

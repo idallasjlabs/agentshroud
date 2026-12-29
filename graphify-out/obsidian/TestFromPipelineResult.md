@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 1"
+community: "TrustManager"
 location: "L372"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/TrustManager
 ---
 
 # TestFromPipelineResult
@@ -24,4 +24,4 @@ tags:
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/TrustManager

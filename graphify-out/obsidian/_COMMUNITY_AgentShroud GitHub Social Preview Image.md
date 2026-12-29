@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # AgentShroud GitHub Social Preview Image
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud GitHub Social Preview Image]] - image - branding/social/github-social-preview-1280x640.png
+- [[bot-access-audit.sh]] - code - docker/scripts/bot-access-audit.sh
+- [[bot-access-audit.sh script]] - code - docker/scripts/bot-access-audit.sh
+- [[run_op()]] - code - docker/scripts/bot-access-audit.sh
 
 ## Live Query (requires Dataview plugin)
 

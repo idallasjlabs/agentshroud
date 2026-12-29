@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 89"
+community: "LLMProxy"
 location: "L770"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/LLMProxy
 ---
 
 # TestInventoryConduitAndAgents
@@ -18,4 +18,4 @@ tags:
 - [[.test_conduit_with_no_new_hooks_is_bumped()]] - `method` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

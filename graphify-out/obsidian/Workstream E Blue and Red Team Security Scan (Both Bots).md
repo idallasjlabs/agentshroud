@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "concept"
-community: "Community 826"
+community: "Mnemosyne — Retention Engineer"
 location: "Workstream E"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_826
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Workstream E: Blue and Red Team Security Scan (Both Bots)
@@ -20,4 +20,4 @@ tags:
 - [[Source of truth_1]] - `contains` [EXTRACTED]
 - [[Tests to add]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_826
+#graphify/concept #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # AWS Cloud Management & FinOps
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AWS Cloud Management & FinOps]] - document - .agents/skills/aws/README.md
-- [[Purpose_47]] - document - .agents/skills/aws/README.md
-- [[Related Skills_11]] - document - .agents/skills/aws/README.md
-- [[Usage_17]] - document - .agents/skills/aws/README.md
-- [[awsREADME]] - document - .agents/skills/aws/README.md
+- [[.test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cooldown cache should prune expired entries when size exceeds threshold.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/AWS_Cloud_Management__FinOps
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_approval_prunes_expired_cooldown_entries()]] - degree 4, connects to 3 communities

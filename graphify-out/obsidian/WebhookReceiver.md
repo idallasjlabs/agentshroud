@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "Community 36"
+community: "FileSandbox"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/FileSandbox
 ---
 
 # WebhookReceiver
 
 ## Connections
-- [[.__init__()_62]] - `method` [EXTRACTED]
+- [[.__init__()_59]] - `method` [EXTRACTED]
 - [[._can_create_directory()]] - `method` [EXTRACTED]
 - [[._extract_message()]] - `method` [EXTRACTED]
 - [[._extract_user_id()_1]] - `method` [EXTRACTED]
@@ -40,12 +40,7 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[_PassInboundPipeline]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `uses` [INFERRED]
-- [[forward.py]] - `imports` [EXTRACTED]
 - [[telegram_webhook()]] - `calls` [EXTRACTED]
-- [[test_collaborator_tracker.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_session_isolation.py]] - `imports` [EXTRACTED]
-- [[test_slack_proxy.py]] - `imports` [EXTRACTED]
 - [[test_webhook_blocks_injection()]] - `calls` [EXTRACTED]
 - [[test_webhook_outbound_block_withheld()]] - `calls` [EXTRACTED]
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `calls` [EXTRACTED]
@@ -54,4 +49,4 @@ tags:
 - [[test_webhook_strips_pii()]] - `calls` [EXTRACTED]
 - [[webhook_receiver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/FileSandbox

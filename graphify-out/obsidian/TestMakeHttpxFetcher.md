@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 107"
+community: "GitHub Copilot CLI Setup Guide"
 location: "L333"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/GitHub_Copilot_CLI_Setup_Guide
 ---
 
 # TestMakeHttpxFetcher
@@ -26,4 +26,4 @@ tags:
 - [[IntelReportStore]] - `uses` [INFERRED]
 - [[test_citation_verifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/GitHub_Copilot_CLI_Setup_Guide

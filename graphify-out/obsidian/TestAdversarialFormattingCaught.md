@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_differential_pii_detector.py"
 type: "code"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L303"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # TestAdversarialFormattingCaught
@@ -21,4 +21,4 @@ tags:
 - [[PIIHitSeverity]] - `uses` [INFERRED]
 - [[test_differential_pii_detector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_34
+#graphify/code #graphify/INFERRED #community/TestCollaboratorPromptClassifiers

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 1250"
+community: "6. Tailscale — secure ESP→Hermes link ✅ LIVE (se"
 location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1250
+  - community/6_Tailscale__secure_ESPHermes_link__LIVE_se
 ---
 
 # TestNvdReportOnly
@@ -21,4 +21,4 @@ tags:
 - [[The NVD path emits the pre-migration schema (id=CVE-…, no ghsa_idcve_id).]] - `rationale_for` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1250
+#graphify/code #graphify/EXTRACTED #community/6_Tailscale__secure_ESPHermes_link__LIVE_se

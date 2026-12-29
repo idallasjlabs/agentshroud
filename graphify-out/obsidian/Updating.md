@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 1520"
+community: ".agents/skills/i-agile/SKILL.md"
 location: "L724"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1520
+  - community/agents/skills/i-agile/SKILLmd
 ---
 
 # Updating
@@ -18,4 +18,4 @@ tags:
 - [[Update AgentShroud]] - `contains` [EXTRACTED]
 - [[Update OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1520
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-agile/SKILLmd

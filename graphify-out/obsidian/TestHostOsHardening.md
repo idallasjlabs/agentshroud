@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 159"
+community: "SCLClient"
 location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/SCLClient
 ---
 
 # TestHostOsHardening
@@ -17,4 +17,4 @@ tags:
 - [[.test_no_kernel_info_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/SCLClient

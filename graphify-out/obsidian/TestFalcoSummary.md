@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1561"
+community: "hermes/skills/i-scrum/SKILL.md"
 location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1561
+  - community/hermes/skills/i-scrum/SKILLmd
 ---
 
 # TestFalcoSummary
@@ -18,4 +18,4 @@ tags:
 - [[.test_running_without_alert_dir()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1561
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-scrum/SKILLmd

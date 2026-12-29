@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_module_stats.py"
 type: "code"
-community: "Community 252"
+community: "forward.py"
 location: "L116"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_252
+  - community/forwardpy
 ---
 
 # TestEgressWiringEndToEnd
@@ -15,7 +15,7 @@ tags:
 - [[.setup_method()_14]] - `method` [EXTRACTED]
 - [[.test_allowed_egress_counts_as_allowed()]] - `method` [EXTRACTED]
 - [[.test_denied_egress_counts_as_blocked()]] - `method` [EXTRACTED]
-- [[Decision]] - `uses` [INFERRED]
+- [[Decision_1]] - `uses` [INFERRED]
 - [[EgressAction]] - `uses` [INFERRED]
 - [[EgressFilter_1]] - `uses` [INFERRED]
 - [[ModuleStatsCollector]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_module_stats.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_252
+#graphify/code #graphify/INFERRED #community/forwardpy

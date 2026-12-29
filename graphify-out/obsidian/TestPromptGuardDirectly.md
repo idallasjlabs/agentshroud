@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 2061"
+community: "AgentShroud Docker Configuration"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2061
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # TestPromptGuardDirectly
@@ -18,4 +18,4 @@ tags:
 - [[PromptGuard scans high-confidence classic payloads with non-zero score.]] - `rationale_for` [EXTRACTED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2061
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

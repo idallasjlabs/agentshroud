@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 2068"
+community: "Canvas Skill"
 location: "L344"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2068
+  - community/Canvas_Skill
 ---
 
 # Test that parameter fingerprinting is consistent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_parameter_fingerprinting_consistency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2068
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

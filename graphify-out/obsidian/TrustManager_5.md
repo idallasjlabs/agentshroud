@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 731"
+community: ".analyze_message()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_731
+  - community/analyze_message
 ---
 
 # TrustManager
@@ -15,7 +15,6 @@ tags:
 - [[Approval Queue (SQLite)]] - `calls` [EXTRACTED]
 - [[Audit Ledger (SHA-256 hash only)]] - `calls` [EXTRACTED]
 - [[MCP Proxy]] - `calls` [EXTRACTED]
-- [[SOUL_2]] - `references` [EXTRACTED]
 - [[trust_manager (trust levels)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_731
+#graphify/concept #graphify/EXTRACTED #community/analyze_message
