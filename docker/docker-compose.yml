@@ -867,11 +867,14 @@ services:
       # /run/secrets/hermes_api_key. Setting it in environment: would shadow
       # the cont-init value with an empty string when the host var is unset,
       # causing Hermes to reject every gateway request (start.sh:78-82).
-    # Security note: nousresearch/hermes-agent uses s6-overlay which must start as root
-    # and drop to UID 10000 via s6-setuidgid. cap_drop: ALL and no-new-privileges break
-    # this. Primary security boundaries: agentshroud-isolated network + seccomp + resource limits.
+    # SCRUM-846: the image runs as the hermes user (UID 10000) from PID 1, so it
+    # needs no capabilities at all. Keep these in step with run-standalone.sh;
+    # tests/startup_smoke/test_hermes_nonroot.sh checks both.
+    cap_drop:
+      - ALL
     security_opt:
       - seccomp=./seccomp/agentshroud-seccomp.json
+      - no-new-privileges:true
     tmpfs:
       - /tmp:size=128m,mode=1777
     mem_limit: 3g

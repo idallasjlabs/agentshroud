@@ -10,9 +10,16 @@
 #  - No published ports — only reachable from gateway over agentshroud-isolated network
 #
 # Architecture note: nousresearch/hermes-agent:latest uses s6-overlay for process supervision.
-# Entrypoint is /init (s6) → main-wrapper.sh → CMD. Init runs as root, drops to UID 10000
-# (hermes user) via s6-setuidgid. We hook into s6 via /etc/cont-init.d/ for secrets injection
-# and first-boot config seeding. Do NOT override ENTRYPOINT or set USER hermes here.
+# Entrypoint is /init (s6) → main-wrapper.sh → CMD. We hook into s6 via /etc/cont-init.d/
+# for secrets injection and first-boot config seeding. Do NOT override ENTRYPOINT.
+#
+# SCRUM-846: the image runs as the hermes user (UID 10000) from PID 1 — see the
+# USER line at the end. s6-overlay supports a non-root USER since 3.1 (this base
+# ships 3.2.3.0) as long as /run is writable by that user, and the vendor's
+# stage2 hook accepts exactly two starting UIDs: root or hermes's own. Every
+# vendor s6-setuidgid call is guarded by `id -u = 0`, so it is skipped, and the
+# root-only steps (UID remap, data-volume chown) warn and continue. Do not add
+# `s6-setuidgid root` to any service: it fails without root.
 
 # SCRUM-101: pin to a digest for supply-chain integrity. This is an upstream vendored
 # base we do not control — its bulk CVEs live in vendored layers `apt upgrade` cannot
@@ -330,7 +337,7 @@ RUN /opt/hermes/.venv/bin/python3 /tmp/patch_telegram_edit_message_date.py \
 # Default is 5000ms which cuts the trap short before lock release completes.
 ENV S6_KILL_GRACETIME=15000
 
-# AgentShroud secrets injector — runs as root during s6 cont-init before any service starts.
+# AgentShroud secrets injector — runs (as hermes, SCRUM-846) during s6 cont-init before any service starts.
 # Reads Docker secret files and writes to /run/s6/container_environment/ so all supervised
 # processes (dashboard, gateway run) inherit them via with-contenv.
 COPY docker/bots/hermes/agentshroud-secrets.sh /etc/cont-init.d/00-agentshroud-secrets.sh
@@ -442,8 +449,16 @@ EXPOSE 8642 9119 9120
 HEALTHCHECK --interval=30s --timeout=10s --start-period=120s --retries=3 \
   CMD curl -fsS http://127.0.0.1:8642/health || exit 1
 
+# SCRUM-846: run as hermes (UID 10000) from PID 1, not root. s6-overlay keeps
+# its whole runtime state under /run, so hand /run to hermes; /run/secrets is a
+# Docker bind mount and is unaffected. Compose and run-standalone.sh pair this
+# with cap_drop ALL + no-new-privileges. An existing hermes-config volume must
+# be re-owned to 10000 once before the first non-root start (SCRUM-846).
+RUN chown hermes:hermes /run
+USER hermes
+
 # Keep the image's own entrypoint (/init → main-wrapper.sh). CMD is passed as
-# args to main-wrapper.sh: if it's an executable it runs via s6-setuidgid hermes.
+# args to main-wrapper.sh, which runs it directly when already non-root.
 CMD ["/usr/local/bin/start-hermes.sh"]
 
 # Repo commit this image was built from (set by scripts/asb and
