@@ -12,6 +12,12 @@ tags:
 # test_privacy_policy.py
 
 ## Connections
+- [[PrivacyPolicy]] - `imports` [EXTRACTED]
+- [[PrivacyPolicyEnforcer]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
+- [[ServicePrivacy]] - `imports` [EXTRACTED]
+- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[TestAuditAndAlert]] - `contains` [EXTRACTED]
 - [[TestPrivacyPolicyParsing]] - `contains` [EXTRACTED]
 - [[TestResponseFiltering]] - `contains` [EXTRACTED]

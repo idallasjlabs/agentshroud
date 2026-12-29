@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "rationale"
-community: "GSDE&G Skills Reference Guide"
+community: "EgressFilterConfig"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/EgressFilterConfig
 ---
 
 # Verify ServiceManager can be imported without a running container engine.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestServiceManagerImport]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

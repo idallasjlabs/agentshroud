@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "AgentRegistry"
 location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/AgentRegistry
 ---
 
 # WSEventType
@@ -18,5 +18,10 @@ tags:
 - [[WebSocket_6]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
+- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
+- [[websocket.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

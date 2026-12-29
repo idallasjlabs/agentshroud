@@ -27,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_.analyze_message()]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.9.0]]
+- 1 edge to [[_COMMUNITY_.analyze_message()]]
+- 1 edge to [[_COMMUNITY_SessionContext]]
 
 ## Top bridge nodes
 - [[11. Automated Operations]] - degree 3, connects to 1 community

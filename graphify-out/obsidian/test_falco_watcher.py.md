@@ -1,17 +1,18 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # test_falco_watcher.py
 
 ## Connections
+- [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
 - [[_make_alert()]] - `contains` [EXTRACTED]
 - [[test_critical_alert_triggers_lockdown()]] - `contains` [EXTRACTED]
 - [[test_deduplication_same_alert_twice()]] - `contains` [EXTRACTED]
@@ -21,4 +22,4 @@ tags:
 - [[test_stop_halts_run_loop()]] - `contains` [EXTRACTED]
 - [[test_warning_alert_not_blocked()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcpjson
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

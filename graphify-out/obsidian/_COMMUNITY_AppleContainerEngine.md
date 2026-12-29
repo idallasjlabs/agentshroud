@@ -1,19 +1,22 @@
 ---
 type: community
-members: 6
+members: 9
 ---
 
 # AppleContainerEngine
 
-**Members:** 6 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[.__init__()_2]] - code - gateway/approval_queue/queue.py
-- [[._load_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueConfig_1]] - code - gateway/approval_queue/queue.py
-- [[Initialize approval queue          Args             config Approval queue conf]] - rationale - gateway/approval_queue/queue.py
-- [[Load queue items from store file when present.]] - rationale - gateway/approval_queue/queue.py
-- [[MFAGuard_1]] - code - gateway/approval_queue/queue.py
+- [[.test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
+- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
+- [[InfoCategory]] - code - gateway/security/outbound_filter.py
+- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestIntegration]] - code - gateway/tests/test_outbound_filter.py
+- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +26,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 7 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY__make_tm()]]
+- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 
 ## Top bridge nodes
-- [[.__init__()_2]] - degree 5, connects to 1 community
-- [[._load_pending_store()]] - degree 3, connects to 1 community
+- [[InfoCategory]] - degree 9, connects to 4 communities
+- [[test_outbound_filter.py]] - degree 5, connects to 3 communities
+- [[TestIntegration]] - degree 6, connects to 1 community
+- [[.test_with_pii_sanitizer_compatibility()]] - degree 3, connects to 1 community
+- [[.test_real_world_agent_responses()]] - degree 3, connects to 1 community

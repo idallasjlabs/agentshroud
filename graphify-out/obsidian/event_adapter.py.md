@@ -12,6 +12,8 @@ tags:
 # event_adapter.py
 
 ## Connections
+- [[SecurityEvent_1]] - `imports` [EXTRACTED]
+- [[Severity_2]] - `imports` [EXTRACTED]
 - [[_map_severity()]] - `contains` [EXTRACTED]
 - [[collect_recent_events()]] - `contains` [EXTRACTED]
 - [[from_anomaly_alert()]] - `contains` [EXTRACTED]
@@ -20,5 +22,6 @@ tags:
 - [[from_egress_attempt()]] - `contains` [EXTRACTED]
 - [[from_pipeline_result()]] - `contains` [EXTRACTED]
 - [[models.py_1]] - `imports_from` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have

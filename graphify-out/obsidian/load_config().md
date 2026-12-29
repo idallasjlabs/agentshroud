@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "FetchOutcome"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/FetchOutcome
 ---
 
 # load_config()
@@ -46,13 +46,22 @@ tags:
 - [[_load_config()]] - `calls` [EXTRACTED]
 - [[_resolve_bot_container()]] - `calls` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
+- [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[rebuild()]] - `calls` [EXTRACTED]
 - [[reload_config()]] - `calls` [EXTRACTED]
 - [[require_auth()_1]] - `calls` [EXTRACTED]
 - [[resolve_config_path()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
+- [[services.py]] - `imports` [EXTRACTED]
+- [[test_config.py]] - `imports` [EXTRACTED]
+- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
+- [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
+- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/FetchOutcome

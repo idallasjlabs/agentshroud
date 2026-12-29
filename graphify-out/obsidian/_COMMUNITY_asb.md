@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # asb
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[21. Encryption Manager]] - document - docs/security/security-architecture.md
-- [[22. Data Loss Prevention (DLP)]] - document - docs/security/security-architecture.md
-- [[23. Backup Integrity]] - document - docs/security/security-architecture.md
-- [[24. Audit Trail Manager]] - document - docs/security/security-architecture.md
-- [[Layer 6 Data Security (4 Modules)]] - document - docs/security/security-architecture.md
+- [[set-model.sh]] - code - docker/scripts/set-model.sh
+- [[set-model.sh script]] - code - docker/scripts/set-model.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/asb
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
-
-## Top bridge nodes
-- [[Layer 6 Data Security (4 Modules)]] - degree 5, connects to 1 community

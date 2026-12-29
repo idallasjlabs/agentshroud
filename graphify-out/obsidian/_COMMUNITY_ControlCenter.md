@@ -52,19 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
-- 4 edges to [[_COMMUNITY_app_main.c]]
-- 3 edges to [[_COMMUNITY_Mac App Discovery Skill]]
+- 8 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 8 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 6 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 4 edges to [[_COMMUNITY_Mac App Discovery Skill]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_Community 2069]]
-- 2 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
 - 1 edge to [[_COMMUNITY_api.py]]
-- 1 edge to [[_COMMUNITY_.scan()]]
-- 1 edge to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
-- 1 edge to [[_COMMUNITY_DNSFilterConfig]]
 
 ## Top bridge nodes
-- [[get_falco_summary()]] - degree 12, connects to 3 communities
-- [[get_wazuh_summary()]] - degree 12, connects to 3 communities
-- [[generate_summary()_3]] - degree 10, connects to 3 communities
+- [[get_wazuh_summary()]] - degree 14, connects to 4 communities
+- [[generate_summary()_3]] - degree 12, connects to 4 communities
+- [[get_falco_summary()]] - degree 13, connects to 3 communities
+- [[wazuh_client.py]] - degree 10, connects to 3 communities
 - [[TestWazuhParser]] - degree 8, connects to 2 communities
-- [[TestGetFalcoSummary]] - degree 4, connects to 1 community

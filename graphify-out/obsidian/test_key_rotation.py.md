@@ -12,12 +12,19 @@ tags:
 # test_key_rotation.py
 
 ## Connections
+- [[CredentialInfo]] - `imports` [EXTRACTED]
+- [[CredentialRotationPolicy_1]] - `imports` [EXTRACTED]
+- [[CredentialValidator]] - `imports` [EXTRACTED]
+- [[KeyRotationConfig_1]] - `imports` [EXTRACTED]
+- [[KeyRotationManager]] - `imports` [EXTRACTED]
 - [[MockValidator]] - `contains` [EXTRACTED]
+- [[RotationStatus]] - `imports` [EXTRACTED]
 - [[TestCredentialInfo]] - `contains` [EXTRACTED]
 - [[TestCredentialRotationPolicy]] - `contains` [EXTRACTED]
 - [[TestKeyRotationConfig]] - `contains` [EXTRACTED]
 - [[TestKeyRotationManager]] - `contains` [EXTRACTED]
 - [[TestKeyRotationWorkflow]] - `contains` [EXTRACTED]
+- [[require_auth()_1]] - `imports` [EXTRACTED]
 - [[test_credentials_health_endpoint()]] - `contains` [EXTRACTED]
 - [[test_credentials_status_endpoint()]] - `contains` [EXTRACTED]
 - [[test_rotate_credential_endpoint()]] - `contains` [EXTRACTED]

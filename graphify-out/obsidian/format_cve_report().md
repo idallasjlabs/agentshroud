@@ -28,5 +28,6 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[generate_summary()_2]] - `calls` [EXTRACTED]
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

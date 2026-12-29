@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[esp_log.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_log.h
+- [[__init__.py_6]] - code - gateway/ingest_api/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

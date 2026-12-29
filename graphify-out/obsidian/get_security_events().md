@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "🟢 INFO (nice to have)"
+community: "load_config()"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_INFO_nice_to_have
+  - community/load_config
 ---
 
 # get_security_events()
@@ -20,5 +20,6 @@ tags:
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[collect_recent_events()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have
+#graphify/code #graphify/EXTRACTED #community/load_config

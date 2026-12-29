@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Coding Agent (bash-first)"
+community: "3. Brutally Honest Self-Assessment"
 location: "L613"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Coding_Agent_bash-first
+  - community/3_Brutally_Honest_Self-Assessment
 ---
 
 # test_call_llm_stream_skips_malformed_chunks()
@@ -17,4 +17,4 @@ tags:
 - [[_openai_delta_lines()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Coding_Agent_bash-first
+#graphify/code #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

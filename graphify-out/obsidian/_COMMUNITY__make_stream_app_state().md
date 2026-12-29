@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[_is_local_oom detects 'out of memory' in error message string.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_detects_oom_in_error_message()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
+- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_MCPServerConfig]]
 
 ## Top bridge nodes
-- [[test_is_local_oom_detects_oom_in_error_message()]] - degree 2, connects to 1 community
+- [[.test_deception_detection_benign_request()]] - degree 2, connects to 1 community

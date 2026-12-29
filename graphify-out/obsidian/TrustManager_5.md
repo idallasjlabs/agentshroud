@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: ".analyze_message()"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/SessionContext
 ---
 
 # TrustManager
@@ -17,4 +17,4 @@ tags:
 - [[MCP Proxy]] - `calls` [EXTRACTED]
 - [[trust_manager (trust levels)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/analyze_message
+#graphify/concept #graphify/EXTRACTED #community/SessionContext

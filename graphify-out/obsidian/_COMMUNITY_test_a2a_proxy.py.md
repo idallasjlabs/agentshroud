@@ -1,40 +1,41 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # test_a2a_proxy.py
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[.to_dict()_5]] - code - gateway/security/canary.py
-- [[Any_43]] - code - gateway/security/canary.py
-- [[Canary result should serialize to dict properly.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should detect that fake PII was stripped.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail proxy check with unhealthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should fail when no pipeline configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass proxy check with healthy forwarder.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should pass when pipeline is properly configured.]] - rationale - gateway/tests/test_canary.py
-- [[Canary should verify audit chain integrity.]] - rationale - gateway/tests/test_canary.py
-- [[CanaryCheck]] - code - gateway/security/canary.py
-- [[CanaryResult]] - code - gateway/security/canary.py
-- [[Individual canary check result.]] - rationale - gateway/security/canary.py
-- [[Result of running the canary system.]] - rationale - gateway/security/canary.py
-- [[Run the canary verification system.      Args         pipeline SecurityPipelin]] - rationale - gateway/security/canary.py
-- [[Verify canary message contains the expected fake PII.]] - rationale - gateway/tests/test_canary.py
-- [[canary.py]] - code - gateway/security/canary.py
-- [[run_canary()]] - code - gateway/security/canary.py
-- [[test_canary.py]] - code - gateway/tests/test_canary.py
-- [[test_canary_fails_without_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_message_contains_fake_pii()]] - code - gateway/tests/test_canary.py
-- [[test_canary_passes_with_pipeline()]] - code - gateway/tests/test_canary.py
-- [[test_canary_result_serialization()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_audit_chain()]] - code - gateway/tests/test_canary.py
-- [[test_canary_verifies_pii_stripping()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_healthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[test_canary_with_unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
-- [[unhealthy_forwarder()]] - code - gateway/tests/test_canary.py
+- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_normalization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
+- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
+- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
+- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
+- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
+- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting when description is normalized.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
+- [[approval_hardening.py]] - code - gateway/security/approval_hardening.py
+- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,9 +45,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 11 edges to [[_COMMUNITY_KeyRotationManager]]
+- 7 edges to [[_COMMUNITY_Canvas Skill]]
+- 6 edges to [[_COMMUNITY_MCPServerConfig]]
+- 1 edge to [[_COMMUNITY__build_image_targets]]
 
 ## Top bridge nodes
-- [[test_canary.py]] - degree 11, connects to 2 communities
-- [[unhealthy_forwarder()]] - degree 3, connects to 1 community
+- [[test_approval_hardening.py]] - degree 8, connects to 3 communities
+- [[DeceptionDetection]] - degree 18, connects to 2 communities
+- [[DeniedRequest]] - degree 9, connects to 2 communities
+- [[TestApprovalHardeningConfig]] - degree 8, connects to 2 communities
+- [[TestDeceptionDetection]] - degree 8, connects to 2 communities

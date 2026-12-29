@@ -13,7 +13,7 @@ members: 13
 - [[Function Details_20]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Key Classes  Functions_23]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Purpose_30]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[Related_31]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[Responsibilities_25]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[compose_generator.py_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
 - [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md

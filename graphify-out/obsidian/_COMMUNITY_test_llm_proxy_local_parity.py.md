@@ -85,13 +85,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_EncryptedStore]]
-- 5 edges to [[_COMMUNITY_FileSandbox]]
+- 26 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 7 edges to [[_COMMUNITY_EncryptedStore]]
+- 6 edges to [[_COMMUNITY_A2APolicyEngine]]
 - 2 edges to [[_COMMUNITY_Morning Checklist (5 minutes)]]
 
 ## Top bridge nodes
+- [[test_slack_proxy.py]] - degree 10, connects to 3 communities
 - [[_make_proxy()_2]] - degree 36, connects to 2 communities
 - [[TestOwnerChannelFiltering]] - degree 14, connects to 2 communities
 - [[TestProxyOutbound]] - degree 12, connects to 2 communities
 - [[TestSocketModeRelay]] - degree 10, connects to 2 communities
-- [[TestMultiFieldOutboundScanning]] - degree 10, connects to 2 communities

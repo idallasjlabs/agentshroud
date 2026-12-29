@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "Canvas Skill"
+community: "Production Safety Checklist (SKILL)"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # TestToolResultPIIConfig
@@ -24,4 +24,4 @@ tags:
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

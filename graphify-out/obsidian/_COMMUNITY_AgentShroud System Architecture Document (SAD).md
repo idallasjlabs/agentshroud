@@ -20,7 +20,7 @@ members: 17
 - [[OAuthSecurityValidator.validate_request(req)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 - [[OAuthSecurityValidator.verify_pkce(verifier, challenge, method)]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 - [[Purpose_54]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
-- [[Related_56]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
+- [[Related_55]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 - [[Responsibilities_49]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 - [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md
 - [[oauth_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/oauth_security.py.md

@@ -12,6 +12,8 @@ tags:
 # test_collaborator_tracker.py
 
 ## Connections
+- [[CollaboratorActivityTracker]] - `imports` [EXTRACTED]
+- [[WebhookReceiver]] - `imports` [EXTRACTED]
 - [[log_file()]] - `contains` [EXTRACTED]
 - [[test_collaborator_entry_has_is_owner_false()]] - `contains` [EXTRACTED]
 - [[test_correlation_id_absent_when_not_provided()]] - `contains` [EXTRACTED]

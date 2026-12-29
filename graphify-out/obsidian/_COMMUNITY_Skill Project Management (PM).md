@@ -1,35 +1,16 @@
 ---
 type: community
-members: 22
+members: 3
 ---
 
 # Skill: Project Management (PM)
 
-**Members:** 22 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[ADR-007 Zero-Config Security]] - concept - docs/architecture/adr/ADR-007-zero-config-security.md
-- [[AgentShroud Deployment Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Apple Containers (macOS)]] - document - docs/architecture/deployment-diagram.md
-- [[Cloud Provider Secrets]] - document - docs/architecture/deployment-diagram.md
-- [[DNS Routing Configuration]] - document - docs/architecture/deployment-diagram.md
-- [[Default Port Allocation]] - document - docs/architecture/deployment-diagram.md
-- [[Deployment Validation]] - document - docs/architecture/deployment-diagram.md
-- [[Docker Runtime]] - document - docs/architecture/deployment-diagram.md
-- [[Docker Secrets]] - document - docs/architecture/deployment-diagram.md
-- [[HashiCorp Vault Integration]] - document - docs/architecture/deployment-diagram.md
-- [[Multi-Instance Support]] - document - docs/architecture/deployment-diagram.md
-- [[Multi-Runtime Support_1]] - document - docs/architecture/deployment-diagram.md
-- [[Network Topology]] - document - docs/architecture/deployment-diagram.md
-- [[Overview_2]] - document - docs/architecture/deployment-diagram.md
-- [[Persistent Storage Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Podman Support]] - document - docs/architecture/deployment-diagram.md
-- [[Port Mappings and Auto-Detection]] - document - docs/architecture/deployment-diagram.md
-- [[Secrets Management Integration]] - document - docs/architecture/deployment-diagram.md
-- [[Three-Network Architecture]] - document - docs/architecture/deployment-diagram.md
-- [[Volume Mounts and Secrets Management]] - document - docs/architecture/deployment-diagram.md
-- [[Zero-Configuration Deployment]] - document - docs/architecture/deployment-diagram.md
-- [[deployment-diagram]] - document - docs/architecture/deployment-diagram.md
+- [[CVE Mitigation Details]] - document - docs/security/security-architecture.md
+- [[CVE-2026-22708 AI Agent Container Escape via Prompt Injection]] - document - docs/security/security-architecture.md
+- [[CVE-2026-25253 PII Exfiltration via DNS Tunneling]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Athena — Knowledge Distiller]]
+- 1 edge to [[_COMMUNITY_Skill MCP Doctor (MCPM-DOCTOR)]]
 
 ## Top bridge nodes
-- [[AgentShroud Deployment Architecture]] - degree 8, connects to 1 community
+- [[CVE Mitigation Details]] - degree 3, connects to 1 community

@@ -18,6 +18,8 @@ tags:
 - [[ResourceLimits]] - `references` [EXTRACTED]
 - [[Setup resource guard with custom limits.]] - `rationale_for` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[resource_guard.py]] - `contains` [EXTRACTED]
+- [[test_resource_guard_wiring.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyDashboard

@@ -1,14 +1,14 @@
 ---
 source_file: "firmware/voice-terminal/test/test_playback_state/stubs/audio.h"
 type: "code"
-community: "Containers startup order: agentshroud-gateway st"
+community: "Browser Fetch Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Containers_startup_order_agentshroud-gateway_st
+  - community/Browser_Fetch_Skill
 ---
 
 # audio.h
 
-#graphify/code #graphify/EXTRACTED #community/Containers_startup_order_agentshroud-gateway_st
+#graphify/code #graphify/EXTRACTED #community/Browser_Fetch_Skill

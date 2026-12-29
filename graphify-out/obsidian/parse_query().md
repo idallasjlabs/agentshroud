@@ -22,5 +22,6 @@ tags:
 - [[Extract domain name and query type from a DNS query packet.      Returns (domai]] - `rationale_for` [EXTRACTED]
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
 - [[parse_domain_name()]] - `calls` [EXTRACTED]
+- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

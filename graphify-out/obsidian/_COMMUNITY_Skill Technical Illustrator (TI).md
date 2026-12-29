@@ -46,8 +46,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TrustManager]]
+- 3 edges to [[_COMMUNITY_test_e2e.py]]
 
 ## Top bridge nodes
+- [[test_soc_egress_endpoints.py]] - degree 25, connects to 1 community
 - [[test_manage_soc_events_endpoint()]] - degree 2, connects to 1 community
 - [[test_manage_soc_report_endpoint()]] - degree 2, connects to 1 community

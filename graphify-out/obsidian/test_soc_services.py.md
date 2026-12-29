@@ -1,19 +1,23 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "EgressFilterConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/EgressFilterConfig
 ---
 
 # test_soc_services.py
 
 ## Connections
+- [[HealthStatus]] - `imports` [EXTRACTED]
+- [[ServiceDescriptor]] - `imports` [EXTRACTED]
+- [[ServiceManager]] - `imports` [EXTRACTED]
+- [[ServiceStatus]] - `imports` [EXTRACTED]
 - [[TestServiceDescriptorDefaults]] - `contains` [EXTRACTED]
 - [[TestServiceManagerGetLogs]] - `contains` [EXTRACTED]
 - [[TestServiceManagerImport]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

@@ -19,5 +19,6 @@ tags:
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[aggregate_results()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/load_config

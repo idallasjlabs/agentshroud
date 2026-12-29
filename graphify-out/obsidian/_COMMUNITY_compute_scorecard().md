@@ -1,30 +1,35 @@
 ---
 type: community
-members: 17
+members: 22
 ---
 
 # compute_scorecard()
 
-**Members:** 17 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
-- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
-- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
-- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
-- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
-- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
-- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
-- [[guard()_1]] - code - gateway/tests/test_context_integrity.py
-- [[scorer()]] - code - gateway/tests/test_context_integrity.py
-- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
+- [[.test_admin_allowed_at_trust_3()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_denied_at_trust_2()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_admin_private_tool_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_exec_denied_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_dot_search_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_memory_get_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_overrides_patterns()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_privacy_policy_status_when_missing_file()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_allowed_for_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_agentshroud_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_gateway_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_memory_subpath()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_nested_private_reference()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_non_owner()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_session_store_path()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_data_parameter_denied_for_workspace_contributor_logs()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_private_redaction_event_summary()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_read_tool_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_allowed_at_trust_1()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_write_tool_denied_at_trust_0()]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestToolPermission]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_session-prompt-setup.sh]]
-- 2 edges to [[_COMMUNITY_test_forward_stream.py]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 7 edges to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 
 ## Top bridge nodes
-- [[TestContextIntegrityScorer]] - degree 11, connects to 3 communities
-- [[_make_segment()]] - degree 7, connects to 1 community
-- [[scorer()]] - degree 2, connects to 1 community
-- [[guard()_1]] - degree 2, connects to 1 community
+- [[TestToolPermission]] - degree 27, connects to 2 communities
+- [[.test_privacy_policy_overrides_patterns()]] - degree 2, connects to 1 community
+- [[.test_privacy_policy_status_when_missing_file()]] - degree 2, connects to 1 community

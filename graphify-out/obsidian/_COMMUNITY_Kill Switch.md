@@ -1,29 +1,23 @@
 ---
 type: community
-members: 16
+members: 10
 ---
 
 # Kill Switch
 
-**Members:** 16 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[.test_bots_backward_compat_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_no_config_returns_synthetic_entry()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_correct_structure()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_bots_returns_default_true_on_default_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
-- [[.test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
-- [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Return the list of registered bots. Falls back to backward-compat OpenClaw defau]] - rationale - gateway/soc/router.py
-- [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
-- [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
-- [[_make_m6_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[list_bots()]] - code - gateway/soc/router.py
+- [[._hash_content()]] - code - gateway/ingest_api/ledger.py
+- [[.get_entry()]] - code - gateway/ingest_api/ledger.py
+- [[.query()]] - code - gateway/ingest_api/ledger.py
+- [[.record()]] - code - gateway/ingest_api/ledger.py
+- [[Create a new ledger entry          Args             source Source identifier (]] - rationale - gateway/ingest_api/ledger.py
+- [[Fetch a single ledger entry by ID          Args             entry_id Entry UUI]] - rationale - gateway/ingest_api/ledger.py
+- [[LedgerEntry]] - code - gateway/ingest_api/ledger.py
+- [[LedgerQueryResponse]] - code - gateway/ingest_api/ledger.py
+- [[Query ledger entries with pagination and filters          Args             page]] - rationale - gateway/ingest_api/ledger.py
+- [[SHA-256 hash of content string          Args             content Text to hash]] - rationale - gateway/ingest_api/ledger.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_TrustManager]]
-- 4 edges to [[_COMMUNITY_load_config()]]
-- 3 edges to [[_COMMUNITY_AgentTarget]]
-- 2 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
-- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 6 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[list_bots()]] - degree 13, connects to 2 communities
-- [[.test_returns_default_when_config_is_none()]] - degree 4, connects to 2 communities
-- [[.test_security_events_filters_by_bot_id()]] - degree 4, connects to 2 communities
-- [[.test_security_events_nonexistent_bot_returns_empty_not_404()]] - degree 4, connects to 2 communities
-- [[TestBotSelectorFrontend]] - degree 11, connects to 1 community
+- [[LedgerEntry]] - degree 6, connects to 2 communities
+- [[LedgerQueryResponse]] - degree 4, connects to 2 communities
+- [[.record()]] - degree 4, connects to 1 community
+- [[.query()]] - degree 4, connects to 1 community
+- [[.get_entry()]] - degree 3, connects to 1 community

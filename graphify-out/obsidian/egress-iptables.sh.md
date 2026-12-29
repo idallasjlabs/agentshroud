@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/egress-iptables.sh"
 type: "code"
-community: "branding/README.md"
+community: "1Password Vault Sharing Instructions"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/branding/READMEmd
+  - community/1Password_Vault_Sharing_Instructions
 ---
 
 # egress-iptables.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[egress-iptables.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/branding/READMEmd
+#graphify/code #graphify/EXTRACTED #community/1Password_Vault_Sharing_Instructions

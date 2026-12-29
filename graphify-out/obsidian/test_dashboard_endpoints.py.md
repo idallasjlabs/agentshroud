@@ -12,6 +12,8 @@ tags:
 # test_dashboard_endpoints.py
 
 ## Connections
+- [[AlertStore]] - `imports` [EXTRACTED]
+- [[LogBuffer]] - `imports` [EXTRACTED]
 - [[auth_headers()_1]] - `contains` [EXTRACTED]
 - [[client()_5]] - `contains` [EXTRACTED]
 - [[test_alert_store_push_and_summary()]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 77
 ---
 
 # test_playback_state.c
 
-**Members:** 71 nodes
+**Members:** 77 nodes
 
 ## Members
 - [[.__init__()_100]] - code - gateway/security/intel_report.py
@@ -51,11 +51,17 @@ members: 71
 - [[.verify_chain()_2]] - code - gateway/security/intel_report.py
 - [[.verify_integrity()]] - code - gateway/security/intel_report.py
 - [[A single competitor record in a competitive intel report.]] - rationale - gateway/security/intel_report.py
+- [[A verified source backing a competitor claim.      A Citation is only created by]] - rationale - gateway/security/intel_report.py
+- [[Citation]] - code - gateway/security/citation_verifier.py
+- [[Citation_1]] - code - gateway/security/intel_report.py
+- [[CompetitiveIntelReport]] - code - gateway/security/citation_verifier.py
 - [[CompetitiveIntelReport_1]] - code - gateway/security/intel_report.py
 - [[CompetitiveIntelReport_2]] - code - gateway/tests/test_intel_pipeline.py
+- [[CompetitorEntry]] - code - gateway/security/citation_verifier.py
 - [[CompetitorEntry_1]] - code - gateway/security/intel_report.py
 - [[Compute SHA-256 over the canonical content fields of a report.      Fields inclu]] - rationale - gateway/security/intel_report.py
 - [[Derive content_hash from the canonical content fields.          Only computed wh]] - rationale - gateway/security/intel_report.py
+- [[Fetcher]] - code - gateway/security/citation_verifier.py
 - [[If the previous report file is corrupt, save must not raise.]] - rationale - gateway/tests/test_intel_pipeline.py
 - [[IntelReportStore]] - code - gateway/security/intel_report.py
 - [[IntelReportStore_1]] - code - gateway/tests/test_intel_pipeline.py
@@ -88,17 +94,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 8 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
-- 6 edges to [[_COMMUNITY_ServiceManager]]
-- 3 edges to [[_COMMUNITY_Community 1996]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 27 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 10 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 7 edges to [[_COMMUNITY_ServiceManager]]
+- 4 edges to [[_COMMUNITY_Community 1996]]
+- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_discover_upstream_versions.py]]
 - 1 edge to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_SSHProxy]]
 
 ## Top bridge nodes
-- [[IntelReportStore]] - degree 34, connects to 4 communities
-- [[CompetitiveIntelReport_1]] - degree 31, connects to 3 communities
-- [[CompetitorEntry_1]] - degree 20, connects to 3 communities
-- [[citation_verifier.py]] - degree 6, connects to 3 communities
-- [[ReportIntegrityError]] - degree 10, connects to 1 community
+- [[IntelReportStore]] - degree 37, connects to 4 communities
+- [[CompetitiveIntelReport_1]] - degree 34, connects to 3 communities
+- [[CompetitorEntry_1]] - degree 22, connects to 3 communities
+- [[Citation_1]] - degree 11, connects to 3 communities
+- [[citation_verifier.py]] - degree 10, connects to 3 communities

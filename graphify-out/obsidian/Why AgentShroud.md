@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "system-requirements.md"
+community: "mcp_oauth_preflight.py"
 location: "L385"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/system-requirementsmd
+  - community/mcp_oauth_preflightpy
 ---
 
 # Why AgentShroud
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud vs Unprotected Agent]] - `contains` [EXTRACTED]
 - [[Core Objectives]] - `contains` [EXTRACTED]
-- [[README_2]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/system-requirementsmd
+#graphify/document #graphify/EXTRACTED #community/mcp_oauth_preflightpy

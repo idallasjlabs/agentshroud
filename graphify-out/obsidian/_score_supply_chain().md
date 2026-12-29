@@ -20,5 +20,6 @@ tags:
 - [[get_sbom()]] - `calls` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomou

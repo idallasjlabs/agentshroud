@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "rationale"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L43"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # Top-level SSH proxy configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SSHConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

@@ -12,6 +12,11 @@ tags:
 # test_egress_approval.py
 
 ## Connections
+- [[ApprovalMode]] - `imports` [EXTRACTED]
+- [[ApprovalResult]] - `imports` [EXTRACTED]
+- [[EgressApprovalQueue]] - `imports` [EXTRACTED]
+- [[EgressRequest]] - `imports` [EXTRACTED]
+- [[RiskLevel]] - `imports` [EXTRACTED]
 - [[TestEgressApprovalAPI]] - `contains` [EXTRACTED]
 - [[TestEgressApprovalQueue]] - `contains` [EXTRACTED]
 

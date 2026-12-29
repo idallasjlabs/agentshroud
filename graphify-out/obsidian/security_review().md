@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "TestSecurityFeatures"
+community: "trivy_report.py"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSecurityFeatures
+  - community/trivy_reportpy
 ---
 
 # security_review()
@@ -20,6 +20,8 @@ tags:
 - [[agentshroud_manager.py]] - `contains` [EXTRACTED]
 - [[downgrade()]] - `calls` [EXTRACTED]
 - [[review_version()]] - `calls` [EXTRACTED]
+- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
 - [[upgrade()]] - `calls` [EXTRACTED]
+- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSecurityFeatures
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

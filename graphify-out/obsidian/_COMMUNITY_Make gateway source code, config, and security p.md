@@ -12,7 +12,7 @@ members: 17
 - [[Function Details_40]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 - [[Key Classes  Functions_43]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 - [[Purpose_50]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
-- [[Related_52]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
+- [[Related_51]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 - [[Responsibilities_45]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 - [[Threat Model_16]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md
 - [[calculate_overall_score(summaries)]] - document - docs/vault/02 - Modules/Security Modules/health_report.py.md

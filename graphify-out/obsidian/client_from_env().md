@@ -20,5 +20,6 @@ tags:
 - [[Build SCLClient from args or environment variables.]] - `rationale_for` [EXTRACTED]
 - [[SCLClient]] - `references` [EXTRACTED]
 - [[client.py]] - `contains` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Function_Details

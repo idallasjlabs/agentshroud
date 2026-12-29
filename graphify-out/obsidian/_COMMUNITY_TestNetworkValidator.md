@@ -30,14 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_EncryptedStore]]
+- 4 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 3 edges to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
 - 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
 - [[TestHermesDashboardWsProxy]] - degree 11, connects to 2 communities
-- [[hermes_dashboard_ws_proxy()]] - degree 9, connects to 1 community
+- [[hermes_dashboard_ws_proxy()]] - degree 10, connects to 2 communities
 - [[._mock_websocket()]] - degree 8, connects to 1 community
 - [[.test_connects_to_bridge_port_with_ws_scheme_and_query()]] - degree 5, connects to 1 community
 - [[.test_encoded_slash_in_query_value_is_relayed()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "TestEgressTargetExtraction"
+community: "TestAuth"
 location: "L1222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTargetExtraction
+  - community/TestAuth
 ---
 
 # format_approvals_single_object()
@@ -15,4 +15,4 @@ tags:
 - [[format_approvals()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction
+#graphify/code #graphify/EXTRACTED #community/TestAuth

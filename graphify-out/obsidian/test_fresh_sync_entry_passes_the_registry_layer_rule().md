@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "TestFullAccessMiddlewareBypass"
+community: "ToolResultSanitizer"
 location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFullAccessMiddlewareBypass
+  - community/ToolResultSanitizer
 ---
 
 # test_fresh_sync_entry_passes_the_registry_layer_rule()
@@ -17,4 +17,4 @@ tags:
 - [[_load_sync_script()]] - `calls` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

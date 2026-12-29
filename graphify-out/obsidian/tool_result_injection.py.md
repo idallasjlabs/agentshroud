@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "GitGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/GitGuard
 ---
 
 # tool_result_injection.py
@@ -18,5 +18,7 @@ tags:
 - [[InjectionRule]] - `contains` [EXTRACTED]
 - [[InjectionSeverity]] - `contains` [EXTRACTED]
 - [[ToolResultInjectionScanner]] - `contains` [EXTRACTED]
+- [[normalize_input()]] - `imports` [EXTRACTED]
+- [[strip_markdown_exfil()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/GitGuard

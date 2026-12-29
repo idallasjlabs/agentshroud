@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "check_command()"
+community: "test_e2e.py"
 location: "L561"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_command
+  - community/test_e2epy
 ---
 
 # WebSocket
@@ -15,4 +15,4 @@ tags:
 - [[activity_websocket()]] - `references` [EXTRACTED]
 - [[egress_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_command
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

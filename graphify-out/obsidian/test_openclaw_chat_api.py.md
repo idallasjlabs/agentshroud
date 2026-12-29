@@ -1,19 +1,22 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "AgentShroud Color Palette"
+community: "AgentShroud Device Pairing Management"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Color_Palette
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # test_openclaw_chat_api.py
 
 ## Connections
+- [[AgentTarget]] - `imports` [EXTRACTED]
+- [[BotConfig]] - `imports` [EXTRACTED]
 - [[_bot()_1]] - `contains` [EXTRACTED]
 - [[_run_patch()]] - `contains` [EXTRACTED]
+- [[router.py]] - `imports_from` [EXTRACTED]
 - [[test_api_key_secret_rejects_non_secret_names()]] - `contains` [EXTRACTED]
 - [[test_canvas_proxy_refuses_openai_surface()]] - `contains` [EXTRACTED]
 - [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - `contains` [EXTRACTED]
@@ -25,4 +28,4 @@ tags:
 - [[test_register_bots_default_secret_name_unchanged()]] - `contains` [EXTRACTED]
 - [[test_register_bots_reads_named_secret()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Color_Palette
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

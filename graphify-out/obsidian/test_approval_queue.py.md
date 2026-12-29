@@ -1,17 +1,20 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "PipelineAction"
+community: "TestProcScans"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/TestProcScans
 ---
 
 # test_approval_queue.py
 
 ## Connections
+- [[ApprovalQueue]] - `imports` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
 - [[_HangingWebSocket]] - `contains` [EXTRACTED]
 - [[approval_queue()]] - `contains` [EXTRACTED]
 - [[queue_config()]] - `contains` [EXTRACTED]
@@ -40,4 +43,4 @@ tags:
 - [[test_websocket_connect()]] - `contains` [EXTRACTED]
 - [[test_websocket_disconnect()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

@@ -12,6 +12,9 @@ tags:
 # test_canary_tripwire.py
 
 ## Connections
+- [[CanaryConfig]] - `imports` [EXTRACTED]
+- [[CanaryTripwire]] - `imports` [EXTRACTED]
 - [[TestCanaryTripwire]] - `contains` [EXTRACTED]
+- [[TripwireResponse]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPInspector

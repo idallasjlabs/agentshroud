@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TrustManager"
+community: "AgentShroud -- USPTO Trademark Application"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/AgentShroud_--_USPTO_Trademark_Application
 ---
 
 # _make_ws()
@@ -21,4 +21,4 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application

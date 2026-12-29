@@ -12,6 +12,9 @@ tags:
 # test_http_proxy_coverage.py
 
 ## Connections
+- [[HTTPConnectProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
+- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[_CloseRaisesTargetWriter]] - `contains` [EXTRACTED]
 - [[_CloseRaisesWriter]] - `contains` [EXTRACTED]
 - [[_DummyTargetWriter_1]] - `contains` [EXTRACTED]

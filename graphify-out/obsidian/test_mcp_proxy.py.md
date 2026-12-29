@@ -12,6 +12,18 @@ tags:
 # test_mcp_proxy.py
 
 ## Connections
+- [[FindingType]] - `imports` [EXTRACTED]
+- [[MCPAuditTrail]] - `imports` [EXTRACTED]
+- [[MCPInspector]] - `imports` [EXTRACTED]
+- [[MCPPermissionManager]] - `imports` [EXTRACTED]
+- [[MCPProxy]] - `imports` [EXTRACTED]
+- [[MCPProxyConfig]] - `imports` [EXTRACTED]
+- [[MCPServerConfig]] - `imports` [EXTRACTED]
+- [[MCPToolCall]] - `imports` [EXTRACTED]
+- [[MCPToolConfig]] - `imports` [EXTRACTED]
+- [[MCPToolResult]] - `imports` [EXTRACTED]
+- [[MCPTransport]] - `imports` [EXTRACTED]
+- [[PermissionLevel]] - `imports` [EXTRACTED]
 - [[TestAllowDenyList]] - `contains` [EXTRACTED]
 - [[TestAuditQueries]] - `contains` [EXTRACTED]
 - [[TestAuditTrail]] - `contains` [EXTRACTED]
@@ -34,6 +46,7 @@ tags:
 - [[TestSensitiveOps]] - `contains` [EXTRACTED]
 - [[TestSuspiciousEncoding]] - `contains` [EXTRACTED]
 - [[TestThreatLevelCalc]] - `contains` [EXTRACTED]
+- [[ThreatLevel]] - `imports` [EXTRACTED]
 - [[audit()]] - `contains` [EXTRACTED]
 - [[config()_3]] - `contains` [EXTRACTED]
 - [[inspector()]] - `contains` [EXTRACTED]

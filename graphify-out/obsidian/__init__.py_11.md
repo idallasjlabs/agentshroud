@@ -1,14 +1,14 @@
 ---
 source_file: "gateway/skills/__init__.py"
 type: "code"
-community: "Voice Gateway Service (STT/TTS WebSocket Bridge "
+community: "text_control_center.py / agentshroud_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Voice_Gateway_Service_STT/TTS_WebSocket_Bridge_
+  - community/text_control_centerpy_/_agentshroud_managerpy
 ---
 
 # __init__.py
 
-#graphify/code #graphify/EXTRACTED #community/Voice_Gateway_Service_STT/TTS_WebSocket_Bridge_
+#graphify/code #graphify/EXTRACTED #community/text_control_centerpy_/_agentshroud_managerpy

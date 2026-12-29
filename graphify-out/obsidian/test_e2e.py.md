@@ -12,6 +12,9 @@ tags:
 # test_e2e.py
 
 ## Connections
+- [[EventBus]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
 - [[client()_6]] - `contains` [EXTRACTED]
 - [[test_dashboard_requires_auth()_1]] - `contains` [EXTRACTED]
 - [[test_dashboard_returns_html()]] - `contains` [EXTRACTED]

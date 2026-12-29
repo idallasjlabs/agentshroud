@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "TrustManager"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/TrustManager
 ---
 
 # test_lifespan_initialization()
@@ -15,4 +15,4 @@ tags:
 - [[Test FastAPI lifespan initialization]] - `rationale_for` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

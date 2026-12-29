@@ -1,27 +1,19 @@
 ---
 type: community
-members: 14
+members: 6
 ---
 
 # test_hermes_cron_seed.py
 
-**Members:** 14 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
-- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
-- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
-- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
-- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
-- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
-- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
-- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
-- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_clamav_binary_not_found()]] - code - gateway/tests/test_security_audit.py
+- [[.test_run_not_found()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_update_db_not_found()]] - code - gateway/tests/test_security_toolchain.py
+- [[Run ClamAV scan and return parsed results.      Args         target Directory]] - rationale - gateway/security/clamav_scanner.py
+- [[TestClamAVRun]] - code - gateway/tests/test_security_toolchain.py
+- [[run_clamscan()]] - code - gateway/security/clamav_scanner.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_AgentRegistry]]
+- 4 edges to [[_COMMUNITY_Function Details]]
+- 2 edges to [[_COMMUNITY_api.py]]
+- 2 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_Resources]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[TestSubscriptionFilter]] - degree 9, connects to 1 community
-- [[._matches()]] - degree 8, connects to 1 community
-- [[TestSOCWebSocketHandlerImport]] - degree 4, connects to 1 community
-- [[SOCWebSocketHandler_2]] - degree 4, connects to 1 community
-- [[test_soc_websocket.py]] - degree 3, connects to 1 community
+- [[run_clamscan()]] - degree 10, connects to 5 communities
+- [[TestClamAVRun]] - degree 4, connects to 2 communities
+- [[.test_clamav_binary_not_found()]] - degree 2, connects to 1 community
+- [[.test_update_db_not_found()]] - degree 2, connects to 1 community

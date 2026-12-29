@@ -14,7 +14,6 @@ members: 96
 - [[.test_resolves_openclaw_to_the_convention_default()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_unknown_bot_id_falls_back_to_the_naive_guess()]] - code - gateway/tests/test_web_api_coverage.py
 - [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - rationale - gateway/web/api.py
-- [[Aggregate security report.]] - rationale - gateway/web/api.py
 - [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
 - [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
 - [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
@@ -23,7 +22,6 @@ members: 96
 - [[Create a short-lived WebSocket-only token for management endpoints.]] - rationale - gateway/web/api.py
 - [[Emergency kill switch freeze, shutdown, or disconnect.]] - rationale - gateway/web/api.py
 - [[Export current configuration.]] - rationale - gateway/web/api.py
-- [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
 - [[Get current configuration.]] - rationale - gateway/web/api.py
 - [[Get the active container engine.]] - rationale - gateway/web/api.py
 - [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
@@ -50,6 +48,8 @@ members: 96
 - [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
 - [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
 - [[RuntimeError]] - code
+- [[Serve the main dashboard page.]] - rationale - gateway/web/management.py
+- [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
 - [[SkillGuardBlocked]] - code - gateway/web/api.py
 - [[Start a specific service container.]] - rationale - gateway/web/api.py
 - [[Stop a specific service container.]] - rationale - gateway/web/api.py
@@ -78,6 +78,8 @@ members: 96
 - [[check_agentshroud_updates()]] - code - gateway/web/api.py
 - [[check_bot_updates()]] - code - gateway/web/api.py
 - [[check_openclaw_updates()]] - code - gateway/web/api.py
+- [[dashboard()]] - code - gateway/web/management.py
+- [[dashboard_main()]] - code - gateway/web/management.py
 - [[execute_killswitch()]] - code - gateway/web/api.py
 - [[export_config()]] - code - gateway/web/api.py
 - [[get_competitive_intel()]] - code - gateway/web/api.py
@@ -85,7 +87,6 @@ members: 96
 - [[get_config()_1]] - code - gateway/web/api.py
 - [[get_logs()_1]] - code - gateway/web/api.py
 - [[get_mode()]] - code - gateway/web/api.py
-- [[get_status()]] - code - gateway/web/api.py
 - [[import_config()]] - code - gateway/web/api.py
 - [[killswitch()]] - code - gateway/web/api.py
 - [[rebuild()]] - code - gateway/web/api.py
@@ -93,7 +94,6 @@ members: 96
 - [[rollback_agentshroud()]] - code - gateway/web/api.py
 - [[rollback_bot()]] - code - gateway/web/api.py
 - [[rollback_openclaw()]] - code - gateway/web/api.py
-- [[security_report()]] - code - gateway/web/api.py
 - [[skills_reload()]] - code - gateway/web/api.py
 - [[start_service()_1]] - code - gateway/web/api.py
 - [[stop_service()_2]] - code - gateway/web/api.py
@@ -113,31 +113,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 11 edges to [[_COMMUNITY_AgentTarget]]
-- 11 edges to [[_COMMUNITY_Community 1996]]
-- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 6 edges to [[_COMMUNITY_test_playback_state.c]]
-- 5 edges to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
+- 17 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 14 edges to [[_COMMUNITY_Community 1996]]
+- 13 edges to [[_COMMUNITY_AgentTarget]]
+- 10 edges to [[_COMMUNITY_FetchOutcome]]
+- 8 edges to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
+- 7 edges to [[_COMMUNITY_test_playback_state.c]]
 - 3 edges to [[_COMMUNITY_discover_upstream_versions.py]]
-- 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 2 edges to [[_COMMUNITY_SecurityConfig]]
+- 2 edges to [[_COMMUNITY_PermissionLevel]]
+- 2 edges to [[_COMMUNITY_Community 1662]]
+- 2 edges to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 2 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 - 1 edge to [[_COMMUNITY__t()]]
 - 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
 - 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
 - 1 edge to [[_COMMUNITY_StdioConnection]]
-- 1 edge to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
-- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
-- 1 edge to [[_COMMUNITY__sync()]]
-- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
-- 1 edge to [[_COMMUNITY_test_llm_proxy.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
-- 1 edge to [[_COMMUNITY_alert_dispatcher.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 1 edge to [[_COMMUNITY_apple_engine.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[api.py]] - degree 58, connects to 9 communities
+- [[api.py]] - degree 73, connects to 15 communities
+- [[KillSwitchError]] - degree 9, connects to 3 communities
 - [[SkillGuardBlocked]] - degree 8, connects to 3 communities
-- [[Path_52]] - degree 8, connects to 3 communities
 - [[ConfigUpdate]] - degree 7, connects to 3 communities
-- [[get_status()]] - degree 7, connects to 3 communities
+- [[RuntimeError]] - degree 6, connects to 3 communities

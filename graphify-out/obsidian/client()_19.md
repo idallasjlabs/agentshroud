@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_v1_models_synthetic.py"
 type: "code"
-community: "3. Security Controls"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/3_Security_Controls
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # client()
@@ -16,4 +16,4 @@ tags:
 - [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - `rationale_for` [EXTRACTED]
 - [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/3_Security_Controls
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

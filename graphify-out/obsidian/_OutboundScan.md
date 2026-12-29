@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "code"
-community: "TrustManager"
+community: "DifferentialPIIDetector"
 location: "L393"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/DifferentialPIIDetector
 ---
 
 # _OutboundScan
@@ -22,4 +22,4 @@ tags:
 - [[Result of the shared outbound text security scan.      processed a scan path (c]] - `rationale_for` [EXTRACTED]
 - [[telegram_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/DifferentialPIIDetector

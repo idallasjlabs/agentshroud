@@ -1,12 +1,12 @@
 ---
 source_file: "docker/upgrade.sh"
 type: "code"
-community: "SSH Config"
+community: "BlockingPipeline"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSH_Config
+  - community/BlockingPipeline
 ---
 
 # upgrade.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[upgrade.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSH_Config
+#graphify/code #graphify/EXTRACTED #community/BlockingPipeline

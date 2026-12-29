@@ -26,5 +26,6 @@ tags:
 - [[get_openscap_summary()]] - `calls` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/scan

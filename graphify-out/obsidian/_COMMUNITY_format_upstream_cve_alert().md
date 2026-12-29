@@ -39,9 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
+- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 
 ## Top bridge nodes
-- [[TestSSRFDetection]] - degree 22, connects to 3 communities
+- [[TestSSRFDetection]] - degree 22, connects to 2 communities

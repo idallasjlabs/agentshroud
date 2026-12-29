@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "make_event()"
+community: "Skill: Mindmap Architect (MM)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # test_edge_descriptors.py
@@ -21,5 +21,6 @@ tags:
 - [[TestSigningCli]] - `contains` [EXTRACTED]
 - [[_keypair()]] - `contains` [EXTRACTED]
 - [[_sign()]] - `contains` [EXTRACTED]
+- [[descriptors.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

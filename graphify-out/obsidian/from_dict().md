@@ -19,5 +19,6 @@ tags:
 - [[_map_severity()]] - `calls` [EXTRACTED]
 - [[event_adapter.py]] - `contains` [EXTRACTED]
 - [[get_security_alerts()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have

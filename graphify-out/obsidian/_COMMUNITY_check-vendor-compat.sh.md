@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TestScoreLoggingMonitoring]]
+- 7 edges to [[_COMMUNITY_Seccomp Profiles]]
 - 1 edge to [[_COMMUNITY_Available MCP Servers]]
 
 ## Top bridge nodes

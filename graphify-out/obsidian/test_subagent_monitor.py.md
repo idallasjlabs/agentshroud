@@ -12,6 +12,9 @@ tags:
 # test_subagent_monitor.py
 
 ## Connections
+- [[SubagentEventType]] - `imports` [EXTRACTED]
+- [[SubagentMonitor]] - `imports` [EXTRACTED]
+- [[SubagentMonitorConfig]] - `imports` [EXTRACTED]
 - [[TestAuditTrail_2]] - `contains` [EXTRACTED]
 - [[TestConcurrentLimits]] - `contains` [EXTRACTED]
 - [[TestKillSwitch]] - `contains` [EXTRACTED]

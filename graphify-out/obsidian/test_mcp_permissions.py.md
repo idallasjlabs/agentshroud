@@ -12,6 +12,11 @@ tags:
 # test_mcp_permissions.py
 
 ## Connections
+- [[MCPPermissionManager]] - `imports` [EXTRACTED]
+- [[MCPProxyConfig]] - `imports` [EXTRACTED]
+- [[MCPServerConfig]] - `imports` [EXTRACTED]
+- [[MCPToolConfig]] - `imports` [EXTRACTED]
+- [[PermissionLevel]] - `imports` [EXTRACTED]
 - [[TestCheckAll]] - `contains` [EXTRACTED]
 - [[TestInferPermission]] - `contains` [EXTRACTED]
 - [[TestPermissionLevel]] - `contains` [EXTRACTED]

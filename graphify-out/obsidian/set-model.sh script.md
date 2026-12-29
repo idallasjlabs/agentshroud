@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/set-model.sh"
 type: "code"
-community: "Findings"
+community: "asb"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Findings
+  - community/asb
 ---
 
 # set-model.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[set-model.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Findings
+#graphify/code #graphify/EXTRACTED #community/asb

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "code"
-community: "WebhookReceiver"
+community: "Path"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/Path
 ---
 
 # mcp_config.py
@@ -18,8 +18,9 @@ tags:
 - [[MCPToolConfig]] - `contains` [EXTRACTED]
 - [[MCPTransport]] - `contains` [EXTRACTED]
 - [[PermissionLevel]] - `contains` [EXTRACTED]
-- [[__init__.py_8]] - `imports_from` [EXTRACTED]
+- [[__init__.py_8]] - `re_exports` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/code #graphify/EXTRACTED #community/Path

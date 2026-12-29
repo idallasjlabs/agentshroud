@@ -12,6 +12,8 @@ tags:
 # test_filter_xml_blocks.py
 
 ## Connections
+- [[PIIConfig]] - `imports` [EXTRACTED]
+- [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[sanitizer()_3]] - `contains` [EXTRACTED]
 - [[test_collapses_excessive_newlines()]] - `contains` [EXTRACTED]
 - [[test_does_not_filter_normal_text()]] - `contains` [EXTRACTED]

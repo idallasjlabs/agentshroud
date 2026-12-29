@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/multi-host-test.sh"
 type: "code"
-community: "AgentShroud -- USPTO Provisional Patent Applicat"
+community: "Backup & Restore Runbook — AgentShroud"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_--_USPTO_Provisional_Patent_Applicat
+  - community/Backup__Restore_Runbook__AgentShroud
 ---
 
 # multi-host-test.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[multi-host-test.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Provisional_Patent_Applicat
+#graphify/code #graphify/EXTRACTED #community/Backup__Restore_Runbook__AgentShroud

@@ -28,13 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_CollaboratorGreeter]]
+- 6 edges to [[_COMMUNITY_CollaboratorGreeter]]
+- 4 edges to [[_COMMUNITY_start-agentshroud.sh]]
 - 3 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
-- 2 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 2 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
 - 2 edges to [[_COMMUNITY_AgentShroud Operations Cheat Sheet]]
-- 1 edge to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 1 edge to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
+- [[test_key_rotation.py]] - degree 16, connects to 7 communities
 - [[TestCredentialRotationPolicy]] - degree 9, connects to 4 communities
-- [[test_key_rotation.py]] - degree 9, connects to 3 communities
 - [[.test_default_policy_values()]] - degree 3, connects to 1 community

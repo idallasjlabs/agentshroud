@@ -55,13 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_gen.py]]
-- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[_make_pipeline()_3]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
-- [[RateLimitGuard]] - degree 23, connects to 1 community
-- [[RateLimitConfig]] - degree 19, connects to 1 community
-- [[FakeClock_1]] - degree 8, connects to 1 community
+- [[RateLimitGuard]] - degree 25, connects to 1 community
+- [[RateLimitConfig]] - degree 21, connects to 1 community
+- [[test_rate_limit_guard.py]] - degree 21, connects to 1 community

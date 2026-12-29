@@ -27,3 +27,11 @@ members: 12
 TABLE source_file, type FROM #community/SecureBrowser
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_ModeRequest]]
+- 1 edge to [[_COMMUNITY_Mode A — Single task]]
+- 1 edge to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+
+## Top bridge nodes
+- [[stt.py]] - degree 9, connects to 3 communities

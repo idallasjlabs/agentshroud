@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "TestScoreIncidentResponse"
+community: "StdioConnection"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScoreIncidentResponse
+  - community/StdioConnection
 ---
 
 # _insert_into_list()
@@ -19,4 +19,4 @@ tags:
 - [[render()]] - `calls` [INFERRED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScoreIncidentResponse
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

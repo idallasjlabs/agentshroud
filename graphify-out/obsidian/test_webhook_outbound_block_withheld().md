@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "CollaboratorActivityTracker"
+community: "test_trust_manager.py"
 location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/test_trust_managerpy
 ---
 
 # test_webhook_outbound_block_withheld()
@@ -18,4 +18,4 @@ tags:
 - [[_StubForwarder_2]] - `calls` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

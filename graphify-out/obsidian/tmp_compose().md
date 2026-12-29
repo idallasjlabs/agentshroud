@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "Validation Runner Specialist"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Validation_Runner_Specialist
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # tmp_compose()
@@ -18,4 +18,4 @@ tags:
 - [[Path_41]] - `references` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Validation_Runner_Specialist
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

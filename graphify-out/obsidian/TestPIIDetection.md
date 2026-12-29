@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "AgentShroud Red Team Adversarial Tester"
+community: "test_soc_bots.py"
 location: "L183"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Red_Team_Adversarial_Tester
+  - community/test_soc_botspy
 ---
 
 # TestPIIDetection
@@ -34,4 +34,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Red_Team_Adversarial_Tester
+#graphify/code #graphify/INFERRED #community/test_soc_botspy

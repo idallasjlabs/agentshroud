@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-ws-proxy.sh"
 type: "code"
-community: "Add information filtering to prevent agent self-"
+community: "egress_monitor.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Add_information_filtering_to_prevent_agent_self-
+  - community/egress_monitorpy
 ---
 
 # patch-ws-proxy.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-ws-proxy.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Add_information_filtering_to_prevent_agent_self-
+#graphify/code #graphify/EXTRACTED #community/egress_monitorpy

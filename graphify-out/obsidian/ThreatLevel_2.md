@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "ConsentFramework"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/ConsentFramework
 ---
 
 # ThreatLevel
@@ -17,4 +17,4 @@ tags:
 - [[git_guard.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

@@ -36,13 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Enum]]
-- 1 edge to [[_COMMUNITY_TestMCPResultEndpoint]]
-- 1 edge to [[_COMMUNITY_setup-https-proxy.js]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
+- 6 edges to [[_COMMUNITY_SOCWebSocketHandler]]
 - 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_GatewayEmailService]]
 
 ## Top bridge nodes
-- [[TestGroupRoleResolver]] - degree 18, connects to 7 communities
+- [[TestGroupRoleResolver]] - degree 18, connects to 2 communities

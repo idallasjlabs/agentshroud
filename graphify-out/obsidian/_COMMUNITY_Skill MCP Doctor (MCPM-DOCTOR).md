@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[AgentShroud Security Hardening Plan]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Architecture_6]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Current State (2026-02-24)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Current State (v0.7.0 → All Phases Complete)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Endpoints]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Execution Order]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[FINAL Network Lockdown Activation ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[GitHub Workflow]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Injection vectors explicitly covered]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Key points the Cisco finding implies]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Module Status Summary]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P0 Fix Pre-Existing Test Failures ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P1 HTTP CONNECT Proxy + Domain Allowlist ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P2 Credential Isolation via op-proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P3 Channel Ownership — Telegram + Email ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P4 Wire MCP Proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[P5 Wire SecurityPipeline to forward ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[PII Detection]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Roadmap_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[SECURITY_PLAN]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Threat Coverage Matrix]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[What Security Experts Will See]] - document - docs/planning/v0.8/SECURITY_PLAN.md
-- [[Why This Matters]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[AgentShroud Security Architecture]] - document - docs/security/security-architecture.md
+- [[Architecture Diagram_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Audit Log Encryption]] - document - docs/security/security-architecture.md
+- [[Contributing]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Data Entry Points (All User-Controlled)]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Data Flow Control]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Defense-in-Depth Architecture]] - document - docs/security/security-architecture.md
+- [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Emergency Procedures]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Encryption and Cryptographic Controls]] - document - docs/security/security-architecture.md
+- [[Executive Summary_10]] - document - docs/security/security-architecture.md
+- [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Memory Encryption]] - document - docs/security/security-architecture.md
+- [[Principle You Decide What The Agent Sees]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Project Goals_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Quick Reference_3]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Threat Model]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[Transport Encryption]] - document - docs/security/security-architecture.md
+- [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[What We're Protecting Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[security-architecture]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +38,15 @@ members: 23
 TABLE source_file, type FROM #community/Skill_MCP_Doctor_MCPM-DOCTOR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_SSH Capability Architecture Document]]
+- 1 edge to [[_COMMUNITY_Skill Project Management (PM)]]
+- 1 edge to [[_COMMUNITY_Integration Guide]]
+- 1 edge to [[_COMMUNITY__age()]]
+- 1 edge to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
+- 1 edge to [[_COMMUNITY_Goal Codex is a secondarytertiary agent used f]]
+- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
+
+## Top bridge nodes
+- [[AgentShroud Security Architecture]] - degree 17, connects to 7 communities

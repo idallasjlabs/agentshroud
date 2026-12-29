@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Canvas Skill"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # ToolChainAnalyzer
@@ -52,7 +52,10 @@ tags:
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
 - [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `calls` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

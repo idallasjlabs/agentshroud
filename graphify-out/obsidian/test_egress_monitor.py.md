@@ -12,6 +12,11 @@ tags:
 # test_egress_monitor.py
 
 ## Connections
+- [[AlertSeverity]] - `imports` [EXTRACTED]
+- [[EgressChannel]] - `imports` [EXTRACTED]
+- [[EgressEvent]] - `imports` [EXTRACTED]
+- [[EgressMonitor]] - `imports` [EXTRACTED]
+- [[EgressMonitorConfig]] - `imports` [EXTRACTED]
 - [[TestAlertGeneration]] - `contains` [EXTRACTED]
 - [[TestAnomalyDetection]] - `contains` [EXTRACTED]
 - [[TestDailySummary]] - `contains` [EXTRACTED]

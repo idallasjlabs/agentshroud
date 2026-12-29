@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/restart.sh"
 type: "code"
-community: "purge_low_value_events()"
+community: "AgentShroud v0.8.0 \"Watchtower\" — Comprehensive "
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/purge_low_value_events
+  - community/AgentShroud_v080_Watchtower__Comprehensive_
 ---
 
 # restart.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[restart.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/purge_low_value_events
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Comprehensive_

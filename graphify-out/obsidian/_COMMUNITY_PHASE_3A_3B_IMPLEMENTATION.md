@@ -1,16 +1,30 @@
 ---
 type: community
-members: 23
+members: 70
 ---
 
 # PHASE_3A_3B_IMPLEMENTATION.md
 
-**Members:** 23 nodes
+**Members:** 70 nodes
 
 ## Members
+- [[.__init__()_114]] - code - gateway/security/network_validator.py
+- [[._parse_service_network_config()]] - code - gateway/security/network_validator.py
+- [[._validate_container_runtime_config()]] - code - gateway/security/network_validator.py
+- [[._validate_dns_configuration()]] - code - gateway/security/network_validator.py
+- [[._validate_network_definitions()]] - code - gateway/security/network_validator.py
+- [[._validate_network_modes()]] - code - gateway/security/network_validator.py
+- [[._validate_port_exposure()]] - code - gateway/security/network_validator.py
+- [[._validate_privileged_containers()]] - code - gateway/security/network_validator.py
+- [[._validate_service_network_isolation()]] - code - gateway/security/network_validator.py
+- [[.get_security_report()]] - code - gateway/security/network_validator.py
 - [[.setup_method()_16]] - code - gateway/tests/test_network_validator.py
+- [[.test_clean_compose_yields_zero_critical()]] - code - gateway/tests/test_network_validator_gate.py
 - [[.test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_get_security_report_shape()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.test_network_security_finding_structure()]] - code - gateway/tests/test_network_validator.py
 - [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
+- [[.test_privileged_service_is_critical()]] - code - gateway/tests/test_network_validator_gate.py
 - [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
@@ -19,6 +33,21 @@ members: 23
 - [[.test_validate_docker_compose_config_openclaw_isolation()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validate_docker_compose_config_privileged_flagged()]] - code - gateway/tests/test_network_validator.py
 - [[.test_validate_docker_compose_config_valid_config_passes()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validator_knows_the_two_real_networks()]] - code - gateway/tests/test_network_validator_gate.py
+- [[.validate_docker_compose_config()]] - code - gateway/security/network_validator.py
+- [[.validate_runtime_configuration()]] - code - gateway/security/network_validator.py
+- [[A network security finding.]] - rationale - gateway/security/network_validator.py
+- [[A privileged container is the textbook escape-the-sandbox finding —         vali]] - rationale - gateway/tests/test_network_validator_gate.py
+- [[Any_57]] - code - gateway/security/network_validator.py
+- [[Container network configuration.]] - rationale - gateway/security/network_validator.py
+- [[Convenience function to validate network security.]] - rationale - gateway/security/network_validator.py
+- [[Get comprehensive network security report.]] - rationale - gateway/security/network_validator.py
+- [[NetworkConfiguration]] - code - gateway/security/network_validator.py
+- [[NetworkSecurityFinding]] - code - gateway/security/network_validator.py
+- [[NetworkValidator]] - code - gateway/security/network_validator.py
+- [[Parse network configuration for a service.]] - rationale - gateway/security/network_validator.py
+- [[Path_41]] - code - gateway/tests/test_network_validator_gate.py
+- [[Test NetworkSecurityFinding dataclass structure.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
@@ -29,8 +58,26 @@ members: 23
 - [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
 - [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[TestExpectedNetworksAllowlist]] - code - gateway/tests/test_network_validator_gate.py
+- [[TestGateScope]] - code - gateway/tests/test_network_validator_gate.py
 - [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
+- [[TestValidatorAPI]] - code - gateway/tests/test_network_validator_gate.py
+- [[Validate DNS configuration for security.]] - rationale - gateway/security/network_validator.py
+- [[Validate a single container's runtime network configuration.]] - rationale - gateway/security/network_validator.py
+- [[Validate container network isolation and security.]] - rationale - gateway/security/network_validator.py
+- [[Validate docker-compose network configuration.          Args             compos]] - rationale - gateway/security/network_validator.py
+- [[Validate network definitions in compose file.]] - rationale - gateway/security/network_validator.py
+- [[Validate network mode configurations.]] - rationale - gateway/security/network_validator.py
+- [[Validate port exposure configuration.]] - rationale - gateway/security/network_validator.py
+- [[Validate runtime network configuration using Docker API.]] - rationale - gateway/security/network_validator.py
+- [[Validate service network isolation.]] - rationale - gateway/security/network_validator.py
+- [[Validate that no containers are running in privileged mode.]] - rationale - gateway/security/network_validator.py
+- [[network_validator.py]] - code - gateway/security/network_validator.py
+- [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - rationale - gateway/tests/test_network_validator_gate.py
 - [[test_network_validator.py]] - code - gateway/tests/test_network_validator.py
+- [[test_network_validator_gate.py]] - code - gateway/tests/test_network_validator_gate.py
+- [[tmp_compose()]] - code - gateway/tests/test_network_validator_gate.py
+- [[validate_network_security()]] - code - gateway/security/network_validator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,9 +87,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Security Verification Report]]
-- 2 edges to [[_COMMUNITY_Canvas Skill]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
+- 10 edges to [[_COMMUNITY_api.py]]
+- 3 edges to [[_COMMUNITY_ReportStore]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_TestNewPatternsV080]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
 
 ## Top bridge nodes
-- [[TestNetworkValidator]] - degree 15, connects to 2 communities
-- [[.setup_method()_16]] - degree 2, connects to 1 community
+- [[NetworkValidator]] - degree 53, connects to 8 communities
+- [[network_validator.py]] - degree 5, connects to 1 community

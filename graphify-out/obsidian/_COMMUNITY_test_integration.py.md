@@ -17,7 +17,7 @@ members: 13
 - [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 - [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 - [[Purpose_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
-- [[Related_20]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Related_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 - [[Responsibilities_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 - [[mcp_config.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 - [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md

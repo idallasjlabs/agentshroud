@@ -39,10 +39,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_CollaboratorGreeter]]
-- 5 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
 - 4 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 4 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
 - 4 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
 - 2 edges to [[_COMMUNITY_AgentShroud™ Security Policy]]
+- 1 edge to [[_COMMUNITY_Any]]
 
 ## Top bridge nodes
 - [[MockValidator]] - degree 14, connects to 5 communities

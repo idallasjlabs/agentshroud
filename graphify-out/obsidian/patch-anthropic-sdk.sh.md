@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-anthropic-sdk.sh"
 type: "code"
-community: "Post-v1.0.0 — Deferred"
+community: "Function Details"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Post-v100__Deferred
+  - community/Function_Details
 ---
 
 # patch-anthropic-sdk.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-anthropic-sdk.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Post-v100__Deferred
+#graphify/code #graphify/EXTRACTED #community/Function_Details

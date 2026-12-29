@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_KeyVault]]
+- 5 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 4 edges to [[_COMMUNITY_asyncio]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 

@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # _sync()
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.effective_rootless()]] - code - gateway/runtime/config.py
-- [[.from_dict()_1]] - code - gateway/runtime/config.py
-- [[.from_env()]] - code - gateway/runtime/config.py
-- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_effective_rootless_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_dict()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_defaults()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_from_env_set()]] - code - gateway/tests/test_runtime_engines.py
-- [[Configuration for container runtime selection and behavior.      Loaded from env]] - rationale - gateway/runtime/config.py
-- [[Load configuration from environment variables.]] - rationale - gateway/runtime/config.py
-- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
-- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
-- [[RuntimeConfig]] - code - gateway/runtime/config.py
-- [[TestRuntimeConfig]] - code - gateway/tests/test_runtime_engines.py
-- [[config.py_1]] - code - gateway/runtime/config.py
+- [[.test_allowed_chain_passes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_analyzer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_rewrite_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_with_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_without_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_cross_user_path_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_own_workspace_path_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypasses_sandbox()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_sandbox_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestPathIsolationStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestToolChainAnalyzer]] - code - gateway/tests/test_middleware_coverage.py
+- [[_tool_req()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1662]]
-- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_PodmanEngine]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
-- 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
-- 1 edge to [[_COMMUNITY_run_test()]]
+- 6 edges to [[_COMMUNITY_Canvas Skill]]
+- 6 edges to [[_COMMUNITY_FileSandbox]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 3 edges to [[_COMMUNITY_KeyVaultConfig]]
 
 ## Top bridge nodes
-- [[TestRuntimeConfig]] - degree 12, connects to 5 communities
-- [[.from_env()]] - degree 3, connects to 1 community
-- [[.from_dict()_1]] - degree 3, connects to 1 community
-- [[config.py_1]] - degree 2, connects to 1 community
+- [[TestToolChainAnalyzer]] - degree 9, connects to 4 communities
+- [[TestFileSandboxStep]] - degree 9, connects to 4 communities
+- [[TestPathIsolationStep]] - degree 8, connects to 4 communities
+- [[_tool_req()]] - degree 13, connects to 1 community
+- [[.test_owner_bypasses_sandbox()]] - degree 3, connects to 1 community

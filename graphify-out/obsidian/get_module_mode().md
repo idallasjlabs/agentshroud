@@ -22,5 +22,9 @@ tags:
 - [[check_monitor_mode_warnings()]] - `calls` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MiddlewareManager

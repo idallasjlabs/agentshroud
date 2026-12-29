@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "EgressPolicy"
+community: "RBACConfig"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EgressPolicy
+  - community/RBACConfig
 ---
 
 # WebProxy
@@ -68,7 +68,9 @@ tags:
 - [[_SocketTransportWriter]] - `uses` [INFERRED]
 - [[_TimeoutReader]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
+- [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `calls` [EXTRACTED]
 - [[proxy()_3]] - `calls` [EXTRACTED]
 - [[test_blocked_domain_is_tracked_in_recent()]] - `calls` [EXTRACTED]
@@ -76,8 +78,12 @@ tags:
 - [[test_connect_denied_by_egress_filter_returns_403()]] - `calls` [EXTRACTED]
 - [[test_connect_system_bypass_domain_skips_policy_checks()]] - `calls` [EXTRACTED]
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `calls` [EXTRACTED]
+- [[test_http_proxy.py]] - `imports` [EXTRACTED]
+- [[test_http_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_proxy_created_with_custom_web_proxy()]] - `calls` [EXTRACTED]
 - [[test_telegram_api_blocked_in_connect_proxy()]] - `calls` [EXTRACTED]
+- [[test_web_proxy.py]] - `imports` [EXTRACTED]
+- [[test_web_proxy_security.py]] - `imports` [EXTRACTED]
 - [[web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressPolicy
+#graphify/code #graphify/INFERRED #community/RBACConfig

@@ -22,3 +22,9 @@ members: 7
 TABLE source_file, type FROM #community/GSDEG_Development_Master_Checklist_MC
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+
+## Top bridge nodes
+- [[test_telegram_executor.py]] - degree 4, connects to 1 community

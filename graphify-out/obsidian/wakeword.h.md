@@ -1,19 +1,14 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.h"
 type: "code"
-community: "gateway service (prod, sole egress point, 75-mod"
+community: "OPENCLAW_DISABLE_HOST_FILESYSTEM"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway_service_prod_sole_egress_point_75-mod
+  - community/OPENCLAW_DISABLE_HOST_FILESYSTEM
 ---
 
 # wakeword.h
 
-## Connections
-- [[app_main.c]] - `imports` [EXTRACTED]
-- [[ui_face.c]] - `imports` [EXTRACTED]
-- [[wakeword.c]] - `imports` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/gateway_service_prod_sole_egress_point_75-mod
+#graphify/code #graphify/EXTRACTED #community/OPENCLAW_DISABLE_HOST_FILESYSTEM

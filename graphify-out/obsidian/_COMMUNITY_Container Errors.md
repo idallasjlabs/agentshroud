@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Container Errors
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
 - [[.test_body_agent_id_used_without_header()]] - code - gateway/tests/test_mcp_result_endpoint.py
@@ -26,9 +26,6 @@ members: 21
 - [[Response includes processing_time_ms.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
 - [[TestMCPResultEndpoint]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[Unauthenticated request is rejected.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
-- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
-- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 4 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
+- 1 edge to [[_COMMUNITY_Path]]
 
 ## Top bridge nodes
 - [[TestMCPResultEndpoint]] - degree 17, connects to 4 communities
-- [[test_mcp_result_endpoint.py]] - degree 5, connects to 1 community

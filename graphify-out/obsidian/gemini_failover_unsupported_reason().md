@@ -16,6 +16,8 @@ tags:
 - [[.proxy_messages()]] - `calls` [EXTRACTED]
 - [[Return a reason string if this Gemini request cannot be failed over.      Return]] - `rationale_for` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
+- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[test_gemini_openai_translator.py]] - `imports` [EXTRACTED]
 - [[test_unsupported_reason_function_call_parts()]] - `calls` [EXTRACTED]
 - [[test_unsupported_reason_none_for_plain_text()]] - `calls` [EXTRACTED]
 - [[test_unsupported_reason_streaming_path()]] - `calls` [EXTRACTED]

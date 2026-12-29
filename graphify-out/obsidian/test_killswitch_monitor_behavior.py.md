@@ -1,17 +1,19 @@
 ---
 source_file: "gateway/tests/test_killswitch_monitor_behavior.py"
 type: "code"
-community: "test_security_integration.py"
+community: "test_voice_stt_model_ab.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/test_voice_stt_model_abpy
 ---
 
 # test_killswitch_monitor_behavior.py
 
 ## Connections
+- [[KillSwitchConfig]] - `imports` [EXTRACTED]
+- [[KillSwitchMonitor]] - `imports` [EXTRACTED]
 - [[TestAnomalyDetection_1]] - `contains` [EXTRACTED]
 - [[TestHeartbeat]] - `contains` [EXTRACTED]
 - [[TestStatusAndStats]] - `contains` [EXTRACTED]
@@ -20,4 +22,4 @@ tags:
 - [[config()_1]] - `contains` [EXTRACTED]
 - [[dispatcher()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy

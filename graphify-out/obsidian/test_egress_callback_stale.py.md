@@ -12,6 +12,9 @@ tags:
 # test_egress_callback_stale.py
 
 ## Connections
+- [[EgressTelegramNotifier]] - `imports` [EXTRACTED]
+- [[_is_stale_callback_error()]] - `imports` [EXTRACTED]
+- [[_is_stale_edit_error()]] - `imports` [EXTRACTED]
 - [[_real_err()]] - `contains` [EXTRACTED]
 - [[_stale_callback_err()]] - `contains` [EXTRACTED]
 - [[_stale_edit_err()]] - `contains` [EXTRACTED]

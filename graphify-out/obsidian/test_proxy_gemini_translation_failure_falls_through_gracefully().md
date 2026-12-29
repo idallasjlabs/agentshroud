@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gemini_via_openai_path.py"
 type: "code"
-community: "health_report.py"
+community: "WebProxyConfig"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/health_reportpy
+  - community/WebProxyConfig
 ---
 
 # test_proxy_gemini_translation_failure_falls_through_gracefully()
@@ -16,4 +16,4 @@ tags:
 - [[LLMProxy]] - `calls` [EXTRACTED]
 - [[test_gemini_via_openai_path.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/health_reportpy
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

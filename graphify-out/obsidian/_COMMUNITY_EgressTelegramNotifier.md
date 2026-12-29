@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # EgressTelegramNotifier
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
-- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
-- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
-- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
-- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
-- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
-- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
+- [[._can_use_tool_impl()]] - code - gateway/security/tool_acl.py
+- [[._get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
+- [[._get_role()]] - code - gateway/security/tool_acl.py
+- [[.get_allowed_tools()]] - code - gateway/security/tool_acl.py
+- [[.get_denied_tools()]] - code - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke the named tool.          Returns             (]] - rationale - gateway/security/tool_acl.py
+- [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
+- [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
+- [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_session-prompt-setup.sh]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
-- 1 edge to [[_COMMUNITY_TestMultiBotIsolation]]
+- 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_forward.py]]
 
 ## Top bridge nodes
-- [[TestReanchorDelimiters]] - degree 8, connects to 3 communities
-- [[test_prompt_guard.py]] - degree 7, connects to 3 communities
-- [[prompt_guard()_1]] - degree 3, connects to 1 community
-- [[test_prompt_guard_init()]] - degree 3, connects to 1 community
-- [[.guard()_4]] - degree 2, connects to 1 community
+- [[._can_use_tool_impl()]] - degree 5, connects to 2 communities
+- [[.get_allowed_tools()]] - degree 4, connects to 1 community
+- [[._get_role()]] - degree 4, connects to 1 community
+- [[._get_group_tool_allowlist()]] - degree 4, connects to 1 community
+- [[.get_denied_tools()]] - degree 3, connects to 1 community

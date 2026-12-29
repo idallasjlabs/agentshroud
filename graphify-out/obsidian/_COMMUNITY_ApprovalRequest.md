@@ -175,14 +175,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_EncryptedStore]]
-- 10 edges to [[_COMMUNITY_TrustManager]]
-- 6 edges to [[_COMMUNITY_TestProcScans]]
-- 2 edges to [[_COMMUNITY_wazuh_client.py]]
+- 25 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 7 edges to [[_COMMUNITY_TestProcScans]]
+- 6 edges to [[_COMMUNITY_TrustManager]]
+- 6 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Trademark Application]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
 
 ## Top bridge nodes
-- [[_FakeDecideQueue]] - degree 14, connects to 3 communities
-- [[test_soc_router_coverage.py]] - degree 164, connects to 2 communities
-- [[FakeGroup]] - degree 14, connects to 2 communities
-- [[FakeCaller_1]] - degree 13, connects to 2 communities
-- [[FakeAuditStore_1]] - degree 8, connects to 2 communities
+- [[test_soc_router_coverage.py]] - degree 169, connects to 7 communities
+- [[_FakeDecideQueue]] - degree 14, connects to 4 communities
+- [[FakeGroup]] - degree 14, connects to 3 communities
+- [[FakeCaller_1]] - degree 13, connects to 3 communities
+- [[FakeAuditStore_1]] - degree 8, connects to 3 communities

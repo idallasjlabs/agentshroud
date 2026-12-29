@@ -16,7 +16,7 @@ members: 15
 - [[Function Details_28]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Key Classes  Functions_31]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Purpose_38]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Related_40]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[Related_39]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Responsibilities_33]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Social Engineering Patterns]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
 - [[Threat Model_4]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md

@@ -12,6 +12,8 @@ tags:
 # test_output_schema.py
 
 ## Connections
+- [[OutputSchemaEnforcer]] - `imports` [EXTRACTED]
+- [[SchemaRule]] - `imports` [EXTRACTED]
 - [[TestOutputSchemaEnforcer]] - `contains` [EXTRACTED]
 - [[enforcer()_1]] - `contains` [EXTRACTED]
 

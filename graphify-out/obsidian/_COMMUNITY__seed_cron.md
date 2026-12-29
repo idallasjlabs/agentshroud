@@ -55,11 +55,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 8 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud User Guide]]
 
 ## Top bridge nodes
+- [[test_edge_profiles.py]] - degree 11, connects to 2 communities
 - [[TestShippedProfiles]] - degree 10, connects to 1 community
 - [[TestEnableFromEnvironment]] - degree 10, connects to 1 community
 - [[TestFailClosed]] - degree 6, connects to 1 community
 - [[TestValidProfile]] - degree 5, connects to 1 community
-- [[TestDlpFloor]] - degree 4, connects to 1 community

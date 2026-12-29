@@ -1,21 +1,39 @@
 ---
 source_file: "gateway/proxy/__init__.py"
 type: "code"
-community: "WebhookReceiver"
+community: "Path"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/Path
 ---
 
 # __init__.py
 
 ## Connections
-- [[mcp_audit.py]] - `imports_from` [EXTRACTED]
-- [[mcp_config.py]] - `imports_from` [EXTRACTED]
-- [[mcp_inspector.py]] - `imports_from` [EXTRACTED]
-- [[mcp_permissions.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
+- [[FindingType]] - `imports` [EXTRACTED]
+- [[InspectionFinding]] - `imports` [EXTRACTED]
+- [[InspectionResult]] - `imports` [EXTRACTED]
+- [[MCPAuditEntry]] - `imports` [EXTRACTED]
+- [[MCPAuditTrail]] - `imports` [EXTRACTED]
+- [[MCPInspector]] - `imports` [EXTRACTED]
+- [[MCPPermissionManager]] - `imports` [EXTRACTED]
+- [[MCPProxy]] - `imports` [EXTRACTED]
+- [[MCPProxyConfig]] - `imports` [EXTRACTED]
+- [[MCPServerConfig]] - `imports` [EXTRACTED]
+- [[MCPToolCall]] - `imports` [EXTRACTED]
+- [[MCPToolConfig]] - `imports` [EXTRACTED]
+- [[MCPToolResult]] - `imports` [EXTRACTED]
+- [[MCPTransport]] - `imports` [EXTRACTED]
+- [[PermissionCheck]] - `imports` [EXTRACTED]
+- [[PermissionLevel]] - `imports` [EXTRACTED]
+- [[ProxyResult]] - `imports` [EXTRACTED]
+- [[ThreatLevel]] - `imports` [EXTRACTED]
+- [[mcp_audit.py]] - `re_exports` [EXTRACTED]
+- [[mcp_config.py]] - `re_exports` [EXTRACTED]
+- [[mcp_inspector.py]] - `re_exports` [EXTRACTED]
+- [[mcp_permissions.py]] - `re_exports` [EXTRACTED]
+- [[mcp_proxy.py]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/code #graphify/EXTRACTED #community/Path

@@ -70,6 +70,8 @@ tags:
 - [[get_security_scorecard()]] - `calls` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[get_wazuh_summary()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2069

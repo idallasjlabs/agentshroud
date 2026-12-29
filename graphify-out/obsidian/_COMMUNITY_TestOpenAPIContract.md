@@ -36,9 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 2 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_Skill Project Management (PM)]]
 
 ## Top bridge nodes
-- [[TestMultiBotContextvarRouting]] - degree 13, connects to 3 communities
+- [[TestMultiBotContextvarRouting]] - degree 13, connects to 2 communities

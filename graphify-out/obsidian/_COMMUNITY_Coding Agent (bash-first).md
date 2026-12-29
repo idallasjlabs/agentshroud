@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Coding Agent (bash-first)
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[A final delta with no terminal punctuation is flushed once the SSE     stream en]] - rationale - gateway/tests/test_voice_gateway.py
-- [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good     senten]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Request body must carry the configured model, max_tokens=150, and     streamtru]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Stream conversation history through the gateway's OpenAI-compat     endpoint, yi]] - rationale - voice_gateway/server.py
-- [[The full messages history (system + prior turns) is sent in the request body.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_llm_stream posts to v1chatcompletions with streamtrue and     yields e]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_call_llm_stream()]] - code - voice_gateway/server.py
-- [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_sends_full_history()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_skips_malformed_chunks()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_call_llm_stream_yields_sentences()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_writes_are_independent_namespaces()]] - code - gateway/tests/test_group_isolation.py
+- [[Both groups store separate content with no cross-contamination.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Content appended to group-A memory must not appear in group-B memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Content appended to group-B must not appear in group-A memory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[TestGroupMemoryNamespaceIsolation]] - code - gateway/tests/test_group_isolation.py
+- [[Writes in group-A must not be readable from group-B.]] - rationale - gateway/tests/test_group_isolation.py
+- [[group-A and group-B memory files must be in separate directories.]] - rationale - gateway/tests/test_group_isolation.py
+- [[group-{chat_id} sessions must live under the 'groups' subdirectory.]] - rationale - gateway/tests/test_group_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ModeRequest]]
-- 3 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+- 2 edges to [[_COMMUNITY_chatbotmain.py]]
+- 2 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 2 edges to [[_COMMUNITY_CronStateMonitor]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
 
 ## Top bridge nodes
-- [[_call_llm_stream()]] - degree 9, connects to 1 community
-- [[_openai_delta_lines()]] - degree 5, connects to 1 community
-- [[test_call_llm_stream_yields_sentences()]] - degree 4, connects to 1 community
-- [[test_call_llm_stream_flushes_trailing_fragment()]] - degree 4, connects to 1 community
-- [[test_call_llm_stream_skips_malformed_chunks()]] - degree 4, connects to 1 community
+- [[TestGroupMemoryNamespaceIsolation]] - degree 13, connects to 4 communities

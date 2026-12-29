@@ -28,5 +28,7 @@ tags:
 - [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[run_clamscan()]] - `calls` [EXTRACTED]
 - [[scan_bytes()]] - `calls` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Function_Details

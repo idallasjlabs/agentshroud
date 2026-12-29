@@ -17,7 +17,7 @@ members: 24
 - [[Key Classes]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Module-level Constants]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Purpose_17]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
-- [[Related_17]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
+- [[Related_16]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Responsibilities_12]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[Security Notes_6]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md
 - [[TCP Keepalive]] - document - docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md

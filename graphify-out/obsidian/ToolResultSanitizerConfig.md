@@ -5,7 +5,7 @@ community: "TelegramAPIProxy"
 location: "L21"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/TelegramAPIProxy
 ---
 
@@ -33,7 +33,9 @@ tags:
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `references` [EXTRACTED]
+- [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TelegramAPIProxy
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

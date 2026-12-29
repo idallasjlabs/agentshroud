@@ -13,5 +13,7 @@ tags:
 
 ## Connections
 - [[SlackAPIProxy]] - `contains` [EXTRACTED]
+- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EncryptedStore

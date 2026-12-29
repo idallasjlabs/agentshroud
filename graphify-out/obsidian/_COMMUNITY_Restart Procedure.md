@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[.test_masks_bearer()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_masks_password()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_masks_token()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_no_mask_short_values()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_plain_text_unchanged()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Mask sensitive credentials in text output.]] - rationale - gateway/tools/agentshroud_manager.py
-- [[TestMaskCredentials]] - code - gateway/tests/test_agentshroud_manager.py
-- [[mask_credentials()]] - code - gateway/tools/agentshroud_manager.py
+- [[.test_allowed_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_denied_agent()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_disabled_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_not_in_allowlist()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_sufficient_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_trust_too_low_for_server()]] - code - gateway/tests/test_mcp_permissions.py
+- [[.test_unknown_server_default_allow()]] - code - gateway/tests/test_mcp_permissions.py
+- [[TestServerAccess]] - code - gateway/tests/test_mcp_permissions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_trivy_report.py]]
-- 1 edge to [[_COMMUNITY__process_inbound()]]
+- 5 edges to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 
 ## Top bridge nodes
-- [[mask_credentials()]] - degree 8, connects to 1 community
-- [[TestMaskCredentials]] - degree 6, connects to 1 community
+- [[TestServerAccess]] - degree 13, connects to 2 communities

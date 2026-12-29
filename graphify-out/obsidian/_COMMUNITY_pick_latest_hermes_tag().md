@@ -21,7 +21,7 @@ members: 18
 - [[KeyVault.rotate_key(name, new_value)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 - [[KeyVault.store_key(name, value, scopes)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 - [[Purpose_52]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Related_54]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 - [[Responsibilities_47]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 - [[Threat Model_18]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
 - [[key_vault.py_2]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md

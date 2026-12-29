@@ -31,9 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
-- 1 edge to [[_COMMUNITY_LOW — Informational]]
+- 3 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
 
 ## Top bridge nodes
-- [[TestParseHostsLine]] - degree 15, connects to 2 communities
+- [[TestParseHostsLine]] - degree 15, connects to 1 community
 - [[.setup_method()_2]] - degree 2, connects to 1 community

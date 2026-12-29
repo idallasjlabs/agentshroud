@@ -19,6 +19,7 @@ tags:
 - [[api.py]] - `contains` [EXTRACTED]
 - [[check_bot_updates()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
+- [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 - [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

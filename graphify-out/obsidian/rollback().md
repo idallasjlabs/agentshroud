@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Path"
+community: "trivy_report.py"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/trivy_reportpy
 ---
 
 # rollback()
@@ -21,5 +21,7 @@ tags:
 - [[agentshroud_manager.py]] - `contains` [EXTRACTED]
 - [[downgrade()]] - `calls` [EXTRACTED]
 - [[rollback_version()]] - `calls` [EXTRACTED]
+- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
+- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

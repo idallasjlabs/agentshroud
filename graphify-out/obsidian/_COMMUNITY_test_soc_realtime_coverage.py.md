@@ -1,11 +1,11 @@
 ---
 type: community
-members: 72
+members: 71
 ---
 
 # test_soc_realtime_coverage.py
 
-**Members:** 72 nodes
+**Members:** 71 nodes
 
 ## Members
 - [[.test_output_json()]] - code - gateway/tests/test_cli_coverage.py
@@ -50,7 +50,6 @@ members: 72
 - [[_edge_target_options()]] - code - gateway/cli/main.py
 - [[_output()]] - code - gateway/cli/main.py
 - [[_print_table()]] - code - gateway/cli/main.py
-- [[_tail_ws()]] - code - gateway/cli/main.py
 - [[add_collaborator()]] - code - gateway/cli/main.py
 - [[add_group_member()]] - code - gateway/cli/main.py
 - [[approve()]] - code - gateway/cli/main.py
@@ -89,15 +88,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Test-Driven Development README]]
-- 4 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
-- 3 edges to [[_COMMUNITY_A2AMessage]]
+- 13 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
+- 4 edges to [[_COMMUNITY_A2AMessage]]
 - 1 edge to [[_COMMUNITY_Function Details]]
 - 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[main.py_1]] - degree 40, connects to 3 communities
-- [[TestOutputHelpers]] - degree 14, connects to 3 communities
+- [[main.py_1]] - degree 41, connects to 4 communities
+- [[TestOutputHelpers]] - degree 14, connects to 2 communities
+- [[tail()]] - degree 5, connects to 2 communities
+- [[_output()]] - degree 33, connects to 1 community
 - [[get()]] - degree 11, connects to 1 community
-- [[_tail_ws()]] - degree 6, connects to 1 community
-- [[tail()]] - degree 5, connects to 1 community

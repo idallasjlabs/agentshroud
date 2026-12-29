@@ -81,11 +81,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_api.py]]
+- 33 edges to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
-- [[PIIScanner]] - degree 14, connects to 1 community
+- [[PIIScanner]] - degree 15, connects to 1 community
+- [[test_file_sandbox.py]] - degree 13, connects to 1 community
 - [[TestSensitivePathBlocking]] - degree 11, connects to 1 community
 - [[TestNormalFileOperations]] - degree 10, connects to 1 community
 - [[TestPIIScanning]] - degree 10, connects to 1 community
-- [[._check()_1]] - degree 9, connects to 1 community

@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[daily_vault_writes]] - code - config/inbound-edge/schema.json
-- [[maximum_5]] - code - config/inbound-edge/schema.json
-- [[minimum_5]] - code - config/inbound-edge/schema.json
-- [[type_20]] - code - config/inbound-edge/schema.json
+- [[maximum]] - code - config/inbound-edge/schema.json
+- [[minimum]] - code - config/inbound-edge/schema.json
+- [[per_client_per_minute]] - code - config/inbound-edge/schema.json
+- [[type_15]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,4 +24,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Mode A — Single task]]
 
 ## Top bridge nodes
-- [[daily_vault_writes]] - degree 4, connects to 1 community
+- [[per_client_per_minute]] - degree 4, connects to 1 community

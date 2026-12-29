@@ -18,7 +18,7 @@ members: 17
 - [[Memory Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[P1 Core Guards]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Purpose_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
-- [[Related_10]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
+- [[Related_9]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Responsibilities_3]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Security Modules Initialized]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md
 - [[Tool Security]] - document - docs/vault/02 - Modules/Gateway Core/middleware.py.md

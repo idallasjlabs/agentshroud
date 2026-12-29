@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[esp_log.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/esp_log.h
+- [[patch_slack_session_recreate.py]] - code - docker/bots/hermes/patch_slack_session_recreate.py
 
 ## Live Query (requires Dataview plugin)
 

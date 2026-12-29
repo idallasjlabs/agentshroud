@@ -15,5 +15,7 @@ tags:
 - [[clamav_scanner.py]] - `contains` [EXTRACTED]
 - [[clamd_available()]] - `calls` [EXTRACTED]
 - [[clamdscan' when the resident clamd can take the scan, else 'clamscan'.]] - `rationale_for` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Function_Details

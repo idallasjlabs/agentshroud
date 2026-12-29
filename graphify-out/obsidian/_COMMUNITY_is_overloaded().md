@@ -45,7 +45,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_SCLClient]]
+- 14 edges to [[_COMMUNITY_SCLClient]]
 - 4 edges to [[_COMMUNITY_mcp-proxy-wrapper.js]]
 - 2 edges to [[_COMMUNITY_`docsplanning` — Index]]
 - 2 edges to [[_COMMUNITY_.test_collaborator_approval_action_request_is_bl]]
@@ -53,16 +53,18 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_i-mac README — macOS System Administrator (MAC)]]
 - 1 edge to [[_COMMUNITY_hermesskillsi-observabilitySKILL]]
 - 1 edge to [[_COMMUNITY_TestResourceAvailability]]
+- 1 edge to [[_COMMUNITY_session-prompt-setup.sh]]
 - 1 edge to [[_COMMUNITY_hermesskillsi-scrumSKILL]]
 - 1 edge to [[_COMMUNITY_approval_queue__init__.py]]
 - 1 edge to [[_COMMUNITY_hermesskillsi-value-stream-mappingSKILL]]
 - 1 edge to [[_COMMUNITY_DNSQuery (data entity)]]
 - 1 edge to [[_COMMUNITY_openclawskillsgraphifyreferencesextraction-s]]
 - 1 edge to [[_COMMUNITY_SCRUM-154 Fix submit()decide() held the approv]]
+- 1 edge to [[_COMMUNITY_alert_dispatcher.py]]
 - 1 edge to [[_COMMUNITY_Community 1566]]
 - 1 edge to [[_COMMUNITY_TestSocketAndPidProbes]]
-- 1 edge to [[_COMMUNITY_generate_branding_assets.py]]
 - 1 edge to [[_COMMUNITY_MCP Integrations (GitHub, Atlassian, AWS, XMind)]]
+- 1 edge to [[_COMMUNITY_drift_detector.py]]
 - 1 edge to [[_COMMUNITY_Atlassian MCP Server (Jira + Confluence, concept]]
 - 1 edge to [[_COMMUNITY_openclawskillsi-agileSKILL]]
 - 1 edge to [[_COMMUNITY_openclawskillsi-architecture-reviewSKILL]]
@@ -70,7 +72,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_openclawskillsi-chaos-engineeringSKILL]]
 
 ## Top bridge nodes
-- [[test_scanner_integration_coverage.py]] - degree 47, connects to 23 communities
+- [[test_scanner_integration_coverage.py]] - degree 47, connects to 25 communities
 - [[._build_modules()]] - degree 3, connects to 1 community
 - [[.test_all_pillars_scores_five()]] - degree 2, connects to 1 community
 - [[.test_full_stack()]] - degree 2, connects to 1 community

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[.test_five_sbom_and_trivy_clean()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_four_sbom_and_trivy_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_three_sbom_has_packages_no_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_two_empty_sbom()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[Return a mock Path that exists and whose glob() returns named mock files.]] - rationale - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreSupplyChain_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[_mock_dir_with_files()]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.__init__()_40]] - code - gateway/proxy/mcp_audit.py
+- [[.__init__()_47]] - code - gateway/proxy/pipeline.py
+- [[.__init__()_66]] - code - gateway/security/alert_dispatcher.py
+- [[.__init__()_105]] - code - gateway/security/killswitch_monitor.py
+- [[KillSwitchConfig_1]] - code - gateway/security/killswitch_monitor.py
+- [[Path_7]] - code - gateway/security/alert_dispatcher.py
+- [[deque]] - code - gateway/security/killswitch_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +24,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_web_proxy.py]]
-- 2 edges to [[_COMMUNITY_mcp_config.py]]
-- 1 edge to [[_COMMUNITY_Hermes — Podcast Production Orchestrator]]
-- 1 edge to [[_COMMUNITY_test_v1_models_synthetic.py]]
-- 1 edge to [[_COMMUNITY_TestTrivySummary]]
-- 1 edge to [[_COMMUNITY_TestScoreContainerHardening]]
+- 2 edges to [[_COMMUNITY_URLAnalyzer]]
+- 2 edges to [[_COMMUNITY_test_security_integration.py]]
+- 1 edge to [[_COMMUNITY_CredentialValidator]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_main()]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
 
 ## Top bridge nodes
-- [[_mock_dir_with_files()]] - degree 13, connects to 6 communities
-- [[TestScoreSupplyChain_1]] - degree 6, connects to 2 communities
+- [[deque]] - degree 8, connects to 4 communities
+- [[.__init__()_105]] - degree 4, connects to 2 communities
+- [[.__init__()_66]] - degree 3, connects to 1 community
+- [[.__init__()_40]] - degree 2, connects to 1 community
+- [[.__init__()_47]] - degree 2, connects to 1 community

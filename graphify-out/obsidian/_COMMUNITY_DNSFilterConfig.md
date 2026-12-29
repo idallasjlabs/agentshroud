@@ -1,17 +1,13 @@
 ---
 type: community
-members: 40
+members: 34
 ---
 
 # DNSFilterConfig
 
-**Members:** 40 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[.__init__()_93]] - code - gateway/security/falco_monitor.py
-- [[._handle_critical()]] - code - gateway/security/falco_monitor.py
-- [[._process_new_alerts()]] - code - gateway/security/falco_monitor.py
-- [[.run()_9]] - code - gateway/security/falco_monitor.py
 - [[.test_categorize_empty()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_categorize_mixed()]] - code - gateway/tests/test_security_toolchain.py
 - [[.test_is_agentshroud_rule_false()]] - code - gateway/tests/test_security_toolchain.py
@@ -32,8 +28,6 @@ members: 40
 - [[Extend AGENTSHROUD_RULES with bot-specific name prefixes.      Called at gateway]] - rationale - gateway/security/falco_monitor.py
 - [[Generate a summary dict suitable for the health report.      Args         alert]] - rationale - gateway/security/falco_monitor.py
 - [[Parse a single Falco alert.      Args         raw Raw Falco alert JSON.      R]] - rationale - gateway/security/falco_monitor.py
-- [[Path_14]] - code - gateway/security/falco_monitor.py
-- [[Poll Falco alert files until stopped.]] - rationale - gateway/security/falco_monitor.py
 - [[Read Falco alerts from the alert directory.      Args         alert_dir Direct]] - rationale - gateway/security/falco_monitor.py
 - [[TestFalcoCategorize]] - code - gateway/tests/test_security_toolchain.py
 - [[TestFalcoParser]] - code - gateway/tests/test_security_toolchain.py
@@ -57,18 +51,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_.mcp.json]]
-- 4 edges to [[_COMMUNITY_api.py]]
+- 9 edges to [[_COMMUNITY_test_config_hot_reload.py]]
+- 6 edges to [[_COMMUNITY_ControlCenter]]
+- 5 edges to [[_COMMUNITY_Canvas Skill]]
+- 5 edges to [[_COMMUNITY_Function Details]]
+- 4 edges to [[_COMMUNITY_TeamsConfig]]
 - 4 edges to [[_COMMUNITY_Step-by-Step Installation]]
-- 3 edges to [[_COMMUNITY_Function Details]]
-- 3 edges to [[_COMMUNITY_test_config_hot_reload.py]]
+- 2 edges to [[_COMMUNITY_test_hermes_cron_seed.py]]
+- 2 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 2 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 2 edges to [[_COMMUNITY_TestLogSanitizer]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_api.py]]
 - 1 edge to [[_COMMUNITY_SSH Proxy Threat Model (6 threats)]]
 - 1 edge to [[_COMMUNITY_AgentShroud Blue Team Security Auditor]]
-- 1 edge to [[_COMMUNITY_ControlCenter]]
 
 ## Top bridge nodes
-- [[test_security_toolchain.py]] - degree 17, connects to 6 communities
-- [[falco_monitor.py]] - degree 8, connects to 1 community
+- [[test_security_toolchain.py]] - degree 42, connects to 10 communities
+- [[falco_monitor.py]] - degree 11, connects to 4 communities
+- [[read_alerts()]] - degree 10, connects to 2 communities
 - [[TestFalcoParser]] - degree 8, connects to 1 community
-- [[TestFalcoSummary_1]] - degree 6, connects to 1 community
-- [[._process_new_alerts()]] - degree 4, connects to 1 community
+- [[generate_summary()_1]] - degree 7, connects to 1 community

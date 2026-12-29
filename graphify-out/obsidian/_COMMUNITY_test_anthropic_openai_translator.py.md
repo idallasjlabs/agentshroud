@@ -1,42 +1,31 @@
 ---
 type: community
-members: 29
+members: 18
 ---
 
 # test_anthropic_openai_translator.py
 
-**Members:** 29 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_177]] - code - gateway/tests/test_forward_routing.py
-- [[._post()]] - code - gateway/tests/test_forward_routing.py
-- [[._run_forward()]] - code - gateway/tests/test_forward_routing.py
-- [[.process_inbound()_2]] - code - gateway/tests/test_forward_routing.py
-- [[.process_inbound()_4]] - code - gateway/tests/test_forward_routing.py
-- [[.process_outbound()_2]] - code - gateway/tests/test_forward_routing.py
-- [[.process_outbound()_4]] - code - gateway/tests/test_forward_routing.py
-- [[.test_agent_id_propagated_for_hermes()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_agent_id_propagated_for_openclaw()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_body_owner_id_with_matching_trusted_header_is_honored()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_body_owner_id_without_trusted_header_is_stripped()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_default_not_used_in_pipeline()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_forward_passes_user_id_in_metadata_to_process_inbound()]] - code - gateway/tests/test_forward_routing.py
-- [[.test_non_owner_body_user_id_passes_through()]] - code - gateway/tests/test_forward_routing.py
-- [[A non-owner user_id is not a spoof risk and must pass through unchanged]] - rationale - gateway/tests/test_forward_routing.py
-- [[Build a minimal mock app_state that returns a target with the given bot name.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Legitimate voice-gateway path owner ID in body + matching trusted         heade]] - rationale - gateway/tests/test_forward_routing.py
-- [[Minimal pipeline mock that records which agent_id it was called with.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Owner ID claimed in the body with NO trusted header must not reach the         p]] - rationale - gateway/tests/test_forward_routing.py
-- [[Pipeline receives 'hermes' as agent_id when routed to hermes.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Pipeline receives 'openclaw' as agent_id when routed to openclaw.]] - rationale - gateway/tests/test_forward_routing.py
-- [[Regression 'default' must never appear in agent_id when a named target is resol]] - rationale - gateway/tests/test_forward_routing.py
-- [[TestAgentIdPropagatedFromTarget]] - code - gateway/tests/test_forward_routing.py
-- [[TestOwnerSpoofingViaForwardBody]] - code - gateway/tests/test_forward_routing.py
-- [[Verify that the resolved target.name is used as agent_id in pipeline calls.]] - rationale - gateway/tests/test_forward_routing.py
-- [[WS-E SCRUM-7374 a body-supplied user_id must NOT grant owner identity     to t]] - rationale - gateway/tests/test_forward_routing.py
-- [[_PipelineCaptor]] - code - gateway/tests/test_forward_routing.py
-- [[_make_mock_app_state()]] - code - gateway/tests/test_forward_routing.py
-- [[process_inbound must receive metadata={'user_id' ...} from forward so that]] - rationale - gateway/tests/test_forward_routing.py
+- [[.setUp()_1]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_billion_laughs_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_case_insensitive()_3]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_in_svg()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_detected_when_mislabelled_as_text()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_doctype_internal_subset_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_entity_declaration_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_external_dtd_reference_detected()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_json_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_html_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[.test_plain_xml_not_flagged()]] - code - gateway/tests/test_xml_dtd_control.py
+- [[A document with no DTD is untouched — this must not break feeds.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[An attacker controls the Content-Type header, so sniff the body.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[Entity declarations carry both XXE and billion-laughs.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[HTML5's bare !DOCTYPE html has no internal subset and is harmless.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[No internal subset, but still pulls a remote DTD.]] - rationale - gateway/tests/test_xml_dtd_control.py
+- [[TestDangerousXMLDetection]] - code - gateway/tests/test_xml_dtd_control.py
+- [[The '' block inside DOCTYPE is what xmlParseInternalSubset parses.]] - rationale - gateway/tests/test_xml_dtd_control.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,14 +35,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
-- 6 edges to [[_COMMUNITY_Skills by Category]]
-- 4 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 2 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 2 edges to [[_COMMUNITY_EgressAction]]
 
 ## Top bridge nodes
-- [[_PipelineCaptor]] - degree 16, connects to 3 communities
-- [[_make_mock_app_state()]] - degree 9, connects to 3 communities
-- [[TestAgentIdPropagatedFromTarget]] - degree 9, connects to 3 communities
-- [[TestOwnerSpoofingViaForwardBody]] - degree 8, connects to 3 communities
-- [[.test_agent_id_propagated_for_openclaw()]] - degree 7, connects to 2 communities
+- [[TestDangerousXMLDetection]] - degree 14, connects to 2 communities
+- [[.setUp()_1]] - degree 2, connects to 1 community

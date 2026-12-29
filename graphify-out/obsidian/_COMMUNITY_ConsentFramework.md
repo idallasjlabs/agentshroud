@@ -1,17 +1,19 @@
 ---
 type: community
-members: 46
+members: 121
 ---
 
 # ConsentFramework
 
-**Members:** 46 nodes
+**Members:** 121 nodes
 
 ## Members
+- [[.score_response_consistency()]] - code - gateway/security/multi_turn_tracker.py
 - [[.test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_disabled_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
@@ -20,6 +22,8 @@ members: 46
 - [[.test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
@@ -30,6 +34,40 @@ members: 46
 - [[.test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
 - [[.test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Alert severity levels.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[AlertLevel]] - code - gateway/security/multi_turn_tracker.py
+- [[Any_88]] - code - scripts/triage-cve-mitigations.py
+- [[Best-effort repo-relative path string for display (falls back to str).]] - rationale - scripts/triage-cve-mitigations.py
+- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - rationale - scripts/triage-cve-mitigations.py
+- [[Categories of information that contribute to disclosure scoring.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[ClassProfile]] - code - scripts/triage-cve-mitigations.py
+- [[Classify an advisory into its vulnerability class from title+description.      D]] - rationale - scripts/triage-cve-mitigations.py
+- [[Compute a heuristic consistency score between query and response.          Retur]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
+- [[ConsistencyScore]] - code - gateway/security/multi_turn_tracker.py
+- [[Coverage]] - code - scripts/triage-cve-mitigations.py
+- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
+- [[Decision]] - code - gateway/security/module_stats.py
+- [[DisclosureCategory]] - code - gateway/security/multi_turn_tracker.py
+- [[EgressStatus]] - code - gateway/soc/models.py
+- [[Enum]] - code
+- [[Fixed taxonomy of advisory vulnerability classes.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Heuristic consistency score between a query and its response.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
+- [[Path_62]] - code - scripts/triage-cve-mitigations.py
+- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
+- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
+- [[Re-derive a verdict for EVERY entry in agent_id's registry.      ``triage_agen]] - rationale - scripts/triage-cve-mitigations.py
+- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
+- [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
+- [[Return the index just past a field value that may span multiple lines.      Trac]] - rationale - scripts/triage-cve-mitigations.py
+- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
+- [[RiskLevel_2]] - code - gateway/soc/models.py
 - [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
@@ -54,6 +92,43 @@ members: 46
 - [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
 - [[TestMultiTurnTracker_1]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
+- [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
+- [[Threat levels for detected issues.]] - rationale - gateway/security/git_guard.py
+- [[ThreatLevel_2]] - code - gateway/security/git_guard.py
+- [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
+- [[TriageResult]] - code - scripts/triage-cve-mitigations.py
+- [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
+- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
+- [[VulnClass]] - code - scripts/triage-cve-mitigations.py
+- [[Why agent_id cannot be triaged, or None if it can.]] - rationale - scripts/triage-cve-mitigations.py
+- [[_consume_field]] - code - scripts/triage-cve-mitigations.py
+- [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
+- [[_py_list_literal()]] - code - scripts/triage-cve-mitigations.py
+- [[_read_running_version_str()]] - code - scripts/triage-cve-mitigations.py
+- [[_rel()]] - code - scripts/triage-cve-mitigations.py
+- [[classify()_2]] - code - scripts/triage-cve-mitigations.py
+- [[final_status()]] - code - scripts/triage-cve-mitigations.py
+- [[gap_report_path()]] - code - scripts/triage-cve-mitigations.py
+- [[is_source_fixed()]] - code - scripts/triage-cve-mitigations.py
+- [[main()_27]] - code - scripts/triage-cve-mitigations.py
+- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[module_stats.py]] - code - gateway/security/module_stats.py
+- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[multi_turn_tracker.py]] - code - gateway/security/multi_turn_tracker.py
+- [[parse_version()_1]] - code - scripts/triage-cve-mitigations.py
+- [[render_gap_report()]] - code - scripts/triage-cve-mitigations.py
+- [[rewrite_registry_text()_1]] - code - scripts/triage-cve-mitigations.py
+- [[str]] - code
+- [[summarize()]] - code - scripts/triage-cve-mitigations.py
+- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
+- [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
+- [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
+- [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
+- [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,10 +138,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 2 edges to [[_COMMUNITY_Canvas Skill]]
-- 1 edge to [[_COMMUNITY_is_quota_exhausted()]]
+- 13 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
+- 10 edges to [[_COMMUNITY_test_e2e_proxy.py]]
+- 9 edges to [[_COMMUNITY_lifespan.py]]
+- 9 edges to [[_COMMUNITY_Canvas Skill]]
+- 7 edges to [[_COMMUNITY_forward.py]]
+- 5 edges to [[_COMMUNITY_RBACConfig]]
+- 5 edges to [[_COMMUNITY_ReportStore]]
+- 5 edges to [[_COMMUNITY_GitGuard]]
+- 4 edges to [[_COMMUNITY_Path]]
+- 4 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 4 edges to [[_COMMUNITY_api.py]]
+- 4 edges to [[_COMMUNITY__w()]]
+- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 4 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 4 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 4 edges to [[_COMMUNITY_SecureBrowser]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 3 edges to [[_COMMUNITY_wakeword.c]]
+- 3 edges to [[_COMMUNITY_RateLimiter]]
+- 3 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 3 edges to [[_COMMUNITY__wrap_response()]]
+- 3 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 2 edges to [[_COMMUNITY_SSHProxy]]
+- 2 edges to [[_COMMUNITY__t()]]
+- 2 edges to [[_COMMUNITY_AgentRegistry]]
+- 2 edges to [[_COMMUNITY_AgentShroud Color Palette]]
+- 2 edges to [[_COMMUNITY_SlackSocketClient]]
+- 2 edges to [[_COMMUNITY_troubleshooting]]
+- 2 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 2 edges to [[_COMMUNITY_app_main.c]]
+- 2 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
+- 1 edge to [[_COMMUNITY_chatbotmain.py]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_CollaboratorGreeter]]
+- 1 edge to [[_COMMUNITY_start-agentshroud.sh]]
+- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
+- 1 edge to [[_COMMUNITY_A2AMethod]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_AppleContainerEngine]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 1 edge to [[_COMMUNITY__make_token()]]
+- 1 edge to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
+- 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_format_upstream_cve_alert()]]
+- 1 edge to [[_COMMUNITY_StdioConnection]]
+- 1 edge to [[_COMMUNITY_export-bot-conversations.py]]
 
 ## Top bridge nodes
-- [[TestMultiTurnTracker_1]] - degree 27, connects to 3 communities
-- [[.test_disabled_tracker()]] - degree 3, connects to 1 community
+- [[Enum]] - degree 99, connects to 50 communities
+- [[str]] - degree 43, connects to 24 communities
+- [[URLVerdict]] - degree 10, connects to 2 communities
+- [[multi_turn_tracker.py]] - degree 8, connects to 2 communities
+- [[url_analyzer.py]] - degree 7, connects to 2 communities

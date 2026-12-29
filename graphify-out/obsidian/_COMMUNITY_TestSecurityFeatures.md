@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[.test_has_timestamp()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_invalid_version_format()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_valid_version()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Perform a security review before version change.      Checks     - Known CVEs f]] - rationale - gateway/tools/agentshroud_manager.py
-- [[TestSecurityReview]] - code - gateway/tests/test_agentshroud_manager.py
-- [[security_review()]] - code - gateway/tools/agentshroud_manager.py
+- [[.__enter__()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.__exit__()_1]] - code - gateway/tests/test_cli_coverage.py
+- [[.__init__()_155]] - code - gateway/tests/test_cli_coverage.py
+- [[.read()]] - code - gateway/tests/test_cli_coverage.py
+- [[Context-manager stand-in for the object urlopen() yields.]] - rationale - gateway/tests/test_cli_coverage.py
+- [[_FakeHTTPResponse]] - code - gateway/tests/test_cli_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_trivy_report.py]]
-- 2 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
-- 1 edge to [[_COMMUNITY__process_inbound()]]
-- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
+- 1 edge to [[_COMMUNITY_A2AMessage]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
 
 ## Top bridge nodes
-- [[security_review()]] - degree 9, connects to 3 communities
-- [[TestSecurityReview]] - degree 4, connects to 1 community
+- [[_FakeHTTPResponse]] - degree 7, connects to 2 communities

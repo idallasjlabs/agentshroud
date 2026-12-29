@@ -12,6 +12,9 @@ tags:
 # test_dns_filter.py
 
 ## Connections
+- [[DNSFilter]] - `imports` [EXTRACTED]
+- [[DNSFilterConfig]] - `imports` [EXTRACTED]
+- [[EntropyCalculator]] - `imports` [EXTRACTED]
 - [[TestAuditLogging]] - `contains` [EXTRACTED]
 - [[TestDNSAllowlist]] - `contains` [EXTRACTED]
 - [[TestDNSFilterConfig]] - `contains` [EXTRACTED]

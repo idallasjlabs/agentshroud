@@ -17,7 +17,7 @@ tags:
 - [[Key Classes  Functions_54]] - `contains` [EXTRACTED]
 - [[Key Rule ID Sets]] - `contains` [EXTRACTED]
 - [[Purpose_61]] - `contains` [EXTRACTED]
-- [[Related_63]] - `contains` [EXTRACTED]
+- [[Related_62]] - `contains` [EXTRACTED]
 - [[Responsibilities_56]] - `contains` [EXTRACTED]
 - [[Threat Model_27]] - `contains` [EXTRACTED]
 - [[Wazuh Level to Severity Mapping]] - `contains` [EXTRACTED]

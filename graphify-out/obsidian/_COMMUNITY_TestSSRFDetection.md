@@ -30,17 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_chatbotmain.py]]
-- 3 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_SSHProxy]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY__make_tm()]]
+- 3 edges to [[_COMMUNITY_chatbotmain.py]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_PipelineAction]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 
 ## Top bridge nodes
-- [[TestPromptGuardEvasion]] - degree 26, connects to 10 communities
+- [[TestPromptGuardEvasion]] - degree 26, connects to 12 communities
 - [[.setup_method()_32]] - degree 2, connects to 1 community

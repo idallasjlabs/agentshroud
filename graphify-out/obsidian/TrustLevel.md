@@ -36,5 +36,7 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[ViolationType_1]] - `uses` [INFERRED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
+- [[trust_manager.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "AgentRegistry"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/AgentRegistry
 ---
 
 # WebSocket
@@ -18,4 +18,4 @@ tags:
 - [[WSEventType]] - `uses` [INFERRED]
 - [[ws_soc_endpoint()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/INFERRED #community/AgentRegistry

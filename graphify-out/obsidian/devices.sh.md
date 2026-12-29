@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/devices.sh"
 type: "code"
-community: "Oracle — Feedback Analyst"
+community: "AgentShroud Recovery Plan v0.4.0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Oracle__Feedback_Analyst
+  - community/AgentShroud_Recovery_Plan_v040
 ---
 
 # devices.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[devices.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Oracle__Feedback_Analyst
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

@@ -12,6 +12,7 @@ tags:
 # test_llm_proxy_thinking_suppression.py
 
 ## Connections
+- [[LLMProxy]] - `imports` [EXTRACTED]
 - [[_req()]] - `contains` [EXTRACTED]
 - [[test_missing_model_treated_as_non_qwen()]] - `contains` [EXTRACTED]
 - [[test_nemotron_alias_gets_reasoning_effort_none_and_text_untouched()]] - `contains` [EXTRACTED]

@@ -66,12 +66,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Canvas Skill]]
-- 7 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 8 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
+- [[test_docs_accuracy.py]] - degree 11, connects to 3 communities
 - [[TestReadmeAccuracy]] - degree 11, connects to 2 communities
 - [[TestContributingMdAccuracy]] - degree 11, connects to 2 communities
 - [[TestSecurityMdAccuracy]] - degree 10, connects to 2 communities
 - [[TestManageModulesEndpointAccuracy]] - degree 8, connects to 2 communities
-- [[TestReadmeModulesMatchCode]] - degree 5, connects to 2 communities

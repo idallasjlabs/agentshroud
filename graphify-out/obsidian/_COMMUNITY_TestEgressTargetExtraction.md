@@ -1,34 +1,21 @@
 ---
 type: community
-members: 56
+members: 25
 ---
 
 # TestEgressTargetExtraction
 
-**Members:** 56 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[.new()]] - code - cli/src/main.rs
 - [[.new()_2]] - code - cli/src/main.rs
 - [[.ok()]] - code - cli/src/main.rs
 - [[.with()]] - code - cli/src/main.rs
-- [[AddResource]] - code - cli/src/main.rs
-- [[ApprovalAction]] - code - cli/src/main.rs
-- [[Client]] - code - cli/src/main.rs
-- [[Commands_1]] - code - cli/src/main.rs
-- [[GetResource]] - code - cli/src/main.rs
-- [[HttpTransport]] - code - cli/src/main.rs
-- [[OutputFormat_1]] - code - cli/src/main.rs
-- [[ReqwestTransport]] - code - cli/src/main.rs
 - [[Self]] - code - cli/src/main.rs
-- [[ServiceTarget]] - code - cli/src/main.rs
-- [[SetTarget]] - code - cli/src/main.rs
-- [[Vec]] - code - cli/src/main.rs
 - [[approvals_list_empty()]] - code - cli/src/main.rs
 - [[approvals_list_errors_on_401()]] - code - cli/src/main.rs
 - [[approvals_list_formats_rows()]] - code - cli/src/main.rs
 - [[approve_sends_correct_body_and_path()]] - code - cli/src/main.rs
-- [[build_url_trims_slashes()]] - code - cli/src/main.rs
 - [[cves_counts_array_when_no_total()]] - code - cli/src/main.rs
 - [[cves_formats_summary()]] - code - cli/src/main.rs
 - [[cves_reads_nested_summary()]] - code - cli/src/main.rs
@@ -39,27 +26,9 @@ members: 56
 - [[decide_errors_on_409_conflict()]] - code - cli/src/main.rs
 - [[deny_sends_false_and_formats()]] - code - cli/src/main.rs
 - [[deploy_status_errors_when_version_unauthorized()]] - code - cli/src/main.rs
-- [[deploy_status_formats_version_and_services()]] - code - cli/src/main.rs
-- [[deploy_status_no_services()]] - code - cli/src/main.rs
 - [[deploy_status_reads_version_endpoint()]] - code - cli/src/main.rs
-- [[encode_path_component()]] - code - cli/src/main.rs
-- [[encode_path_component_encodes_dots_and_dashes()]] - code - cli/src/main.rs
-- [[encode_path_component_encodes_special_chars()]] - code - cli/src/main.rs
-- [[encode_path_component_passes_simple()]] - code - cli/src/main.rs
-- [[format_approvals_single_object()]] - code - cli/src/main.rs
-- [[format_status_handles_missing_fields()]] - code - cli/src/main.rs
-- [[main.rs]] - code - cli/src/main.rs
-- [[map_http_error_none_on_success()]] - code - cli/src/main.rs
-- [[print_output()]] - code - cli/src/main.rs
-- [[render_output_json_is_still_pretty_json()]] - code - cli/src/main.rs
-- [[render_output_lines()]] - code - cli/src/main.rs
-- [[render_output_table_array_matches_prior_per_item_plus_separator_shape()]] - code - cli/src/main.rs
-- [[render_output_table_empty_array_produces_no_lines()]] - code - cli/src/main.rs
-- [[render_output_yaml_produces_real_yaml_not_json()]] - code - cli/src/main.rs
-- [[resolve_token_empty_when_none()]] - code - cli/src/main.rs
-- [[resolve_token_falls_back_to_env()]] - code - cli/src/main.rs
-- [[resolve_token_prefers_cli()]] - code - cli/src/main.rs
 - [[run_cves()]] - code - cli/src/main.rs
+- [[run_status()]] - code - cli/src/main.rs
 - [[status_errors_on_401()]] - code - cli/src/main.rs
 - [[status_errors_when_gateway_down()]] - code - cli/src/main.rs
 - [[status_hits_correct_path()]] - code - cli/src/main.rs
@@ -73,13 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 63 edges to [[_COMMUNITY_TestAuth]]
-- 1 edge to [[_COMMUNITY_drift_detector.py]]
-- 1 edge to [[_COMMUNITY_Community 1607]]
+- 51 edges to [[_COMMUNITY_TestAuth]]
 
 ## Top bridge nodes
-- [[main.rs]] - degree 74, connects to 3 communities
 - [[.new()_2]] - degree 26, connects to 1 community
 - [[.ok()]] - degree 18, connects to 1 community
 - [[run_cves()]] - degree 14, connects to 1 community
-- [[render_output_lines()]] - degree 11, connects to 1 community
+- [[run_status()]] - degree 11, connects to 1 community
+- [[.with()]] - degree 9, connects to 1 community

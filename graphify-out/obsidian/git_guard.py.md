@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "xurl — Agent Skill Reference"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # git_guard.py
@@ -18,4 +18,4 @@ tags:
 - [[ThreatLevel_2]] - `contains` [EXTRACTED]
 - [[scan_repository()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

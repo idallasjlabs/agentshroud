@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/email_helper.sh"
 type: "code"
-community: "Skill: Test-Driven Development (TDD)"
+community: "AgentShroud Red Team Adversarial Tester"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # email_helper.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[email_helper.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

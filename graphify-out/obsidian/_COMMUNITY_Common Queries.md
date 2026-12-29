@@ -1,23 +1,18 @@
 ---
 type: community
-members: 32
+members: 27
 ---
 
 # Common Queries
 
-**Members:** 32 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[4. Verify_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
-- [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Consequences_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Context_6]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
 - [[Decision_7]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
@@ -49,7 +44,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_generate_branding_assets.py]]
 - 1 edge to [[_COMMUNITY_Required ≥ 4.5 for text, ≥ 3.0 for UI elements]]
 
 ## Top bridge nodes
+- [[ADR-006 Multi-Runtime Container Support]] - degree 17, connects to 1 community
 - [[Tailscale (encrypted overlay network)]] - degree 2, connects to 1 community

@@ -1,38 +1,43 @@
 ---
 type: community
-members: 76
+members: 81
 ---
 
 # TrustConfig
 
-**Members:** 76 nodes
+**Members:** 81 nodes
 
 ## Members
 - [[.__init__()_182]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[.__init__()_183]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[.__init__()_185]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[.close()_14]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[.close()_15]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[.drain()_2]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[.get_extra_info()_1]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.get_stats()_3]] - code - gateway/proxy/http_proxy.py
 - [[.readline()]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[.start()]] - code - gateway/proxy/http_proxy.py
+- [[.stop()_1]] - code - gateway/proxy/http_proxy.py
 - [[.write()_2]] - code - gateway/tests/test_http_proxy_coverage.py
+- [[Asyncio HTTP CONNECT proxy server.      Intercepts CONNECT tunnel requests, vali]] - rationale - gateway/proxy/http_proxy.py
 - [[Bytes relayed before a connection error are still sampled for scanning.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[CONNECT tunnel establishment must race IPv4IPv6 (RFC 8305) instead of     tryin]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Egress filter without _approval_queue attr - bypass proceeds silently.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[First open_connection attempt fails; retry (with patched sleep) succeeds.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[First readline returns the request line; the next stalls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[HTTPConnectProxy]] - code - gateway/proxy/http_proxy.py
 - [[HTTPConnectProxy_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[Host-only CONNECT target defaults to port 443; blocked host - 403.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Minimal StreamWriter stand-in that records written bytes.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Port-443 tunnel bytes are TLS ciphertext — clamscan can never match a     signat]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Port-80 downloads are plaintext — malware sampling must keep working.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Real-world regression (2026-07-29) uvloop (the active event loop under     uvic]] - rationale - gateway/tests/test_http_proxy_coverage.py
+- [[Return proxy traffic statistics.]] - rationale - gateway/proxy/http_proxy.py
+- [[Start the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
+- [[Stop the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
 - [[StreamReader_3]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[Transport without an underlying socket (None) is skipped cleanly.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[Writer exposing a .transport whose socket records setsockopt calls.]] - rationale - gateway/tests/test_http_proxy_coverage.py
 - [[_CloseRaisesWriter]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_HeaderTimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_MockWriter_1]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_SocketTransportWriter]] - code - gateway/tests/test_http_proxy_coverage.py
 - [[_TimeoutReader]] - code - gateway/tests/test_http_proxy_coverage.py
@@ -93,13 +98,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_EgressFilter]]
-- 16 edges to [[_COMMUNITY_EgressPolicy]]
-- 5 edges to [[_COMMUNITY__fake_kokoro_pipeline()]]
+- 27 edges to [[_COMMUNITY_EgressFilter]]
+- 11 edges to [[_COMMUNITY_EgressPolicy]]
+- 10 edges to [[_COMMUNITY__fake_kokoro_pipeline()]]
+- 9 edges to [[_COMMUNITY_RBACConfig]]
+- 6 edges to [[_COMMUNITY_Resources]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
 
 ## Top bridge nodes
+- [[HTTPConnectProxy]] - degree 87, connects to 8 communities
+- [[test_http_proxy_coverage.py]] - degree 51, connects to 3 communities
 - [[HTTPConnectProxy_1]] - degree 36, connects to 3 communities
-- [[_HeaderTimeoutReader]] - degree 8, connects to 3 communities
 - [[_MockWriter_1]] - degree 36, connects to 2 communities
 - [[StreamReader_3]] - degree 15, connects to 2 communities
-- [[_CloseRaisesWriter]] - degree 9, connects to 2 communities

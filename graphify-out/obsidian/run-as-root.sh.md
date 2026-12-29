@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/browser-fetch/run-as-root.sh"
 type: "code"
-community: "_parse_env_file()"
+community: "TestMCPResultEndpoint"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_parse_env_file
+  - community/TestMCPResultEndpoint
 ---
 
 # run-as-root.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run-as-root.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_parse_env_file
+#graphify/code #graphify/EXTRACTED #community/TestMCPResultEndpoint

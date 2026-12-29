@@ -12,6 +12,7 @@ tags:
 # test_llm_proxy_failover.py
 
 ## Connections
+- [[LLMProxy]] - `imports` [EXTRACTED]
 - [[_call_proxy()]] - `contains` [EXTRACTED]
 - [[make_proxy()]] - `contains` [EXTRACTED]
 - [[test_already_local_request_does_not_failover()]] - `contains` [EXTRACTED]

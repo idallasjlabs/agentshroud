@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "rationale"
-community: "Backup & Restore Runbook — AgentShroud"
+community: "Community 2909"
 location: "L193"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Backup__Restore_Runbook__AgentShroud
+  - community/Community_2909
 ---
 
 # True exactly once for an unexpired code bound to ``vendor``; else None.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.consume_enrollment()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Backup__Restore_Runbook__AgentShroud
+#graphify/rationale #graphify/EXTRACTED #community/Community_2909

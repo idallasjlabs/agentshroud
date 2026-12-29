@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: ".agents/skills/i-incident-response/SKILL.md"
+community: "Mac App Discovery Skill"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agents/skills/i-incident-response/SKILLmd
+  - community/Mac_App_Discovery_Skill
 ---
 
 # _is_clamd_running()
@@ -16,4 +16,4 @@ tags:
 - [[get_clamav_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agents/skills/i-incident-response/SKILLmd
+#graphify/code #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

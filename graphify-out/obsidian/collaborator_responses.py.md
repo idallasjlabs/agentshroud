@@ -12,6 +12,9 @@ tags:
 # collaborator_responses.py
 
 ## Connections
+- [[GroupConfig]] - `imports` [EXTRACTED]
+- [[ProjectConfig]] - `imports` [EXTRACTED]
+- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[build_project_context_injection()]] - `contains` [EXTRACTED]
 - [[format_addtogroup_success()]] - `contains` [EXTRACTED]
 - [[format_already_member()]] - `contains` [EXTRACTED]

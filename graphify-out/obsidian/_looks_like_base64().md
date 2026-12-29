@@ -18,6 +18,7 @@ tags:
 - [[.test_non_base64_chars()]] - `calls` [EXTRACTED]
 - [[.test_short_string_not_base64()]] - `calls` [EXTRACTED]
 - [[Heuristic does this string look like base64-encoded data]] - `rationale_for` [EXTRACTED]
+- [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

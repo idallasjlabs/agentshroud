@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sec-scan.sh"
 type: "code"
-community: "API Reference"
+community: "TestTelegramWebhook"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/API_Reference
+  - community/TestTelegramWebhook
 ---
 
 # sec-scan.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sec-scan.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/API_Reference
+#graphify/code #graphify/EXTRACTED #community/TestTelegramWebhook

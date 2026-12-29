@@ -1,14 +1,13 @@
 ---
 type: community
-members: 42
+members: 40
 ---
 
 # test_security_audit.py
 
-**Members:** 42 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
 - [[.temp_rules_file()]] - code - gateway/tests/test_egress_approval.py
 - [[.test_allowlist_persistence()]] - code - gateway/tests/test_egress_approval.py
 - [[.test_approval_flow_once()]] - code - gateway/tests/test_egress_approval.py
@@ -28,7 +27,6 @@ members: 42
 - [[.test_rule_management()]] - code - gateway/tests/test_egress_approval.py
 - [[.test_session_rules_not_persisted()]] - code - gateway/tests/test_egress_approval.py
 - [[.test_timeout_behavior()]] - code - gateway/tests/test_egress_approval.py
-- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Create temporary rules file for testing.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Decision log is capped at 500 entries.]] - rationale - gateway/tests/test_egress_approval.py
 - [[Different agent_ids for the same domain each produce their own log entry.]] - rationale - gateway/tests/test_egress_approval.py
@@ -59,12 +57,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_AgentShroud Security Policy - Final Decision]]
-- 2 edges to [[_COMMUNITY_auto_remediate_cves.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 4 edges to [[_COMMUNITY_troubleshooting]]
+- 2 edges to [[_COMMUNITY_OpenClaw Setup Guide - agentshroud.ai Bot]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
 - 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_troubleshooting]]
 
 ## Top bridge nodes
-- [[TestEgressApprovalQueue]] - degree 28, connects to 5 communities
-- [[.approval_queue()]] - degree 3, connects to 1 community
+- [[TestEgressApprovalQueue]] - degree 28, connects to 4 communities

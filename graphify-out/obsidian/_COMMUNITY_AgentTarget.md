@@ -1,24 +1,29 @@
 ---
 type: community
-members: 143
+members: 160
 ---
 
 # AgentTarget
 
-**Members:** 143 nodes
+**Members:** 160 nodes
 
 ## Members
 - [[Add or override a specific egress domain rule (CC-10).      Supports optional sc]] - rationale - gateway/soc/router.py
+- [[Any_73]] - code - gateway/soc/router.py
 - [[Change the root log level at runtime without restart (CC-44).]] - rationale - gateway/soc/router.py
 - [[Clear shared memory for a group workspace (owner only).]] - rationale - gateway/soc/router.py
+- [[Container name → health, or its status when not running.      Empty when the con]] - rationale - gateway/soc/router.py
 - [[Create a new group at runtime (owner only).]] - rationale - gateway/soc/router.py
 - [[Create a time-bounded privilege delegation (owner only).]] - rationale - gateway/soc/router.py
 - [[Delete a group at runtime (owner only).]] - rationale - gateway/soc/router.py
+- [[Exchange gateway token for a session cookie.]] - rationale - gateway/soc/router.py
 - [[Execute a kill switch mode via the shared engine-backed implementation.      SCR]] - rationale - gateway/soc/router.py
 - [[Get tool allowdeny lists for a user or group entity.]] - rationale - gateway/soc/router.py
 - [[HTTPException]] - code - gateway/soc/router.py
+- [[How a vendor connects and whether its custom-MCP support is documented.]] - rationale - gateway/soc/router.py
 - [[In-place openclaw upgrade runs npm install -g inside the bot container.      No]] - rationale - gateway/soc/router.py
 - [[Inbound MCP Edge state for the Command Center; ``enabled false`` when off.]] - rationale - gateway/soc/router.py
+- [[Issue a short-lived WebSocket token for wssoc.]] - rationale - gateway/soc/router.py
 - [[JSONResponse_1]] - code - gateway/soc/router.py
 - [[Launch security-scan.sh for the given scanner and discard the handle (fire-and-f]] - rationale - gateway/soc/router.py
 - [[Lift a kill. Lifting a kill that does not exist is a 404, never a silent ok.]] - rationale - gateway/soc/router.py
@@ -26,14 +31,15 @@ members: 143
 - [[List security modules with availability, mode, and descriptions (CC-42, CC-43).]] - rationale - gateway/soc/router.py
 - [[List service privacy policies (read-only view).]] - rationale - gateway/soc/router.py
 - [[Live per-module enforcement heat-map (SCRUM-80).      Real allowblocksanitize]] - rationale - gateway/soc/router.py
+- [[One registry of every agent AgentShroud proxies or watches (SCRUM-216).      ``d]] - rationale - gateway/soc/router.py
 - [[Open a one-time enrollment window for a vendor and return its code once.      Th]] - rationale - gateway/soc/router.py
 - [[Operator-ready risk summary with plain-English bullets and per-user risk map (V9]] - rationale - gateway/soc/router.py
 - [[Pause a contributor's bot access without removing their record.]] - rationale - gateway/soc/router.py
-- [[Proxy Google Gemini API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy bot Slack Web API calls through SecurityPipeline.      Restricted to the i]] - rationale - gateway/ingest_api/main.py
+- [[Per-vendor view of profiles, process counters, clients and kills.]] - rationale - gateway/soc/router.py
 - [[Proxy native Ollama API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
 - [[Pull the latest Hermes Agent image and restart the container.      Unlike OpenCl]] - rationale - gateway/soc/router.py
 - [[Pull the latest image for a container and restart it.]] - rationale - gateway/soc/router.py
+- [[Query GitHub releases API. Returns {tag_name ..., html_url ...} or {error]] - rationale - gateway/soc/router.py
 - [[Read raw shared memory for a group workspace.]] - rationale - gateway/soc/router.py
 - [[Read the live per-module enforcement counters (SCRUM-80); tolerate absence.]] - rationale - gateway/soc/router.py
 - [[Recent scanner events from the in-process startupscheduled scan history.      C]] - rationale - gateway/soc/router.py
@@ -57,28 +63,40 @@ members: 143
 - [[ServiceActionRequest]] - code - gateway/soc/router.py
 - [[Set per-user collab mode override (persists across restarts).]] - rationale - gateway/soc/router.py
 - [[Switch a security module between enforcemonitordisabled modes at runtime (CC-4]] - rationale - gateway/soc/router.py
+- [[The declared AGENTSHROUD_DEPLOYMENT and whether the running edge matches it.]] - rationale - gateway/soc/router.py
 - [[Update a user's display name (CC-35).]] - rationale - gateway/soc/router.py
 - [[_app_state()]] - code - gateway/soc/router.py
 - [[_confirmation_required()]] - code - gateway/soc/router.py
 - [[_decide_approval()]] - code - gateway/soc/router.py
+- [[_deployment_state()]] - code - gateway/soc/router.py
 - [[_docker_exec_bot()]] - code - gateway/soc/router.py
 - [[_edge_service()]] - code - gateway/soc/router.py
+- [[_edge_snapshot()]] - code - gateway/soc/router.py
+- [[_fetch_latest_release()]] - code - gateway/soc/router.py
 - [[_file_hash()]] - code - gateway/soc/router.py
+- [[_hosted_edge_rows()]] - code - gateway/soc/router.py
+- [[_hosted_status()]] - code - gateway/soc/router.py
 - [[_kill_present()]] - code - gateway/soc/router.py
 - [[_launch_scan_background()]] - code - gateway/soc/router.py
+- [[_local_agent_health()]] - code - gateway/soc/router.py
 - [[_log_audit()]] - code - gateway/soc/router.py
 - [[_module_stats_snapshot()]] - code - gateway/soc/router.py
 - [[_not_found()]] - code - gateway/soc/router.py
+- [[_profile_catalog()]] - code - gateway/soc/router.py
 - [[_require_edge()]] - code - gateway/soc/router.py
 - [[_require_edge_owner()]] - code - gateway/soc/router.py
 - [[_risk_level_label()]] - code - gateway/soc/router.py
 - [[_run_killswitch()]] - code - gateway/soc/router.py
 - [[_ssh_compose()]] - code - gateway/soc/router.py
+- [[_unhooked_hosted_rows()]] - code - gateway/soc/router.py
+- [[_worst_lockdown()]] - code - gateway/soc/router.py
 - [[acknowledge_config_integrity()]] - code - gateway/soc/router.py
 - [[add_collaborator()_1]] - code - gateway/soc/router.py
 - [[add_group_member()_1]] - code - gateway/soc/router.py
 - [[approve_egress()]] - code - gateway/soc/router.py
 - [[approve_request()]] - code - gateway/soc/router.py
+- [[auth_login()]] - code - gateway/soc/router.py
+- [[auth_ws_token()]] - code - gateway/soc/router.py
 - [[clear_group_memory()]] - code - gateway/soc/router.py
 - [[create_delegation()]] - code - gateway/soc/router.py
 - [[create_group()]] - code - gateway/soc/router.py
@@ -92,7 +110,6 @@ members: 143
 - [[export_audit()]] - code - gateway/soc/router.py
 - [[get_collaborator_activity()]] - code - gateway/soc/router.py
 - [[get_edge_status()]] - code - gateway/soc/router.py
-- [[get_egress_log()]] - code - gateway/soc/router.py
 - [[get_egress_rules()]] - code - gateway/soc/router.py
 - [[get_group()]] - code - gateway/soc/router.py
 - [[get_group_memory()]] - code - gateway/soc/router.py
@@ -113,13 +130,14 @@ members: 143
 - [[get_trivy_results()]] - code - gateway/soc/router.py
 - [[get_updates()]] - code - gateway/soc/router.py
 - [[get_user()]] - code - gateway/soc/router.py
-- [[google_api_proxy()]] - code - gateway/ingest_api/main.py
 - [[killswitch_disconnect()]] - code - gateway/soc/router.py
 - [[killswitch_freeze()]] - code - gateway/soc/router.py
 - [[killswitch_shutdown()]] - code - gateway/soc/router.py
+- [[list_agents()_1]] - code - gateway/soc/router.py
 - [[list_delegations()]] - code - gateway/soc/router.py
 - [[list_groups()]] - code - gateway/soc/router.py
 - [[list_pending_approvals()_1]] - code - gateway/soc/router.py
+- [[list_services()]] - code - gateway/soc/router.py
 - [[list_users()]] - code - gateway/soc/router.py
 - [[ollama_api_proxy()]] - code - gateway/ingest_api/main.py
 - [[override_egress_rule()]] - code - gateway/soc/router.py
@@ -140,7 +158,6 @@ members: 143
 - [[set_module_mode()]] - code - gateway/soc/router.py
 - [[set_user_collab_mode()]] - code - gateway/soc/router.py
 - [[set_user_role()_1]] - code - gateway/soc/router.py
-- [[slack_api_proxy()]] - code - gateway/ingest_api/main.py
 - [[start_service()]] - code - gateway/soc/router.py
 - [[stop_service()_1]] - code - gateway/soc/router.py
 - [[trigger_cve_report()]] - code - gateway/soc/router.py
@@ -160,45 +177,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 46 edges to [[_COMMUNITY_TrustManager]]
-- 24 edges to [[_COMMUNITY_load_config()]]
-- 19 edges to [[_COMMUNITY_Credential Management - 1Password Integration]]
-- 11 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 11 edges to [[_COMMUNITY_ServiceManager]]
-- 6 edges to [[_COMMUNITY_Security Module Inventory]]
-- 5 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
-- 4 edges to [[_COMMUNITY_SecurityConfig]]
-- 4 edges to [[_COMMUNITY__make_cve()]]
+- 104 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 44 edges to [[_COMMUNITY_TrustManager]]
+- 32 edges to [[_COMMUNITY_load_config()]]
+- 14 edges to [[_COMMUNITY_TestPathIsolationManager]]
+- 13 edges to [[_COMMUNITY_ServiceManager]]
+- 8 edges to [[_COMMUNITY_lifespan.py]]
+- 8 edges to [[_COMMUNITY_ResourceGuard]]
+- 7 edges to [[_COMMUNITY_SecurityConfig]]
+- 7 edges to [[_COMMUNITY_AgentShroud -- USPTO Trademark Application]]
+- 5 edges to [[_COMMUNITY_test_e2e.py]]
+- 4 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
 - 3 edges to [[_COMMUNITY_version_routes.py]]
 - 3 edges to [[_COMMUNITY_trivy_report.py]]
-- 3 edges to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Comprehensive]]
-- 3 edges to [[_COMMUNITY_AgentShroud -- USPTO Trademark Application]]
-- 3 edges to [[_COMMUNITY_Kill Switch]]
-- 2 edges to [[_COMMUNITY_mcp_oauth_preflight.py]]
-- 2 edges to [[_COMMUNITY_.agentsskillsi-twSKILL]]
-- 2 edges to [[_COMMUNITY_RateLimiter]]
+- 3 edges to [[_COMMUNITY_RateLimiter]]
+- 3 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 3 edges to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
+- 2 edges to [[_COMMUNITY__t()]]
+- 2 edges to [[_COMMUNITY_AgentShroud User Guide]]
+- 2 edges to [[_COMMUNITY_FetchOutcome]]
+- 2 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 2 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 2 edges to [[_COMMUNITY_forward.py]]
+- 2 edges to [[_COMMUNITY_CronStateMonitor]]
 - 2 edges to [[_COMMUNITY_Skill Create PR with Pre-Flight Audit (CRPR)]]
-- 2 edges to [[_COMMUNITY_discover_upstream_versions.py]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
-- 1 edge to [[_COMMUNITY_BlockingPipeline]]
-- 1 edge to [[_COMMUNITY_auto_remediate_cves.py]]
-- 1 edge to [[_COMMUNITY_TestPathIsolationManager]]
-- 1 edge to [[_COMMUNITY_forward.py]]
-- 1 edge to [[_COMMUNITY_.scan()]]
-- 1 edge to [[_COMMUNITY_Enum]]
-- 1 edge to [[_COMMUNITY_tts.py]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_log_sanitizer.py]]
-- 1 edge to [[_COMMUNITY_hermesworkspacejira_dev_ticket.py]]
+- 2 edges to [[_COMMUNITY_Community 1996]]
 - 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 1 edge to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+- 1 edge to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
+- 1 edge to [[_COMMUNITY_tts.py]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
+- 1 edge to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
 
 ## Top bridge nodes
-- [[HTTPException]] - degree 106, connects to 17 communities
-- [[router.py_1]] - degree 139, connects to 10 communities
-- [[SCLCaller_1]] - degree 95, connects to 6 communities
-- [[JSONResponse_1]] - degree 37, connects to 5 communities
-- [[_app_state()]] - degree 56, connects to 4 communities
+- [[router.py_1]] - degree 187, connects to 24 communities
+- [[HTTPException]] - degree 106, connects to 14 communities
+- [[JSONResponse_1]] - degree 37, connects to 3 communities
+- [[set_user_role()_1]] - degree 8, connects to 3 communities
+- [[auth_login()]] - degree 6, connects to 3 communities

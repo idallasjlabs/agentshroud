@@ -20,5 +20,7 @@ tags:
 - [[test_cosign_timeout()]] - `contains` [EXTRACTED]
 - [[test_verify_images_exception_handled()]] - `contains` [EXTRACTED]
 - [[test_verify_images_mixed()]] - `contains` [EXTRACTED]
+- [[verify_image()]] - `imports` [EXTRACTED]
+- [[verify_images()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Falco_Detection_Rules

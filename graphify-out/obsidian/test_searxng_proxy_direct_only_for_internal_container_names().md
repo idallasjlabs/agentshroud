@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "AgentShroud Security Architecture"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/AgentShroud_Security_Architecture
 ---
 
 # test_searxng_proxy_direct_only_for_internal_container_names()
@@ -15,4 +15,4 @@ tags:
 - [[_searxng_proxy()]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

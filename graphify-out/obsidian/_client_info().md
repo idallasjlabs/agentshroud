@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "AgentShroud v1.2.0 Master Plan"
+community: "All Dependencies.md"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_v120_Master_Plan
+  - community/All_Dependenciesmd
 ---
 
 # _client_info()
@@ -24,4 +24,4 @@ tags:
 - [[_linked()]] - `calls` [EXTRACTED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_v120_Master_Plan
+#graphify/code #graphify/EXTRACTED #community/All_Dependenciesmd

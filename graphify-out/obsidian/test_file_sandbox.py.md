@@ -12,6 +12,9 @@ tags:
 # test_file_sandbox.py
 
 ## Connections
+- [[FileSandbox]] - `imports` [EXTRACTED]
+- [[FileSandboxConfig]] - `imports` [EXTRACTED]
+- [[PIIScanner]] - `imports` [EXTRACTED]
 - [[TestFileAudit]] - `contains` [EXTRACTED]
 - [[TestFileSandboxConfig]] - `contains` [EXTRACTED]
 - [[TestNormalFileOperations]] - `contains` [EXTRACTED]

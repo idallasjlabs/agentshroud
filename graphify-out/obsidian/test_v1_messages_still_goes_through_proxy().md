@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_v1_models_synthetic.py"
 type: "code"
-community: "3. Security Controls"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/3_Security_Controls
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # test_v1_messages_still_goes_through_proxy()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_v1_models_synthetic.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/3_Security_Controls
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-cr/SKILLmd

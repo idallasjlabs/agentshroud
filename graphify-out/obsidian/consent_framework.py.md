@@ -17,5 +17,6 @@ tags:
 - [[ConsentFramework]] - `contains` [EXTRACTED]
 - [[ServerConfig]] - `contains` [EXTRACTED]
 - [[ShellInjectionDetected]] - `contains` [EXTRACTED]
+- [[test_consent_framework.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/archive_old_events

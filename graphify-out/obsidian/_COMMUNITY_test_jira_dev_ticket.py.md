@@ -55,7 +55,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
+- 12 edges to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
 - 11 edges to [[_COMMUNITY_OpenClaw Management Scripts]]
 - 7 edges to [[_COMMUNITY_Step-by-Step Deployment]]
 - 2 edges to [[_COMMUNITY_TestAuth]]

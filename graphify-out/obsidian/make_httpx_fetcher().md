@@ -26,6 +26,9 @@ tags:
 - [[Fetcher]] - `references` [EXTRACTED]
 - [[Production fetcher stream the URL and hash the body as proof-of-source.      SE]] - `rationale_for` [EXTRACTED]
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
+- [[test_citation_verifier.py]] - `imports` [EXTRACTED]
+- [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/GitHub_Copilot_CLI_Setup_Guide

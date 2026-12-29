@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[additionalProperties_3]] - code - config/inbound-edge/schema.json
-- [[limits]] - code - config/inbound-edge/schema.json
-- [[required_2]] - code - config/inbound-edge/schema.json
-- [[type_14]] - code - config/inbound-edge/schema.json
+- [[._cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
+- [[.record_denied_request()]] - code - gateway/security/approval_hardening.py
+- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,8 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Socrates — Dialogue Architect]]
-- 1 edge to [[_COMMUNITY_Mode A — Single task]]
+- 3 edges to [[_COMMUNITY_KeyRotationManager]]
+- 1 edge to [[_COMMUNITY_test_a2a_proxy.py]]
 
 ## Top bridge nodes
-- [[limits]] - degree 5, connects to 2 communities
+- [[.record_denied_request()]] - degree 5, connects to 2 communities
+- [[._cleanup_old_denied_requests()]] - degree 3, connects to 1 community

@@ -22,7 +22,7 @@ members: 29
 - [[Quick Reference_1]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Recommended Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Restore Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Summary_2]] - document - docs/architecture/WORKSPACE_USAGE.md
+- [[Summary_1]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Troubleshooting_4]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Using the Helper Script]] - document - docs/architecture/WORKSPACE_USAGE.md
 - [[Via Skills]] - document - docs/architecture/WORKSPACE_USAGE.md

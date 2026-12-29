@@ -1,21 +1,47 @@
 ---
 type: community
-members: 18
+members: 44
 ---
 
 # TestKillSwitchScript
 
-**Members:** 18 nodes
+**Members:** 44 nodes
 
 ## Members
+- [[.__init__()_230]] - code - gateway/web/dashboard_endpoints.py
+- [[.__init__()_231]] - code - gateway/web/dashboard_endpoints.py
+- [[.append()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[.emit()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[.push()_4]] - code - gateway/web/dashboard_endpoints.py
+- [[.recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[.summary()]] - code - gateway/web/dashboard_endpoints.py
+- [[.tail()]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
+- [[Any_82]] - code - gateway/web/dashboard_endpoints.py
+- [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
+- [[LogRecord_3]] - code - gateway/web/dashboard_endpoints.py
+- [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
 - [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
+- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
+- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
 - [[auth_headers()_1]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[client()_5]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
 - [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
+- [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_alerts_summary_with_alerts()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_dashboard_endpoints.py]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_log_buffer_ring()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_log_buffer_tail()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_returns_entries()]] - code - gateway/tests/test_dashboard_endpoints.py
 - [[test_logs_recent_tail_clamped()]] - code - gateway/tests/test_dashboard_endpoints.py
@@ -35,8 +61,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_gateway.security.agent_cve_registry]]
-- 1 edge to [[_COMMUNITY_hermesSOUL]]
+- 8 edges to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[test_dashboard_endpoints.py]] - degree 18, connects to 2 communities
+- [[AlertStore]] - degree 8, connects to 1 community
+- [[LogBuffer]] - degree 8, connects to 1 community
+- [[_check_host()]] - degree 4, connects to 1 community
+- [[ssh_hosts()_1]] - degree 4, connects to 1 community
+- [[logs_recent()]] - degree 4, connects to 1 community

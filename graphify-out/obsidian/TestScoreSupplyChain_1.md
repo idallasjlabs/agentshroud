@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "test_claude_via_openai_path.py"
+community: "web_proxy.py"
 location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_claude_via_openai_pathpy
+  - community/web_proxypy
 ---
 
 # TestScoreSupplyChain
@@ -19,4 +19,4 @@ tags:
 - [[.test_zero_without_sbom()]] - `method` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_claude_via_openai_pathpy
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

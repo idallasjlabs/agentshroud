@@ -38,13 +38,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_test_jira_dev_ticket.py]]
-- 6 edges to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
+- 5 edges to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
 - 3 edges to [[_COMMUNITY_OpenClaw Management Scripts]]
 - 1 edge to [[_COMMUNITY_TestAuth]]
 
 ## Top bridge nodes
 - [[_deliver_utterance()]] - degree 10, connects to 3 communities
-- [[ws_client.c]] - degree 14, connects to 2 communities
+- [[ws_client.c]] - degree 15, connects to 2 communities
 - [[ws_client_create()]] - degree 7, connects to 2 communities
 - [[rlog_task()]] - degree 4, connects to 2 communities
 - [[ws_client_send_log()]] - degree 5, connects to 1 community

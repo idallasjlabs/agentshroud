@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "_t()"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/_t
 ---
 
 # stack()
@@ -42,4 +42,4 @@ tags:
 - [[test_gateway_rpc_requires_service_token()]] - `calls` [EXTRACTED]
 - [[test_registration_refused_without_enrollment_window()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/_t

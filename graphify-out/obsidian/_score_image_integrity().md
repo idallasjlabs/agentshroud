@@ -21,5 +21,6 @@ tags:
 - [[_is_fresh()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

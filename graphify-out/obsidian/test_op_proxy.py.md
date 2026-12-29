@@ -15,6 +15,8 @@ tags:
 - [[TestIsOpReferenceAllowed]] - `contains` [EXTRACTED]
 - [[TestOpProxyEndpoint]] - `contains` [EXTRACTED]
 - [[TestOpRefAllowlistCoverage]] - `contains` [EXTRACTED]
+- [[_is_op_reference_allowed()]] - `imports` [EXTRACTED]
+- [[auth_dep()]] - `imports` [EXTRACTED]
 - [[client()_12]] - `contains` [EXTRACTED]
 - [[test_podcastindex_allowlist_is_exact_fields_only()]] - `contains` [EXTRACTED]
 

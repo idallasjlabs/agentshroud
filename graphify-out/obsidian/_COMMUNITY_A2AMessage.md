@@ -61,15 +61,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
+- 9 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
 - 5 edges to [[_COMMUNITY_PortManager]]
 - 4 edges to [[_COMMUNITY_Function Details]]
-- 3 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 4 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
 - 2 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
-- 1 edge to [[_COMMUNITY_Test-Driven Development README]]
+- 1 edge to [[_COMMUNITY_TestSecurityFeatures]]
 
 ## Top bridge nodes
-- [[SCLClient]] - degree 57, connects to 5 communities
+- [[SCLClient]] - degree 59, connects to 5 communities
 - [[.get()_2]] - degree 14, connects to 1 community
 - [[_patch_urlopen()]] - degree 11, connects to 1 community
 - [[TestSCLClientRequest]] - degree 10, connects to 1 community

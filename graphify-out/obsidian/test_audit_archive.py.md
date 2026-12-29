@@ -17,6 +17,8 @@ tags:
 - [[_chain_events()]] - `contains` [EXTRACTED]
 - [[_make_live_db()]] - `contains` [EXTRACTED]
 - [[_make_mixed_live_db()]] - `contains` [EXTRACTED]
+- [[archive_old_events()]] - `imports` [EXTRACTED]
 - [[now()]] - `contains` [EXTRACTED]
+- [[purge_low_value_events()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestConfigValidation

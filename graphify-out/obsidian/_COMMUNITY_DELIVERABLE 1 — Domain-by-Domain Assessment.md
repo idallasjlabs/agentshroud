@@ -25,10 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+- 2 edges to [[_COMMUNITY_WebProxyConfig]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
 - 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
 - 1 edge to [[_COMMUNITY_detect_runtime()]]
 
 ## Top bridge nodes
-- [[is_rate_limited_post_retry()]] - degree 6, connects to 2 communities
+- [[is_rate_limited_post_retry()]] - degree 8, connects to 3 communities
+- [[test_rate_limit_failover.py]] - degree 6, connects to 1 community
 - [[test_proxy_failover_on_post_retry_429()]] - degree 3, connects to 1 community

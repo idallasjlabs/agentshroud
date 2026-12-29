@@ -12,7 +12,7 @@ members: 17
 - [[Function Details_48]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 - [[Key Classes  Functions_51]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 - [[Purpose_58]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
-- [[Related_60]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
+- [[Related_59]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 - [[Responsibilities_53]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 - [[SubagentMonitor.check_tool_usage(session_id, agent_id, tool_name, required_trust)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md
 - [[SubagentMonitor.deregister(session_id, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/subagent_monitor.py.md

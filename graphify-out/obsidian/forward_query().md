@@ -18,5 +18,6 @@ tags:
 - [[.test_first_upstream_succeeds()]] - `calls` [EXTRACTED]
 - [[Forward a DNS query to upstream resolvers with failover.]] - `rationale_for` [EXTRACTED]
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
+- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/start-agentshroudsh

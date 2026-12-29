@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[.test_returns_versions()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Create a temporary database for testing.]] - rationale - gateway/tests/test_agentshroud_manager.py
-- [[TestListAvailableVersions]] - code - gateway/tests/test_agentshroud_manager.py
-- [[test_agentshroud_manager.py]] - code - gateway/tests/test_agentshroud_manager.py
-- [[tmp_db()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_direct_field()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_metadata_fallback()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_missing_returns_none()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_context_priority()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestExtractUserId]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
-- 1 edge to [[_COMMUNITY_graphify reference extra exports and benchmark]]
-- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
-- 1 edge to [[_COMMUNITY_Restart Procedure]]
-- 1 edge to [[_COMMUNITY_Path]]
-- 1 edge to [[_COMMUNITY_TestSecurityFeatures]]
-- 1 edge to [[_COMMUNITY_trivy_report.py]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes
-- [[test_agentshroud_manager.py]] - degree 9, connects to 6 communities
-- [[.test_returns_versions()]] - degree 2, connects to 1 community
+- [[TestExtractUserId]] - degree 9, connects to 4 communities

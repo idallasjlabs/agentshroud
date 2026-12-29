@@ -20,7 +20,7 @@ tags:
 - [[Key Rotation Workflow]] - `contains` [EXTRACTED]
 - [[Mode Enforce vs Monitor_7]] - `contains` [EXTRACTED]
 - [[Purpose_47]] - `contains` [EXTRACTED]
-- [[Related_49]] - `contains` [EXTRACTED]
+- [[Related_48]] - `contains` [EXTRACTED]
 - [[Responsibilities_42]] - `contains` [EXTRACTED]
 - [[Threat Model_13]] - `contains` [EXTRACTED]
 - [[encrypted_store.py_1]] - `contains` [EXTRACTED]

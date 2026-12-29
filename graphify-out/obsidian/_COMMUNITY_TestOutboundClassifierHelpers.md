@@ -1,30 +1,24 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # TestOutboundClassifierHelpers
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[._format_alert_message()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_duplicate()]] - code - gateway/security/alert_dispatcher.py
-- [[._is_rate_limited()]] - code - gateway/security/alert_dispatcher.py
-- [[._log_alert()]] - code - gateway/security/alert_dispatcher.py
-- [[._send_notification()]] - code - gateway/security/alert_dispatcher.py
-- [[.dispatch()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_digest()]] - code - gateway/security/alert_dispatcher.py
-- [[.get_stats()_12]] - code - gateway/security/alert_dispatcher.py
-- [[Any_41]] - code - gateway/security/alert_dispatcher.py
-- [[Append alert to JSONL log file.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if alert was already seen within dedup window.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Check if we've exceeded the rate limit.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Dispatch an alert based on severity.          Args             alert Alert dic]] - rationale - gateway/security/alert_dispatcher.py
-- [[Format alert as human-readable message.]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get buffered alerts for daily digest.          Args             clear Clear bu]] - rationale - gateway/security/alert_dispatcher.py
-- [[Get dispatcher statistics.]] - rationale - gateway/security/alert_dispatcher.py
-- [[POST alert to apialerts with bounded retry + backoff.          Returns True on]] - rationale - gateway/security/alert_dispatcher.py
+- [[.render_summary()]] - code - gateway/tools/multi_host_test.py
+- [[.test_dry_run_default_command()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_dry_run_touches_nothing()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_all_pass_with_injected_runner()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_default_hosts()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_failure_nonzero_exit()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_main_unreachable_nonzero_exit()]] - code - gateway/tests/test_multi_host_test.py
+- [[CLI entry point. Returns the aggregated exit code (0 = all passed).]] - rationale - gateway/tools/multi_host_test.py
+- [[Render an aligned PASSFAIL table plus a totals line.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestMain]] - code - gateway/tests/test_multi_host_test.py
+- [[main()_13]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +28,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_api.py]]
+- 4 edges to [[_COMMUNITY_TestCollaboratorPersistence]]
+- 3 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 3 edges to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_A2AGovernanceProxy]]
+- 1 edge to [[_COMMUNITY_AgentShroud Color Palette]]
+- 1 edge to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 1 edge to [[_COMMUNITY_TestVersionRoutes]]
 
 ## Top bridge nodes
-- [[.dispatch()]] - degree 7, connects to 1 community
-- [[._send_notification()]] - degree 5, connects to 1 community
-- [[._log_alert()]] - degree 4, connects to 1 community
-- [[._format_alert_message()]] - degree 4, connects to 1 community
-- [[._is_duplicate()]] - degree 3, connects to 1 community
+- [[main()_13]] - degree 17, connects to 6 communities
+- [[TestMain]] - degree 10, connects to 3 communities
+- [[.test_main_all_pass_with_injected_runner()]] - degree 3, connects to 1 community
+- [[.test_main_failure_nonzero_exit()]] - degree 3, connects to 1 community
+- [[.test_main_unreachable_nonzero_exit()]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 77
+members: 70
 ---
 
 # chatbot/main.py
 
-**Members:** 77 nodes
+**Members:** 70 nodes
 
 ## Members
 - [[.__init__()_64]] - code - gateway/security/agent_isolation.py
@@ -18,7 +18,6 @@ members: 77
 - [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_get_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
@@ -29,7 +28,6 @@ members: 77
 - [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
 - [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
 - [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
 - [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
@@ -60,9 +58,7 @@ members: 77
 - [[ContainerConfig_1]] - code - gateway/tests/test_agent_isolation.py
 - [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
 - [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
 - [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
-- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
 - [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
@@ -75,11 +71,8 @@ members: 77
 - [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
 - [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
 - [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
-- [[TestTrustManagerHardened]] - code - gateway/tests/test_security_hardening.py
 - [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[Tests for trust manager hardening.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
 - [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
 - [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
 - [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
@@ -94,30 +87,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_api.py]]
-- 20 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 17 edges to [[_COMMUNITY_PipelineAction]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
+- 9 edges to [[_COMMUNITY_api.py]]
+- 8 edges to [[_COMMUNITY_MiddlewareManager]]
 - 8 edges to [[_COMMUNITY_Currently Unmitigable Residual Class]]
-- 8 edges to [[_COMMUNITY_SSHProxy]]
-- 7 edges to [[_COMMUNITY_Enum]]
-- 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 4 edges to [[_COMMUNITY_AuditExporter]]
-- 4 edges to [[_COMMUNITY_TestSSRFDetection]]
-- 4 edges to [[_COMMUNITY_TestOriginAwareAuthorization]]
-- 4 edges to [[_COMMUNITY__make_tm()]]
-- 3 edges to [[_COMMUNITY_gen.py]]
-- 3 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 5 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 4 edges to [[_COMMUNITY_CronStateMonitor]]
+- 4 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 3 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 3 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 3 edges to [[_COMMUNITY_TestSSRFDetection]]
+- 3 edges to [[_COMMUNITY_TestOriginAwareAuthorization]]
+- 2 edges to [[_COMMUNITY_voice_task]]
+- 2 edges to [[_COMMUNITY_Coding Agent (bash-first)]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 
 ## Top bridge nodes
-- [[AgentRegistry]] - degree 66, connects to 10 communities
-- [[ContainerConfig]] - degree 36, connects to 9 communities
-- [[TestAgentIsolation]] - degree 31, connects to 9 communities
-- [[TestTrustManagerHardened]] - degree 21, connects to 9 communities
-- [[IsolationVerifier]] - degree 46, connects to 8 communities
+- [[AgentRegistry]] - degree 71, connects to 13 communities
+- [[ContainerConfig]] - degree 40, connects to 12 communities
+- [[TestAgentIsolation]] - degree 31, connects to 11 communities
+- [[IsolationVerifier]] - degree 49, connects to 9 communities
+- [[agent_isolation.py]] - degree 7, connects to 4 communities

@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # CREDENTIAL-PROTECTION-IMPLEMENTED.md
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AgentShroud™ Security Policy]] - document - SECURITY.md
-- [[Compliance Alignment]] - document - SECURITY.md
-- [[Emergency Response]] - document - SECURITY.md
-- [[Layer 1 — Core Pipeline (P0)]] - document - SECURITY.md
-- [[Layer 2 — Middleware (P1)]] - document - SECURITY.md
-- [[Layer 3 — Output Protection]] - document - SECURITY.md
-- [[Layer 4 — Tool & Agent Control]] - document - SECURITY.md
-- [[Layer 5 — Network & Egress]] - document - SECURITY.md
-- [[Layer 6 — File & Memory Integrity]] - document - SECURITY.md
-- [[Layer 7 — Infrastructure & Supply Chain]] - document - SECURITY.md
-- [[Monitor Mode Warning]] - document - SECURITY.md
-- [[Reporting a Vulnerability]] - document - SECURITY.md
-- [[Response Timeline]] - document - SECURITY.md
-- [[SECURITY]] - document - SECURITY.md
-- [[Security Architecture]] - document - SECURITY.md
-- [[Security Scanning]] - document - SECURITY.md
-- [[Supported Versions]] - document - SECURITY.md
-- [[Upstream Agent CVE Tracking]] - document - SECURITY.md
+- [[.test_empty_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_non_json_body_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_passthrough_status_without_pipeline()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_requires_auth()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_response_has_status_field()]] - code - gateway/tests/test_channel_ownership.py
+- [[.test_valid_payload_returns_200()]] - code - gateway/tests/test_channel_ownership.py
+- [[Empty payload is handled gracefully (skipped, not error).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Endpoint returns 401 without auth override.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Malformed body is handled defensively (empty dict fallback).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Response always includes a 'status' field.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[Standard Telegram message payload is accepted.]] - rationale - gateway/tests/test_channel_ownership.py
+- [[TestTelegramWebhook]] - code - gateway/tests/test_channel_ownership.py
+- [[Without a pipeline configured, status is passthrough (not error).]] - rationale - gateway/tests/test_channel_ownership.py
+- [[bypass_auth()]] - code - gateway/tests/test_channel_ownership.py
+- [[client()_2]] - code - gateway/tests/test_channel_ownership.py
+- [[test_channel_ownership.py]] - code - gateway/tests/test_channel_ownership.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,3 +31,11 @@ members: 18
 TABLE source_file, type FROM #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_TestPerAgentUpstreamChecks]]
+
+## Top bridge nodes
+- [[test_channel_ownership.py]] - degree 6, connects to 3 communities

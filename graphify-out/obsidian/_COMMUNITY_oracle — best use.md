@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
-- 4 edges to [[_COMMUNITY_EncryptedStore]]
+- 4 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 - 3 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
 - 3 edges to [[_COMMUNITY_v1.3.0 — Platform Expansion (53 items)]]
 - 2 edges to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]

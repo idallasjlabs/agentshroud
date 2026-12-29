@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "A2AGovernanceProxy"
+community: "trivy_report.py"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AGovernanceProxy
+  - community/trivy_reportpy
 ---
 
 # downgrade()
@@ -23,5 +23,7 @@ tags:
 - [[downgrade_version()]] - `calls` [EXTRACTED]
 - [[rollback()]] - `calls` [EXTRACTED]
 - [[security_review()]] - `calls` [EXTRACTED]
+- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
+- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AGovernanceProxy
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

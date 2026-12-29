@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[Deployment Security]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Recommended Production Setup]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[run-integration.sh]] - code - scripts/testing/run-integration.sh
+- [[run-integration.sh script]] - code - scripts/testing/run-integration.sh
 
 ## Live Query (requires Dataview plugin)
 

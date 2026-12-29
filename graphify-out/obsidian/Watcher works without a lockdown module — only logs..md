@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "rationale"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L158"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # Watcher works without a lockdown module — only logs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_no_progressive_lockdown_configured()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mcpjson
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

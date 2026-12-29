@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/canary-cron.sh"
 type: "code"
-community: "ADR-007: Zero-Config Security (docker-compose up"
+community: "HeuristicClassifier"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ADR-007_Zero-Config_Security_docker-compose_up
+  - community/HeuristicClassifier
 ---
 
 # canary-cron.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[canary-cron.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ADR-007_Zero-Config_Security_docker-compose_up
+#graphify/code #graphify/EXTRACTED #community/HeuristicClassifier

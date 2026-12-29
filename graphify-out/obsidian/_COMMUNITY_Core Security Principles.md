@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Core Security Principles
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Create a router configuration for testing]] - rationale - gateway/tests/test_router.py
-- [[Create a router instance for testing]] - rationale - gateway/tests/test_router.py
-- [[Test health check for offline agent]] - rationale - gateway/tests/test_router.py
-- [[Test health check for single target]] - rationale - gateway/tests/test_router.py
-- [[Test health check with healthy agent]] - rationale - gateway/tests/test_router.py
-- [[Test listing all configured targets]] - rationale - gateway/tests/test_router.py
-- [[load_config computes CORS origins from the configured port.]] - rationale - gateway/tests/test_router.py
-- [[router()_1]] - code - gateway/tests/test_router.py
-- [[router_config()]] - code - gateway/tests/test_router.py
-- [[test_cors_origins_include_configured_port()]] - code - gateway/tests/test_router.py
-- [[test_health_check_healthy_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_offline_agent()]] - code - gateway/tests/test_router.py
-- [[test_health_check_single_target()]] - code - gateway/tests/test_router.py
-- [[test_list_targets()]] - code - gateway/tests/test_router.py
-- [[test_router.py]] - code - gateway/tests/test_router.py
+- [[.test_access_class_is_read_or_write()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_every_schema_is_closed()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_every_string_property_is_bounded()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_internal_fields_never_reach_the_mcp_view()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_no_path_or_shell_shaped_properties()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_tool_set()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_vault_schemas_take_no_path_url_or_command()]] - code - gateway/tests/test_edge_descriptors.py
+- [[.test_write_tools_accept_an_approval_ticket()]] - code - gateway/tests/test_edge_descriptors.py
+- [[TestDescriptorShape]] - code - gateway/tests/test_edge_descriptors.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
-- 5 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 3 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
+- 1 edge to [[_COMMUNITY_Skill Mindmap Architect (MM)]]
 
 ## Top bridge nodes
-- [[test_router.py]] - degree 20, connects to 3 communities
-- [[router_config()]] - degree 3, connects to 1 community
-- [[router()_1]] - degree 3, connects to 1 community
-- [[test_cors_origins_include_configured_port()]] - degree 3, connects to 1 community
+- [[TestDescriptorShape]] - degree 9, connects to 1 community

@@ -19,7 +19,7 @@ tags:
 - [[MCPServerConfig Fields]] - `contains` [EXTRACTED]
 - [[PermissionLevel Ordering]] - `contains` [EXTRACTED]
 - [[Purpose_19]] - `contains` [EXTRACTED]
-- [[Related_20]] - `contains` [EXTRACTED]
+- [[Related_19]] - `contains` [EXTRACTED]
 - [[Responsibilities_14]] - `contains` [EXTRACTED]
 - [[mcp_config.py_1]] - `contains` [EXTRACTED]
 

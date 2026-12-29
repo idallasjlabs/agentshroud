@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Mode A — Single task"
+community: "ssh-configuration.md"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/ssh-configurationmd
 ---
 
 # type
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[per_client_per_minute]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/code #graphify/EXTRACTED #community/ssh-configurationmd

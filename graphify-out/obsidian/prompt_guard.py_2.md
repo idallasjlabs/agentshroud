@@ -20,7 +20,7 @@ tags:
 - [[Mode Enforce vs Monitor_10]] - `contains` [EXTRACTED]
 - [[Pattern Categories and Weights]] - `contains` [EXTRACTED]
 - [[Purpose_55]] - `contains` [EXTRACTED]
-- [[Related_57]] - `contains` [EXTRACTED]
+- [[Related_56]] - `contains` [EXTRACTED]
 - [[Responsibilities_50]] - `contains` [EXTRACTED]
 - [[Threat Model_21]] - `contains` [EXTRACTED]
 - [[prompt_guard.py_1]] - `contains` [EXTRACTED]

@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[_pct()]] - `contains` [EXTRACTED]
+- [[_token()_1]] - `imports` [EXTRACTED]
+- [[edge()_1]] - `imports` [EXTRACTED]
 - [[test_edge_read_call_latency()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/serverpy

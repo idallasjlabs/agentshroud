@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "code"
-community: "_sync()"
+community: "Community 1662"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sync
+  - community/Community_1662
 ---
 
 # config.py
@@ -15,4 +15,4 @@ tags:
 - [[RuntimeConfig]] - `contains` [EXTRACTED]
 - [[api.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sync
+#graphify/code #graphify/EXTRACTED #community/Community_1662

@@ -13,5 +13,6 @@ tags:
 
 ## Connections
 - [[BotConfig]] - `contains` [EXTRACTED]
+- [[config.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

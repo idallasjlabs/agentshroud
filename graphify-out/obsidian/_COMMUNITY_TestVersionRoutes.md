@@ -1,19 +1,18 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # TestVersionRoutes
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device]] - rationale - gateway/tests/test_voice_gateway.py
-- [[ConnectionClosedOK (WS code 10001001 — clean websockets-library close path)]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Directly invoke ``voice_endpoint`` with a mocked WebSocket whose second     ``re]] - rationale - gateway/tests/test_voice_gateway.py
-- [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
+- [[.test_parser_defaults()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_parser_hosts_and_command()]] - code - gateway/tests/test_multi_host_test.py
+- [[ArgumentParser_1]] - code - gateway/tools/multi_host_test.py
+- [[TestParserAndCommandResolution]] - code - gateway/tests/test_multi_host_test.py
+- [[build_parser()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_ModeRequest]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 1 edge to [[_COMMUNITY_AgentShroud Color Palette]]
+- 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_TestOutboundClassifierHelpers]]
 
 ## Top bridge nodes
-- [[_run_disconnect_test()]] - degree 5, connects to 2 communities
-- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - degree 3, connects to 1 community
-- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - degree 3, connects to 1 community
+- [[TestParserAndCommandResolution]] - degree 6, connects to 3 communities
+- [[build_parser()]] - degree 6, connects to 3 communities

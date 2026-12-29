@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Skill: UI Expert (UI)"
+community: "trivy_report.py"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/trivy_reportpy
 ---
 
 # upgrade()
@@ -27,6 +27,8 @@ tags:
 - [[agentshroud_manager.py]] - `contains` [EXTRACTED]
 - [[check_current_version()]] - `calls` [EXTRACTED]
 - [[security_review()]] - `calls` [EXTRACTED]
+- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
 - [[upgrade_version()]] - `calls` [EXTRACTED]
+- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

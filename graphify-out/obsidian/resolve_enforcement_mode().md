@@ -16,6 +16,8 @@ tags:
 - [[.test_monitor_token_resolves_monitor()]] - `calls` [EXTRACTED]
 - [[Fail-closed resolver for the enforcement-mode env var (SCRUM-78).      Returns]] - `rationale_for` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_api.py]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_DNSFilterConfig]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "TrustManager"
+community: "SecurityConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SecurityConfig
 ---
 
 # models.py
@@ -29,7 +29,14 @@ tags:
 - [[SSHWriteFileRequest_1]] - `contains` [EXTRACTED]
 - [[SSHWriteFileResponse]] - `contains` [EXTRACTED]
 - [[StatusResponse]] - `contains` [EXTRACTED]
+- [[approval.py]] - `imports_from` [EXTRACTED]
+- [[forward.py]] - `imports_from` [EXTRACTED]
+- [[health.py]] - `imports_from` [EXTRACTED]
+- [[ledger.py]] - `imports_from` [EXTRACTED]
 - [[main.py_2]] - `imports_from` [EXTRACTED]
+- [[queue.py]] - `imports_from` [EXTRACTED]
 - [[router.py]] - `imports_from` [EXTRACTED]
+- [[sanitizer.py]] - `imports_from` [EXTRACTED]
+- [[store.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

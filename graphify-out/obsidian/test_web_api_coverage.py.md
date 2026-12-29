@@ -12,6 +12,8 @@ tags:
 # test_web_api_coverage.py
 
 ## Connections
+- [[KillSwitchAction]] - `imports` [EXTRACTED]
+- [[ModeRequest]] - `imports` [EXTRACTED]
 - [[TestAgentshroudUpdates]] - `contains` [EXTRACTED]
 - [[TestBotUpdates]] - `contains` [EXTRACTED]
 - [[TestConfig_1]] - `contains` [EXTRACTED]
@@ -30,11 +32,14 @@ tags:
 - [[TestStatus_1]] - `contains` [EXTRACTED]
 - [[TestWsLogs]] - `contains` [EXTRACTED]
 - [[TestWsUpdates]] - `contains` [EXTRACTED]
+- [[UpdateRequest]] - `imports` [EXTRACTED]
 - [[_container()]] - `contains` [EXTRACTED]
 - [[_engine()]] - `contains` [EXTRACTED]
 - [[_fake_ws()]] - `contains` [EXTRACTED]
 - [[_gitless_run()]] - `contains` [EXTRACTED]
 - [[_module_state_guard()]] - `contains` [EXTRACTED]
+- [[_resolve_bot_container()]] - `imports` [EXTRACTED]
 - [[client()_21]] - `contains` [EXTRACTED]
+- [[require_auth()_1]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1996

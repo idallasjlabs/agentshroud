@@ -59,7 +59,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 2 edges to [[_COMMUNITY_ConsentFramework]]
 - 1 edge to [[_COMMUNITY__t()]]
 
 ## Top bridge nodes

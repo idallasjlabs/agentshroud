@@ -130,19 +130,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 3 edges to [[_COMMUNITY_apple_engine.py]]
+- 2 edges to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_AgentShroud User Guide]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 - 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 1 edge to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
 - 1 edge to [[_COMMUNITY_ReportStore]]
 - 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
 - [[IntEnum]] - degree 7, connects to 5 communities
-- [[SkillGuard]] - degree 30, connects to 1 community
-- [[SkillScanError]] - degree 23, connects to 1 community
+- [[SkillGuard]] - degree 33, connects to 1 community
+- [[test_skill_guard.py]] - degree 25, connects to 1 community
+- [[SkillScanError]] - degree 24, connects to 1 community
 - [[skill_guard.py]] - degree 9, connects to 1 community
-- [[Path_25]] - degree 6, connects to 1 community

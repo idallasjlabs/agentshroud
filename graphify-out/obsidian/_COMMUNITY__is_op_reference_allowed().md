@@ -15,7 +15,7 @@ members: 14
 - [[LogSanitizer.filter(record)]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 - [[Pattern Taxonomy]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 - [[Purpose_53]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
-- [[Related_55]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
+- [[Related_54]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 - [[Responsibilities_48]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 - [[Threat Model_19]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md
 - [[get_sanitizer_stats()]] - document - docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "EgressFilterConfig"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/EgressFilterConfig
 ---
 
 # TestServiceManagerGetLogs
@@ -23,4 +23,4 @@ tags:
 - [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - `rationale_for` [EXTRACTED]
 - [[test_soc_services.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

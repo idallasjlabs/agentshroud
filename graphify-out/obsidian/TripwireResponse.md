@@ -16,5 +16,6 @@ tags:
 - [[Bridge result returned by scan_response() for pipeline compatibility.]] - `rationale_for` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
+- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPInspector

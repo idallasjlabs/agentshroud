@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[EdgePrincipal_1]] - `contains` [EXTRACTED]
+- [[EdgeStore_4]] - `imports` [EXTRACTED]
 - [[TokenRejected]] - `contains` [EXTRACTED]
 - [[TokenService]] - `contains` [EXTRACTED]
 - [[_decode()]] - `contains` [EXTRACTED]

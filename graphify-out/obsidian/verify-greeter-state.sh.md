@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/verify-greeter-state.sh"
 type: "code"
-community: "Approval queue (notify Isaiah via Telegram, wait"
+community: "Deployment Runbook — AgentShroud"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Approval_queue_notify_Isaiah_via_Telegram_wait
+  - community/Deployment_Runbook__AgentShroud
 ---
 
 # verify-greeter-state.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[verify-greeter-state.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Approval_queue_notify_Isaiah_via_Telegram_wait
+#graphify/code #graphify/EXTRACTED #community/Deployment_Runbook__AgentShroud

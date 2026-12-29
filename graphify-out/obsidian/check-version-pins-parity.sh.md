@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check-version-pins-parity.sh"
 type: "code"
-community: "Phase 1 — Raw Collection"
+community: "SECURITY_VALUE_PROPOSITION.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Phase_1__Raw_Collection
+  - community/SECURITY_VALUE_PROPOSITIONmd
 ---
 
 # check-version-pins-parity.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check-version-pins-parity.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Phase_1__Raw_Collection
+#graphify/code #graphify/EXTRACTED #community/SECURITY_VALUE_PROPOSITIONmd

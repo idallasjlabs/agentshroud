@@ -15,5 +15,7 @@ tags:
 - [[._handle_groupinfo_command()]] - `calls` [EXTRACTED]
 - [[.test_not_member()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ResourceGuard

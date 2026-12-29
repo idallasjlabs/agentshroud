@@ -36,6 +36,10 @@ tags:
 - [[_warm()]] - `contains` [EXTRACTED]
 - [[firmware_bin()]] - `contains` [EXTRACTED]
 - [[health()]] - `contains` [EXTRACTED]
+- [[stt.py]] - `imports_from` [EXTRACTED]
+- [[test_voice_gateway.py]] - `imports_from` [EXTRACTED]
+- [[test_voice_latency_guard.py]] - `imports_from` [EXTRACTED]
+- [[tts.py]] - `imports_from` [EXTRACTED]
 - [[voice_endpoint()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

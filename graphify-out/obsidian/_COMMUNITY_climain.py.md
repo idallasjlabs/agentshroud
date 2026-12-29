@@ -1,11 +1,11 @@
 ---
 type: community
-members: 66
+members: 65
 ---
 
 # cli/main.py
 
-**Members:** 66 nodes
+**Members:** 65 nodes
 
 ## Members
 - [[.__init__()_111]] - code - gateway/security/mfa_guard.py
@@ -30,7 +30,6 @@ members: 66
 - [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
 - [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
 - [[_truthy()]] - code - gateway/security/mfa_guard.py
-- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
 - [[now()_1]] - code - gateway/tests/test_mfa_guard.py
 - [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
 - [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
@@ -83,17 +82,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_TestProcScans]]
-- 9 edges to [[_COMMUNITY__t()]]
-- 7 edges to [[_COMMUNITY_server.py]]
-- 3 edges to [[_COMMUNITY_A2APolicyEngine]]
-- 2 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 36 edges to [[_COMMUNITY_TestProcScans]]
+- 19 edges to [[_COMMUNITY__t()]]
+- 6 edges to [[_COMMUNITY_server.py]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 - 1 edge to [[_COMMUNITY_main.rs]]
 
 ## Top bridge nodes
-- [[MFAGuard_2]] - degree 67, connects to 5 communities
-- [[_queue()]] - degree 11, connects to 2 communities
-- [[mfa_guard.py]] - degree 4, connects to 2 communities
-- [[test_mfa_guard.py]] - degree 48, connects to 1 community
+- [[MFAGuard_2]] - degree 73, connects to 4 communities
+- [[test_mfa_guard.py]] - degree 56, connects to 1 community
+- [[_queue()]] - degree 11, connects to 1 community
 - [[_submit_high_risk()]] - degree 9, connects to 1 community
+- [[_submit_tool_call()]] - degree 8, connects to 1 community

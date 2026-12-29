@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # ._process_connect()
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Contributing]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[For Open-Source Contributors]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Project Goals_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[telegram.sh]] - code - docker/scripts/telegram.sh
+- [[telegram.sh script]] - code - docker/scripts/telegram.sh
 
 ## Live Query (requires Dataview plugin)
 

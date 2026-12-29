@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestCheckCommandExecution"
+community: "scanner_integration.py"
 location: "L2895"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCheckCommandExecution
+  - community/scanner_integrationpy
 ---
 
 # Validate normalized domain labels to avoid malformed allowlist entries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_valid_domain_name()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCheckCommandExecution
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

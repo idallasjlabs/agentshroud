@@ -18,6 +18,9 @@ tags:
 - [[TestMalformedURLs]] - `contains` [EXTRACTED]
 - [[TestPIIInURLs]] - `contains` [EXTRACTED]
 - [[TestSSRFDetection]] - `contains` [EXTRACTED]
+- [[URLAnalyzer]] - `imports` [EXTRACTED]
+- [[URLVerdict]] - `imports` [EXTRACTED]
+- [[_looks_like_base64()]] - `imports` [EXTRACTED]
 - [[analyzer()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

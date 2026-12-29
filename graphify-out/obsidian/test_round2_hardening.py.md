@@ -12,6 +12,12 @@ tags:
 # test_round2_hardening.py
 
 ## Connections
+- [[EgressFilterConfig]] - `imports` [EXTRACTED]
+- [[EnvironmentGuard]] - `imports` [EXTRACTED]
+- [[FileSandboxConfig]] - `imports` [EXTRACTED]
+- [[GitGuard]] - `imports` [EXTRACTED]
+- [[ResourceGuard]] - `imports` [EXTRACTED]
+- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestDRYOwnerChatID]] - `contains` [EXTRACTED]
 - [[TestEgressConfigDefaultEnforce]] - `contains` [EXTRACTED]
 - [[TestEnvGuardFailOpen]] - `contains` [EXTRACTED]
@@ -22,5 +28,6 @@ tags:
 - [[TestNotifyUserBlockedSanitization]] - `contains` [EXTRACTED]
 - [[TestResourceGuardFailClosed]] - `contains` [EXTRACTED]
 - [[Tests for Round 2 hardening — 9 fixes.]] - `rationale_for` [EXTRACTED]
+- [[scan_repository()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apipy

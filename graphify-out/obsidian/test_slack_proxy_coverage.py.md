@@ -12,6 +12,7 @@ tags:
 # test_slack_proxy_coverage.py
 
 ## Connections
+- [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[TestBodyParsing]] - `contains` [EXTRACTED]
 - [[TestCallSlackApi]] - `contains` [EXTRACTED]
 - [[TestInviteChannelMember]] - `contains` [EXTRACTED]

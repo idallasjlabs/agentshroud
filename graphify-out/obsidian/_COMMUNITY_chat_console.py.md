@@ -12,7 +12,7 @@ members: 14
 - [[Function Details_49]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Key Classes  Functions_52]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Purpose_59]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
-- [[Related_61]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Related_60]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Responsibilities_54]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Severity Order (for ranking)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 - [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md

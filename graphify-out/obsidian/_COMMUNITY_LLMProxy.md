@@ -80,7 +80,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 31 edges to [[_COMMUNITY_ModeRequest]]
-- 3 edges to [[_COMMUNITY_EncryptedStore]]
+- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[_mock_ws()]] - degree 25, connects to 2 communities

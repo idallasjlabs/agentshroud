@@ -57,13 +57,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EncryptedStore]]
-- 4 edges to [[_COMMUNITY_Function Details]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 7 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 5 edges to [[_COMMUNITY_Function Details]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[scan_bytes()]] - degree 9, connects to 1 community
+- [[test_clamav_pipeline.py]] - degree 31, connects to 2 communities
+- [[scan_bytes()]] - degree 11, connects to 2 communities
 - [[_make_pipeline()]] - degree 8, connects to 1 community
 - [[Path_10]] - degree 5, connects to 1 community
 - [[test_pipeline_clamav_clean_payload()]] - degree 5, connects to 1 community
-- [[test_pipeline_clamav_malware_blocked()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: ".scan()"
+community: "AgentShroud: Enterprise Governance for Autonomou"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scan
+  - community/AgentShroud_Enterprise_Governance_for_Autonomou
 ---
 
 # get_trivy_summary()
@@ -24,6 +24,9 @@ tags:
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[get_trivy_results()]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scan
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomou

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 21
 ---
 
 # PrivacyPolicyEnforcer
 
-**Members:** 23 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[Any_7]] - code - gateway/inbound_edge/descriptors.py
@@ -13,7 +13,6 @@ members: 23
 - [[DescriptorIntegrityError]] - code - gateway/inbound_edge/descriptors.py
 - [[Ed25519PublicKey]] - code - gateway/inbound_edge/descriptors.py
 - [[Startup check against the manifest, signature and key committed under config.]] - rationale - gateway/inbound_edge/descriptors.py
-- [[The MCP ``Tool`` view of a descriptor (internal fields stripped).]] - rationale - gateway/inbound_edge/descriptors.py
 - [[The served descriptors do not match the signed manifest. Refuse to start.]] - rationale - gateway/inbound_edge/descriptors.py
 - [[Verify the manifest signature, then that ``descriptors`` match it exactly.]] - rationale - gateway/inbound_edge/descriptors.py
 - [[_keychain_has()]] - code - gateway/inbound_edge/descriptors.py
@@ -28,7 +27,6 @@ members: 23
 - [[descriptor_hash()]] - code - gateway/inbound_edge/descriptors.py
 - [[descriptors.py]] - code - gateway/inbound_edge/descriptors.py
 - [[main()_9]] - code - gateway/inbound_edge/descriptors.py
-- [[mcp_tool()]] - code - gateway/inbound_edge/descriptors.py
 - [[verify_descriptors()]] - code - gateway/inbound_edge/descriptors.py
 - [[verify_shipped_descriptors()]] - code - gateway/inbound_edge/descriptors.py
 
@@ -40,13 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY__t()]]
+- 7 edges to [[_COMMUNITY__t()]]
+- 3 edges to [[_COMMUNITY_main.rs]]
+- 1 edge to [[_COMMUNITY_Skill Mindmap Architect (MM)]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_main.rs]]
-- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
 
 ## Top bridge nodes
-- [[verify_shipped_descriptors()]] - degree 6, connects to 2 communities
-- [[canonical_bytes()]] - degree 8, connects to 1 community
+- [[descriptors.py]] - degree 17, connects to 3 communities
+- [[verify_shipped_descriptors()]] - degree 8, connects to 2 communities
+- [[canonical_bytes()]] - degree 10, connects to 1 community
 - [[DescriptorIntegrityError]] - degree 6, connects to 1 community
-- [[mcp_tool()]] - degree 3, connects to 1 community

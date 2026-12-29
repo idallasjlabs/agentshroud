@@ -18,6 +18,8 @@ tags:
 - [[Any_64]] - `references` [EXTRACTED]
 - [[Return the latest SBOM (Software Bill of Materials) as parsed JSON.]] - `rationale_for` [EXTRACTED]
 - [[_score_supply_chain()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomou

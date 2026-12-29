@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[TestIsOverloaded]] - `contains` [EXTRACTED]
 - [[TestOverloadedMultiProvider]] - `contains` [EXTRACTED]
+- [[is_overloaded()]] - `imports` [EXTRACTED]
+- [[is_quota_exhausted()]] - `imports` [EXTRACTED]
 - [[test_200_never_triggers()]] - `contains` [EXTRACTED]
 - [[test_400_without_quota_substring_not_flagged()]] - `contains` [EXTRACTED]
 - [[test_500_never_triggers()]] - `contains` [EXTRACTED]

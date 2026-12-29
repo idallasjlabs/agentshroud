@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "wakeword.c"
+community: "test_voice_gateway.py"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wakewordc
+  - community/test_voice_gatewaypy
 ---
 
 # _LegacyStubApprovalQueue
@@ -24,4 +24,4 @@ tags:
 - [[test_a2a_policy.py]] - `contains` [EXTRACTED]
 - [[test_enforce_falls_back_to_legacy_queue_signature_without_force_tier()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wakewordc
+#graphify/code #graphify/EXTRACTED #community/test_voice_gatewaypy

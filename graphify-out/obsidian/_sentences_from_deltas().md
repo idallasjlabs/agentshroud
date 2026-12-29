@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[Buffer streamed text deltas and yield each complete sentence as soon as     its]] - `rationale_for` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
+- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 - [[test_sentences_from_deltas_empty_stream_yields_nothing()]] - `calls` [EXTRACTED]
 - [[test_sentences_from_deltas_flushes_trailing_fragment_without_punctuation()]] - `calls` [EXTRACTED]
 - [[test_sentences_from_deltas_single_delta_full_sentence()]] - `calls` [EXTRACTED]

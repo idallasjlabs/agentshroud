@@ -28,8 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 1 edge to [[_COMMUNITY_AgentShroud Color Palette]]
+- 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_TestOutboundClassifierHelpers]]
 
 ## Top bridge nodes
-- [[TestParseHosts]] - degree 12, connects to 1 community
-- [[parse_hosts()]] - degree 11, connects to 1 community
+- [[TestParseHosts]] - degree 12, connects to 3 communities
+- [[parse_hosts()]] - degree 12, connects to 3 communities

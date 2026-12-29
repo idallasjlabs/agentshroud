@@ -1,17 +1,20 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # test_privilege_separation.py
 
 ## Connections
+- [[FileSandbox]] - `imports` [EXTRACTED]
+- [[FileSandboxConfig]] - `imports` [EXTRACTED]
+- [[MiddlewareManager]] - `imports` [EXTRACTED]
 - [[TestAgentShroudSourceCodeProtection]] - `contains` [EXTRACTED]
 - [[TestConfigurationProtection]] - `contains` [EXTRACTED]
 - [[TestEdgeCases]] - `contains` [EXTRACTED]
@@ -25,4 +28,4 @@ tags:
 - [[middleware_manager()]] - `contains` [EXTRACTED]
 - [[strict_sandbox()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "code"
-community: "Features"
+community: "plan_remediation()"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Features
+  - community/plan_remediation
 ---
 
 # sample_protected_content()
@@ -15,4 +15,4 @@ tags:
 - [[Sample protected content for testing.]] - `rationale_for` [EXTRACTED]
 - [[test_prompt_protection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Features
+#graphify/code #graphify/EXTRACTED #community/plan_remediation

@@ -75,7 +75,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_gen.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[ReportStore]] - degree 35, connects to 1 community
+- [[ReportStore]] - degree 37, connects to 1 community
+- [[test_report_store.py]] - degree 9, connects to 1 community

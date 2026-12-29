@@ -1,11 +1,11 @@
 ---
 type: community
-members: 61
+members: 57
 ---
 
 # WebProxy
 
-**Members:** 61 nodes
+**Members:** 57 nodes
 
 ## Members
 - [[.__init__()_48]] - code - gateway/proxy/pipeline.py
@@ -25,13 +25,11 @@ members: 61
 - [[.test_append_owner_bypass_persists_high_severity()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_append_single()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_audit_chain_hash_chained()]] - code - gateway/tests/test_e2e_watchtower.py
-- [[.test_blocked_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_chain_continuity_preserved_across_wrap()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_content_hash_deterministic()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_default_window_is_10k()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_different_content_different_hash()_1]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_entries_returns_copy()]] - code - gateway/tests/test_pipeline_unit.py
-- [[.test_forwarded_message_has_audit_entry()]] - code - gateway/tests/test_e2e_watchtower.py
 - [[.test_genesis()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_metadata()]] - code - gateway/tests/test_pipeline_unit.py
 - [[.test_persisted_event_records_true_previous_hash()]] - code - gateway/tests/test_pipeline_unit.py
@@ -53,7 +51,6 @@ members: 61
 - [[Audit chain is a hash chain each entry references the previous hash.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[AuditChain]] - code - gateway/proxy/pipeline.py
 - [[AuditChainEntry]] - code - gateway/proxy/pipeline.py
-- [[E2E-08 Every pipeline event — block or forward — produces an audit entry.]] - rationale - gateway/tests/test_e2e_watchtower.py
 - [[Process an inbound message through the full security pipeline.]] - rationale - gateway/proxy/pipeline.py
 - [[Process an inbound message through the full security pipeline.          Thin wra]] - rationale - gateway/proxy/pipeline.py
 - [[Process an outbound response through the security pipeline.]] - rationale - gateway/proxy/pipeline.py
@@ -63,7 +60,6 @@ members: 61
 - [[SHA-256 hash chain for tamper-evident audit logging.]] - rationale - gateway/proxy/pipeline.py
 - [[TestAuditChain]] - code - gateway/tests/test_pipeline_unit.py
 - [[TestAuditChainBounded]] - code - gateway/tests/test_pipeline_unit.py
-- [[TestE2E08AuditChainIntegrity]] - code - gateway/tests/test_e2e_watchtower.py
 - [[Tests for the SHA-256 hash chain.]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[The fire-and-forget SQLite log must record the entry's actual         previous_h]] - rationale - gateway/tests/test_pipeline_unit.py
 - [[The in-memory window must be bounded; full history lives in SQLite.]] - rationale - gateway/tests/test_pipeline_unit.py
@@ -78,30 +74,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 41 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 26 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
 - 17 edges to [[_COMMUNITY_EgressPolicy]]
-- 9 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 7 edges to [[_COMMUNITY_lifespan.py]]
+- 7 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 6 edges to [[_COMMUNITY_SSHProxy]]
-- 6 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 5 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 5 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
-- 4 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 3 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 3 edges to [[_COMMUNITY__make_tm()]]
-- 2 edges to [[_COMMUNITY_EgressApprovalQueue]]
-- 2 edges to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_sunday-upgrade-apply.sh]]
-- 1 edge to [[_COMMUNITY_MCPInspector]]
-- 1 edge to [[_COMMUNITY_api.py]]
-- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
+- 5 edges to [[_COMMUNITY_GitGuard]]
+- 4 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 4 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 3 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_test_claude_via_openai_path.py]]
+- 1 edge to [[_COMMUNITY_hermesSOUL]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
 
 ## Top bridge nodes
-- [[AuditChain]] - degree 84, connects to 10 communities
-- [[TestE2E08AuditChainIntegrity]] - degree 16, connects to 10 communities
-- [[TestAuditChain]] - degree 29, connects to 9 communities
-- [[TestAuditChainBounded]] - degree 27, connects to 9 communities
-- [[Any_29]] - degree 14, connects to 4 communities
+- [[AuditChain]] - degree 88, connects to 11 communities
+- [[TestAuditChain]] - degree 29, connects to 5 communities
+- [[TestAuditChainBounded]] - degree 27, connects to 5 communities
+- [[Any_29]] - degree 14, connects to 5 communities
+- [[AuditChainEntry]] - degree 11, connects to 5 communities

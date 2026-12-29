@@ -15,5 +15,8 @@ tags:
 - [[TestIntegration_1]] - `contains` [EXTRACTED]
 - [[TestToolResultSanitizer_1]] - `contains` [EXTRACTED]
 - [[TestToolResultSanitizerConfig]] - `contains` [EXTRACTED]
+- [[ToolResultSanitizer_1]] - `imports` [EXTRACTED]
+- [[ToolResultSanitizerConfig]] - `imports` [EXTRACTED]
+- [[sanitize_tool_result()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

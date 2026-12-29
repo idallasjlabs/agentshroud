@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: ".mcp.json"
+community: "10. Troubleshooting"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/10_Troubleshooting
 ---
 
 # Verify _quarantine_blocked_message sends threshold warnings to the collaborator.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestCollabLockdownNotifications]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mcpjson
+#graphify/rationale #graphify/EXTRACTED #community/10_Troubleshooting

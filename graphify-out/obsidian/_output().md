@@ -44,5 +44,6 @@ tags:
 - [[scan()]] - `calls` [EXTRACTED]
 - [[set_mode()]] - `calls` [EXTRACTED]
 - [[stop_service()]] - `calls` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

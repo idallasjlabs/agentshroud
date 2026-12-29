@@ -14,7 +14,7 @@ members: 15
 - [[Methods Filtered (Inbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 - [[Methods Filtered (Outbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 - [[Purpose_24]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Related_26]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[Related_25]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 - [[Responsibilities_19]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 - [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
 - [[TelegramAPIProxy._filter_outbound(body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md

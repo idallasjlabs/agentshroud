@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/gateway-start.sh"
 type: "code"
-community: "Skill: Test-Driven Development (TDD)"
+community: "agentshroud-bot"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_Test-Driven_Development_TDD
+  - community/agentshroud-bot
 ---
 
 # gateway-start.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gateway-start.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD
+#graphify/code #graphify/EXTRACTED #community/agentshroud-bot

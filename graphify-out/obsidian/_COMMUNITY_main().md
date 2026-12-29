@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 34
 ---
 
 # main()
 
-**Members:** 14 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[._detect_hidden_instructions()]] - code - gateway/security/context_guard.py
@@ -13,7 +13,20 @@ members: 14
 - [[._detect_rapid_context_growth()]] - code - gateway/security/context_guard.py
 - [[._detect_repetition_attacks()]] - code - gateway/security/context_guard.py
 - [[.analyze_message()]] - code - gateway/security/context_guard.py
+- [[.guard()]] - code - gateway/tests/test_context_guard.py
+- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
+- [[.test_few_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_normal_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_normal_sized_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_oversized_message_blocked()]] - code - gateway/tests/test_context_guard.py
+- [[.test_repeated_pattern_flagged()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
+- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
+- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
+- [[.test_short_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
 - [[Analyze a message for context poisoning attempts.          Args             ses]] - rationale - gateway/security/context_guard.py
+- [[Check if message should be allowed, with detailed findings.      Args         t]] - rationale - gateway/security/context_guard.py
 - [[Context tracking for a session.]] - rationale - gateway/security/context_guard.py
 - [[ContextAttack]] - code - gateway/security/context_guard.py
 - [[Detect hidden instructions buried in large text blocks.]] - rationale - gateway/security/context_guard.py
@@ -21,7 +34,14 @@ members: 14
 - [[Detect rapid context window filling.]] - rationale - gateway/security/context_guard.py
 - [[Detect repetition-based context stuffing attacks.]] - rationale - gateway/security/context_guard.py
 - [[Detected context window attack attempt.]] - rationale - gateway/security/context_guard.py
+- [[Get the global context guard instance.]] - rationale - gateway/security/context_guard.py
 - [[SessionContext]] - code - gateway/security/context_guard.py
+- [[TestCheckMessage]] - code - gateway/tests/test_context_guard.py
+- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
+- [[check_message()]] - code - gateway/security/context_guard.py
+- [[context_guard.py]] - code - gateway/security/context_guard.py
+- [[get_context_guard()]] - code - gateway/security/context_guard.py
+- [[test_context_guard.py]] - code - gateway/tests/test_context_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_02-infrastructure]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 11 edges to [[_COMMUNITY_api.py]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_test_claude_via_openai_path.py]]
 
 ## Top bridge nodes
-- [[.analyze_message()]] - degree 11, connects to 4 communities
-- [[ContextAttack]] - degree 7, connects to 1 community
-- [[._detect_rapid_context_growth()]] - degree 5, connects to 1 community
-- [[SessionContext]] - degree 4, connects to 1 community
-- [[._detect_instruction_injection()]] - degree 4, connects to 1 community
+- [[.analyze_message()]] - degree 11, connects to 3 communities
+- [[context_guard.py]] - degree 7, connects to 3 communities
+- [[TestCheckMessage]] - degree 9, connects to 2 communities
+- [[TestSourceTagging]] - degree 9, connects to 2 communities
+- [[test_context_guard.py]] - degree 5, connects to 2 communities

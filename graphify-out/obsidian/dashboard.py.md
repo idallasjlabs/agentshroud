@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "test_e2e.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/test_e2epy
 ---
 
 # dashboard.py
@@ -22,12 +22,16 @@ tags:
 - [[activity_websocket()]] - `contains` [EXTRACTED]
 - [[auth.py]] - `imports_from` [EXTRACTED]
 - [[auth_dep()_2]] - `contains` [EXTRACTED]
+- [[build_correlation_summary()]] - `imports` [EXTRACTED]
+- [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[dashboard_stats()]] - `contains` [EXTRACTED]
 - [[dashboard_ws_token()]] - `contains` [EXTRACTED]
 - [[egress_websocket()]] - `contains` [EXTRACTED]
 - [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[get_collaborators()]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
+- [[make_event()]] - `imports` [EXTRACTED]
 - [[serve_dashboard()]] - `contains` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

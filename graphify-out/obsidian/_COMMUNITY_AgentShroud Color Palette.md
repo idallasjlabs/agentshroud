@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # AgentShroud Color Palette
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Path_43]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[_bot()_1]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[_run_patch()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_api_key_secret_rejects_non_secret_names()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_canvas_proxy_refuses_openai_surface()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_example_config_routes_openclaw_to_chat_completions()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_openclaw_chat_api.py]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_patch_enables_chat_completions_only()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_patch_is_idempotent()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_patch_kill_switch_disables_endpoint()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_payload_uses_target_chat_model()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_register_bots_default_secret_name_unchanged()]] - code - gateway/tests/test_openclaw_chat_api.py
-- [[test_register_bots_reads_named_secret()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[.test_255_is_unreachable()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_nonzero_is_fail()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_zero_is_pass()]] - code - gateway/tests/test_multi_host_test.py
+- [[HostStatus]] - code - gateway/tools/multi_host_test.py
+- [[Map a runner exit code to a HostStatus.]] - rationale - gateway/tools/multi_host_test.py
+- [[Outcome classification for a single host.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestClassify]] - code - gateway/tests/test_multi_host_test.py
+- [[classify()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,10 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
-- 2 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 5 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 4 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 3 edges to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 2 edges to [[_COMMUNITY_ConsentFramework]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPersistence]]
+- 1 edge to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 1 edge to [[_COMMUNITY_agentshroud-ieee-paper]]
+- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
+- 1 edge to [[_COMMUNITY_TestVersionRoutes]]
+- 1 edge to [[_COMMUNITY_TestOutboundClassifierHelpers]]
 
 ## Top bridge nodes
-- [[Path_43]] - degree 3, connects to 2 communities
-- [[_bot()_1]] - degree 5, connects to 1 community
-- [[test_payload_uses_target_chat_model()]] - degree 2, connects to 1 community
+- [[HostStatus]] - degree 18, connects to 10 communities
+- [[classify()]] - degree 8, connects to 3 communities
+- [[TestClassify]] - degree 7, connects to 2 communities

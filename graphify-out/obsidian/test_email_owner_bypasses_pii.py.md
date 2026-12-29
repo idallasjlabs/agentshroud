@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[TestOwnerEmailBypassesPii]] - `contains` [EXTRACTED]
+- [[auth_dep()]] - `imports` [EXTRACTED]
+- [[auth_dep()_3]] - `imports` [EXTRACTED]
 - [[bypass_auth()_1]] - `contains` [EXTRACTED]
 - [[client()_7]] - `contains` [EXTRACTED]
 

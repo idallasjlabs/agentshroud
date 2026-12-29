@@ -20,7 +20,7 @@ members: 17
 - [[Model Details]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[Purpose_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[RedactionDetail_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Related_11]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Related_10]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[Responsibilities_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[SSHExecRequest  SSHExecResponse]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
 - [[models.py_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md

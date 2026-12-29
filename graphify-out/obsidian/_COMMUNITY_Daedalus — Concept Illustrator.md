@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_listen_offset_resumes_partial_upload()]]
+- 1 edge to [[_COMMUNITY_Known Log Messages]]
 - 1 edge to [[_COMMUNITY_EnhancedApprovalQueue.broadcast (SCRUM-154 bound]]
 - 1 edge to [[_COMMUNITY_Community 1393]]
 - 1 edge to [[_COMMUNITY_Generic AI Agent Integration (HTTP Proxy Mode)]]

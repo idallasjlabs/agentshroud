@@ -12,15 +12,20 @@ tags:
 # test_soc_router_coverage.py
 
 ## Connections
+- [[ApprovalMode]] - `imports` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
+- [[AuditResult]] - `imports` [EXTRACTED]
 - [[FakeAuditStore_1]] - `contains` [EXTRACTED]
 - [[FakeCaller_1]] - `contains` [EXTRACTED]
 - [[FakeGroup]] - `contains` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
 - [[_FakeDecideQueue]] - `contains` [EXTRACTED]
 - [[_Svc]] - `contains` [EXTRACTED]
 - [[_fake_contributor_manager()]] - `contains` [EXTRACTED]
 - [[_make_service_manager()]] - `contains` [EXTRACTED]
 - [[_pending_item()]] - `contains` [EXTRACTED]
 - [[client()_16]] - `contains` [EXTRACTED]
+- [[get_caller()]] - `imports` [EXTRACTED]
 - [[holder()_1]] - `contains` [EXTRACTED]
 - [[ks_engine()]] - `contains` [EXTRACTED]
 - [[state()_1]] - `contains` [EXTRACTED]

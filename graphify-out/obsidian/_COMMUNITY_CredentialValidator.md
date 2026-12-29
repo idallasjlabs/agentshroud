@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # CredentialValidator
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
 - [[.__len__()]] - code - gateway/proxy/mcp_audit.py
@@ -41,6 +41,7 @@ members: 33
 - [[Record the start time of a tool call for duration tracking.]] - rationale - gateway/proxy/mcp_audit.py
 - [[TestAuditTrailBounded]] - code - gateway/tests/test_mcp_proxy.py
 - [[Verify integrity of the retained MCP audit hash-chain window.          Anchors a]] - rationale - gateway/proxy/mcp_audit.py
+- [[audit()]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,20 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_TestRunningImageResolution]]
-- 26 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 6 edges to [[_COMMUNITY_TeamsConfig]]
-- 3 edges to [[_COMMUNITY_Community 1256]]
-- 2 edges to [[_COMMUNITY_WebhookReceiver]]
-- 2 edges to [[_COMMUNITY_TestProductionCompose]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
-- 1 edge to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
-- 1 edge to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester]]
-- 1 edge to [[_COMMUNITY_Path]]
+- 36 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 21 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 17 edges to [[_COMMUNITY_Path]]
+- 5 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 1 edge to [[_COMMUNITY_test_claude_via_openai_path.py]]
 
 ## Top bridge nodes
-- [[MCPAuditTrail]] - degree 83, connects to 11 communities
-- [[TestAuditTrailBounded]] - degree 20, connects to 5 communities
-- [[MCPAuditEntry]] - degree 10, connects to 1 community
+- [[MCPAuditTrail]] - degree 87, connects to 5 communities
+- [[TestAuditTrailBounded]] - degree 20, connects to 3 communities
+- [[MCPAuditEntry]] - degree 11, connects to 1 community
+- [[audit()]] - degree 2, connects to 1 community

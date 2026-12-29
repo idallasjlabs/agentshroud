@@ -1,11 +1,11 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # soc/router.py
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
 - [[.__init__()_205]] - code - gateway/tests/test_sanitizer.py
@@ -31,7 +31,6 @@ members: 44
 - [[test_block_action_blocks_and_withholds_pii()]] - code - gateway/tests/test_sanitizer.py
 - [[test_block_action_clean_content_passes_unchanged()]] - code - gateway/tests/test_sanitizer.py
 - [[test_credit_card_detection()]] - code - gateway/tests/test_sanitizer.py
-- [[test_disabled_config_not_blocked()]] - code - gateway/tests/test_sanitizer.py
 - [[test_email_detection()]] - code - gateway/tests/test_sanitizer.py
 - [[test_empty_content()]] - code - gateway/tests/test_sanitizer.py
 - [[test_min_confidence_above_one_rejected()]] - code - gateway/tests/test_sanitizer.py
@@ -61,12 +60,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 6 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 13 edges to [[_COMMUNITY_test_trust_manager.py]]
 
 ## Top bridge nodes
-- [[_regex_sanitizer()]] - degree 11, connects to 2 communities
-- [[_presidio_sanitizer()]] - degree 8, connects to 2 communities
-- [[_FakeAnalyzer]] - degree 7, connects to 2 communities
-- [[_FakeRecognizerResult_1]] - degree 5, connects to 2 communities
-- [[_FakeAnonymizer]] - degree 5, connects to 2 communities
+- [[test_sanitizer.py]] - degree 30, connects to 1 community
+- [[_regex_sanitizer()]] - degree 11, connects to 1 community
+- [[_presidio_sanitizer()]] - degree 8, connects to 1 community
+- [[_FakeAnalyzer]] - degree 7, connects to 1 community
+- [[_FakeRecognizerResult_1]] - degree 5, connects to 1 community

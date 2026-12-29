@@ -81,7 +81,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_MCPServerConfig]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 
 ## Top bridge nodes
 - [[_AGENT_CVE_REGISTRIES]] - degree 3, connects to 1 community

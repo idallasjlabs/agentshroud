@@ -12,6 +12,8 @@ tags:
 # test_audit_chain.py
 
 ## Connections
+- [[DataLedger]] - `imports` [EXTRACTED]
+- [[LedgerConfig]] - `imports` [EXTRACTED]
 - [[TestAuditChainIntegrity]] - `contains` [EXTRACTED]
 - [[TestChainExportAndVerification]] - `contains` [EXTRACTED]
 - [[TestConcurrentWrites]] - `contains` [EXTRACTED]

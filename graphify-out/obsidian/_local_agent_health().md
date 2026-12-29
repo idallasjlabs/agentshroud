@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "load_config()"
+community: "AgentTarget"
 location: "L2020"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/load_config
+  - community/AgentTarget
 ---
 
 # _local_agent_health()
@@ -17,4 +17,4 @@ tags:
 - [[list_services()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/load_config
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

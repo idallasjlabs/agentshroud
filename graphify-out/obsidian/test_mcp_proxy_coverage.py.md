@@ -12,9 +12,23 @@ tags:
 # test_mcp_proxy_coverage.py
 
 ## Connections
+- [[ConnectionPool]] - `imports` [EXTRACTED]
 - [[FakeApprovalQueue]] - `contains` [EXTRACTED]
 - [[FakeConn]] - `contains` [EXTRACTED]
 - [[FakeProcess]] - `contains` [EXTRACTED]
+- [[HttpSseConnection]] - `imports` [EXTRACTED]
+- [[MCPAuditTrail]] - `imports` [EXTRACTED]
+- [[MCPInspector]] - `imports` [EXTRACTED]
+- [[MCPPermissionManager]] - `imports` [EXTRACTED]
+- [[MCPProxy]] - `imports` [EXTRACTED]
+- [[MCPProxyConfig]] - `imports` [EXTRACTED]
+- [[MCPServerConfig]] - `imports` [EXTRACTED]
+- [[MCPToolCall]] - `imports` [EXTRACTED]
+- [[MCPToolConfig]] - `imports` [EXTRACTED]
+- [[MCPToolResult]] - `imports` [EXTRACTED]
+- [[MCPTransport]] - `imports` [EXTRACTED]
+- [[PermissionLevel]] - `imports` [EXTRACTED]
+- [[StdioConnection]] - `imports` [EXTRACTED]
 - [[TestApprovalQueue]] - `contains` [EXTRACTED]
 - [[TestConnectionPool]] - `contains` [EXTRACTED]
 - [[TestDataclasses]] - `contains` [EXTRACTED]

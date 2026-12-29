@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "browser_security.py"
+community: "DNSBlocklist"
 location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser_securitypy
+  - community/DNSBlocklist
 ---
 
 # TestSystemPromptReanchoring
@@ -19,4 +19,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser_securitypy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

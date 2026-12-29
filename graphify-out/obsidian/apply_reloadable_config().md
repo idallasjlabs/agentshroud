@@ -17,5 +17,6 @@ tags:
 - [[config.py]] - `contains` [EXTRACTED]
 - [[reload_config()]] - `calls` [EXTRACTED]
 - [[test_apply_swaps_only_reloadable_fields()]] - `calls` [EXTRACTED]
+- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/FetchOutcome

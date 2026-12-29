@@ -18,6 +18,9 @@ tags:
 - [[MockEgressEvent]] - `contains` [EXTRACTED]
 - [[MockThreatLevel]] - `contains` [EXTRACTED]
 - [[MockURLResult]] - `contains` [EXTRACTED]
+- [[ProxyAction]] - `imports` [EXTRACTED]
 - [[TestWebProxySecurityIntegration]] - `contains` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
+- [[WebProxyResult]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RBACConfig

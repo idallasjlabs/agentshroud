@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "AgentShroud User Guide"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_User_Guide
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # _openscap_not_run()
@@ -20,4 +20,4 @@ tags:
 - [[Any_78]] - `references` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_User_Guide
+#graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

@@ -29,10 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 4 communities
+- [[TestRuntimeRewriteHelpers]] - degree 16, connects to 2 communities

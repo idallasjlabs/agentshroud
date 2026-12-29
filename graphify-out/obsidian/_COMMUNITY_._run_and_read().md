@@ -63,14 +63,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_scanner_integration.py]]
+- 34 edges to [[_COMMUNITY_scanner_integration.py]]
 - 2 edges to [[_COMMUNITY_TestCheckCommandExecution]]
-- 2 edges to [[_COMMUNITY_DifferentialPIIDetector]]
-- 1 edge to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
-- [[._active_send_token()]] - degree 13, connects to 2 communities
-- [[._send_local_notice_with_fallback()]] - degree 13, connects to 2 communities
 - [[._resolve_display_name()]] - degree 6, connects to 2 communities
-- [[._queue_collaborator_access_request()]] - degree 6, connects to 2 communities
 - [[._forward_to_telegram()]] - degree 5, connects to 2 communities
+- [[._active_send_token()]] - degree 13, connects to 1 community
+- [[._send_local_notice_with_fallback()]] - degree 13, connects to 1 community
+- [[._queue_collaborator_access_request()]] - degree 6, connects to 1 community

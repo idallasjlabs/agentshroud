@@ -16,6 +16,7 @@ tags:
 - [[TestEnvironmentValidation]] - `contains` [EXTRACTED]
 - [[TestServerConfigValidation]] - `contains` [EXTRACTED]
 - [[TestWhitelistBlacklist]] - `contains` [EXTRACTED]
+- [[consent_framework.py]] - `imports_from` [EXTRACTED]
 - [[framework()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/archive_old_events

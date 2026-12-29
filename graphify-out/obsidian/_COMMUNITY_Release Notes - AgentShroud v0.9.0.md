@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 51
 ---
 
 # Release Notes - AgentShroud v0.9.0
 
-**Members:** 60 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[.__call__()_3]] - code - gateway/tests/test_citation_verifier.py
@@ -37,24 +37,16 @@ members: 60
 - [[.verify_entry()]] - code - gateway/security/citation_verifier.py
 - [[.verify_report()]] - code - gateway/security/citation_verifier.py
 - [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
-- [[A verified source backing a competitor claim.      A Citation is only created by]] - rationale - gateway/security/intel_report.py
 - [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
 - [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
-- [[Citation]] - code - gateway/security/citation_verifier.py
-- [[Citation_1]] - code - gateway/security/intel_report.py
 - [[CitationVerifier]] - code - gateway/security/citation_verifier.py
-- [[CompetitiveIntelReport]] - code - gateway/security/citation_verifier.py
-- [[CompetitorEntry]] - code - gateway/security/citation_verifier.py
 - [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
 - [[DraftEntry]] - code - gateway/security/citation_verifier.py
 - [[FetchOutcome_1]] - code - gateway/tests/test_citation_verifier.py
-- [[Fetcher]] - code - gateway/security/citation_verifier.py
-- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
 - [[IntelDraftEntry]] - code - gateway/web/api.py
 - [[IntelDraftRequest]] - code - gateway/web/api.py
 - [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
 - [[Re-fetch url and return a Citation iff it is allowlisted + live.          SSRF]] - rationale - gateway/security/citation_verifier.py
-- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
 - [[Return a CompetitorEntry with only its valid citations, or None.          None m]] - rationale - gateway/security/citation_verifier.py
 - [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
 - [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
@@ -64,7 +56,6 @@ members: 60
 - [[Verify every draft claim; return a report of only verified claims.          Clai]] - rationale - gateway/security/citation_verifier.py
 - [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
 - [[_intel_verifier()]] - code - gateway/web/api.py
-- [[require_auth()_1]] - code - gateway/web/api.py
 - [[submit_competitive_intel()]] - code - gateway/web/api.py
 - [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
@@ -77,19 +68,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_test_playback_state.c]]
-- 20 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
-- 16 edges to [[_COMMUNITY_ServiceManager]]
+- 27 edges to [[_COMMUNITY_test_playback_state.c]]
+- 21 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 17 edges to [[_COMMUNITY_ServiceManager]]
 - 8 edges to [[_COMMUNITY_Community 1996]]
-- 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_Crash Recovery]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
 
 ## Top bridge nodes
-- [[require_auth()_1]] - degree 8, connects to 5 communities
-- [[DraftEntry]] - degree 43, connects to 4 communities
-- [[CitationVerifier]] - degree 39, connects to 4 communities
-- [[Citation_1]] - degree 10, connects to 3 communities
+- [[DraftEntry]] - degree 45, connects to 4 communities
+- [[CitationVerifier]] - degree 42, connects to 4 communities
 - [[IntelDraftRequest]] - degree 7, connects to 3 communities
+- [[IntelDraftEntry]] - degree 6, connects to 3 communities
+- [[TestVerifyEntry]] - degree 19, connects to 2 communities

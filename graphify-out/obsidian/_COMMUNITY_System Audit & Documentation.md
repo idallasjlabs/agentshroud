@@ -19,7 +19,7 @@ members: 16
 - [[Key Classes  Functions_29]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Mode Enforce vs Monitor]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Purpose_36]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
-- [[Related_38]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
+- [[Related_37]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Responsibilities_31]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[Threat Model_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md
 - [[agent_isolation.py_2]] - document - docs/vault/02 - Modules/Security Modules/agent_isolation.py.md

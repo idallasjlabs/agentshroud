@@ -24,7 +24,9 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[format_cve_report()]] - `calls` [EXTRACTED]
 - [[generate_summary()_2]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[run_trivy_scan()_1]] - `calls` [EXTRACTED]
 - [[save_report()_1]] - `calls` [EXTRACTED]
+- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

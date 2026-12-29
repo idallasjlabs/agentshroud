@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "TestSecurityFeatures"
+community: "trivy_report.py"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSecurityFeatures
+  - community/trivy_reportpy
 ---
 
 # TestSecurityReview
@@ -17,4 +17,4 @@ tags:
 - [[.test_valid_version()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSecurityFeatures
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

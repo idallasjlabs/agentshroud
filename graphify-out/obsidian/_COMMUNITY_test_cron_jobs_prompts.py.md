@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # test_cron_jobs_prompts.py
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_five_all_sdl_configs_present()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[.test_one_baseline_no_configs()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreSecureDevelopment_1]] - code - gateway/tests/test_scorecard_scoring.py
+- [[check-soak-status.sh]] - code - scripts/check-soak-status.sh
+- [[check-soak-status.sh script]] - code - scripts/check-soak-status.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/test_cron_jobs_promptspy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_mcp_config.py]]
-
-## Top bridge nodes
-- [[TestScoreSecureDevelopment_1]] - degree 3, connects to 1 community

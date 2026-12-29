@@ -1,17 +1,24 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "TrustManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/TrustManager
 ---
 
 # test_main_simple.py
 
 ## Connections
+- [[ApprovalDecision]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
+- [[ForwardRequest]] - `imports` [EXTRACTED]
+- [[global_exception_handler()]] - `imports` [EXTRACTED]
+- [[limit_request_body()]] - `imports` [EXTRACTED]
+- [[log_requests()]] - `imports` [EXTRACTED]
+- [[security_headers_middleware()]] - `imports` [EXTRACTED]
 - [[test_approval_decision_valid()]] - `contains` [EXTRACTED]
 - [[test_approval_request_valid()]] - `contains` [EXTRACTED]
 - [[test_forward_request_valid()]] - `contains` [EXTRACTED]
@@ -28,4 +35,4 @@ tags:
 - [[test_security_headers_middleware_normal_response()]] - `contains` [EXTRACTED]
 - [[test_security_headers_middleware_reraises_non_group()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/TrustManager

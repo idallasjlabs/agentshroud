@@ -1,17 +1,22 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "AgentShroud -- USPTO Trademark Application"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_--_USPTO_Trademark_Application
+  - community/lifespanpy
 ---
 
 # auth.py
 
 ## Connections
+- [[Action_1]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
+- [[RBACManager_1]] - `imports` [EXTRACTED]
+- [[Resource_1]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
 - [[SCLCaller]] - `contains` [EXTRACTED]
 - [[_get_config_token()]] - `contains` [EXTRACTED]
 - [[_get_rbac_manager()]] - `contains` [EXTRACTED]
@@ -27,4 +32,4 @@ tags:
 - [[router.py_1]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

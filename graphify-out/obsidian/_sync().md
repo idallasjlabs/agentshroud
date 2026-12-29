@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "TestScoreLoggingMonitoring"
+community: "Seccomp Profiles"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScoreLoggingMonitoring
+  - community/Seccomp_Profiles
 ---
 
 # _sync()
@@ -61,4 +61,4 @@ tags:
 - [[.test_transient_read_timeout_is_retried()]] - `calls` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScoreLoggingMonitoring
+#graphify/code #graphify/EXTRACTED #community/Seccomp_Profiles

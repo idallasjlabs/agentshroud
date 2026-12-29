@@ -47,8 +47,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SSHProxy]]
-- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Comprehensive]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
 
 ## Top bridge nodes
 - [[Counter]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "Canvas Skill"
+community: "What You Must Do When Invoked"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # XMLLeakFilter
@@ -31,8 +31,12 @@ tags:
 - [[TestCommandInjectionScan]] - `uses` [INFERRED]
 - [[TestXMLLeakFilter]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

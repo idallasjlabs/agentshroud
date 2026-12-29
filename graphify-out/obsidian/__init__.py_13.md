@@ -1,17 +1,19 @@
 ---
 source_file: "gateway/ssh_proxy/__init__.py"
 type: "code"
-community: "test_redteam_probes.py"
+community: "KillSwitchMonitor"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_redteam_probespy
+  - community/KillSwitchMonitor
 ---
 
 # __init__.py
 
 ## Connections
-- [[proxy.py]] - `imports_from` [EXTRACTED]
+- [[SSHProxy]] - `imports` [EXTRACTED]
+- [[SSHResult]] - `imports` [EXTRACTED]
+- [[proxy.py]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_redteam_probespy
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

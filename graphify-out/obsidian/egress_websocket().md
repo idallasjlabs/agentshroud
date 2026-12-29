@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "check_command()"
+community: "test_e2e.py"
 location: "L606"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_command
+  - community/test_e2epy
 ---
 
 # egress_websocket()
@@ -19,4 +19,4 @@ tags:
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_command
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

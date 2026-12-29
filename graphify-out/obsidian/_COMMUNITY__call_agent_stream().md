@@ -62,10 +62,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
 
 ## Top bridge nodes
-- [[gemini_to_openai_request()]] - degree 13, connects to 1 community
-- [[openai_to_gemini_request()]] - degree 10, connects to 1 community
-- [[gemini_failover_unsupported_reason()]] - degree 8, connects to 1 community
-- [[gemini_to_openai_response()]] - degree 8, connects to 1 community
-- [[openai_to_gemini_response()]] - degree 7, connects to 1 community
+- [[gemini_to_openai_request()]] - degree 15, connects to 2 communities
+- [[openai_to_gemini_request()]] - degree 12, connects to 2 communities
+- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 2 communities
+- [[gemini_to_openai_response()]] - degree 10, connects to 2 communities
+- [[openai_to_gemini_response()]] - degree 9, connects to 2 communities

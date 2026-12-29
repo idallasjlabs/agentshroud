@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "AgentShroud Color Palette"
+community: "AgentShroud Device Pairing Management"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Color_Palette
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # _run_patch()
@@ -19,4 +19,4 @@ tags:
 - [[test_patch_is_idempotent()]] - `calls` [EXTRACTED]
 - [[test_patch_kill_switch_disables_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Color_Palette
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

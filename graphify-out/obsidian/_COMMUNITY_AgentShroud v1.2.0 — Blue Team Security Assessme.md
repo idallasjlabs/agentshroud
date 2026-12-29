@@ -12,7 +12,7 @@ members: 11
 - [[Function Details_13]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Key Classes  Functions_16]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Purpose_23]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Related_25]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[Related_24]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Responsibilities_18]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[Security Limitation Warning]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
 - [[SidecarScanner.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md

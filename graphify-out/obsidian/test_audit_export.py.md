@@ -12,6 +12,10 @@ tags:
 # test_audit_export.py
 
 ## Connections
+- [[AuditEvent_1]] - `imports` [EXTRACTED]
+- [[AuditExportConfig_1]] - `imports` [EXTRACTED]
+- [[AuditExporter]] - `imports` [EXTRACTED]
+- [[AuditStore_1]] - `imports` [EXTRACTED]
 - [[TestAuditEvent]] - `contains` [EXTRACTED]
 - [[TestAuditExporter]] - `contains` [EXTRACTED]
 - [[TestAuditStore]] - `contains` [EXTRACTED]

@@ -1,25 +1,33 @@
 ---
 type: community
-members: 51
+members: 61
 ---
 
 # MCPToolCall
 
-**Members:** 51 nodes
+**Members:** 61 nodes
 
 ## Members
 - [[.__init__()_149]] - code - gateway/tests/test_a2a_proxy.py
+- [[.__init__()_150]] - code - gateway/tests/test_a2a_proxy.py
 - [[.__init__()_151]] - code - gateway/tests/test_a2a_proxy.py
+- [[.__post_init__()_4]] - code - gateway/security/differential_pii_detector.py
 - [[.forward()_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[.log_event()_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[A SendMessage containing PII must have it redacted in what's forwarded     to He]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[A filedata Part must not be silently dropped or mis-scanned as text —     it's]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A freshly-constructed, un-set result must default to blocked, not     allowed —]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A message with MULTIPLE text parts must not leave a second, unredacted     text]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[A2APolicyEngine_3]] - code - gateway/tests/test_a2a_proxy.py
 - [[A2AProxy_1]] - code - gateway/tests/test_a2a_proxy.py
 - [[An unparseable request must be rejected through the same     process_inbound_req]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[Configuration for DifferentialPIIDetector.      Attributes         tool_result_]] - rationale - gateway/security/differential_pii_detector.py
+- [[DifferentialPIIConfig]] - code - gateway/security/differential_pii_detector.py
 - [[GET .well-knownagent-card.json must pass through with NO authpeer     require]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts     both f]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
 - [[Token comparison must not leak timing information — same guarantee as     Hermes]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[_Event]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
 - [[_StubForwarder]] - code - gateway/tests/test_a2a_proxy.py
 - [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
@@ -53,6 +61,8 @@ members: 51
 - [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_process_inbound_request_task_ownership_violation_blocked()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_process_inbound_request_unknown_token_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_proxy_result_defaults_are_safe()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_redact_message_text_clears_all_text_parts_not_just_the_first()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_from_known_bearer_token()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_malformed_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
 - [[test_resolve_peer_id_missing_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
@@ -68,14 +78,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_AgentShroud™ README]]
-- 12 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 6 edges to [[_COMMUNITY_ContainerEngine]]
-- 4 edges to [[_COMMUNITY_wakeword.c]]
+- 28 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 23 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 6 edges to [[_COMMUNITY_wakeword.c]]
 
 ## Top bridge nodes
-- [[A2AProxy_1]] - degree 27, connects to 4 communities
-- [[_StubForwarder]] - degree 26, connects to 4 communities
-- [[_StubAuditStore]] - degree 12, connects to 4 communities
-- [[A2APolicyEngine_3]] - degree 10, connects to 4 communities
-- [[test_a2a_proxy.py]] - degree 41, connects to 2 communities
+- [[test_a2a_proxy.py]] - degree 49, connects to 3 communities
+- [[A2AProxy_1]] - degree 27, connects to 3 communities
+- [[_StubForwarder]] - degree 26, connects to 3 communities
+- [[_StubAuditStore]] - degree 12, connects to 3 communities
+- [[A2APolicyEngine_3]] - degree 10, connects to 3 communities

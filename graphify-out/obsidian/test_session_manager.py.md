@@ -22,6 +22,8 @@ tags:
 - [[TestSessionIsolation]] - `contains` [EXTRACTED]
 - [[TestSystemPromptReanchoring]] - `contains` [EXTRACTED]
 - [[TestTrustLevel]] - `contains` [EXTRACTED]
+- [[UserSession]] - `imports` [EXTRACTED]
+- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[mgr()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSBlocklist

@@ -26,7 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Skill MCP Doctor (MCPM-DOCTOR)]]
 - 1 edge to [[_COMMUNITY_router.py]]
 
 ## Top bridge nodes
-- [[Security Controls]] - degree 9, connects to 1 community
+- [[Security Controls]] - degree 10, connects to 2 communities

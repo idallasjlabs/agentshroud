@@ -1,15 +1,14 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # .agents/skills/i-browser/package.json
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
 - [[2026-08-24 incident history (for context, not action items)]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
-- [[AgentShroud Branded Report Template]] - code - docker/config/openclaw/cron/templates/report-template.html
 - [[CVE Triage 3-Job Pipeline]] - rationale - docker/config/openclaw/cron/JOBS-REFERENCE.md
 - [[How to recreate a job_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
 - [[JOBS-REFERENCE_1]] - document - docker/config/openclaw/cron/JOBS-REFERENCE.md
@@ -33,9 +32,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_.process_tool_call()]]
-- 2 edges to [[_COMMUNITY_TestSpawnAuthorization]]
+- 1 edge to [[_COMMUNITY_Skill UI Expert (UI)]]
+- 1 edge to [[_COMMUNITY_TestSpawnAuthorization]]
 
 ## Top bridge nodes
 - [[OpenClaw Cron Jobs Reference & Recreation Guide]] - degree 11, connects to 2 communities
 - [[Prompt Daily Memory Journal]] - degree 4, connects to 1 community
-- [[AgentShroud Branded Report Template]] - degree 2, connects to 1 community

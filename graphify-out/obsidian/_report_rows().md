@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "vTaskDelay()"
+community: "asyncio"
 location: "L1081"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/vTaskDelay
+  - community/asyncio
 ---
 
 # _report_rows()
@@ -22,4 +22,4 @@ tags:
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[pick_latest_stable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/vTaskDelay
+#graphify/code #graphify/EXTRACTED #community/asyncio

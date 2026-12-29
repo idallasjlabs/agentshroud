@@ -20,8 +20,8 @@ members: 19
 - [[MCP Proxy Configuration]] - document - docs/api/integration-guide.md
 - [[MCP Server Integration]] - document - docs/api/integration-guide.md
 - [[Monitoring System Integration]] - document - docs/api/integration-guide.md
-- [[Overview]] - document - docs/api/integration-guide.md
-- [[Overview_1]] - document - docs/api/api-reference.md
+- [[Overview]] - document - docs/api/api-reference.md
+- [[Overview_1]] - document - docs/api/integration-guide.md
 - [[Prometheus Metrics]] - document - docs/api/integration-guide.md
 - [[Related]] - document - docs/api/integration-guide.md
 - [[Service Account Setup]] - document - docs/api/integration-guide.md
@@ -36,8 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Phase 3 MITIGATE (Rollback First!)]]
 - 1 edge to [[_COMMUNITY_What is the symptom]]
+- 1 edge to [[_COMMUNITY_Phase 3 MITIGATE (Rollback First!)]]
 
 ## Top bridge nodes
 - [[Integration Guide]] - degree 10, connects to 1 community

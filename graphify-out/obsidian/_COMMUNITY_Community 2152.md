@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_voice_task]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_asyncio]]
 - 1 edge to [[_COMMUNITY_GroupRoleResolver]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]

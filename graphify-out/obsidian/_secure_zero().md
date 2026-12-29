@@ -20,5 +20,6 @@ tags:
 - [[.test_secure_zero_empty()]] - `calls` [EXTRACTED]
 - [[Best-effort zeroing of key material using ctypes.memset.      Works on bytearray]] - `rationale_for` [EXTRACTED]
 - [[encrypted_store.py]] - `contains` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

@@ -12,8 +12,12 @@ tags:
 # test_mcp_policy_default_failclosed.py
 
 ## Connections
+- [[MCPPolicyAction]] - `imports` [EXTRACTED]
+- [[MCPPolicyConfig]] - `imports` [EXTRACTED]
+- [[MCPPolicyEngine]] - `imports` [EXTRACTED]
 - [[TestDefaultMcpPolicyIsFailClosed]] - `contains` [EXTRACTED]
 - [[TestDefaultPolicyNoMcpServers]] - `contains` [EXTRACTED]
 - [[_write()_2]] - `contains` [EXTRACTED]
+- [[load_config()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

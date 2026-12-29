@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "TrustManager"
+community: "AgentShroud -- USPTO Trademark Application"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/AgentShroud_--_USPTO_Trademark_Application
 ---
 
 # _resolve_caller()
@@ -26,5 +26,6 @@ tags:
 - [[_verify_bearer()]] - `calls` [EXTRACTED]
 - [[_verify_session_token()]] - `calls` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application

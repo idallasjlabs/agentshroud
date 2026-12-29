@@ -1,13 +1,14 @@
 ---
 type: community
-members: 38
+members: 39
 ---
 
 # RateLimitGuard
 
-**Members:** 38 nodes
+**Members:** 39 nodes
 
 ## Members
+- [[.notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[.test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[.test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
 - [[.test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
@@ -55,7 +56,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
+- 3 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
 
 ## Top bridge nodes
 - [[TestEgressTelegramNotify]] - degree 22, connects to 1 community
+- [[test_egress_telegram_notify.py]] - degree 2, connects to 1 community
+- [[.notifier()]] - degree 2, connects to 1 community

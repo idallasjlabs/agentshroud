@@ -34,9 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
-- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+- 3 edges to [[_COMMUNITY_TestLogSanitizer]]
+- 2 edges to [[_COMMUNITY_graphify reference extra exports and benchmark]]
 
 ## Top bridge nodes
-- [[format_upstream_cve_alert()]] - degree 16, connects to 1 community
+- [[format_upstream_cve_alert()]] - degree 17, connects to 2 communities
 - [[TestFormatUpstreamCveAlert]] - degree 14, connects to 1 community

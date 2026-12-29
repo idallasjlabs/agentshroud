@@ -12,6 +12,10 @@ tags:
 # test_delegation.py
 
 ## Connections
+- [[Delegation]] - `imports` [EXTRACTED]
+- [[DelegationError]] - `imports` [EXTRACTED]
+- [[DelegationManager]] - `imports` [EXTRACTED]
+- [[DelegationPrivilege]] - `imports` [EXTRACTED]
 - [[TestAccessControl]] - `contains` [EXTRACTED]
 - [[TestDelegateBasic]] - `contains` [EXTRACTED]
 - [[TestIsDelegated]] - `contains` [EXTRACTED]

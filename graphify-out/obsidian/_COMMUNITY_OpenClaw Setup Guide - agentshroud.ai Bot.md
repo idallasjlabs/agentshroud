@@ -1,38 +1,31 @@
 ---
 type: community
-members: 25
+members: 18
 ---
 
 # OpenClaw Setup Guide - agentshroud.ai Bot
 
-**Members:** 25 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[2026-10-17 afternoon drift audit of both hosts, and the drift PR]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Afternoon (1200–1215 EDT) prod's evidence arrived, two more fixes committed]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Afternoon (1400–1430 EDT) two more gateway findings from prod, fixed on dev]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Changes committed for Sunday (this commit)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Complete commit list, 2026-10-10 through tonight (`main`, this repo)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Dev Hermes was polling prod's Hermes Telegram bot (found 0712 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Dev bring-up failures 0632-0657 EDT compose-version network hash + stale endpoints]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Dev-side changes made tonight (this repo, this session)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Evening branch cleanup finished, resource cut, full rebuild of both hosts]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[INCIDENT_2026-10-16_conduit-outage]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Known open issues as of 0550 EDT, 2026-10-16]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Late afternoon cleanup directive, start.sh banner fix]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Morning verification + Sunday-upgrade prep (dev, 0915–1015 EDT, 2026-10-16)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Night of 2026-10-1617 prod Hermes unreachable behind the gateway (open)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Not verifiable from dev (asked prod twice, no reply received by 1015 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Prod secrets clobbered by a killed extract (prod 1425 EDT, fixed on dev)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Root cause of dev-side instability, found 0653 EDT lazydocker connection leak]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Root cause of the broken chat since Sunday Nemotron + the Qwen-only `no_think` suffix (prod, 0710 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Still open for Sunday (not changed today)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Trigger]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Verified working (dev side)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[What prod should document separately]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[Why a blanket revert to Oct 10 was not done (for the record)]] - document - INCIDENT_2026-10-16_conduit-outage.md
-- [[lazydocker leak recurred (0913–0946 EDT) — found during the first dry run]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[.approval_queue()]] - code - gateway/tests/test_egress_approval.py
+- [[.get_decision_log()]] - code - gateway/security/egress_approval.py
+- [[.get_emergency_status()]] - code - gateway/security/egress_approval.py
+- [[.get_pending_requests()]] - code - gateway/security/egress_approval.py
+- [[.log_external_decision()]] - code - gateway/security/egress_approval.py
+- [[.mock_app_state()]] - code - gateway/tests/test_egress_approval.py
+- [[.set_emergency_block_all()]] - code - gateway/security/egress_approval.py
+- [[.set_event_bus()_1]] - code - gateway/security/egress_approval.py
+- [[Create EgressApprovalQueue instance for testing.]] - rationale - gateway/tests/test_egress_approval.py
+- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
+- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
+- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
+- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
+- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).]] - rationale - gateway/security/egress_approval.py
+- [[Mock app_state with egress approval queue.]] - rationale - gateway/tests/test_egress_approval.py
+- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
+- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
+- [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,3 +33,17 @@ members: 25
 TABLE source_file, type FROM #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 5 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
+- 4 edges to [[_COMMUNITY_troubleshooting]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Policy - Final Decision]]
+- 2 edges to [[_COMMUNITY_dns_filter.py]]
+- 2 edges to [[_COMMUNITY_test_security_audit.py]]
+
+## Top bridge nodes
+- [[EgressApprovalQueue]] - degree 31, connects to 7 communities
+- [[.approval_queue()]] - degree 3, connects to 1 community
+- [[.mock_app_state()]] - degree 3, connects to 1 community

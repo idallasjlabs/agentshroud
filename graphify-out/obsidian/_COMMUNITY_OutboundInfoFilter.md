@@ -1,17 +1,21 @@
 ---
 type: community
-members: 43
+members: 52
 ---
 
 # OutboundInfoFilter
 
-**Members:** 43 nodes
+**Members:** 52 nodes
 
 ## Members
+- [[._apply_filters()]] - code - gateway/proxy/llm_proxy.py
 - [[._build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
 - [[._emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
 - [[._enforce_tool_acl()]] - code - gateway/proxy/llm_proxy.py
 - [[._failover_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._filter_outbound()]] - code - gateway/proxy/llm_proxy.py
+- [[._filter_outbound_streaming()]] - code - gateway/proxy/llm_proxy.py
+- [[._filter_streaming_event()]] - code - gateway/proxy/llm_proxy.py
 - [[._forward_request()]] - code - gateway/proxy/llm_proxy.py
 - [[._get_local_model()]] - code - gateway/proxy/llm_proxy.py
 - [[._get_local_secondary_model()]] - code - gateway/proxy/llm_proxy.py
@@ -31,12 +35,17 @@ members: 43
 - [[.proxy_messages()]] - code - gateway/proxy/llm_proxy.py
 - [[.proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
 - [[Add 'null' as an accepted type for every non-required tool parameter, in place.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Any_24]] - code - gateway/proxy/llm_proxy.py
 - [[Append 'no_think' to the last user message, in place, if not already present.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Apply XML and credential filters to text.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Apply outbound text filters to known streaming response formats.          Also e]] - rationale - gateway/proxy/llm_proxy.py
 - [[Attempt a cloud→local failover dispatch.          Returns (status, headers, body]] - rationale - gateway/proxy/llm_proxy.py
 - [[Attempt a local→local-secondary failover when the primary local model hits OOM.]] - rationale - gateway/proxy/llm_proxy.py
 - [[BaseException]] - code - gateway/proxy/llm_proxy.py
 - [[Build a structured 503 for an unreachable local backend.          Logs one WARNI]] - rationale - gateway/proxy/llm_proxy.py
 - [[Build provider-compatible timeout fallback message to avoid silent Telegram fail]] - rationale - gateway/proxy/llm_proxy.py
+- [[Filter buffered SSE-like streaming responses for XMLcredential leaks and ToolAC]] - rationale - gateway/proxy/llm_proxy.py
+- [[Filter outbound LLM response for credential leaks and XML.]] - rationale - gateway/proxy/llm_proxy.py
 - [[Forward request to the real LLM API provider.          Retries up to 3 times on]] - rationale - gateway/proxy/llm_proxy.py
 - [[Inject per-backend auth for local backends that require it.          Unlike LM S]] - rationale - gateway/proxy/llm_proxy.py
 - [[Persist a failover event to the audit chain if wired.]] - rationale - gateway/proxy/llm_proxy.py
@@ -60,18 +69,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_WebProxyConfig]]
+- 26 edges to [[_COMMUNITY_WebProxyConfig]]
+- 6 edges to [[_COMMUNITY_ProgressiveLockdown]]
 - 6 edges to [[_COMMUNITY__call_agent_stream()]]
-- 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
-- 3 edges to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
 - 1 edge to [[_COMMUNITY_TestHandleEvent]]
 - 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
 - 1 edge to [[_COMMUNITY_detect_runtime()]]
 - 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
 
 ## Top bridge nodes
-- [[.proxy_messages()]] - degree 29, connects to 7 communities
+- [[.proxy_messages()]] - degree 29, connects to 6 communities
 - [[._failover_request()]] - degree 13, connects to 3 communities
 - [[._local_secondary_failover_request()]] - degree 9, connects to 2 communities
-- [[.proxy_messages_streaming()]] - degree 9, connects to 2 communities
 - [[._strip_fieldflare_unsupported_fields()]] - degree 5, connects to 2 communities
+- [[.proxy_messages_streaming()]] - degree 9, connects to 1 community

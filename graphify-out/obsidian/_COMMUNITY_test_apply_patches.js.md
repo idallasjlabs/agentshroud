@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_infrastructure_redaction()]] - code - gateway/tests/test_prompt_protection.py
-- [[Test redaction of targeted infrastructure details.          Generic hostnames (e]] - rationale - gateway/tests/test_prompt_protection.py
+- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw model capability errors should be rewritten to actionable guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_plan_remediation()]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[.test_infrastructure_redaction()]] - degree 2, connects to 1 community
+- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - degree 4, connects to 3 communities

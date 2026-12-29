@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "AgentShroud User Guide"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L1020"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_User_Guide
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # _score_container_hardening()
@@ -19,5 +19,6 @@ tags:
 - [[Score domain 4 Container Hardening (0-5).      Baseline of 3 because docker-com]] - `rationale_for` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_User_Guide
+#graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

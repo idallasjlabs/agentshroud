@@ -8,7 +8,7 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[Approval Queue_1]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
+- [[Approval Queue]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Auto-Restart]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Crash Recovery]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md
 - [[Data Integrity After Crash]] - document - docs/vault/01 - Architecture/Shutdown & Recovery.md

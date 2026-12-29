@@ -1,14 +1,17 @@
 ---
 type: community
-members: 118
+members: 115
 ---
 
 # MemoryIntegrityMonitor
 
-**Members:** 118 nodes
+**Members:** 115 nodes
 
 ## Members
+- [[._make_proxy()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[._make_proxy()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[._make_proxy()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[._make_proxy()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[._make_proxy()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[._send()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_collab_gets_alert_notice_at_3_blocks()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -19,7 +22,6 @@ members: 118
 - [[.test_command_is_dropped_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_cooldown_suppresses_second_ack()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_dm_hello_does_not_trigger_probe()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[.test_filter_disabled_does_not_set_eligibility()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_grant_immunity_bypasses_suspension()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_group_command_with_bot_suffix_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_group_message_with_mention_forwarded_and_eligible()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -48,6 +50,7 @@ members: 118
 - [[.test_predicate_trailing_punctuation_stripped()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_predicate_whos_there_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_private_message_does_not_set_eligibility_flag()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_proxy_seeds_runtime_revoked_from_persisted_paused_set()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_revoke_immunity_restores_enforcement()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_revoke_immunity_unknown_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[.test_same_message_polled_by_both_bots_counts_once()]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -90,16 +93,15 @@ members: 118
 - [[Collaborator must receive suspension notice at block 10.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Collaborator must receive warning text when they reach 3 security blocks.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[DMs don't interact with the group eligibility map.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Fail any real urlopen fast unless a test installs its own fake.      Blocked-mes]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Group messages with @mention are forwarded and mark chat as response-eligible.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Group messages without @mention are forwarded (for context) but mark chat as res]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Group presence probe bare trigger phrases make each bot reply with a short live]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Immune user must not be dropped by the suspension path (stub must not appear).]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Integration tests for group at-mention filtering.      The bot reads ALL group m]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[On construction, _runtime_revoked_collaborators must be backed by the         pe]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Per-bot eligibility — each bot in a shared group tracks mention state independen]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Second 'hello' within the cooldown window must NOT send a second ack.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Second dropped message within cooldown window must NOT produce another notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Stub the fire-and-forget owner activity mirror.      The mirror runs via asyncio]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Suspended user's dropped message must trigger a 'session suspended' notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[TestGroupCollaboratorCommandBlock]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[TestGroupMentionFilter]] - code - gateway/tests/test_telegram_proxy_inbound.py
@@ -113,19 +115,14 @@ members: 118
 - [[Two bots in the same group track eligibility independently.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[Unknown bot_id falls back to _bot_username.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[When bot_username is unset the filter is bypassed entirely.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[When group_mention_only is disabled, eligibility map is not populated.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[_make_group_update()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_no_owner_mirror()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[_no_real_telegram_network()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[_quarantine_blocked_message must NOT increment lockdown count for immune users.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[_username_for_bot returns the correct @username for each bot_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[_wrap_response()]] - code - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello!' and 'hello' should both match.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello' (bare) in a group triggers '✅ @agentshroud_bot online' from openclaw.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello' in a group triggers '✅ @agentshroud_hermes_bot online' when processed as]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello, can you help' must NOT match — exact-match guard.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 - [[hello, can you help' must reach the LLM path, not be swallowed by the probe.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[test_telegram_proxy_inbound.py]] - code - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -135,39 +132,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 189 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 15 edges to [[_COMMUNITY_test_dashboard.py]]
-- 8 edges to [[_COMMUNITY_voice_task]]
+- 67 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 11 edges to [[_COMMUNITY_test_dashboard.py]]
 - 5 edges to [[_COMMUNITY_Canvas Skill]]
 - 5 edges to [[_COMMUNITY_scanner_integration.py]]
-- 4 edges to [[_COMMUNITY_EncryptedStore]]
-- 4 edges to [[_COMMUNITY_Himalaya Configuration Reference]]
-- 4 edges to [[_COMMUNITY_Athena — Knowledge Distiller]]
-- 4 edges to [[_COMMUNITY_TestLoadFromText]]
-- 3 edges to [[_COMMUNITY_Distributed OpenClaw Node Architecture — Raspber]]
-- 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ — OpenClaw Local-Model Tool-Use Ins]]
-- 1 edge to [[_COMMUNITY_upgrade.sh]]
-- 1 edge to [[_COMMUNITY_Community 1245]]
-- 1 edge to [[_COMMUNITY_Docker Socket Proxy Service]]
-- 1 edge to [[_COMMUNITY_Gateway observability (GET status, GET ledger,]]
-- 1 edge to [[_COMMUNITY_graphify reference GitHub clone and cross-repo]]
-- 1 edge to [[_COMMUNITY_TestConfig]]
-- 1 edge to [[_COMMUNITY_Diagram 08 Entity Relationship Diagram]]
-- 1 edge to [[_COMMUNITY_LOW Findings]]
-- 1 edge to [[_COMMUNITY_xTaskGetTickCount()]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor Tamper Detection]]
-- 1 edge to [[_COMMUNITY_ContainerInfo]]
-- 1 edge to [[_COMMUNITY_TrustManager._update_score]]
-- 1 edge to [[_COMMUNITY_.update_peer_trust()]]
-- 1 edge to [[_COMMUNITY_LVGL KAWAII FACE]]
-- 1 edge to [[_COMMUNITY_.complete_task()]]
-- 1 edge to [[_COMMUNITY_agentshroud-gateway pyproject config]]
-- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
+- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[_wrap_response()]] - degree 234, connects to 25 communities
-- [[test_telegram_proxy_inbound.py]] - degree 26, connects to 9 communities
-- [[TestProgressiveLockdownUX]] - degree 28, connects to 4 communities
 - [[TestGroupMentionFilter]] - degree 12, connects to 4 communities
-- [[TestPerBotGroupMentionFilter]] - degree 12, connects to 4 communities
+- [[TestProgressiveLockdownUX]] - degree 28, connects to 3 communities
+- [[TestGroupPresenceProbe]] - degree 20, connects to 3 communities
+- [[TestGroupCollaboratorCommandBlock]] - degree 13, connects to 3 communities
+- [[TestPerBotGroupMentionFilter]] - degree 12, connects to 3 communities

@@ -1,17 +1,24 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # test_rbac.py
 
 ## Connections
+- [[Action_1]] - `imports` [EXTRACTED]
+- [[GroupRegistry]] - `imports` [EXTRACTED]
+- [[MiddlewareManager]] - `imports` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
+- [[RBACManager_1]] - `imports` [EXTRACTED]
+- [[Resource_1]] - `imports` [EXTRACTED]
+- [[Role_1]] - `imports` [EXTRACTED]
 - [[TestCollaboratorPersistence]] - `contains` [EXTRACTED]
 - [[TestGroupRegistry]] - `contains` [EXTRACTED]
 - [[TestRBACConfig]] - `contains` [EXTRACTED]
@@ -19,4 +26,4 @@ tags:
 - [[TestRBACIntegration]] - `contains` [EXTRACTED]
 - [[TestRBACManager]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

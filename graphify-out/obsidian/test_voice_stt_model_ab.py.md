@@ -12,6 +12,7 @@ tags:
 # test_voice_stt_model_ab.py
 
 ## Connections
+- [[stt.py]] - `imports` [EXTRACTED]
 - [[test_module_model_size_defaults_to_small_en()]] - `contains` [EXTRACTED]
 - [[test_module_model_size_env_override()]] - `contains` [EXTRACTED]
 - [[test_module_model_size_invalid_env_falls_back()]] - `contains` [EXTRACTED]

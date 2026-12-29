@@ -12,6 +12,9 @@ tags:
 # test_soc_services_coverage.py
 
 ## Connections
+- [[HealthStatus]] - `imports` [EXTRACTED]
+- [[ServiceManager]] - `imports` [EXTRACTED]
+- [[ServiceStatus]] - `imports` [EXTRACTED]
 - [[TestCheckClamd]] - `contains` [EXTRACTED]
 - [[TestCheckFluentBit]] - `contains` [EXTRACTED]
 - [[TestCheckOpenscap]] - `contains` [EXTRACTED]

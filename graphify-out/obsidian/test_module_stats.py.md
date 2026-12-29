@@ -12,8 +12,15 @@ tags:
 # test_module_stats.py
 
 ## Connections
+- [[Decision]] - `imports` [EXTRACTED]
+- [[EgressAction]] - `imports` [EXTRACTED]
+- [[EgressFilter_1]] - `imports` [EXTRACTED]
+- [[ModuleStatsCollector]] - `imports` [EXTRACTED]
 - [[TestEgressWiringEndToEnd]] - `contains` [EXTRACTED]
 - [[TestEnforcementWiring]] - `contains` [EXTRACTED]
+- [[ToolACLEnforcer]] - `imports` [EXTRACTED]
+- [[get_collector()]] - `imports` [EXTRACTED]
+- [[record_decision()]] - `imports` [EXTRACTED]
 - [[test_block_rate_computed()]] - `contains` [EXTRACTED]
 - [[test_empty_module_zero_rate_not_division_error()]] - `contains` [EXTRACTED]
 - [[test_record_and_snapshot()]] - `contains` [EXTRACTED]

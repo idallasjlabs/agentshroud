@@ -74,13 +74,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
 - 3 edges to [[_COMMUNITY_api.py]]
 - 1 edge to [[_COMMUNITY__t()]]
 
 ## Top bridge nodes
-- [[SessionManager]] - degree 36, connects to 1 community
+- [[SessionManager]] - degree 37, connects to 1 community
 - [[SessionError]] - degree 16, connects to 1 community
-- [[session_security.py]] - degree 7, connects to 1 community
+- [[session_security.py]] - degree 8, connects to 1 community
 - [[.create_session()]] - degree 5, connects to 1 community
 - [[.rotate_session()]] - degree 3, connects to 1 community

@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[agentshroud-knowledge]] - document - docs/agentshroud-knowledge.md
+- [[esp_err.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_err.h
 
 ## Live Query (requires Dataview plugin)
 

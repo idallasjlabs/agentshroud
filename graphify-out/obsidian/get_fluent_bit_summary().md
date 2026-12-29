@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "app_main.c"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/app_mainc
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # get_fluent_bit_summary()
@@ -19,4 +19,4 @@ tags:
 - [[aggregate_results()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/app_mainc
+#graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

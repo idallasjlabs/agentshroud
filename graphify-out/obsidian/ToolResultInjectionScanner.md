@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "Canvas Skill"
+community: "GitGuard"
 location: "L173"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Canvas_Skill
+  - graphify/EXTRACTED
+  - community/GitGuard
 ---
 
 # ToolResultInjectionScanner
@@ -37,12 +37,18 @@ tags:
 - [[TestUnicodeObfuscation]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[_make_pipeline()_4]] - `calls` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[scanner()]] - `calls` [EXTRACTED]
 - [[test_tool_injection_encoded_check_uses_full_ruleset()]] - `calls` [EXTRACTED]
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `calls` [EXTRACTED]
+- [[test_tool_injection_scan.py]] - `imports` [EXTRACTED]
 - [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - `calls` [EXTRACTED]
+- [[test_tool_result_injection.py]] - `imports` [EXTRACTED]
+- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/GitGuard

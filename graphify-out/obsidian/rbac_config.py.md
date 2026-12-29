@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "_make_cve()"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/ResourceGuard
 ---
 
 # rbac_config.py
@@ -17,6 +17,7 @@ tags:
 - [[GroupRegistry]] - `contains` [EXTRACTED]
 - [[RBACConfig_1]] - `contains` [EXTRACTED]
 - [[Role_1]] - `contains` [EXTRACTED]
+- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[ToolTier_2]] - `contains` [EXTRACTED]
 - [[_ensure_collab_dir()]] - `contains` [EXTRACTED]
 - [[_load_collab_store()]] - `contains` [EXTRACTED]
@@ -28,10 +29,11 @@ tags:
 - [[load_paused_collaborator_ids()]] - `contains` [EXTRACTED]
 - [[load_persisted_collaborators()]] - `contains` [EXTRACTED]
 - [[load_removed_collaborator_ids()]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 - [[pause_collaborator()]] - `contains` [EXTRACTED]
 - [[persist_approved_collaborator()]] - `contains` [EXTRACTED]
 - [[rbac.py]] - `imports_from` [EXTRACTED]
 - [[revoke_approved_collaborator()]] - `contains` [EXTRACTED]
 - [[unpause_collaborator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_make_cve
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

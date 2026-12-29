@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/gen-code-graph.sh"
 type: "code"
-community: "Community 1964"
+community: "agentshroud-gateway"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1964
+  - community/agentshroud-gateway
 ---
 
 # gen-code-graph.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gen-code-graph.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1964
+#graphify/code #graphify/EXTRACTED #community/agentshroud-gateway

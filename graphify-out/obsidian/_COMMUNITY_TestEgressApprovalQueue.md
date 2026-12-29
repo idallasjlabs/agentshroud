@@ -1,13 +1,15 @@
 ---
 type: community
-members: 33
+members: 36
 ---
 
 # TestEgressApprovalQueue
 
-**Members:** 33 nodes
+**Members:** 36 nodes
 
 ## Members
+- [[.analyze_content()]] - code - gateway/security/browser_security.py
+- [[.analyze_screenshot()]] - code - gateway/security/browser_security.py
 - [[.can_enter_credentials()]] - code - gateway/security/browser_security.py
 - [[.check_url_reputation()]] - code - gateway/security/browser_security.py
 - [[.test_data_uri_blocked()]] - code - gateway/tests/test_browser_security.py
@@ -37,6 +39,7 @@ members: 33
 - [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
 - [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
 - [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
+- [[ThreatAssessment]] - code - gateway/security/browser_security.py
 - [[ThreatLevel_1]] - code - gateway/security/browser_security.py
 - [[browser_security.py]] - code - gateway/security/browser_security.py
 - [[guard()]] - code - gateway/tests/test_browser_security.py
@@ -50,16 +53,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Canvas Skill]]
-- 7 edges to [[_COMMUNITY_api.py]]
+- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 9 edges to [[_COMMUNITY_api.py]]
 - 1 edge to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
+- 1 edge to [[_COMMUNITY_ReportStore]]
 - 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_TestNewPatternsV080]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
 
 ## Top bridge nodes
-- [[browser_security.py]] - degree 6, connects to 4 communities
-- [[TestSocialEngineeringDetection]] - degree 12, connects to 2 communities
-- [[TestURLReputation]] - degree 12, connects to 2 communities
-- [[TestCredentialProtection]] - degree 10, connects to 2 communities
-- [[TestScreenshotAnalysis]] - degree 8, connects to 2 communities
+- [[ThreatAssessment]] - degree 22, connects to 5 communities
+- [[browser_security.py]] - degree 7, connects to 3 communities
+- [[TestSocialEngineeringDetection]] - degree 12, connects to 1 community
+- [[TestURLReputation]] - degree 12, connects to 1 community
+- [[TestCredentialProtection]] - degree 10, connects to 1 community
