@@ -1,40 +1,25 @@
 ---
 type: community
-members: 27
+members: 12
 ---
 
 # Skill: Mindmap Architect (MM)
 
-**Members:** 27 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-agentsagentsi-mm]] - document - .agents/agents/i-mm.md
-- [[Anti-Patterns to Flag_15]] - document - .agents/agents/i-mm.md
-- [[Brainstorming Session Map]] - document - .agents/agents/i-mm.md
-- [[Core Discipline Frame → Structure → Generate → Validate]] - document - .agents/agents/i-mm.md
-- [[Curriculum Design (with `i-atlas`)]] - document - .agents/agents/i-mm.md
-- [[Decision Tree Map]] - document - .agents/agents/i-mm.md
-- [[Dependencies_10]] - document - .agents/agents/i-mm.md
-- [[Example FODL Pipeline Overview]] - document - .agents/agents/i-mm.md
-- [[Export and Sharing Conventions]] - document - .agents/agents/i-mm.md
-- [[Hierarchy Design — Outline First]] - document - .agents/agents/i-mm.md
-- [[Invocation Pattern]] - document - .agents/agents/i-mm.md
-- [[Knowledge Map (PKE  OKE integration)]] - document - .agents/agents/i-mm.md
-- [[MCP Tool markmap-mcp-server]] - document - .agents/agents/i-mm.md
-- [[MCP Tool xmind-generator-mcp]] - document - .agents/agents/i-mm.md
-- [[Markdown-to-Mindmap Conversion]] - document - .agents/agents/i-mm.md
-- [[Markmap Generation via MCP]] - document - .agents/agents/i-mm.md
-- [[Markmap Invocation Pattern]] - document - .agents/agents/i-mm.md
-- [[Markmap Source Format]] - document - .agents/agents/i-mm.md
-- [[Outline Template]] - document - .agents/agents/i-mm.md
-- [[Project Planning Map]] - document - .agents/agents/i-mm.md
-- [[Role_133]] - document - .agents/agents/i-mm.md
-- [[Rules_16]] - document - .agents/agents/i-mm.md
-- [[Skill Mindmap Architect (MM)]] - document - .agents/agents/i-mm.md
-- [[Use Case Patterns]] - document - .agents/agents/i-mm.md
-- [[Validation Checklist_1]] - document - .agents/agents/i-mm.md
-- [[When to Use Mindmaps vs Other Formats]] - document - .agents/agents/i-mm.md
-- [[XMind Generation via MCP]] - document - .agents/agents/i-mm.md
+- [[Implementation Status_1]] - document - browser-extension/README.md
+- [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Implementation Strategy_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Option 1 Gateway-Level Filtering (Recommended)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Option 2 Approval Queue for All Credential Operations]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Option 2 Approval Queue for Credential Ops]] - rationale - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Option 3 Disable Credential Commands via Telegram]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Option 4 Role-Based Access Control]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Step 1 Update Gateway to Block Credentials in Telegram]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Step 2 Add Command Restrictions]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Step 3 Update agentshroud.yaml]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Step 4 Test the Protection]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +27,13 @@ members: 27
 TABLE source_file, type FROM #community/Skill_Mindmap_Architect_MM
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Hermes Agent — Connection Setup]]
+- 1 edge to [[_COMMUNITY_workspace.sh]]
+- 1 edge to [[_COMMUNITY_Technical Specification]]
+
+## Top bridge nodes
+- [[Implementation Status_1]] - degree 11, connects to 3 communities
+- [[Implementation Strategy_1]] - degree 6, connects to 1 community
+- [[Implementation Steps]] - degree 5, connects to 1 community

@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # AgentShroud State Diagrams
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[1. Agent Trust Levels]] - document - docs/flows/state-diagrams.md
-- [[2. Kill Switch States]] - document - docs/flows/state-diagrams.md
-- [[3. Approval Queue States]] - document - docs/flows/state-diagrams.md
-- [[4. Gateway Operational Modes]] - document - docs/flows/state-diagrams.md
-- [[AgentShroud State Diagrams]] - document - docs/flows/state-diagrams.md
-- [[state-diagrams]] - document - docs/flows/state-diagrams.md
+- [[esp_err.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_err.h
 
 ## Live Query (requires Dataview plugin)
 

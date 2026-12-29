@@ -1,27 +1,18 @@
 ---
 type: community
-members: 14
+members: 5
 ---
 
 # asb
 
-**Members:** 14 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[DOCKER_API_VERSION]] - code - scripts/asb
-- [[_asb_banner()]] - code - scripts/asb
-- [[_deployment_setup()]] - code - scripts/asb
-- [[_ensure_sandbox_image()]] - code - scripts/asb
-- [[_fstrim_colima_datadisk()]] - code - scripts/asb
-- [[_hermes_down()]] - code - scripts/asb
-- [[_hermes_up()]] - code - scripts/asb
-- [[_preserve_nonempty_secrets()]] - code - scripts/asb
-- [[_prune_docker()]] - code - scripts/asb
-- [[_prune_superseded_images()]] - code - scripts/asb
-- [[_reset_device_store()]] - code - scripts/asb
-- [[asb]] - code - scripts/asb
-- [[asb script]] - code - scripts/asb
-- [[setup_ephemeral_secrets()]] - code - scripts/asb
+- [[21. Encryption Manager]] - document - docs/security/security-architecture.md
+- [[22. Data Loss Prevention (DLP)]] - document - docs/security/security-architecture.md
+- [[23. Backup Integrity]] - document - docs/security/security-architecture.md
+- [[24. Audit Trail Manager]] - document - docs/security/security-architecture.md
+- [[Layer 6 Data Security (4 Modules)]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +20,9 @@ members: 14
 TABLE source_file, type FROM #community/asb
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
+
+## Top bridge nodes
+- [[Layer 6 Data Security (4 Modules)]] - degree 5, connects to 1 community

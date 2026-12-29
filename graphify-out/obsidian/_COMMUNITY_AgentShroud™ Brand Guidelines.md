@@ -1,34 +1,55 @@
 ---
 type: community
-members: 21
+members: 42
 ---
 
 # AgentShroud™ Brand Guidelines
 
-**Members:** 21 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[AgentShroud Transparent Logo (SVG)]] - image - branding/logos/svg/logo-transparent.svg
-- [[AgentShroud™ Brand Guidelines]] - document - BRAND.md
-- [[BRAND]] - document - BRAND.md
-- [[Brand Identity_1]] - document - BRAND.md
-- [[Colors]] - document - BRAND.md
-- [[Communication Templates]] - document - BRAND.md
-- [[Contact_2]] - document - docs/project/legal/TRADEMARK.md
-- [[Elevator pitch]] - document - BRAND.md
-- [[Key Messaging]] - document - BRAND.md
-- [[License_7]] - document - BRAND.md
-- [[Logo Usage_1]] - document - BRAND.md
-- [[One-liner]] - document - BRAND.md
-- [[Social Handles]] - document - BRAND.md
-- [[Standard Footer]] - document - docs/project/legal/TRADEMARK.md
-- [[TRADEMARK_1]] - document - docs/project/legal/TRADEMARK.md
-- [[Trademark]] - document - BRAND.md
-- [[Trademark Details]] - document - docs/project/legal/TRADEMARK.md
-- [[Trademark Notice_3]] - document - docs/project/legal/TRADEMARK.md
-- [[Usage Guidelines_1]] - document - docs/project/legal/TRADEMARK.md
-- [[Voice & Tone_9]] - document - BRAND.md
-- [[What it is NOT]] - document - BRAND.md
+- [[1. What Needs to WRITE]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[2. What Needs to PERSIST]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[3. What's System-Level]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Configuration Status]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Current Recommendation]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Currently Documented]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[DEVELOPMENT_WORKFLOW_READ_ONLY]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Mode Script]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Workflow_1]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Development Workflow Read-Only Filesystem Strategy]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Emergency Rollback]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature 1Password Integration]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature Gateway (FastAPI)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature Kill Switch (Phase 3B)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature OpenSCAP Scanning (Phase 3A)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature SSH Proxy (Phase 4)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature SecureBrowser (Playwright)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Feature iCloudGmail Services]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[For Each New Feature, Document]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Functional Testing (Read-Only Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[If Any Test Fails]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Lockdown Procedure]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase A Development Mode (Current)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase B Compatibility Testing]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Phase C Production Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Planned Features Write Requirements]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Potentially Needed (Discovered During Testing)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Pre-Lockdown Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Read-Only Compatibility Checklist]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 1 Add Feature (read_only false)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 2 Document Write Paths]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 3 Test Read-Only Compatibility]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 4 Add Missing Mounts]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 5 Verify OS Immutability]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Step 6 Revert to Development if Needed]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Summary_17]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Testing Procedure Read-Only Lockdown]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[The Challenge]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Three-Phase Approach]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[What's Currently Writable (Development Mode)]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
+- [[Write Paths Inventory]] - document - docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +57,3 @@ members: 21
 TABLE source_file, type FROM #community/AgentShroud_Brand_Guidelines
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_AgentShroud Operations Cheat Sheet]]
-
-## Top bridge nodes
-- [[TRADEMARK_1]] - degree 3, connects to 1 community
-- [[Trademark]] - degree 2, connects to 1 community

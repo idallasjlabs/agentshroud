@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # TestConfig
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
-- [[dot-test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
-- [[SCRUM-107 the `bots` top-level key must be allowed through PUT apiconfig,…]] - rationale - gateway/tests/test_web_api_coverage.py
-- [[TestConfig]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_collaborator_show_high_level_policy_question_gets_safe_guidance()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[High-level 'show' policy questions should be treated as conceptual safe-info req]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
 
 ## Top bridge nodes
-- [[TestConfig]] - degree 9, connects to 1 community
+- [[.test_collaborator_show_high_level_policy_question_gets_safe_guidance()]] - degree 7, connects to 2 communities

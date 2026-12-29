@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Required Software
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[1. Docker Desktop]] - document - docs/reference/PREREQUISITES.md
-- [[2. Python 3.11+]] - document - docs/reference/PREREQUISITES.md
-- [[3. Python Packages]] - document - docs/reference/PREREQUISITES.md
-- [[4. Node.js 22+ (for OpenClaw)]] - document - docs/reference/PREREQUISITES.md
-- [[5. Git]] - document - docs/reference/PREREQUISITES.md
-- [[6. Tailscale (Optional but Recommended)]] - document - docs/reference/PREREQUISITES.md
-- [[Hardware]] - document - docs/reference/PREREQUISITES.md
-- [[Operating System]] - document - docs/reference/PREREQUISITES.md
-- [[Required Software]] - document - docs/reference/PREREQUISITES.md
-- [[💻 System Requirements]] - document - docs/reference/PREREQUISITES.md
+- [[Config Keys Read_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Imports From  Exports To_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Key Classes  Functions_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Known Issues  Notes_8]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Purpose_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Related_14]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[Responsibilities_7]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[SSHConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[SSHHostConfig Fields]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[ssh_config.py_2]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
+- [[ssh_config.py_1]] - document - docs/vault/02 - Modules/Gateway Core/ssh_config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +27,3 @@ members: 10
 TABLE source_file, type FROM #community/Required_Software
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Prerequisites]]
-
-## Top bridge nodes
-- [[💻 System Requirements]] - degree 4, connects to 1 community

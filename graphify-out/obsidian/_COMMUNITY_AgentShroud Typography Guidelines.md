@@ -1,26 +1,16 @@
 ---
 type: community
-members: 13
+members: 3
 ---
 
 # AgentShroud Typography Guidelines
 
-**Members:** 13 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud Typography Guidelines]] - document - branding/typography/typography.md
-- [[Do's_1]] - document - branding/typography/typography.md
-- [[Don'ts_1]] - document - branding/typography/typography.md
-- [[Font Families]] - document - branding/typography/typography.md
-- [[Font Weights]] - document - branding/typography/typography.md
-- [[Inter Typeface (Primary)]] - concept - branding/typography/typography.md
-- [[JetBrains Mono Typeface (Monospace)]] - concept - branding/typography/typography.md
-- [[Letter Spacing]] - document - branding/typography/typography.md
-- [[Line Heights]] - document - branding/typography/typography.md
-- [[Monospace (CodeTechnical)]] - document - branding/typography/typography.md
-- [[Primary Typeface]] - document - branding/typography/typography.md
-- [[Usage Guidelines_3]] - document - branding/typography/typography.md
-- [[typography_2]] - document - branding/typography/typography.md
+- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
+- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Files_2]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Primary Logo]]
-- 1 edge to [[_COMMUNITY_Type Scale]]
-- 1 edge to [[_COMMUNITY_Platform-Specific]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect (SKILL)]]
 
 ## Top bridge nodes
-- [[AgentShroud Typography Guidelines]] - degree 8, connects to 2 communities
-- [[typography_2]] - degree 4, connects to 1 community
+- [[File Formats & Deliverables]] - degree 3, connects to 1 community

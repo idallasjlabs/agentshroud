@@ -1,77 +1,79 @@
 ---
 type: community
-members: 64
+members: 66
 ---
 
 # cli/main.py
 
-**Members:** 64 nodes
+**Members:** 66 nodes
 
 ## Members
-- [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
-- [[Add a user to a group.]] - rationale - gateway/cli/main.py
-- [[Aggregate health report.]] - rationale - gateway/cli/main.py
-- [[Any_75]] - code
-- [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
-- [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
-- [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
-- [[Get container logs for a service.]] - rationale - gateway/cli/main.py
-- [[Inbound MCP Edge status, killunkill, enrollment.]] - rationale - gateway/cli/main.py
-- [[List all contributors with roles and groups.]] - rationale - gateway/cli/main.py
-- [[List all service containers with status.]] - rationale - gateway/cli/main.py
-- [[Open a one-time enrollment window; prints the code once.]] - rationale - gateway/cli/main.py
-- [[Print a write result; a refusal or an unconfirmed no-op never exits 0.]] - rationale - gateway/cli/main.py
-- [[Query recent security events.]] - rationale - gateway/cli/main.py
-- [[Restart a service container.]] - rationale - gateway/cli/main.py
-- [[Revoke a vendor, client or token (takes effect on the next request).]] - rationale - gateway/cli/main.py
-- [[Set collaboration mode for a group.]] - rationale - gateway/cli/main.py
-- [[Set configuration values.]] - rationale - gateway/cli/main.py
-- [[Show SOC correlation summary.]] - rationale - gateway/cli/main.py
-- [[Show current risk score and level.]] - rationale - gateway/cli/main.py
-- [[Show edge state, per-vendor counters, kills and recent calls.]] - rationale - gateway/cli/main.py
-- [[Show pending egress approval requests.]] - rationale - gateway/cli/main.py
-- [[Stop a service container.]] - rationale - gateway/cli/main.py
-- [[Stream real-time events or logs via WebSocket.]] - rationale - gateway/cli/main.py
-- [[Trigger a security scan.]] - rationale - gateway/cli/main.py
-- [[_edge_result()]] - code - gateway/cli/main.py
-- [[_edge_target()]] - code - gateway/cli/main.py
-- [[_edge_target_options()]] - code - gateway/cli/main.py
-- [[add()_1]] - code - gateway/cli/main.py
-- [[add_collaborator()]] - code - gateway/cli/main.py
-- [[add_group_member()]] - code - gateway/cli/main.py
-- [[agentshroud-soc — Python CLI for the AgentShroud SOC Shared Command Layer.…]] - rationale - gateway/cli/main.py
-- [[approve()_3]] - code - gateway/cli/main.py
-- [[argument]] - code
-- [[climain.py]] - code - gateway/cli/main.py
-- [[command_6]] - code
-- [[deny()_3]] - code - gateway/cli/main.py
-- [[edge()_2]] - code - gateway/cli/main.py
-- [[edge_enroll()]] - code - gateway/cli/main.py
-- [[edge_kill()]] - code - gateway/cli/main.py
-- [[edge_status()]] - code - gateway/cli/main.py
-- [[edge_unkill()]] - code - gateway/cli/main.py
-- [[freeze()]] - code - gateway/cli/main.py
-- [[get()]] - code - gateway/cli/main.py
-- [[get_correlation()]] - code - gateway/cli/main.py
-- [[get_egress_pending()]] - code - gateway/cli/main.py
-- [[get_events()]] - code - gateway/cli/main.py
-- [[get_groups()]] - code - gateway/cli/main.py
-- [[get_health()]] - code - gateway/cli/main.py
-- [[get_logs()_1]] - code - gateway/cli/main.py
-- [[get_risk()]] - code - gateway/cli/main.py
-- [[get_services()]] - code - gateway/cli/main.py
-- [[get_users()]] - code - gateway/cli/main.py
-- [[group_1]] - code
-- [[option_1]] - code
-- [[pass_context]] - code
-- [[restart()]] - code - gateway/cli/main.py
-- [[restart_service()_1]] - code - gateway/cli/main.py
-- [[scan()_4]] - code - gateway/cli/main.py
-- [[set()]] - code - gateway/cli/main.py
-- [[set_mode()_1]] - code - gateway/cli/main.py
-- [[stop()]] - code - gateway/cli/main.py
-- [[stop_service()_1]] - code - gateway/cli/main.py
-- [[tail()_1]] - code - gateway/cli/main.py
+- [[.__init__()_111]] - code - gateway/security/mfa_guard.py
+- [[._decode_secret()]] - code - gateway/security/mfa_guard.py
+- [[._prune_used()]] - code - gateway/security/mfa_guard.py
+- [[._totp_for_counter()]] - code - gateway/security/mfa_guard.py
+- [[.from_env()_3]] - code - gateway/security/mfa_guard.py
+- [[.is_required()]] - code - gateway/security/mfa_guard.py
+- [[.verify()_1]] - code - gateway/security/mfa_guard.py
+- [[Build an MFAGuard from environment variables  Docker secret file.          Reco]] - rationale - gateway/security/mfa_guard.py
+- [[Compute the RFC 6238 TOTP value for a specific time-step counter.]] - rationale - gateway/security/mfa_guard.py
+- [[Decode a base32 secret; return b on emptyinvalid input.]] - rationale - gateway/security/mfa_guard.py
+- [[Drop replay records older than the accepted window (bounded memory).]] - rationale - gateway/security/mfa_guard.py
+- [[MFAGuard_2]] - code - gateway/security/mfa_guard.py
+- [[Return True if ``action_type`` requires a second factor right now.          Two]] - rationale - gateway/security/mfa_guard.py
+- [[Submit via the real tool-call path - action_type == f'tool_call_{tier}'.]] - rationale - gateway/tests/test_mfa_guard.py
+- [[Verify a TOTP second factor for high-risk operations (fail-closed).      Args]] - rationale - gateway/security/mfa_guard.py
+- [[Verify the second factor for a high-risk action.          Args             acti]] - rationale - gateway/security/mfa_guard.py
+- [[_queue()]] - code - gateway/tests/test_mfa_guard.py
+- [[_ref_totp()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_enhanced_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[_submit_tool_call()]] - code - gateway/tests/test_mfa_guard.py
+- [[_truthy()]] - code - gateway/security/mfa_guard.py
+- [[mfa_guard.py]] - code - gateway/security/mfa_guard.py
+- [[now()_1]] - code - gateway/tests/test_mfa_guard.py
+- [[test_counter_below_zero_skipped()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_custom_high_risk_action_types()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_disabled_approves_without_code()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_invalid_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_replayed_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_mfa_enabled_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_decide_reject_never_requires_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_disabled_allows_even_high_risk_with_no_code()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_disabled_by_default_allows_without_factor()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_empty_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enabled_without_secret_denies_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_missing_code_denied()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_missing_item_fail_closed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_reject_no_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_decide_valid_code_approves()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_critical_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_critical_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_high_allowed_with_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_high_blocked_without_mfa()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_enhanced_tool_call_medium_not_gated()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_expired_window_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_bad_window_defaults_to_one()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_disabled_when_flag_unset()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_enabled_no_secret_warns()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_reads_secret_and_flag()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_reads_secret_file()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_from_env_unreadable_secret_file()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_invalid_base32_secret_treated_as_unconfigured()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_invalid_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_is_required_tool_call_disabled_never_required()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_is_required_tool_call_tier_parsing()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_mfa_guard.py]] - code - gateway/tests/test_mfa_guard.py
+- [[test_missing_code_denies_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_non_high_risk_action_not_required()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_prune_used_drops_stale_entries()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_real_time_default_now()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_replayed_code_denies()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_uses_constant_time_compare()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_valid_totp_allows_high_risk()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_valid_totp_prev_window_allowed()]] - code - gateway/tests/test_mfa_guard.py
+- [[test_wrong_length_code_denies()]] - code - gateway/tests/test_mfa_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,14 +83,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_SCLClient]]
-- 22 edges to [[_COMMUNITY__output]]
-- 7 edges to [[_COMMUNITY_test_cli_coverage.py]]
-- 4 edges to [[_COMMUNITY__stub_client]]
+- 28 edges to [[_COMMUNITY_TestProcScans]]
+- 9 edges to [[_COMMUNITY__t()]]
+- 7 edges to [[_COMMUNITY_server.py]]
+- 3 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 2 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_main.rs]]
 
 ## Top bridge nodes
-- [[climain.py]] - degree 43, connects to 4 communities
-- [[restart_service()_1]] - degree 8, connects to 2 communities
-- [[stop_service()_1]] - degree 8, connects to 2 communities
-- [[tail()_1]] - degree 8, connects to 2 communities
-- [[add_collaborator()]] - degree 7, connects to 2 communities
+- [[MFAGuard_2]] - degree 67, connects to 5 communities
+- [[_queue()]] - degree 11, connects to 2 communities
+- [[mfa_guard.py]] - degree 4, connects to 2 communities
+- [[test_mfa_guard.py]] - degree 48, connects to 1 community
+- [[_submit_high_risk()]] - degree 9, connects to 1 community

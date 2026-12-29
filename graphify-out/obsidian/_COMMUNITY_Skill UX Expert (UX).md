@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-agentsagentsi-ux]] - document - .agents/agents/i-ux.md
-- [[Alert Prioritization Display]] - document - .agents/agents/i-ux.md
-- [[Anti-Patterns to Flag_7]] - document - .agents/agents/i-ux.md
-- [[CLI  TUI UX]] - document - .agents/agents/i-ux.md
-- [[CLI UX Rules]] - document - .agents/agents/i-ux.md
-- [[Confirmation Patterns]] - document - .agents/agents/i-ux.md
-- [[Content Organization Patterns]] - document - .agents/agents/i-ux.md
-- [[Contextual Actions]] - document - .agents/agents/i-ux.md
-- [[Core Discipline Discover → Define → Design → Validate]] - document - .agents/agents/i-ux.md
-- [[Dashboard UX]] - document - .agents/agents/i-ux.md
-- [[Data Density Rules]] - document - .agents/agents/i-ux.md
-- [[Dependencies_1]] - document - .agents/agents/i-ux.md
-- [[Drill-Down Pattern]] - document - .agents/agents/i-ux.md
-- [[Error Message Patterns]] - document - .agents/agents/i-ux.md
-- [[Feedback Loops (response time standards)]] - document - .agents/agents/i-ux.md
-- [[Field Design Rules]] - document - .agents/agents/i-ux.md
-- [[Form UX]] - document - .agents/agents/i-ux.md
-- [[Generic Task Flow Template]] - document - .agents/agents/i-ux.md
-- [[Information Architecture]] - document - .agents/agents/i-ux.md
-- [[Interaction Design Patterns]] - document - .agents/agents/i-ux.md
-- [[Navigation Hierarchy Rules]] - document - .agents/agents/i-ux.md
-- [[Nielsen's 10 Heuristics — GSDE&G Application]] - document - .agents/agents/i-ux.md
-- [[Progressive Disclosure]] - document - .agents/agents/i-ux.md
-- [[Progressive Form Pattern (for multi-step workflows)]] - document - .agents/agents/i-ux.md
-- [[Role_124]] - document - .agents/agents/i-ux.md
-- [[Rules_8]] - document - .agents/agents/i-ux.md
-- [[Site Alarm Acknowledgment Flow]] - document - .agents/agents/i-ux.md
-- [[Skill UX Expert (UX)]] - document - .agents/agents/i-ux.md
-- [[Usability Audit Checklist]] - document - .agents/agents/i-ux.md
-- [[User Flow Diagrams]] - document - .agents/agents/i-ux.md
-- [[Wayfinding]] - document - .agents/agents/i-ux.md
+- [[._time_fn()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.setup_method()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_100_inbound_requests()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_baseline_file_exists()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_baseline_values_are_reasonable()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_empty_raises()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_nearest_rank()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_percentile_unsorted_and_single()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_single_inbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_single_outbound_latency()]] - code - gateway/tests/test_benchmark_regression.py
+- [[.test_summarize_p99_reflects_tail()]] - code - gateway/tests/test_benchmark_regression.py
+- [[100 sequential inbound requests should stay within baseline.          Baseline k]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Assert measured value is within THRESHOLD of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Baseline file must exist and contain expected keys.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Baseline values should be positive and within expected ranges.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Benchmark regression tests — ensure latency stays within 20% of baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Nearest-rank percentile (pct in 0..100) of a non-empty sample list.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Return meanp50p99 of per-iteration latencies (milliseconds).]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Single inbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Single outbound request processing should stay within baseline.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[TestBenchmarkRegression]] - code - gateway/tests/test_benchmark_regression.py
+- [[TestPercentileMath]] - code - gateway/tests/test_benchmark_regression.py
+- [[The P50P99 the gate consumes must be computed correctly.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[Time each of N iterations; return meanp50p99 in ms.]] - rationale - gateway/tests/test_benchmark_regression.py
+- [[_write_results()]] - code - gateway/tests/test_benchmark_regression.py
+- [[assert_within_threshold()]] - code - gateway/tests/test_benchmark_regression.py
+- [[load_baseline()]] - code - gateway/tests/test_benchmark_regression.py
+- [[percentile()]] - code - gateway/tests/test_benchmark_regression.py
+- [[record()]] - code - gateway/tests/test_benchmark_regression.py
+- [[summarize_ms()]] - code - gateway/tests/test_benchmark_regression.py
+- [[test_benchmark_regression.py]] - code - gateway/tests/test_benchmark_regression.py
 
 ## Live Query (requires Dataview plugin)
 

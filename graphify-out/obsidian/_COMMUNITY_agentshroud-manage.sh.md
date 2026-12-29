@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # agentshroud-manage.sh
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[agentshroud-manage.sh]] - code - scripts/agentshroud-manage.sh
-- [[agentshroud-manage.sh script]] - code - scripts/agentshroud-manage.sh
-- [[api_call()]] - code - scripts/agentshroud-manage.sh
-- [[usage()_3]] - code - scripts/agentshroud-manage.sh
-- [[validate_input()]] - code - scripts/agentshroud-manage.sh
+- [[.test_urlencoded_draft_payload_tool_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form-encoded draft payloads must not leak raw tool-call JSON.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/agentshroud-managesh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_urlencoded_draft_payload_tool_json_is_rewritten()]] - degree 4, connects to 3 communities

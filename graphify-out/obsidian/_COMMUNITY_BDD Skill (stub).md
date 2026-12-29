@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # BDD Skill (stub)
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[BDD Skill (stub)]] - document - .agents/skills/i-bdd/SKILL.md
+- [[curl_json()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[cve_prefetch.py]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[known_ghsa_ids()]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
+- [[main()_5]] - code - docker/config/openclaw/cron/scripts/cve_prefetch.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,30 +1,19 @@
 ---
 type: community
-members: 17
+members: 6
 ---
 
 # Layer-by-Layer Breakdown
 
-**Members:** 17 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[1. MCP Proxy Wrapper (Bot Side)]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[10. Approval Queue]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[11. Ledger Recording]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[2. Authentication (Gateway Entry)]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[3. Middleware Manager]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[4. Input Normalization]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[5. PII Sanitization]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[6. Prompt Injection Defense]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[7. Egress Filter]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[8. Security Pipeline]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[9. Proxy Routing]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Data Flow_1]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Layer-by-Layer Breakdown]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Overview_45]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Related Notes_63]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Request Flow Diagram]] - document - docs/vault/01 - Architecture/Data Flow.md
-- [[Response Path]] - document - docs/vault/01 - Architecture/Data Flow.md
+- [[Env-split note (prod FYI, for init-config.sh work)]] - document - docs/dev-notes/job-quality-matrix.md
+- [[Failure classes (prod investigation handover, 2026-08-31)]] - document - docs/dev-notes/job-quality-matrix.md
+- [[Job Quality Matrix — local-model reportnewsletter jobs (Mission 1)]] - document - docs/dev-notes/job-quality-matrix.md
+- [[Per-job verdicts]] - document - docs/dev-notes/job-quality-matrix.md
+- [[Related delivery-layer defects (separate from model quality)]] - document - docs/dev-notes/job-quality-matrix.md
+- [[job-quality-matrix]] - document - docs/dev-notes/job-quality-matrix.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,9 +21,3 @@ members: 17
 TABLE source_file, type FROM #community/Layer-by-Layer_Breakdown
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[Data Flow_1]] - degree 6, connects to 1 community

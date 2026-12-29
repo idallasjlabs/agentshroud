@@ -1,21 +1,63 @@
 ---
 type: community
-members: 8
+members: 50
 ---
 
 # GitHub Copilot CLI Setup Guide
 
-**Members:** 8 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[Agent Files Location]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Built-in Default Agents]] - document - .github/COPILOT_CLI_SETUP.md
-- [[COPILOT_CLI_SETUP]] - document - .github/COPILOT_CLI_SETUP.md
-- [[GitHub Copilot CLI Setup Guide]] - document - .github/COPILOT_CLI_SETUP.md
-- [[MCP Server Integration_1]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Overview_7]] - document - .github/COPILOT_CLI_SETUP.md
-- [[Questions_2]] - document - .github/COPILOT_CLI_SETUP.md
-- [[References_1]] - document - .github/COPILOT_CLI_SETUP.md
+- [[.__call__()_11]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__enter__()]] - code - gateway/tests/test_citation_verifier.py
+- [[.__enter__()_3]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__exit__()]] - code - gateway/tests/test_citation_verifier.py
+- [[.__exit__()_3]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_154]] - code - gateway/tests/test_citation_verifier.py
+- [[.__init__()_186]] - code - gateway/tests/test_intel_endpoint.py
+- [[.__init__()_187]] - code - gateway/tests/test_intel_endpoint.py
+- [[._patch_stream()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()]] - code - gateway/tests/test_citation_verifier.py
+- [[.iter_bytes()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.ok()_1]] - code - gateway/security/citation_verifier.py
+- [[.test_2xx_with_body_hashes_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_2xx_with_body_is_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_all_unverified_yields_empty_report()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_byte_budget_caps_reads()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_empty_body_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_empty_body_yields_no_hash()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_keeps_verified_drops_unverified()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_missing_required_field_returns_422()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_network_error_maps_to_599()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_network_error_maps_to_599()_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_non_2xx_status_passed_through()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_oversize_body_is_capped()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_persisted_report_is_retrievable_and_chain_valid()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_redirect_is_not_proven()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_requires_auth()_2]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_secure_stream_kwargs_are_pinned()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_too_many_candidate_urls_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[.test_too_many_entries_rejected()]] - code - gateway/tests/test_intel_endpoint.py
+- [[A source counts as proven only on a 2xx with non-empty content.]] - rationale - gateway/security/citation_verifier.py
+- [[Fake httpx.stream context manager yielding a body in chunks.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[FetchOutcome]] - code - gateway/security/citation_verifier.py
+- [[Patch httpx.stream; return a list that records the call kwargs.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[Point the endpoint's verifier at a deterministic fake fetcher.]] - rationale - gateway/tests/test_intel_endpoint.py
+- [[Production fetcher stream the URL and hash the body as proof-of-source.      SE]] - rationale - gateway/security/citation_verifier.py
+- [[Result of re-fetching a candidate citation URL through the web proxy.]] - rationale - gateway/security/citation_verifier.py
+- [[Stand-in for the object httpx.stream() yields as a context manager.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[TestHttpxFetcher]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestMakeHttpxFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[TestSubmitAuth]] - code - gateway/tests/test_intel_endpoint.py
+- [[TestSubmitEndpoint]] - code - gateway/tests/test_intel_endpoint.py
+- [[_FakeFetcher_1]] - code - gateway/tests/test_intel_endpoint.py
+- [[_FakeStreamResponse]] - code - gateway/tests/test_citation_verifier.py
+- [[_StreamResp]] - code - gateway/tests/test_intel_endpoint.py
+- [[_draft()]] - code - gateway/tests/test_intel_endpoint.py
+- [[_inject_fetcher()]] - code - gateway/tests/test_intel_endpoint.py
+- [[client()_8]] - code - gateway/tests/test_intel_endpoint.py
+- [[make_httpx_fetcher()]] - code - gateway/security/citation_verifier.py
+- [[test_intel_endpoint.py]] - code - gateway/tests/test_intel_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +67,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Installation]]
-- 1 edge to [[_COMMUNITY_Basic Usage]]
-- 1 edge to [[_COMMUNITY_Role & Restrictions]]
-- 1 edge to [[_COMMUNITY_Security & Permissions]]
-- 1 edge to [[_COMMUNITY_Repository Context]]
-- 1 edge to [[_COMMUNITY_Common Workflows]]
-- 1 edge to [[_COMMUNITY_Authentication]]
-- 1 edge to [[_COMMUNITY_Context Management]]
-- 1 edge to [[_COMMUNITY_Troubleshooting_1]]
-- 1 edge to [[_COMMUNITY_Configuration Files]]
-- 1 edge to [[_COMMUNITY_Custom Agents]]
+- 20 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 8 edges to [[_COMMUNITY_test_playback_state.c]]
 
 ## Top bridge nodes
-- [[GitHub Copilot CLI Setup Guide]] - degree 18, connects to 11 communities
+- [[FetchOutcome]] - degree 19, connects to 2 communities
+- [[_FakeStreamResponse]] - degree 16, connects to 2 communities
+- [[make_httpx_fetcher()]] - degree 15, connects to 2 communities
+- [[TestMakeHttpxFetcher]] - degree 13, connects to 2 communities
+- [[_StreamResp]] - degree 12, connects to 1 community

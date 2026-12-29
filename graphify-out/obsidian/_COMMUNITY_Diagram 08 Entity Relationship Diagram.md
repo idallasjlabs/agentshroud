@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Diagram 08: Entity Relationship Diagram
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Diagram 08 Entity Relationship Diagram]] - image - docs/diagrams/images/diagram-08-erd.svg
-- [[Diagram 09 Data Lineage]] - image - docs/diagrams/images/diagram-09-data-lineage.svg
-- [[Diagram 10 Data Dictionary (Mindmap)]] - image - docs/diagrams/images/diagram-10-data-dictionary.svg
+- [[.test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unsafe URL scheme fetch requests should be blocked and quarantined.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,10 @@ members: 3
 TABLE source_file, type FROM #community/Diagram_08_Entity_Relationship_Diagram
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+
+## Top bridge nodes
+- [[.test_collaborator_unsafe_scheme_request_is_blocked_and_quarantined()]] - degree 7, connects to 2 communities

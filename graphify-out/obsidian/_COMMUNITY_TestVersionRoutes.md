@@ -1,33 +1,19 @@
 ---
 type: community
-members: 20
+members: 6
 ---
 
 # TestVersionRoutes
 
-**Members:** 20 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-test_downgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_downgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_full_workflow()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_get_available()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_get_current_version()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_get_history_empty()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_review_version()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_rollback_no_history()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_rollback_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_upgrade_dry_run()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_upgrade_invalid_version()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_upgrade_requires_approval()]] - code - gateway/tests/test_version_routes.py
-- [[dot-test_upgrade_with_approval()]] - code - gateway/tests/test_version_routes.py
-- [[TestVersionRoutes]] - code - gateway/tests/test_version_routes.py
-- [[Tests for Version Manager API Routes.]] - rationale - gateway/tests/test_version_routes.py
-- [[Use a temporary DB for all tests.]] - rationale - gateway/tests/test_version_routes.py
-- [[client()_21]] - code - gateway/tests/test_version_routes.py
-- [[fixture_144]] - code
-- [[test_version_routes.py]] - code - gateway/tests/test_version_routes.py
-- [[tmp_version_db()]] - code - gateway/tests/test_version_routes.py
+- [[ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device]] - rationale - gateway/tests/test_voice_gateway.py
+- [[ConnectionClosedOK (WS code 10001001 — clean websockets-library close path)]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Directly invoke ``voice_endpoint`` with a mocked WebSocket whose second     ``re]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_version_routes.py]]
+- 3 edges to [[_COMMUNITY_ModeRequest]]
+- 1 edge to [[_COMMUNITY_EncryptedStore]]
 
 ## Top bridge nodes
-- [[test_version_routes.py]] - degree 7, connects to 3 communities
-- [[fixture_144]] - degree 3, connects to 1 community
+- [[_run_disconnect_test()]] - degree 5, connects to 2 communities
+- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - degree 3, connects to 1 community
+- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - degree 3, connects to 1 community

@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # TELEGRAM_ISSUES.md
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1Password Session Expiry (op-proxy)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Anthropic API Credits & Rate Limits Issue]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Anthropic API Credits Exhausted Blocker]] - rationale - docs/project/SYSTEM_STATUS.md
-- [[Bot Token Migration Confusion]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[ColimaDocker Stability Issue (Marvin)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Hallucinated Competitor Report (Zetherion AI)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[PandocLaTeX Dependency Issue]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[SMTP Port Block Email Failure]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[SSH Key Regeneration on Container Restart]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[SYSTEM_STATUS]] - document - docs/project/SYSTEM_STATUS.md
-- [[TELEGRAM_ISSUES]] - document - docs/project/TELEGRAM_ISSUES.md
-- [[apply-patches.js Invalid Config Injection Bug]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[iMessage Automation Permission Blocker]] - rationale - docs/project/SYSTEM_STATUS.md
-- [[iMessage Integration Permissions Issue]] - rationale - docs/project/TELEGRAM_ISSUES.md
+- [[.client()_2]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_check_agentshroud_updates()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_check_openclaw_updates()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_export_config()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_config()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_get_logs()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_freeze()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_invalid_mode()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_killswitch_no_confirm()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_security_report()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_status()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_stop_service()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_update_history()]] - code - gateway/tests/test_runtime_engines.py
+- [[Test the management API endpoints with mocked runtime.]] - rationale - gateway/tests/test_runtime_engines.py
+- [[TestWebAPI]] - code - gateway/tests/test_runtime_engines.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud System Status Report]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ Telegram-Reported Issues]]
-- 1 edge to [[_COMMUNITY_Known Log Messages]]
-- 1 edge to [[_COMMUNITY_AgentShroud Deployment & Troubleshooting Runbook]]
-- 1 edge to [[_COMMUNITY_raspberry-pi]]
+- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_PodmanEngine]]
+- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
+- 1 edge to [[_COMMUNITY_run_test()]]
 
 ## Top bridge nodes
-- [[TELEGRAM_ISSUES]] - degree 14, connects to 4 communities
-- [[SYSTEM_STATUS]] - degree 3, connects to 1 community
+- [[TestWebAPI]] - degree 20, connects to 5 communities

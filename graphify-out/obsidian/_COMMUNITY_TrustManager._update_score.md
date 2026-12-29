@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # TrustManager._update_score
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[TrustManager._promotion_allowed]] - code - gateway/security/trust_manager.py
-- [[TrustManager._update_score]] - code - gateway/security/trust_manager.py
-- [[TrustManager.record_violation]] - code - gateway/security/trust_manager.py
+- [[.test_owner_revoke_command_revokes_target_user()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner revoke should locally revoke collaborator access for the target user id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,10 @@ members: 3
 TABLE source_file, type FROM #community/TrustManager_update_score
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+
+## Top bridge nodes
+- [[.test_owner_revoke_command_revokes_target_user()]] - degree 7, connects to 2 communities

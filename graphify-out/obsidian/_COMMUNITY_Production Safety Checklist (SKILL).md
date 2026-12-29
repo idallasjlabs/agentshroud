@@ -1,0 +1,225 @@
+---
+type: community
+members: 129
+---
+
+# Production Safety Checklist (SKILL)
+
+**Members:** 129 nodes
+
+## Members
+- [[NOTE Called within _lock context]] - rationale - gateway/approval_queue/queue.py
+- [[NOTE This branch ships hot-reload of the config FILE only. The web config]] - rationale - gateway/ingest_api/config.py
+- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[.__init__()_30]] - code - gateway/ingest_api/router.py
+- [[._build_forward_payload()]] - code - gateway/ingest_api/router.py
+- [[.connect()_1]] - code - gateway/approval_queue/queue.py
+- [[.default_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.disconnect()_1]] - code - gateway/approval_queue/queue.py
+- [[.forward_to_agent()]] - code - gateway/ingest_api/router.py
+- [[.forward_to_agent_stream()]] - code - gateway/ingest_api/router.py
+- [[.health_check()]] - code - gateway/ingest_api/router.py
+- [[.list_targets()]] - code - gateway/ingest_api/router.py
+- [[.mock_config()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.model_post_init()]] - code - gateway/ingest_api/config.py
+- [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.register_bots()]] - code - gateway/ingest_api/router.py
+- [[.resolve_target()]] - code - gateway/ingest_api/router.py
+- [[.test_all_production_tool_overrides_meet_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_default_pii_config_meets_floor()]] - code - gateway/tests/test_tool_result_pii.py
+- [[.test_mcp_proxy_data_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_mcp_proxy_data_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_proxy_allowed_domains_defaults_to_empty_when_absent()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_proxy_allowed_domains_parsed_from_yaml()]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[.test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_invalid_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_relative_path_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_denied_command()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_injection_attempt()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_no_auth()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.validate_default_url()]] - code - gateway/ingest_api/config.py
+- [[.validate_targets()]] - code - gateway/ingest_api/config.py
+- [[Accept a WebSocket connection and add to connected set          Args]] - rationale - gateway/approval_queue/queue.py
+- [[AgentTarget_1]] - code - gateway/ingest_api/router.py
+- [[Any_19]] - code - gateway/ingest_api/router.py
+- [[AppState]] - code - gateway/ingest_api/state.py
+- [[ApprovalQueue]] - code - gateway/approval_queue/queue.py
+- [[AuditExportConfig]] - code - gateway/ingest_api/config.py
+- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
+- [[Build the outbound payload for `target`, shared by the blocking and         stre]] - rationale - gateway/ingest_api/router.py
+- [[Channel ownership configuration (P3 Telegram + email oversight, P5 iMessage)]] - rationale - gateway/ingest_api/config.py
+- [[ChannelsConfig]] - code - gateway/ingest_api/config.py
+- [[Check health of one or all agent targets          Args             target Spec]] - rationale - gateway/ingest_api/router.py
+- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
+- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[Configuration for compliance audit export functionality.]] - rationale - gateway/ingest_api/config.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
+- [[Default PII configuration for tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Determine which agent should receive this content          Args             req]] - rationale - gateway/ingest_api/router.py
+- [[Forward sanitized content to agent via HTTP POST          Args             targ]] - rationale - gateway/ingest_api/router.py
+- [[ForwardRequest_1]] - code - gateway/ingest_api/router.py
+- [[Gap coverage confirm a real audit-ledger row is created for BOTH a     successf]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Gap coverage prove the 'content is DATA, not a shell string' design     goal ac]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
+- [[GatewayConfig_4]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[In-memory approval queue with WebSocket notifications      Actions requiring app]] - rationale - gateway/approval_queue/queue.py
+- [[Initialize router          Args             config Router configuration]] - rationale - gateway/ingest_api/router.py
+- [[Load and validate configuration from agentshroud.yaml      Search order     1.]] - rationale - gateway/ingest_api/config.py
+- [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - rationale - gateway/ingest_api/config.py
+- [[Mock configuration for middleware tests]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
+- [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
+- [[PII detection and redaction configuration]] - rationale - gateway/ingest_api/config.py
+- [[PIIConfig]] - code - gateway/ingest_api/config.py
+- [[Populate routing targets from the bots registry.          Iterates all BotConfig]] - rationale - gateway/ingest_api/router.py
+- [[Raised when no valid routing target found]] - rationale - gateway/ingest_api/router.py
+- [[Remove a WebSocket connection from connected set          Args             webs]] - rationale - gateway/approval_queue/queue.py
+- [[Resolve the config file path using the same search order as load_config().]] - rationale - gateway/ingest_api/config.py
+- [[Return all configured agent targets          Returns             List of AgentT]] - rationale - gateway/ingest_api/router.py
+- [[RouterConfig]] - code - gateway/ingest_api/config.py
+- [[RouterConfig_1]] - code - gateway/ingest_api/router.py
+- [[RouterError]] - code - gateway/ingest_api/router.py
+- [[Routes content to appropriate agent containers      Routing priority     1. Exp]] - rationale - gateway/ingest_api/router.py
+- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Stream sanitized content to an OpenAI-compatible agent, yielding text         de]] - rationale - gateway/ingest_api/router.py
+- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHistory]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Validate that default_url uses httphttps and targets an internal Docker host.]] - rationale - gateway/ingest_api/config.py
+- [[Validate that each target URL uses httphttps and targets an internal Docker hos]] - rationale - gateway/ingest_api/config.py
+- [[WebSocket_1]] - code - gateway/approval_queue/queue.py
+- [[_entity_type_mapping()]] - code - gateway/ingest_api/config.py
+- [[auth_headers()_3]] - code - gateway/tests/test_ssh_endpoints.py
+- [[auth_headers()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[client()_17]] - code - gateway/tests/test_ssh_endpoints.py
+- [[client()_18]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[config.py]] - code - gateway/ingest_api/config.py
+- [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
+- [[ledger.py]] - code - gateway/ingest_api/ledger.py
+- [[load_config()]] - code - gateway/ingest_api/config.py
+- [[mcp_proxy_data is an empty dict when section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[mcp_proxy_data is populated from the mcp_proxy YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is empty list when proxy section is absent from YAML.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[proxy_allowed_domains is populated from the proxy.allowed_domains YAML section.]] - rationale - gateway/tests/test_mcp_result_endpoint.py
+- [[queue.py]] - code - gateway/approval_queue/queue.py
+- [[resolve_config_path()]] - code - gateway/ingest_api/config.py
+- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
+- [[router()_2]] - code - gateway/tests/test_router_openai_translation.py
+- [[router()_3]] - code - gateway/tests/test_router_streaming.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
+- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
+- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Production_Safety_Checklist_SKILL
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 48 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 46 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 43 edges to [[_COMMUNITY_Canvas Skill]]
+- 34 edges to [[_COMMUNITY_TestProcScans]]
+- 33 edges to [[_COMMUNITY_DelegationManager]]
+- 30 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 25 edges to [[_COMMUNITY_FileSandbox]]
+- 16 edges to [[_COMMUNITY_FetchOutcome]]
+- 16 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 15 edges to [[_COMMUNITY_KeyVault]]
+- 13 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
+- 11 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 9 edges to [[_COMMUNITY_TestHeuristicClassifier]]
+- 9 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 9 edges to [[_COMMUNITY_gen.py]]
+- 8 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 8 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 7 edges to [[_COMMUNITY_MiddlewareManager]]
+- 7 edges to [[_COMMUNITY_ServiceManager]]
+- 7 edges to [[_COMMUNITY_server.py]]
+- 7 edges to [[_COMMUNITY__seed_cron]]
+- 7 edges to [[_COMMUNITY__wrap_response()]]
+- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 6 edges to [[_COMMUNITY_PipelineAction]]
+- 6 edges to [[_COMMUNITY_socrouter.py]]
+- 5 edges to [[_COMMUNITY__t()]]
+- 5 edges to [[_COMMUNITY_Container Errors]]
+- 5 edges to [[_COMMUNITY_DraftEntry]]
+- 5 edges to [[_COMMUNITY_Core Security Principles]]
+- 4 edges to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
+- 3 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 3 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 3 edges to [[_COMMUNITY_main.rs]]
+- 3 edges to [[_COMMUNITY__make_proxy()]]
+- 2 edges to [[_COMMUNITY_climain.py]]
+- 2 edges to [[_COMMUNITY_AppleContainerEngine]]
+- 2 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 2 edges to [[_COMMUNITY_SlackAPIProxy]]
+- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 2 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_Security Module Inventory]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_MultiHostResult]]
+- 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]]
+- 1 edge to [[_COMMUNITY_llm_proxy.py]]
+- 1 edge to [[_COMMUNITY_.claudesettings.json (hook + permission wiring)]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ v0.8.0 Watchtower — Complete Feat]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_Apollo — Audio Systems Producer]]
+- 1 edge to [[_COMMUNITY_Test Augmentation Specialist]]
+- 1 edge to [[_COMMUNITY_Enum]]
+- 1 edge to [[_COMMUNITY_1. Accomplishments This Phase]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_EgressFilterConfig]]
+- 1 edge to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_BlockingPipeline]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_WebhookReceiver]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+
+## Top bridge nodes
+- [[PIIConfig]] - degree 206, connects to 38 communities
+- [[load_config()]] - degree 42, connects to 13 communities
+- [[state.py]] - degree 17, connects to 12 communities
+- [[GatewayConfig_1]] - degree 51, connects to 11 communities
+- [[RouterConfig]] - degree 55, connects to 9 communities

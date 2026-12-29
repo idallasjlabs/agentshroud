@@ -1,49 +1,33 @@
 ---
 type: community
-members: 36
+members: 20
 ---
 
 # GatewayEmailService
 
-**Members:** 36 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-__enter__()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-__exit__()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-__init__()_87]] - code - gateway/ingest_api/email_service.py
-- [[dot-__init__()_88]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-build_message()]] - code - gateway/ingest_api/email_service.py
-- [[dot-login()]] - code - gateway/ingest_api/email_service.py
-- [[dot-login()_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-send()_1]] - code - gateway/ingest_api/email_service.py
-- [[dot-sender()]] - code - gateway/ingest_api/email_service.py
-- [[dot-sendmail()]] - code - gateway/ingest_api/email_service.py
-- [[dot-sendmail()_1]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_html_message_has_plain_fallback_then_html()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_plain_message_has_single_plain_part()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_send_html_uses_html_payload()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_send_logs_in_and_sendmails_over_injected_transport()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_send_propagates_auth_error()]] - code - gateway/tests/test_gateway_email_service.py
-- [[dot-test_send_propagates_generic_smtp_error()]] - code - gateway/tests/test_gateway_email_service.py
-- [[Build the MIME message string (multipartalternative). For HTML mail the plain…]] - rationale - gateway/ingest_api/email_service.py
-- [[Gateway owner-comms email service (SCRUM-77). Consolidates the SMTP transport…]] - rationale - gateway/ingest_api/email_service.py
-- [[GatewayEmailService]] - code - gateway/ingest_api/email_service.py
-- [[Protocol]] - code
-- [[Records loginsendmail; usable as a context manager like SMTP_SSL.]] - rationale - gateway/tests/test_gateway_email_service.py
-- [[Send one email synchronously. Blocking — call in an executor. Raises the…]] - rationale - gateway/ingest_api/email_service.py
-- [[Sends owner-comms email over an injectable SMTP transport.]] - rationale - gateway/ingest_api/email_service.py
-- [[SmtpLike]] - code - gateway/ingest_api/email_service.py
-- [[TestBuildMessage]] - code - gateway/tests/test_gateway_email_service.py
-- [[TestSend]] - code - gateway/tests/test_gateway_email_service.py
-- [[Tests for GatewayEmailService (SCRUM-77). The transport is injected, so no test…]] - rationale - gateway/tests/test_gateway_email_service.py
-- [[The subset of ``smtplib.SMTP_SSL`` the service uses.]] - rationale - gateway/ingest_api/email_service.py
-- [[TransportFactory]] - code
-- [[_FakeSmtp]] - code - gateway/tests/test_gateway_email_service.py
-- [[_service()]] - code - gateway/tests/test_gateway_email_service.py
-- [[email_service.py]] - code - gateway/ingest_api/email_service.py
-- [[test_gateway_email_service.py]] - code - gateway/tests/test_gateway_email_service.py
-- [[test_sender_property()]] - code - gateway/tests/test_gateway_email_service.py
-- [[upstream_to_client()]] - code - gateway/proxy/canvas_proxy.py
+- [[.test_readonly_allowed_read_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_allowed_web_search_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_email_sending_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_external_api_calls_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_file_deletion_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[.test_readonly_denied_skill_installation_in_group()]] - code - gateway/tests/test_group_rbac.py
+- [[Read-only member IS allowed read tool in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member IS allowed web_search (low-risk) in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied email_sending even when called from group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied external_api_calls in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied file_deletion in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only member denied skill_installation in group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[Read-only members must be denied high-risk tools in any group context.]] - rationale - gateway/tests/test_group_rbac.py
+- [[TestReadOnlyMemberGroupContext]] - code - gateway/tests/test_group_rbac.py
+- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
+- [[enforcer()]] - code - gateway/tests/test_group_rbac.py
+- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
+- [[rbac()_1]] - code - gateway/tests/test_group_rbac.py
+- [[teams()_3]] - code - gateway/tests/test_group_rbac.py
+- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,14 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_app]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_dot-test_default_transport_is_smtp_ssl]]
-- 1 edge to [[_COMMUNITY_canvas_proxy.py]]
+- 4 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 3 edges to [[_COMMUNITY_setup-https-proxy.js]]
+- 2 edges to [[_COMMUNITY_Enum]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_TestMCPResultEndpoint]]
+- 1 edge to [[_COMMUNITY_Applies to Claude Code (primary) · Gemini CLI (]]
 
 ## Top bridge nodes
-- [[GatewayEmailService]] - degree 11, connects to 1 community
-- [[test_gateway_email_service.py]] - degree 10, connects to 1 community
-- [[TestSend]] - degree 7, connects to 1 community
-- [[email_service.py]] - degree 5, connects to 1 community
-- [[upstream_to_client()]] - degree 2, connects to 1 community
+- [[TestReadOnlyMemberGroupContext]] - degree 14, connects to 6 communities
+- [[test_group_rbac.py]] - degree 10, connects to 3 communities
+- [[teams()_3]] - degree 2, connects to 1 community
+- [[rbac()_1]] - degree 2, connects to 1 community
+- [[group_role_resolver()]] - degree 2, connects to 1 community

@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Claude Code (PRIMARY agent)
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Code (PRIMARY agent)]] - concept - docs/architecture/agentic-os.md
-- [[Codex CLI (TERTIARY agent)]] - concept - docs/architecture/agentic-os.md
-- [[Gemini CLI (SECONDARY agent)]] - concept - docs/architecture/agentic-os.md
+- [[.test_memory_provider_error_variant_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Variant wording should still map to generic runtime guidance by default.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,11 @@ members: 3
 TABLE source_file, type FROM #community/Claude_Code_PRIMARY_agent
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_memory_provider_error_variant_is_rewritten_generic()]] - degree 4, connects to 3 communities

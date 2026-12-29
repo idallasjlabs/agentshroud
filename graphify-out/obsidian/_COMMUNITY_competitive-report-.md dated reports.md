@@ -1,24 +1,29 @@
 ---
 type: community
-members: 11
+members: 16
 ---
 
 # competitive-report-*.md dated reports
 
-**Members:** 11 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Hermes Competitive Intelligence Email (AMPM)_1]] - document - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[Hermes Competitive Landscape Update (AMPM)_1]] - document - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
-- [[OpenClaw cron Competitive Analysis Email (Afternoon)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Competitive Landscape Update (Afternoon)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Daily Competitive Analysis Email (AM)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[OpenClaw cron Daily Competitive Landscape Update (zero-hallucination sourcing rules)]] - code - docker/bots/openclaw/config/cron/jobs.json
-- [[agentshroud-email-send.sh]] - code - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[competitive-analysis.md artifact]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
-- [[competitive-report-.md dated reports]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[cron-operations skill]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-intelligence-email-am-pm.txt
-- [[trend-log.md artifact]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Canonical request (copy-paste `curl` to validate before building Shortcuts)]] - document - shortcuts/README.md
+- [[Content-type quick reference]] - document - shortcuts/README.md
+- [[Contract verification (automated)]] - document - shortcuts/README.md
+- [[One-time setup (do this first)]] - document - shortcuts/README.md
+- [[README_18]] - document - shortcuts/README.md
+- [[Recipe A — Share Sheet text  URL]] - document - shortcuts/README.md
+- [[Recipe B — Siri voice capture (Hey Siri, send to AgentShroud)]] - document - shortcuts/README.md
+- [[Recipe C — Screenshot relay (OCR text)]] - document - shortcuts/README.md
+- [[Recipe D — Clipboard relay (macOS menu bar  iOS)]] - document - shortcuts/README.md
+- [[Recipe E — Share Sheet photo relay]] - document - shortcuts/README.md
+- [[Request body — `ForwardRequest`]] - document - shortcuts/README.md
+- [[Response body — `ForwardResponse`]] - document - shortcuts/README.md
+- [[Status_11]] - document - shortcuts/README.md
+- [[The `forward` contract (authoritative)]] - document - shortcuts/README.md
+- [[Troubleshooting_22]] - document - shortcuts/README.md
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - document - shortcuts/README.md
 
 ## Live Query (requires Dataview plugin)
 

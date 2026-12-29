@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 1308
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_2]] - document - .cursor/agents/i-cicd.md
-- [[GitHub Actions Best Practices_2]] - document - .cursor/agents/i-cicd.md
-- [[Quality Gates  (execution order)_2]] - document - .cursor/agents/i-cicd.md
-- [[Review Flags  (block the merge)_2]] - document - .cursor/agents/i-cicd.md
-- [[Role_83]] - document - .cursor/agents/i-cicd.md
-- [[Skill CICD Pipeline Advisor (CICD)_2]] - document - .cursor/agents/i-cicd.md
-- [[i-cicd_1]] - document - .cursor/agents/i-cicd.md
+- [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Startup notice dedupe should still apply when sender forgets system header.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +17,11 @@ members: 7
 TABLE source_file, type FROM #community/Community_1308
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - degree 4, connects to 3 communities

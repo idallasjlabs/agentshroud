@@ -1,46 +1,56 @@
 ---
 type: community
-members: 33
+members: 43
 ---
 
 # DraftEntry
 
-**Members:** 33 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-__call__()_6]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-__init__()_103]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-_verifier()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-_verifier()_1]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_host_confusion_urls_rejected_and_never_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_mixed_valid_and_invalid_keeps_only_valid()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_multiple_valid_citations_all_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_no_candidate_urls_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_off_allowlist_url_dropped_and_not_fetched()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_report_all_unverified_is_empty()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_report_keeps_verified_and_counts_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_self_asserted_verified_is_ignored()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_source_without_content_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_ssrf_unsafe_urls_rejected_before_fetch()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_unparseable_url_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
-- [[dot-test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
-- [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
-- [[CitationVerifier]] - code - gateway/security/citation_verifier.py
-- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
-- [[DraftEntry]] - code - gateway/security/citation_verifier.py
-- [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
-- [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
-- [[Tests for the citation verifier (SCRUM-75). The verifier ENFORCES that every…]] - rationale - gateway/tests/test_citation_verifier.py
-- [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
-- [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
-- [[parametrize_15]] - code
-- [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
-- [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
+- [[.config()_1]] - code - gateway/tests/test_config_validation.py
+- [[.config()_2]] - code - gateway/tests/test_config_validation.py
+- [[.config()_3]] - code - gateway/tests/test_config_validation.py
+- [[.test_approval_queue_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
+- [[.test_container_hardening()]] - code - gateway/tests/test_config_validation.py
+- [[.test_drift_detector_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_egress_filter_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_encrypted_store_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_extensive_approval_actions()]] - code - gateway/tests/test_config_validation.py
+- [[.test_file_exists()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_auth_token()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_auth_token_placeholder()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_gateway_bind()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_gateway_port()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_log_level()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_memory_limit()]] - code - gateway/tests/test_config_validation.py
+- [[.test_has_seccomp_profile()]] - code - gateway/tests/test_config_validation.py
+- [[.test_kill_switch_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
+- [[.test_long_retention()]] - code - gateway/tests/test_config_validation.py
+- [[.test_pii_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_pii_enabled()_1]] - code - gateway/tests/test_config_validation.py
+- [[.test_pii_engine_presidio()]] - code - gateway/tests/test_config_validation.py
+- [[.test_prompt_guard_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_rootless()]] - code - gateway/tests/test_config_validation.py
+- [[.test_ssh_requires_approval()]] - code - gateway/tests/test_config_validation.py
+- [[.test_ssh_requires_approval()_1]] - code - gateway/tests/test_config_validation.py
+- [[.test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
+- [[.test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
+- [[Parse a .env file into a dict (ignoring comments and blanks).]] - rationale - gateway/tests/test_config_validation.py
+- [[Path_30]] - code - gateway/tests/test_config_validation.py
+- [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
+- [[TestMinimalConfig]] - code - gateway/tests/test_config_validation.py
+- [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
+- [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
+- [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
+- [[_parse_env_file()]] - code - gateway/tests/test_config_validation.py
+- [[minimal.env should have reasonable defaults.]] - rationale - gateway/tests/test_config_validation.py
+- [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
+- [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
+- [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +60,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_CompetitiveIntelReport]]
-- 6 edges to [[_COMMUNITY_test_intel_endpoint.py]]
-- 5 edges to [[_COMMUNITY_dot-verify_entry]]
-- 4 edges to [[_COMMUNITY_api.py]]
-- 4 edges to [[_COMMUNITY_make_httpx_fetcher]]
-- 3 edges to [[_COMMUNITY_IntelReportStore]]
+- 6 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
+- 5 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
 
 ## Top bridge nodes
-- [[CitationVerifier]] - degree 21, connects to 5 communities
-- [[test_citation_verifier.py]] - degree 16, connects to 4 communities
-- [[DraftEntry]] - degree 26, connects to 3 communities
-- [[TestVerifyReport]] - degree 11, connects to 2 communities
-- [[_FakeFetcher]] - degree 10, connects to 1 community
+- [[TestParanoidConfig]] - degree 23, connects to 2 communities
+- [[TestRecommendedConfig]] - degree 10, connects to 2 communities
+- [[TestMinimalConfig]] - degree 9, connects to 2 communities
+- [[TestAllExampleConfigsExist]] - degree 5, connects to 2 communities
+- [[Path_30]] - degree 3, connects to 2 communities

@@ -1,28 +1,16 @@
 ---
 type: community
-members: 15
+members: 3
 ---
 
 # browser-extension/package.json
 
-**Members:** 15 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[browser-extensionpackage.json]] - code - browser-extension/package.json
-- [[collectCoverageFrom]] - code - browser-extension/package.json
-- [[description_13]] - code - browser-extension/package.json
-- [[devDependencies]] - code - browser-extension/package.json
-- [[jest]] - code - browser-extension/package.json
-- [[jest_1]] - code - browser-extension/package.json
-- [[jest_2]] - concept - browser-extension/package.json
-- [[license_6]] - code - browser-extension/package.json
-- [[name_5]] - code - browser-extension/package.json
-- [[private]] - code - browser-extension/package.json
-- [[scripts_5]] - code - browser-extension/package.json
-- [[test_4]] - code - browser-extension/package.json
-- [[testcoverage]] - code - browser-extension/package.json
-- [[testEnvironment]] - code - browser-extension/package.json
-- [[version_7]] - code - browser-extension/package.json
+- [[S14 Hermes run-standalone.sh image tag falls back to dockerversions.env, not 'latest']] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[_read_running_version_str]] - code - scripts/triage-cve-mitigations.py
+- [[versions.env]] - document - docker/versions.env
 
 ## Live Query (requires Dataview plugin)
 

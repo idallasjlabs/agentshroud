@@ -14,11 +14,11 @@ members: 38
 - [[Adding Additional Hosts]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Backup SSH Keys]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Backup and Recovery]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Configured Hosts_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Configured Hosts]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Default Settings (All Hosts)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[From Docker Command Line]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[From OpenClaw Bot (Natural Language)]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Next Steps_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Next Steps_8]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[OPENCLAW_SSH_SETUP]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[One-Liner to Add to Pi]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[OpenClaw Bot SSH Configuration]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
@@ -40,8 +40,8 @@ members: 38
 - [[Step 2 Test SSH Connection from OpenClaw Bot]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Step 3 Verify from OpenClaw UI or Telegram]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Test Connection]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Troubleshooting_11]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
-- [[Usage Examples_5]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Troubleshooting_17]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
+- [[Usage Examples_1]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[Verification Checklist]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[⚠️ Important Security Notes]] - document - docs/setup/OPENCLAW_SSH_SETUP.md
 - [[✅ Security Features Enabled]] - document - docs/setup/OPENCLAW_SSH_SETUP.md

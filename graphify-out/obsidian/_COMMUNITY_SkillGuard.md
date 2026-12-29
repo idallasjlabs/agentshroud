@@ -1,59 +1,55 @@
 ---
 type: community
-members: 46
+members: 42
 ---
 
 # SkillGuard
 
-**Members:** 46 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[dot-test_1password_env_dump_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_absolute_system_path_write_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_at_limit_file_scans_normally()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_base64_exec_payload_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_binary_content_is_scanned_not_crash()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_clean_skill_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_clean_skill_tree_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_crypto_miner_indicator_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_curl_pipe_to_shell_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_empty_content_allows()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_eval_of_decoded_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_large_opaque_base64_blob_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_manifest_all_tools_wildcard_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_manifest_disable_approval_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_manifest_sudo_command_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_normal_relative_import_no_false_positive()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_oversized_file_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reads_aws_credentials_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reads_env_secrets_file_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reads_ssh_private_key_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_requests_post_to_external_host_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reverse_shell_indicator_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_scan_rejects_non_string_content()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_severity_ordering()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_single_dotdot_traversal_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_subprocess_shell_true_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_tree_blocks_on_any_critical()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_tree_flags_on_medium()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_urllib_urlopen_flags()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_wget_pipe_sh_blocks()]] - code - gateway/tests/test_skill_guard.py
-- [[Ordered severity ladder (``IntEnum`` so comparisons work).]] - rationale - gateway/security/skill_guard.py
-- [[Scan skill  MCP  agent-definition payloads for supply-chain risk. Usage…]] - rationale - gateway/security/skill_guard.py
-- [[Severity]] - code - gateway/security/skill_guard.py
-- [[SkillGuard]] - code - gateway/security/skill_guard.py
-- [[TestAggregation]] - code - gateway/tests/test_skill_guard.py
-- [[TestCleanSkill]] - code - gateway/tests/test_skill_guard.py
-- [[TestExecOfDownload]] - code - gateway/tests/test_skill_guard.py
-- [[TestExfiltration]] - code - gateway/tests/test_skill_guard.py
-- [[TestKnownMalicious]] - code - gateway/tests/test_skill_guard.py
-- [[TestObfuscation]] - code - gateway/tests/test_skill_guard.py
-- [[TestOversizedUnscannable]] - code - gateway/tests/test_skill_guard.py
-- [[TestPathTraversal]] - code - gateway/tests/test_skill_guard.py
-- [[TestPrivilegeEscalation]] - code - gateway/tests/test_skill_guard.py
-- [[TestSecretAccess]] - code - gateway/tests/test_skill_guard.py
-- [[_finding_categories()]] - code - gateway/tests/test_skill_guard.py
+- [[1. Executive Summary]] - document - docs/testing/test-plan.md
+- [[10. Test Reporting]] - document - docs/testing/test-plan.md
+- [[10.1 Test Metrics Dashboard]] - document - docs/testing/test-plan.md
+- [[10.2 Release Readiness Criteria]] - document - docs/testing/test-plan.md
+- [[11. Test Environment Maintenance]] - document - docs/testing/test-plan.md
+- [[11.1 Environment Health Monitoring]] - document - docs/testing/test-plan.md
+- [[2. Test Strategy]] - document - docs/testing/test-plan.md
+- [[2.1 Testing Philosophy]] - document - docs/testing/test-plan.md
+- [[2.2 Test Levels]] - document - docs/testing/test-plan.md
+- [[3. Test Environments]] - document - docs/testing/test-plan.md
+- [[3.1 Development Environment]] - document - docs/testing/test-plan.md
+- [[3.2 Staging Environment (Pi)]] - document - docs/testing/test-plan.md
+- [[3.3 CICD Environment]] - document - docs/testing/test-plan.md
+- [[4. Test Categories]] - document - docs/testing/test-plan.md
+- [[4.1 Security Modules Testing]] - document - docs/testing/test-plan.md
+- [[4.2 Core System Testing]] - document - docs/testing/test-plan.md
+- [[4.3 Infrastructure Testing]] - document - docs/testing/test-plan.md
+- [[5. Test Execution]] - document - docs/testing/test-plan.md
+- [[5.1 Test Automation Framework]] - document - docs/testing/test-plan.md
+- [[5.2 Test Execution Schedule]] - document - docs/testing/test-plan.md
+- [[6. Test Coverage]] - document - docs/testing/test-plan.md
+- [[6.1 Coverage Targets]] - document - docs/testing/test-plan.md
+- [[6.2 Current Test Metrics (v0.9.0)]] - document - docs/testing/test-plan.md
+- [[6.3 Critical Path Coverage]] - document - docs/testing/test-plan.md
+- [[7. Security Testing]] - document - docs/testing/test-plan.md
+- [[7.1 Vulnerability Assessment]] - document - docs/testing/test-plan.md
+- [[7.2 Threat Model Validation]] - document - docs/testing/test-plan.md
+- [[8. Performance Benchmarks]] - document - docs/testing/test-plan.md
+- [[8.1 Latency Requirements]] - document - docs/testing/test-plan.md
+- [[8.2 Resource Utilization]] - document - docs/testing/test-plan.md
+- [[9. Regression Testing]] - document - docs/testing/test-plan.md
+- [[9.1 Regression Strategy]] - document - docs/testing/test-plan.md
+- [[9.2 Regression Triggers]] - document - docs/testing/test-plan.md
+- [[Adversarial Red-Team  Blue-Team Assessment]] - document - docs/testing/test-coverage-report.md
+- [[AgentShroud v0.9.0_2]] - document - docs/testing/test-plan.md
+- [[AgentShroud v1.3.0_1]] - document - docs/testing/test-coverage-report.md
+- [[Executive Summary_14]] - document - docs/testing/test-coverage-report.md
+- [[How to regenerate this report accurately]] - document - docs/testing/test-coverage-report.md
+- [[Test Coverage Report]] - document - docs/testing/test-coverage-report.md
+- [[Test Plan]] - document - docs/testing/test-plan.md
+- [[test-coverage-report]] - document - docs/testing/test-coverage-report.md
+- [[test-plan]] - document - docs/testing/test-plan.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,17 +57,3 @@ members: 46
 TABLE source_file, type FROM #community/SkillGuard
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 16 edges to [[_COMMUNITY_ScanResult]]
-- 14 edges to [[_COMMUNITY_test_skill_guard.py]]
-- 1 edge to [[_COMMUNITY_socmodels.py]]
-- 1 edge to [[_COMMUNITY__skills_reload_impl]]
-- 1 edge to [[_COMMUNITY_api.py]]
-
-## Top bridge nodes
-- [[SkillGuard]] - degree 51, connects to 4 communities
-- [[Severity]] - degree 12, connects to 3 communities
-- [[_finding_categories()]] - degree 25, connects to 2 communities
-- [[TestAggregation]] - degree 12, connects to 2 communities
-- [[TestCleanSkill]] - degree 7, connects to 2 communities

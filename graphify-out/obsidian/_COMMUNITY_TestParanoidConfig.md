@@ -1,33 +1,37 @@
 ---
 type: community
-members: 20
+members: 24
 ---
 
 # TestParanoidConfig
 
-**Members:** 20 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-test_approval_queue_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_container_hardening()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_drift_detector_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_egress_filter_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_encrypted_store_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_extensive_approval_actions()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_has_auth_token_placeholder()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_has_memory_limit()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_has_seccomp_profile()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_kill_switch_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_long_retention()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_pii_enabled()_1]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_pii_engine_presidio()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_prompt_guard_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_rootless()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_ssh_requires_approval()_1]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_telemetry_disabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_trust_manager_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[TestParanoidConfig]] - code - gateway/tests/test_config_validation.py
-- [[paranoid.env should enable ALL security features.]] - rationale - gateway/tests/test_config_validation.py
+- [[Core Identity (from IDENTITY.md, SOUL.md, USER.md)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Critical Constraint]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[DEFERRED TO PHASE 4+ (Advanced Features)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Deferred Security Controls (Phase 5+)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Files to Mount in Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[MUST HAVE (Phase 3 - Minimum Viable Chat)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Must-Implement Security Controls (from 10_skills_to_harden_openclaw.txt)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Notes]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[PHASE3_REQUIREMENTS]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 1 Isaiah's Persona Package]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 2 Phase 3 Feature Scope]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 3 Security Requirements for Base Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Part 4 Implementation Checklist]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Personality Traits to Embed]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Phase 3 Requirements Working Chat Container]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Professional Context (for relevant responses)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[References]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 1 Container Configuration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 2 Persona Integration (Day 1)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 3 Security Hardening (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 4 Integration Testing (Day 2)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Step 5 Documentation (Day 3)]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Success Criteria_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
+- [[Timeline_1]] - document - docs/architecture/PHASE3_REQUIREMENTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +39,3 @@ members: 20
 TABLE source_file, type FROM #community/TestParanoidConfig
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_config_validation.py]]
-- 1 edge to [[_COMMUNITY_TestMinimalConfig]]
-
-## Top bridge nodes
-- [[TestParanoidConfig]] - degree 21, connects to 2 communities

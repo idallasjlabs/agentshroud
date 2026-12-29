@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # deploy-gateway.sh
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[deploy-gateway.sh]] - code - scripts/deploy-gateway.sh
-- [[deploy-gateway.sh script]] - code - scripts/deploy-gateway.sh
+- [[ESP32-S3-BOX-3 Hermes Voice Terminal Planning Doc]] - document - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[Kokoro TTS Engine]] - concept - voice_gateway/requirements.txt
+- [[MicroLink Native Tailscale Client for ESP32 (Requires PSRAM)]] - concept - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[Voice Gateway Python Requirements (faster-whisper, kokoro)]] - code - voice_gateway/requirements.txt
+- [[Voice Gateway Service (STTTTS WebSocket Bridge to Governed Path)]] - concept - docs/planning/v1.3/esp32-s3-hermes-voice-terminal.md
+- [[faster-whisper STT Engine (Local, CPU-friendly)]] - concept - voice_gateway/requirements.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/deploy-gatewaysh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_docker-cleanup.sh]]
+
+## Top bridge nodes
+- [[ESP32-S3-BOX-3 Hermes Voice Terminal Planning Doc]] - degree 3, connects to 1 community

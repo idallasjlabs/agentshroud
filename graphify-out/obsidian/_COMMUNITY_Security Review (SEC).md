@@ -1,22 +1,15 @@
 ---
 type: community
-members: 9
+members: 2
 ---
 
 # Security Review (SEC)
 
-**Members:** 9 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-agentsskillsi-secREADME]] - document - .agents/skills/i-sec/README.md
-- [[Purpose_14]] - document - .agents/skills/i-sec/README.md
-- [[Related Skills]] - document - .agents/skills/i-sec/README.md
-- [[Security Review (SEC)]] - document - .agents/skills/i-sec/README.md
-- [[Usage_2]] - document - .agents/skills/i-sec/README.md
-- [[hermesagentsi-security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[openclawagentsi-security-reviewer]] - document - docker/config/openclaw/agents/i-security-reviewer.md
-- [[security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[security-reviewer_1]] - document - docker/config/openclaw/agents/i-security-reviewer.md
+- [[.test_long_outbound_message_quarantined()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Blocked outbound messages should be stored in outbound quarantine.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[Security Review (SEC)]] - degree 7, connects to 1 community
+- [[.test_long_outbound_message_quarantined()]] - degree 4, connects to 3 communities

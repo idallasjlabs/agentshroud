@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # aiosqlite
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Database Files]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Purpose_41]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Related Notes_54]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[WAL Mode]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[Where Used_2]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite_1]] - document - docs/vault/05 - Dependencies/aiosqlite.md
-- [[aiosqlite]] - document - docs/vault/05 - Dependencies/aiosqlite.md
+- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload healthcheck SKILL text without sandbox context should keep original]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_AuditEvent]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[aiosqlite]] - degree 5, connects to 4 communities
+- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten_for_form_payload()]] - degree 4, connects to 3 communities

@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # TestAtomicRegistryWrites
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-test_atomic_save_never_leaves_partial_registry_on_crash()]] - code - gateway/tests/test_session_manager.py
-- [[dot-test_concurrent_saves_do_not_lose_entries()]] - code - gateway/tests/test_session_manager.py
-- [[dot-test_load_tolerates_corrupt_registry()]] - code - gateway/tests/test_session_manager.py
-- [[dot-test_load_tolerates_empty_registry()]] - code - gateway/tests/test_session_manager.py
-- [[dot-test_no_temp_files_left_behind()]] - code - gateway/tests/test_session_manager.py
-- [[dot-test_save_uses_atomic_replace()]] - code - gateway/tests/test_session_manager.py
-- [[A corruptpartial registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
-- [[A successful save leaves only the final registry file, no .tmp.]] - rationale - gateway/tests/test_session_manager.py
-- [[An empty registry file must not crash construction.]] - rationale - gateway/tests/test_session_manager.py
-- [[Concurrent add_conversation_message calls (each of which saves) must not drop…]] - rationale - gateway/tests/test_session_manager.py
-- [[If the write to the temp file fails mid-flight, the existing registry on disk…]] - rationale - gateway/tests/test_session_manager.py
-- [[Registry writes must be atomic (os.replace) and serialized (lock). The session…]] - rationale - gateway/tests/test_session_manager.py
-- [[TestAtomicRegistryWrites]] - code - gateway/tests/test_session_manager.py
-- [[_save_sessions must go through os.replace(tmp, final), never a partial in-place…]] - rationale - gateway/tests/test_session_manager.py
-- [[boom()_2]] - code - gateway/tests/test_session_manager.py
-- [[spy_replace()]] - code - gateway/tests/test_session_manager.py
-- [[worker()]] - code - gateway/tests/test_session_manager.py
+- [[Configuration  Environment Variables_4]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Detection Patterns_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Function Details_10]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Key Classes  Functions_13]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._redact_pii(value)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._scan_text(text, path, findings, ...)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._scan_value(value, path, findings, ...)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector._should_block(findings)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector.inspect_tool_call(tool_name, params, check_injection, check_pii, check_encoding, check_sensitive)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[MCPInspector.inspect_tool_result(tool_name, result_content, check_pii, check_encoding)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Purpose_20]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Related_21]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[Responsibilities_15]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[mcp_inspector.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
+- [[mcp_inspector.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_inspector.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +30,3 @@ members: 17
 TABLE source_file, type FROM #community/TestAtomicRegistryWrites
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_UserSessionManager]]
-- 1 edge to [[_COMMUNITY_test_session_manager.py]]
-
-## Top bridge nodes
-- [[TestAtomicRegistryWrites]] - degree 9, connects to 2 communities
-- [[dot-test_load_tolerates_corrupt_registry()]] - degree 3, connects to 1 community
-- [[dot-test_load_tolerates_empty_registry()]] - degree 3, connects to 1 community

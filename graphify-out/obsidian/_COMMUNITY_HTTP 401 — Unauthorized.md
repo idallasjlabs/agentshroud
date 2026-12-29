@@ -1,23 +1,14 @@
 ---
 type: community
-members: 10
+members: 1
 ---
 
 # HTTP 401 — Unauthorized
 
-**Members:** 10 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[1Password Auth Failures]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Auth Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Auth Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Common Causes]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Diagnosis]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[HTTP 401 — Unauthorized]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Related Notes_14]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Token Reset]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[Token Verification]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
-- [[`op read` Failing]] - document - docs/vault/07 - Errors & Troubleshooting/Auth Errors.md
+- [[marvin (lab host)]] - concept - docker/config/hermes/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 

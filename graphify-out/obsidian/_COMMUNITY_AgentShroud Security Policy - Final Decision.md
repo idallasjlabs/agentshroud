@@ -1,33 +1,25 @@
 ---
 type: community
-members: 20
+members: 12
 ---
 
 # AgentShroud Security Policy - Final Decision
 
-**Members:** 20 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[1Password App]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[AgentShroud Security Policy - Final Decision]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Console (Direct Command)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Internal Use (Bot)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 1.0 No Protection]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 2.0 Context-Aware (Attempted)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 3.0 Ultra-Conservative (FINAL)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When asked for credentials via ANY chat]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When executing console commands]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ How to Access Credentials]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ Implementation Status]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎓 Response Templates]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Final Security Policy]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Success Criteria]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📊 How We Got Here]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📋 Access Methods]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📚 Authoritative Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🔒 Security Benefits]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🚫 Removed Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🤖 Why Ultra-Conservative Won]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[._assess_risk()]] - code - gateway/security/egress_approval.py
+- [[.request_approval()]] - code - gateway/security/egress_approval.py
+- [[.test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_approval.py
+- [[Assess risk level for a domainport combination.          Returns             R]] - rationale - gateway/security/egress_approval.py
+- [[EgressRequest]] - code - gateway/security/egress_approval.py
+- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
+- [[Represents a pending egress approval request.]] - rationale - gateway/security/egress_approval.py
+- [[Request approval for egress to a domainport.          Args             domain]] - rationale - gateway/security/egress_approval.py
+- [[Risk assessment levels for egress requests.]] - rationale - gateway/security/egress_approval.py
+- [[RiskLevel]] - code - gateway/security/egress_approval.py
+- [[Test cleanup of expired pending requests.]] - rationale - gateway/tests/test_egress_approval.py
+- [[egress_approval.py]] - code - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +29,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
+- 4 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 3 edges to [[_COMMUNITY_test_security_audit.py]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 2 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
+- 2 edges to [[_COMMUNITY_troubleshooting]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
 
 ## Top bridge nodes
-- [[AgentShroud Security Policy - Final Decision]] - degree 12, connects to 1 community
+- [[egress_approval.py]] - degree 9, connects to 6 communities
+- [[.request_approval()]] - degree 7, connects to 4 communities
+- [[RiskLevel]] - degree 6, connects to 3 communities
+- [[EgressRequest]] - degree 6, connects to 2 communities
+- [[._assess_risk()]] - degree 5, connects to 1 community

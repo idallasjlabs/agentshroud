@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # TestTextReaders
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_compose_text_empty_when_absent()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_compose_text_skips_unreadable_then_reads()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_security_scan_sh_empty_when_absent()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_security_scan_sh_read()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestTextReaders]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting notices should be deduplicated in cooldown window.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__w]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[TestTextReaders]] - degree 5, connects to 1 community
-- [[dot-test_compose_text_skips_unreadable_then_reads()]] - degree 2, connects to 1 community
-- [[dot-test_security_scan_sh_read()]] - degree 2, connects to 1 community
+- [[.test_proxy_request_suppresses_duplicate_starting_notice()]] - degree 4, connects to 3 communities

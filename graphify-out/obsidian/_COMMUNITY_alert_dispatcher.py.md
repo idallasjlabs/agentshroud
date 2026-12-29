@@ -1,31 +1,25 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # alert_dispatcher.py
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Alert JSONL Format]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher._send_notification(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.cleanup_seen()]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.dispatch(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.get_digest(clear)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Configuration_24]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Mode Enforce vs Monitor_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Module-Level Constants_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Purpose_132]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Related_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Responsibilities_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 3 edges to [[_COMMUNITY_postmortem]]
+- 2 edges to [[_COMMUNITY_hermesSOUL]]
+- 2 edges to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_gateway.security.agent_cve_registry]]
 
 ## Top bridge nodes
-- [[alert_dispatcher.py]] - degree 2, connects to 1 community
+- [[dashboard_endpoints.py]] - degree 12, connects to 5 communities
+- [[_check_host()]] - degree 4, connects to 1 community
+- [[BufferHandler]] - degree 4, connects to 1 community
+- [[install_log_handler()]] - degree 4, connects to 1 community
+- [[ssh_hosts()_1]] - degree 4, connects to 1 community

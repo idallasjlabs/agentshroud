@@ -1,174 +1,242 @@
 ---
 type: community
-members: 161
+members: 229
 ---
 
 # FileSandbox
 
-**Members:** 161 nodes
+**Members:** 229 nodes
 
 ## Members
-- [[dot-__init__()_192]] - code - gateway/security/file_sandbox.py
-- [[dot-_check()]] - code - gateway/security/file_sandbox.py
-- [[dot-_detect_raw_traversal()]] - code - gateway/security/file_sandbox.py
-- [[dot-_is_immutable_file()]] - code - gateway/security/file_sandbox.py
-- [[dot-_match_pattern()]] - code - gateway/security/file_sandbox.py
-- [[dot-_matches_allowed_paths()]] - code - gateway/security/file_sandbox.py
-- [[dot-_matches_blocked()]] - code - gateway/security/file_sandbox.py
-- [[dot-check_read()]] - code - gateway/security/file_sandbox.py
-- [[dot-check_write()]] - code - gateway/security/file_sandbox.py
-- [[dot-detect_staging_patterns()]] - code - gateway/security/file_sandbox.py
-- [[dot-get_audit_log()_7]] - code - gateway/security/file_sandbox.py
-- [[dot-get_security_violations()]] - code - gateway/security/file_sandbox.py
-- [[dot-get_temp_files()]] - code - gateway/security/file_sandbox.py
-- [[dot-guard()_4]] - code - gateway/tests/test_security_audit.py
-- [[dot-monitor_sandbox()]] - code - gateway/tests/test_security_audit.py
-- [[dot-record_network_activity()]] - code - gateway/security/file_sandbox.py
-- [[dot-sandbox()]] - code - gateway/tests/test_security_audit.py
-- [[dot-sanitizer()_2]] - code - gateway/tests/test_security_audit.py
-- [[dot-sanitizer()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-scan()_2]] - code - gateway/security/file_sandbox.py
-- [[dot-store()_3]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_absolute_path_to_sensitive_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_api_key_pattern_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_app_read_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_audit_has_path()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_basic_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_case_sensitivity()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_context_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[dot-test_credential_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_credit_card_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_blocks_sensitive_paths()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_has_reasonable_allowed_paths()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_mode_is_enforce()_5]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_default_mode_is_enforce()_6]] - code - gateway/tests/test_round2_hardening.py
-- [[dot-test_dns_tunneling_detection()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_double_encoded_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_egress_monitor_loaded()_1]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_email_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_enforce_blocks_outside_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_enforce_blocks_sensitive()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_enforce_vs_monitor_contrast()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_env_file_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_etc_passwd_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_etc_shadow_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_etc_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_file_sandbox_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[dot-test_file_sandbox_mcp_write()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_file_sandbox_staging_detection()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_large_write_then_network_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_large_write_without_network_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_monitor_mode_allows_everything()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_monitor_mode_allows_everything()_1]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_no_pii_clean()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_null_byte_injection_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_path_traversal_blocked()_1]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_pii_in_write_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_proc_meminfo_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_proc_self_environ_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_project_files_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_prompt_guard_instantiates()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[dot-test_read_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_relative_path_resolution()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_small_writes_not_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_ssh_private_key_flagged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_ssn_detected()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_staging_detection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_symlink_resolution()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_symlink_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_temp_file_tracking()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_tmp_read_allowed()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_tmp_read_allowed()_1]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_tmp_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_usr_bin_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_var_log_write_blocked()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_wildcard_pattern_matching()]] - code - gateway/tests/test_privilege_separation.py
-- [[dot-test_windows_traversal_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_workspace_read_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_workspace_write_allowed()_1]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_write_logged()]] - code - gateway/tests/test_file_sandbox.py
-- [[dot-test_write_outside_allowed_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_pii_detection()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_app_data_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_system_dir_blocked()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_write_to_tmp_allowed()]] - code - gateway/tests/test_security_audit.py
-- [[Access to procselfenviron exposes env vars — must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Agent cannot modify system paths.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to etc system configuration.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to usrbin system binaries.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Agent cannot write to varlog system logs.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Allowed read path should pass.]] - rationale - gateway/tests/test_security_audit.py
-- [[Case variations should not bypass protection.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Check if path is within any allowed pattern.]] - rationale - gateway/security/file_sandbox.py
-- [[Check if path matches any blocked pattern.]] - rationale - gateway/security/file_sandbox.py
-- [[Check if this is an immutable security file by name.]] - rationale - gateway/security/file_sandbox.py
-- [[Detect data staging patterns (collect → compress → exfil).]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Detect data staging patterns.]] - rationale - gateway/tests/test_security_audit.py
-- [[Detect path traversal attempts in raw input before normalization.]] - rationale - gateway/security/file_sandbox.py
-- [[Egress monitoring should be available.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Enhanced pattern matching for file paths.]] - rationale - gateway/security/file_sandbox.py
-- [[Even blocked paths are allowed in monitor mode (just flagged).]] - rationale - gateway/tests/test_file_sandbox.py
-- [[FileOperation]] - code - gateway/security/file_sandbox.py
-- [[FileSandbox]] - code - gateway/security/file_sandbox.py
-- [[FileSandbox in enforce mode with strict separation.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[FileSandboxConfig]] - code - gateway/security/file_sandbox.py
-- [[FileVerdict]] - code - gateway/security/file_sandbox.py
-- [[Get all flagged operations that indicate security violations.]] - rationale - gateway/security/file_sandbox.py
-- [[High-entropy DNS queries indicate tunneling.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[MCP file writes should go through sandbox.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Middleware manager for request processing tests.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Monitor mode flags but allows — verify difference from enforce.]] - rationale - gateway/tests/test_security_audit.py
-- [[Monitor-mode sandbox for comparison testing.]] - rationale - gateway/tests/test_security_audit.py
-- [[PIIFinding]] - code - gateway/security/file_sandbox.py
-- [[PIIScanResult]] - code - gateway/security/file_sandbox.py
-- [[PIIScanner]] - code - gateway/security/file_sandbox.py
-- [[Path traversal attempts should be blocked.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Reading from app should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Reading from tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Relative paths should be resolved properly.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Same path, different modes — enforce blocks, monitor allows.]] - rationale - gateway/tests/test_security_audit.py
-- [[Sandbox with separation of privilege enforcement.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[StagingPattern]] - code - gateway/security/file_sandbox.py
-- [[Symlink-based escape attempt blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Symlinks should be resolved - symlink to blocked path must be caught.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test  wildcard patterns work correctly.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test detection of data exfiltration patterns.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Test edge cases and potential bypass attempts.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test file path pattern matching logic.]] - rationale - gateway/tests/test_privilege_separation.py
-- [[Test file system sandboxing in enforce mode — blocks unauthorized access.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestEdgeCases]] - code - gateway/tests/test_privilege_separation.py
-- [[TestExfiltrationDetection]] - code - gateway/tests/test_security_audit_advanced.py
-- [[TestFileAudit]] - code - gateway/tests/test_file_sandbox.py
-- [[TestFileSandbox]] - code - gateway/tests/test_security_audit.py
-- [[TestFileSandboxConfig]] - code - gateway/tests/test_file_sandbox.py
-- [[TestFileSandboxDefaultEnforce]] - code - gateway/tests/test_round2_hardening.py
-- [[TestModuleInstantiationInEnforceMode]] - code - gateway/tests/test_all_modules_enforce.py
-- [[TestNormalFileOperations]] - code - gateway/tests/test_file_sandbox.py
-- [[TestPIIScanning]] - code - gateway/tests/test_file_sandbox.py
-- [[TestPatternMatching]] - code - gateway/tests/test_privilege_separation.py
-- [[TestSensitivePathBlocking]] - code - gateway/tests/test_file_sandbox.py
-- [[TestStagingPatternDetection]] - code - gateway/tests/test_file_sandbox.py
-- [[TestSystemPathProtection]] - code - gateway/tests/test_privilege_separation.py
-- [[Tests for file IO sandboxing.]] - rationale - gateway/tests/test_file_sandbox.py
-- [[Verify modules can instantiate and operate in enforce mode.]] - rationale - gateway/tests/test_all_modules_enforce.py
-- [[Writing PII should be flagged even to allowed paths.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing outside allowed paths must be blocked.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to appdata should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[Writing to tmp should be allowed.]] - rationale - gateway/tests/test_security_audit.py
-- [[default_config()_3]] - code - gateway/tests/test_file_sandbox.py
-- [[enforce_config()]] - code - gateway/tests/test_privilege_separation.py
-- [[file_sandbox.py]] - code - gateway/security/file_sandbox.py
-- [[fixture_105]] - code
-- [[fixture_106]] - code
-- [[fixture_107]] - code
-- [[middleware_manager()]] - code - gateway/tests/test_privilege_separation.py
-- [[sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_config()_2]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_sandbox()]] - code - gateway/tests/test_file_sandbox.py
-- [[strict_sandbox()_1]] - code - gateway/tests/test_privilege_separation.py
-- [[t_sandbox()]] - code - gateway/ingest_api/main.py
-- [[test_file_sandbox.py]] - code - gateway/tests/test_file_sandbox.py
-- [[test_privilege_separation.py]] - code - gateway/tests/test_privilege_separation.py
+- [[.__init__()_59]] - code - gateway/proxy/webhook_receiver.py
+- [[.__init__()_201]] - code - gateway/tests/test_middleware_coverage.py
+- [[._can_create_directory()]] - code - gateway/proxy/webhook_receiver.py
+- [[._extract_message()]] - code - gateway/proxy/webhook_receiver.py
+- [[._extract_user_id()_1]] - code - gateway/proxy/webhook_receiver.py
+- [[._extract_username()]] - code - gateway/proxy/webhook_receiver.py
+- [[._prepare_session_payload()]] - code - gateway/proxy/webhook_receiver.py
+- [[._replace_message()]] - code - gateway/proxy/webhook_receiver.py
+- [[.can_user_access_session()]] - code - gateway/security/session_manager.py
+- [[.check_permission()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[.check_tool_permission()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[.get_stats()_11]] - code - gateway/proxy/webhook_receiver.py
+- [[.get_user_role()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[.middleware_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.process_webhook()]] - code - gateway/proxy/webhook_receiver.py
+- [[.session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.session_manager()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_1]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_2]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()_3]] - code - gateway/tests/test_session_isolation.py
+- [[.test_absolute_and_relative_paths()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_allowed_chain_passes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_analyzer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_non_owner_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_owner_exempted()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_rewrite_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_with_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_blocked_without_chain_match()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_bots_resolution_error_swallowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_browser_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_clean_message_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_command_indicator_allowed_when_check_passes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_command_indicator_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_complete_user_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_context_guard_init_raise_recorded_and_logged()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_critical_attack_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_critical_finding_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_critical_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_cross_user_path_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_default_bot_and_sanitizer_configured()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_default_deny()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_delete_action()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_dict_message_handled()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_direct_field()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_direct_no_session_manager_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_editor_command_and_quotes()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_env_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_exception_fails_open()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_exception_fails_open()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_exception_fails_secure()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_execute_action_medium_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_existing_session_context_not_reinjected()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_expected_write_registered()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_fallback_without_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_filter_applied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_filter_not_applied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_git_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_guard_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_headers_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_high_threat_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_high_tool_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_invisible_chars_normalized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_error_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_isolation_fail_closed_without_session_manager()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_log_action_no_patterns_returns_original()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_log_action_with_patterns_returns_original()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_finding_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_severity_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_low_threat_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_message_dict_is_stringified_and_normalized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_metadata_exception_non_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_metadata_fallback()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_middleware_cross_session_blocking()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_file_path_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_normalizes_invisible_unicode()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_own_workspace_allowed()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_owner_bypass()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_middleware_user_identification()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_missing_returns_none()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_mm_fixture_without_failed_guards_attr_is_safe()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_multi_turn_block_reason_hides_score()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_no_bots_keeps_fallback_workspace()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_filter_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_path_match_no_registration()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_paths()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_scanner_passthrough()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_session_manager_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_user_id_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_critical_guard_failure_not_recorded()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_default_bot_fallback()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_owner_blocked()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_owner_blocked_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_not_configured_guard_does_not_fail_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_other_user_under_users_base_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_outer_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_own_workspace_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_own_workspace_path_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_admin_access()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_2]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypass()_3]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_bypasses_sandbox()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_owner_exempt_when_critical_guard_failed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_plain_message_skips_check()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_question_defaults_to_read_system()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_rbac_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_rbac_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_rbac_pass_logs_role_and_allows()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_rbac_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_read_action_low_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_repetition_attack_not_blocking()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_sandbox_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_sanitizer_construction_error_sets_none()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_context_injected()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_context_priority()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_session_creation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_persistence()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_strip_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_tool_permission_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_tool_permission_requires_approval()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_tracker_exception_fails_closed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_unblocked_rewrite_allowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_unknown_defaults_to_tool_use()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_users_heuristic_denied()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_warn_action_returns_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_webhook_conversation_logging()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_webhook_session_context_injection()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_webhook_user_id_extraction()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_with_rbac_manager()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_write_action_no_tier()]] - code - gateway/tests/test_middleware_coverage.py
+- [[A security-critical guard whose constructor RAISES during __init__ must     NOT]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[Any_34]] - code - gateway/proxy/webhook_receiver.py
+- [[Blocked multi-turn sessions should not disclose scoring details.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Check if a user can access another user's session.]] - rationale - gateway/security/session_manager.py
+- [[Check if we can create the given directory path.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a session manager.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace._1]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create middleware manager with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Deterministic stand-in for RBACManager.]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[End-to-end integration tests for session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Extract display name from webhook payload.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract message text from webhook payload (Telegram format).]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Extract user ID from webhook payload based on source platform.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Input normalization should strip zero-width obfuscation before guards run.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Manages per-user, per-bot session isolation.      Sessions are keyed by (user_id]] - rationale - gateway/security/session_manager.py
+- [[MiddlewareManager built via __new__ — every module attr explicitly None     so e]] - rationale - gateway/tests/test_middleware_coverage.py
+- [[Path_6]] - code - gateway/proxy/webhook_receiver.py
+- [[Prepare payload with session context injection.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Process an incoming webhook through the security pipeline.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Receives webhooks and routes them through the security pipeline.      In product]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Replace message text in payload with sanitized version.]] - rationale - gateway/proxy/webhook_receiver.py
+- [[Test WebhookReceiver integration with session isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test complete isolation between two users.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test middleware enforcement of session boundaries.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversations are logged per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware blocks access to sensitive system files.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware blocks cross-session access attempts.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware injects session context.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that middleware requires user identification.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can perform cross-session actions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owneradmin can access all user sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is injected into forwarded requests.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that sessions persist across manager restarts.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user IDs are properly extracted from webhook payloads.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that users can access their own workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestAnalyzeRequestForRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestBrowserSecurity]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestContextGuard]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestCriticalGuardInitFailClosed]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestCrossSessionAccess]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestEnvGuard]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestExtractFilePaths]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestExtractUserId]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestFileSandboxStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestFilterOutboundResponse]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestGitGuard_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestIsOwner]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestIsPathAllowedForUser]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestMemoryIntegrityRegistration]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestMetadataGuard_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestMiddlewareSessionEnforcement]] - code - gateway/tests/test_session_isolation.py
+- [[TestMultiTurnTracker]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestPathIsolationStep]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestProcessRequestIdentity]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestProcessRequestRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestScanToolResult]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestSessionIsolationEndToEnd]] - code - gateway/tests/test_session_isolation.py
+- [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestToolChainAnalyzer]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
+- [[TestWebhookReceiverIntegration]] - code - gateway/tests/test_session_isolation.py
+- [[UserSessionManager]] - code - gateway/security/session_manager.py
+- [[WebhookReceiver]] - code - gateway/proxy/webhook_receiver.py
+- [[_FakeRBAC]] - code - gateway/tests/test_middleware_coverage.py
+- [[_bot()]] - code - gateway/tests/test_middleware_coverage.py
+- [[_req()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[_scan_result()]] - code - gateway/tests/test_middleware_coverage.py
+- [[_tool_req()]] - code - gateway/tests/test_middleware_coverage.py
+- [[mm()]] - code - gateway/tests/test_middleware_coverage.py
+- [[temp_workspace()_1]] - code - gateway/tests/test_middleware_coverage.py
+- [[test_middleware_coverage.py]] - code - gateway/tests/test_middleware_coverage.py
+- [[test_session_isolation.py]] - code - gateway/tests/test_session_isolation.py
+- [[usm()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -178,38 +246,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_PromptGuard]]
-- 8 edges to [[_COMMUNITY_deep_security_test]]
-- 7 edges to [[_COMMUNITY_run]]
-- 5 edges to [[_COMMUNITY_PIIConfig]]
-- 4 edges to [[_COMMUNITY_GitGuard]]
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 4 edges to [[_COMMUNITY_MiddlewareManager]]
-- 4 edges to [[_COMMUNITY_test_all_modules_enforce.py]]
-- 3 edges to [[_COMMUNITY_ContextGuard]]
-- 3 edges to [[_COMMUNITY_EnvironmentGuard]]
-- 2 edges to [[_COMMUNITY_MultiTurnTracker]]
-- 2 edges to [[_COMMUNITY_EgressFilter]]
-- 2 edges to [[_COMMUNITY_EgressEvent]]
-- 2 edges to [[_COMMUNITY_BrowserSecurityGuard]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_test_round2_hardening.py]]
-- 2 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 2 edges to [[_COMMUNITY_OutputCanary]]
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_TestAgentShroudSourceCodeProtection]]
-- 1 edge to [[_COMMUNITY_TestSecurityPolicyProtection]]
-- 1 edge to [[_COMMUNITY_TestReadAccess]]
-- 1 edge to [[_COMMUNITY_TestPIIDetection]]
-- 1 edge to [[_COMMUNITY_TestConfigurationProtection]]
-- 1 edge to [[_COMMUNITY_TestWorkspaceAccessPreserved]]
-- 1 edge to [[_COMMUNITY_TestSecurityViolationLogging]]
-- 1 edge to [[_COMMUNITY_TestPromptGuard]]
-- 1 edge to [[_COMMUNITY_LogSanitizer]]
+- 68 edges to [[_COMMUNITY_Canvas Skill]]
+- 25 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 23 edges to [[_COMMUNITY_Enum]]
+- 9 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 8 edges to [[_COMMUNITY_TrustManager]]
+- 8 edges to [[_COMMUNITY_CronStateMonitor]]
+- 7 edges to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 6 edges to [[_COMMUNITY_EncryptedStore]]
+- 6 edges to [[_COMMUNITY_DNSBlocklist]]
+- 5 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
+- 4 edges to [[_COMMUNITY_Function Details]]
+- 4 edges to [[_COMMUNITY__stub_client()]]
+- 3 edges to [[_COMMUNITY_gen.py]]
+- 3 edges to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester]]
+- 3 edges to [[_COMMUNITY_SecurityEvent]]
+- 3 edges to [[_COMMUNITY_iCloud Services]]
+- 2 edges to [[_COMMUNITY_SecurityConfig]]
+- 2 edges to [[_COMMUNITY_Morning Checklist (5 minutes)]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_browser-extensionmanifest.json]]
+- 1 edge to [[_COMMUNITY_TestOutputCanary]]
+- 1 edge to [[_COMMUNITY_chatbotmain.py]]
+- 1 edge to [[_COMMUNITY_egress_monitor.py]]
+- 1 edge to [[_COMMUNITY_Slack Channel Setup]]
+- 1 edge to [[_COMMUNITY_browser_security.py]]
 
 ## Top bridge nodes
-- [[TestModuleInstantiationInEnforceMode]] - degree 24, connects to 10 communities
-- [[FileSandboxConfig]] - degree 31, connects to 9 communities
-- [[FileSandbox]] - degree 41, connects to 8 communities
-- [[test_privilege_separation.py]] - degree 17, connects to 8 communities
-- [[TestExfiltrationDetection]] - degree 14, connects to 5 communities
+- [[UserSessionManager]] - degree 127, connects to 18 communities
+- [[WebhookReceiver]] - degree 36, connects to 6 communities
+- [[TestWebhookReceiverIntegration]] - degree 13, connects to 3 communities
+- [[test_middleware_coverage.py]] - degree 34, connects to 2 communities
+- [[_FakeRBAC]] - degree 21, connects to 2 communities

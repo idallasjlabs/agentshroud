@@ -1,20 +1,31 @@
 ---
 type: community
-members: 7
+members: 18
 ---
 
 # What is the symptom?
 
-**Members:** 7 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Alert  Issue Detected]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[Bot container not healthy or crash-looping]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[Bot not responding on Telegram_1]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[Context limit exceeded, bot resets mid-conversation]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[Kill switch gateway kill_switch_enabled=true (freezeshutdowndisconnect)]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[Security alert (blocked domain, HIGH MCP threat, canary token triggered)]] - concept - docs/diagrams/images/diagram-18-runbook.svg
-- [[What is the symptom]] - concept - docs/diagrams/images/diagram-18-runbook.svg
+- [[API Reference]] - document - docs/api/api-reference.md
+- [[Agent-facing proxy endpoints (not control-plane)]] - document - docs/api/api-reference.md
+- [[Audit  ledger]] - document - docs/api/api-reference.md
+- [[Authentication_1]] - document - docs/api/api-reference.md
+- [[DNS]] - document - docs/api/api-reference.md
+- [[Egress control]] - document - docs/api/api-reference.md
+- [[Error responses]] - document - docs/api/api-reference.md
+- [[Example `GET managehealth`]] - document - docs/api/api-reference.md
+- [[Example `POST manageegress{request_id}approve`]] - document - docs/api/api-reference.md
+- [[Health & status]] - document - docs/api/api-reference.md
+- [[Quarantine]] - document - docs/api/api-reference.md
+- [[RBAC]] - document - docs/api/api-reference.md
+- [[Route map (by router)]] - document - docs/api/api-reference.md
+- [[SOC — Shared Command Layer (`socv1`, `gatewaysocrouter.py`)]] - document - docs/api/api-reference.md
+- [[Scanning]] - document - docs/api/api-reference.md
+- [[Source of truth]] - document - docs/api/api-reference.md
+- [[Web control center (`gatewaywebapi.py`)]] - document - docs/api/api-reference.md
+- [[api-reference]] - document - docs/api/api-reference.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +33,9 @@ members: 7
 TABLE source_file, type FROM #community/What_is_the_symptom
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_OpenClaw Skill Metadata Schema (frontmatter conv]]
+
+## Top bridge nodes
+- [[API Reference]] - degree 8, connects to 1 community

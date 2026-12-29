@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Tailscale mesh VPN (tail240ea8.ts.net)
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Cryptographic Node Pairing Process]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Distributed OpenClaw Node Architecture (Pi peer-to-peer agent)]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Marvin (Mac Studio) — Primary devbuild server]] - concept - docs/TEAM.md
-- [[Pi (Raspberry Pi 4B) — Edgetest node]] - concept - docs/TEAM.md
-- [[Tailscale mesh VPN (tail240ea8.ts.net)]] - concept - docs/TEAM.md
-- [[Trillian (Mac Mini) — Secondary buildCI]] - concept - docs/TEAM.md
+- [[deployment-mode.sh]] - code - scripts/lib/deployment-mode.sh
+- [[deployment-mode.sh script]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_edge_funnel_enabled()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_mode_resolve()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_profile_flags()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_runs_edge()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_runs_local_agents()]] - code - scripts/lib/deployment-mode.sh
+- [[deployment_up_flags()]] - code - scripts/lib/deployment-mode.sh
 
 ## Live Query (requires Dataview plugin)
 

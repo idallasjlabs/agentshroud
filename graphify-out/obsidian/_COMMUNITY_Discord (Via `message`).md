@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # Discord (Via `message`)
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Common Actions (Examples)]] - document - skills/openclaw/discord/SKILL.md
-- [[Discord (Via `message`)]] - document - skills/openclaw/discord/SKILL.md
-- [[Discord Components v2 preferred over legacy embeds]] - rationale - skills/openclaw/discord/SKILL.md
-- [[Guidelines]] - document - skills/openclaw/discord/SKILL.md
-- [[Musts]] - document - skills/openclaw/discord/SKILL.md
-- [[Targets_1]] - document - skills/openclaw/discord/SKILL.md
-- [[Writing Style (Discord)]] - document - skills/openclaw/discord/SKILL.md
-- [[discordSKILL]] - document - skills/openclaw/discord/SKILL.md
-- [[message tool (channel=discord)]] - concept - skills/openclaw/discord/SKILL.md
+- [[Never Display Credentials in Chat Policy (Ultra-Conservative)]] - rationale - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
 
 ## Live Query (requires Dataview plugin)
 

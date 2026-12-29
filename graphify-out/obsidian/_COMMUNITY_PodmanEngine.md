@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # PodmanEngine
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-__init__()_144]] - code - gateway/runtime/podman_engine.py
-- [[dot-_cmd()_1]] - code - gateway/runtime/podman_engine.py
-- [[dot-_detect_compose()]] - code - gateway/runtime/podman_engine.py
-- [[dot-build()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-compose_down()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-compose_up()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-exec()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-generate_systemd()]] - code - gateway/runtime/podman_engine.py
-- [[dot-health_check()_4]] - code - gateway/runtime/podman_engine.py
-- [[dot-inspect()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-logs()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-network_create()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-network_rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-pause()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-pull()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-push()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-run()_6]] - code - gateway/runtime/podman_engine.py
-- [[dot-stop()_5]] - code - gateway/runtime/podman_engine.py
-- [[dot-unpause()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-volume_create()_2]] - code - gateway/runtime/podman_engine.py
-- [[dot-volume_rm()_2]] - code - gateway/runtime/podman_engine.py
-- [[Any_50]] - code
-- [[Container engine backed by the Podman CLI.]] - rationale - gateway/runtime/podman_engine.py
-- [[Detect podman compose or podman-compose.]] - rationale - gateway/runtime/podman_engine.py
-- [[Generate a systemd unit file for a container.]] - rationale - gateway/runtime/podman_engine.py
-- [[PodmanEngine]] - code - gateway/runtime/podman_engine.py
+- [[.__init__()_60]] - code - gateway/runtime/apple_engine.py
+- [[._cmd()]] - code - gateway/runtime/apple_engine.py
+- [[.build()]] - code - gateway/runtime/apple_engine.py
+- [[.compose_down()]] - code - gateway/runtime/apple_engine.py
+- [[.compose_up()]] - code - gateway/runtime/apple_engine.py
+- [[.exec()]] - code - gateway/runtime/apple_engine.py
+- [[.health_check()_2]] - code - gateway/runtime/apple_engine.py
+- [[.inspect()]] - code - gateway/runtime/apple_engine.py
+- [[.logs()]] - code - gateway/runtime/apple_engine.py
+- [[.network_create()]] - code - gateway/runtime/apple_engine.py
+- [[.network_rm()]] - code - gateway/runtime/apple_engine.py
+- [[.pause()]] - code - gateway/runtime/apple_engine.py
+- [[.ps()]] - code - gateway/runtime/apple_engine.py
+- [[.pull()]] - code - gateway/runtime/apple_engine.py
+- [[.push()]] - code - gateway/runtime/apple_engine.py
+- [[.rm()]] - code - gateway/runtime/apple_engine.py
+- [[.run()_6]] - code - gateway/runtime/apple_engine.py
+- [[.stop()_5]] - code - gateway/runtime/apple_engine.py
+- [[.unpause()]] - code - gateway/runtime/apple_engine.py
+- [[.volume_create()]] - code - gateway/runtime/apple_engine.py
+- [[.volume_rm()]] - code - gateway/runtime/apple_engine.py
+- [[Any_35]] - code - gateway/runtime/apple_engine.py
+- [[AppleContainerEngine]] - code - gateway/runtime/apple_engine.py
+- [[Container engine backed by Apple's `container` CLI.]] - rationale - gateway/runtime/apple_engine.py
+- [[ContainerInfo]] - code - gateway/runtime/apple_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,9 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_DockerEngine]]
-- 4 edges to [[_COMMUNITY_patch]]
-- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
+- 8 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_PermissionLevel]]
+- 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPersistence]]
+- 1 edge to [[_COMMUNITY_UserSession]]
+- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
+- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 1 edge to [[_COMMUNITY_Phase 3 Requirements Working Chat Container]]
+- 1 edge to [[_COMMUNITY__sync()]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
+- 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
 
 ## Top bridge nodes
-- [[PodmanEngine]] - degree 33, connects to 3 communities
+- [[AppleContainerEngine]] - degree 41, connects to 12 communities
+- [[ContainerInfo]] - degree 3, connects to 2 communities
+- [[Any_35]] - degree 3, connects to 2 communities

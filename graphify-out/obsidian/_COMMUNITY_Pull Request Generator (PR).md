@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Pull Request Generator (PR)
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-agentsskillsi-prREADME]] - document - .agents/skills/i-pr/README.md
-- [[Pull Request Generator (PR)]] - document - .agents/skills/i-pr/README.md
-- [[Purpose_56]] - document - .agents/skills/i-pr/README.md
-- [[Related Skills_20]] - document - .agents/skills/i-pr/README.md
-- [[Usage_26]] - document - .agents/skills/i-pr/README.md
+- [[FastAPI_4]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Key FastAPI Features Used]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Purpose_75]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Related Notes_41]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[Where Used_1]] - document - docs/vault/05 - Dependencies/fastapi.md
+- [[fastapi]] - document - docs/vault/05 - Dependencies/fastapi.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +21,3 @@ members: 5
 TABLE source_file, type FROM #community/Pull_Request_Generator_PR
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Pull Request Generator (PR)]] - degree 5, connects to 1 community

@@ -1,26 +1,15 @@
 ---
 type: community
-members: 13
+members: 2
 ---
 
 # Kill Switch Procedure
 
-**Members:** 13 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[After Disconnect]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Freeze]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[After Shutdown]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Actions]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Monitoring]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 1 Dashboard (Recommended)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 2 API]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 3 Script]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Method 4 Docker Direct (Last Resort)]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Post-Kill Switch Procedure]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[Related Notes_4]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
-- [[When to Use]] - document - docs/vault/08 - Runbooks/Kill Switch Procedure.md
+- [[oMLX's own v1models only recognizes the exact-cased, exact-suffixed ID     'De]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[Kill Switch Procedure]] - degree 10, connects to 1 community
+- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id()]] - degree 2, connects to 1 community

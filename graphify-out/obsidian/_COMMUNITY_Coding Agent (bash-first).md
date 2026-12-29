@@ -1,35 +1,27 @@
 ---
 type: community
-members: 22
+members: 14
 ---
 
 # Coding Agent (bash-first)
 
-**Members:** 22 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Auto-Notify on Completion]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Bash Tool Parameters]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Batch PR Reviews (parallel army!)]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[BuildingCreating]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Claude Code_3]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Codex CLI_2]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Coding Agent (bash-first)]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Flags]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Learnings (Jan 2026)]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[OpenCode]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[PTY Mode Required for Interactive Coding Agents]] - rationale - skills/openclaw/coding-agent/SKILL.md
-- [[Parallel Issue Fixing with git worktrees]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Pi Coding Agent]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Pi Coding Agent CLI]] - concept - skills/openclaw/coding-agent/SKILL.md
-- [[Process Tool Actions (for background sessions)]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Progress Updates (Critical)]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Quick Start One-Shot Tasks]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[Reviewing PRs]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[The Pattern workdir + background + pty]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[coding-agentSKILL]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[⚠️ PTY Mode Required!]] - document - skills/openclaw/coding-agent/SKILL.md
-- [[⚠️ Rules]] - document - skills/openclaw/coding-agent/SKILL.md
+- [[A final delta with no terminal punctuation is flushed once the SSE     stream en]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A malformedunexpected-shape SSE chunk is skipped, not fatal — a good     senten]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build OpenAI-shaped streaming SSE lines for a sequence of content deltas.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Request body must carry the configured model, max_tokens=150, and     streamtru]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Stream conversation history through the gateway's OpenAI-compat     endpoint, yi]] - rationale - voice_gateway/server.py
+- [[The full messages history (system + prior turns) is sent in the request body.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_llm_stream posts to v1chatcompletions with streamtrue and     yields e]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_llm_stream()]] - code - voice_gateway/server.py
+- [[_openai_delta_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_sends_correct_model_and_max_tokens()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_sends_full_history()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_skips_malformed_chunks()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_llm_stream_yields_sentences()]] - code - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,9 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_gh-issuesSKILL]]
-- 1 edge to [[_COMMUNITY_Hermes Dev Workflow (HDEV) Skill]]
+- 6 edges to [[_COMMUNITY_ModeRequest]]
+- 3 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
 
 ## Top bridge nodes
-- [[coding-agentSKILL]] - degree 8, connects to 1 community
-- [[Codex CLI_2]] - degree 7, connects to 1 community
+- [[_call_llm_stream()]] - degree 9, connects to 1 community
+- [[_openai_delta_lines()]] - degree 5, connects to 1 community
+- [[test_call_llm_stream_yields_sentences()]] - degree 4, connects to 1 community
+- [[test_call_llm_stream_flushes_trailing_fragment()]] - degree 4, connects to 1 community
+- [[test_call_llm_stream_skips_malformed_chunks()]] - degree 4, connects to 1 community

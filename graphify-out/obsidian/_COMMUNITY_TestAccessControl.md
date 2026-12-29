@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # TestAccessControl
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_full_stack_with_review_evidence()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_missing_rbac_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAccessControl_2]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_collaborator_pairing_code_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should never receive pairing codes or pairing approval commands.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
-- 1 edge to [[_COMMUNITY__w]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[TestAccessControl_2]] - degree 3, connects to 1 community
-- [[dot-test_full_stack_with_review_evidence()]] - degree 2, connects to 1 community
+- [[.test_collaborator_pairing_code_leakage_is_redacted_json()]] - degree 4, connects to 3 communities

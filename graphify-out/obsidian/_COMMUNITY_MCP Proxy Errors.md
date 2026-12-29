@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # MCP Proxy Errors
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[HTTP 400 — Unknown MCP Server]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[HTTP 403 — MCP Tool Permission Denied]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[HTTP 429 — MCP Rate Limit Exceeded]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[HTTP 502 — MCP Server Unreachable]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[MCP Proxy Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[MCP Proxy Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[MCP Proxy Wrapper Issues (Bot Side)]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
-- [[Related Notes_37]] - document - docs/vault/07 - Errors & Troubleshooting/MCP Proxy Errors.md
+- [[.test_dynamic_bot_hostname_redaction()]] - code - gateway/tests/test_prompt_protection.py
+- [[Test that dynamically registered bot hostnames are redacted.]] - rationale - gateway/tests/test_prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,3 +17,9 @@ members: 8
 TABLE source_file, type FROM #community/MCP_Proxy_Errors
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_plan_remediation()]]
+
+## Top bridge nodes
+- [[.test_dynamic_bot_hostname_redaction()]] - degree 2, connects to 1 community

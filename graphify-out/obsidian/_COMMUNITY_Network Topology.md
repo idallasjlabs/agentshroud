@@ -1,21 +1,18 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Network Topology
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Bot Network Isolation Design]] - rationale - docs/vault/09 - Diagrams/Network Topology.md
-- [[Container Network Diagram]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Hostname Resolution]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Network Security Notes]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Network Topology_2]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Network Topology_1]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Related Notes_29]] - document - docs/vault/09 - Diagrams/Network Topology.md
-- [[Traffic Routing]] - document - docs/vault/09 - Diagrams/Network Topology.md
+- [[02-infrastructure]] - document - docs/diagrams/02-infrastructure.md
+- [[4. Infrastructure Diagram — Hosting & Servers]] - document - docs/diagrams/02-infrastructure.md
+- [[5. Network Topology Diagram]] - document - docs/diagrams/02-infrastructure.md
+- [[6. Deployment Diagram — What Runs Where]] - document - docs/diagrams/02-infrastructure.md
+- [[AgentShroud — Infrastructure & Network Diagrams]] - document - docs/diagrams/02-infrastructure.md
 
 ## Live Query (requires Dataview plugin)
 

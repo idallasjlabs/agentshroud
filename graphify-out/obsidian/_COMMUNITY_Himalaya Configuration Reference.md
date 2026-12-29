@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Himalaya Configuration Reference
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[Additional Options]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Downloads directory]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Editor for composing]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Folder Aliases]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Gmail Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Himalaya Configuration Reference]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Minimal IMAP + SMTP Setup]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Multiple Accounts]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Notmuch Backend (local mail)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[OAuth2 Authentication (for providers that support it)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Password Options]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Password from command (recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Raw password (testing only, not recommended)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[Signature]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[System keyring (requires keyring feature)]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[configuration_30]] - document - skills/openclaw/himalaya/references/configuration.md
-- [[iCloud Configuration]] - document - skills/openclaw/himalaya/references/configuration.md
+- [[.test_default_collab_outbound_still_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_default_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_disclosure_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_per_user_mode_override_controls_outbound_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Middleware block must be bypassed for full_access collaborators.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Per-user mode override is respected by the outbound filter.          A collabora]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestFullAccessMiddlewareBypass]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access bypass applies even when the message has no interrogative marker.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator must receive the general-access disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborator outbound must pass through even when leakage filter wou]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[full_access collaborators must pass through middleware and secondary pipeline bl]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborator must receive the restricted-scope disclosure message.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[local_only collaborators must still be blocked by the leakage filter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[project_scoped collaborators are still blocked when middleware blocks (non-multi]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +33,17 @@ members: 17
 TABLE source_file, type FROM #community/Himalaya_Configuration_Reference
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 19 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 4 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+
+## Top bridge nodes
+- [[TestFullAccessMiddlewareBypass]] - degree 13, connects to 4 communities
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - degree 6, connects to 2 communities
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 6, connects to 2 communities
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - degree 6, connects to 2 communities
+- [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - degree 4, connects to 1 community

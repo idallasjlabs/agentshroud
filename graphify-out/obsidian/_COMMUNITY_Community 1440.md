@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 1440
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Mnemosyne — Retention Engineer_7]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Purpose_57]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[README_62]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Related Skills_78]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
-- [[Usage_80]] - document - docker/config/hermes/skills/i-mnemosyne/README.md
+- [[.test_truncated_model_sentence_is_rewritten_to_active_model_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Truncated 'current model' replies should be rewritten to deterministic model hin]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/Community_1440
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_truncated_model_sentence_is_rewritten_to_active_model_hint()]] - degree 4, connects to 3 communities

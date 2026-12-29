@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Architecture Review Skill (stub)
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Architecture Review Skill (stub)]] - document - .agents/skills/i-architecture-review/SKILL.md
+- [[_json_escape()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[_read_token_file()_1]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[agentshroud-ssh-write-file.sh]] - code - docker/scripts/agentshroud-ssh-write-file.sh
+- [[agentshroud-ssh-write-file.sh script]] - code - docker/scripts/agentshroud-ssh-write-file.sh
 
 ## Live Query (requires Dataview plugin)
 

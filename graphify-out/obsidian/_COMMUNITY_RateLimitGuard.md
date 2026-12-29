@@ -1,55 +1,51 @@
 ---
 type: community
-members: 42
+members: 38
 ---
 
 # RateLimitGuard
 
-**Members:** 42 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-__call__()_3]] - code - gateway/tests/test_rate_limit_guard.py
-- [[dot-__init__()_60]] - code - gateway/security/rate_limit_guard.py
-- [[dot-__init__()_61]] - code - gateway/tests/test_rate_limit_guard.py
-- [[dot-_burst_limit()]] - code - gateway/security/rate_limit_guard.py
-- [[dot-_sustained_limit()]] - code - gateway/security/rate_limit_guard.py
-- [[dot-advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[dot-check()_2]] - code - gateway/security/rate_limit_guard.py
-- [[dot-get_stats()_3]] - code - gateway/security/rate_limit_guard.py
-- [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
-- [[Build a SecurityPipeline with only the guards needed to exercise the…]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[Configuration for class`RateLimitGuard`. All windows are per (agent_id, tool)…]] - rationale - gateway/security/rate_limit_guard.py
-- [[FakeClock_1]] - code - gateway/tests/test_rate_limit_guard.py
-- [[No injected clock the guard falls back to time.monotonic and still works.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[RateLimitConfig]] - code - gateway/security/rate_limit_guard.py
-- [[RateLimitDecision]] - code - gateway/security/rate_limit_guard.py
-- [[RateLimitGuard]] - code - gateway/security/rate_limit_guard.py
-- [[Record one request for (agent_id, tool) and decide allowblock. Fail-closed on…]] - rationale - gateway/security/rate_limit_guard.py
-- [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
-- [[Tests for RateLimitGuard — SCRUM-68 WS-B.1 deep-hardening module. Adaptive per-…]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[__getitem__()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[_make_pipeline()_2]] - code - gateway/tests/test_rate_limit_guard.py
-- [[asyncio_21]] - code
-- [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
-- [[fixture_28]] - code
-- [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
-- [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_default_clock_is_monotonic()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_disabled_never_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_fail_closed_on_internal_error()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_limits_are_per_agent()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_limits_are_per_tool()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_per_tool_override()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_blocks_and_downstream_not_reached()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_disabled_guard_passthrough()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_pipeline_no_guard_is_unchanged()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_rate_limit_guard.py]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_stats_counts_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_sustained_limit_blocks_on_overflow()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_under_limit_allows()]] - code - gateway/tests/test_rate_limit_guard.py
-- [[test_window_slides_and_allows_again()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_cleanup_expired_requests()_1]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_1h()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_4h()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_approve_permanent()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_deny()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_deny_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_invalid_format()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_missing_agent_id_safe()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_request_not_found()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_handle_callback_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notification_recipients_owner_only_by_default()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notify_pending_failure()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_notify_pending_success()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[.test_risk_emoji_mapping()]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[Collaborators are never added to notification_recipients — only owner gets egres]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Denial result also includes agent_id so collaborator can be notified.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Missing agent_id in stored request returns empty string, not a crash.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Permanent approval also includes agent_id in result.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test Telegram egress notification system.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test answer_callback handles errors.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test answering callback query.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test callback for non-existent request.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test cleanup removes expired pending requests.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling 1-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling 4-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling deny callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling invalid callback data.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test handling permanent (allow_always) approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test notification handles API failure gracefully.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
+- [[handle_callback must include agent_id so the proxy can notify the originating co]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[test_egress_telegram_notify.py]] - code - gateway/tests/test_egress_telegram_notify.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,13 +55,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_lifespan.py]]
-- 3 edges to [[_COMMUNITY_SecurityPipeline]]
-- 2 edges to [[_COMMUNITY_AsyncMock]]
+- 2 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
 
 ## Top bridge nodes
-- [[_make_pipeline()_2]] - degree 6, connects to 2 communities
-- [[test_pipeline_no_guard_is_unchanged()]] - degree 5, connects to 2 communities
-- [[RateLimitGuard]] - degree 24, connects to 1 community
-- [[test_rate_limit_guard.py]] - degree 23, connects to 1 community
-- [[RateLimitConfig]] - degree 20, connects to 1 community
+- [[TestEgressTelegramNotify]] - degree 22, connects to 1 community

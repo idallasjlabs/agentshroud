@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1121]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect (SKILL)]]
 
 ## Top bridge nodes
 - [[Brand Approval Process]] - degree 4, connects to 1 community

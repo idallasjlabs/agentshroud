@@ -1,26 +1,15 @@
 ---
 type: community
-members: 13
+members: 2
 ---
 
 # TestCanvasAuthHelpers
 
-**Members:** 13 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_basic_auth_invalid_base64()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_basic_auth_no_password_configured()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_basic_auth_not_basic_scheme()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_basic_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_basic_auth_wrong_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_build_proxy_headers_strips_hop_by_hop_and_auth()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_read_password_env_fallback()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_read_password_from_file()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_token_auth_empty_expected_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_token_auth_valid()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_token_auth_wrong_and_missing()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestCanvasAuthHelpers]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[_basic()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[OpenAI-format tool_calls response returns the same shape in local mode.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_mode_openai_tool_call_shape_passes_through()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY__run_asgi]]
-- 2 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_.proxy_messages()]]
 
 ## Top bridge nodes
-- [[_basic()]] - degree 7, connects to 2 communities
-- [[TestCanvasAuthHelpers]] - degree 12, connects to 1 community
+- [[test_local_mode_openai_tool_call_shape_passes_through()]] - degree 3, connects to 2 communities

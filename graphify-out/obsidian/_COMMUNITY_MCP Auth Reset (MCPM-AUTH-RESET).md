@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # MCP Auth Reset (MCPM-AUTH-RESET)
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[MCP Auth Reset (MCPM-AUTH-RESET)]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Purpose_76]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Related Skills_40]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[Usage_46]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
-- [[hermesskillsi-mcpm-auth-resetREADME]] - document - docker/config/hermes/skills/i-mcpm-auth-reset/README.md
+- [[Configuration_14]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Description_4]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[GATEWAY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Related Notes_32]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Typical Value]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
+- [[Usage Contexts]] - document - docs/vault/04 - Environment Variables/GATEWAY_URL.md
 
 ## Live Query (requires Dataview plugin)
 

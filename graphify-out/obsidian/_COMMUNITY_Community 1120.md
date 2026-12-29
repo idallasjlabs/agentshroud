@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # Community 1120
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Input Requirements_79]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Output Format_110]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Persona_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Quality Checklist_71]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Role_291]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[SKILL_199]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[System Prompt_63]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[User Prompt Template_31]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
-- [[Vulcan — Subject Matter Auditor_10]] - document - docker/config/openclaw/skills/i-vulcan/SKILL.md
+- [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - concept - docs/security/security-supply-chain.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,63 +1,37 @@
 ---
 type: community
-members: 50
+members: 24
 ---
 
 # ContainerEngine
 
-**Members:** 50 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-_run()]] - code - gateway/runtime/engine.py
-- [[dot-build()]] - code - gateway/runtime/engine.py
-- [[dot-compose_down()]] - code - gateway/runtime/engine.py
-- [[dot-compose_up()]] - code - gateway/runtime/engine.py
-- [[dot-exec()]] - code - gateway/runtime/engine.py
-- [[dot-health_check()]] - code - gateway/runtime/engine.py
-- [[dot-inspect()]] - code - gateway/runtime/engine.py
-- [[dot-logs()]] - code - gateway/runtime/engine.py
-- [[dot-network_create()]] - code - gateway/runtime/engine.py
-- [[dot-network_rm()]] - code - gateway/runtime/engine.py
-- [[dot-pause()]] - code - gateway/runtime/engine.py
-- [[dot-ps()]] - code - gateway/runtime/apple_engine.py
-- [[dot-ps()_1]] - code - gateway/runtime/docker_engine.py
-- [[dot-ps()_2]] - code - gateway/runtime/engine.py
-- [[dot-ps()_3]] - code - gateway/runtime/podman_engine.py
-- [[dot-pull()]] - code - gateway/runtime/engine.py
-- [[dot-push()]] - code - gateway/runtime/engine.py
-- [[dot-rm()]] - code - gateway/runtime/engine.py
-- [[dot-stop()]] - code - gateway/runtime/engine.py
-- [[dot-test_defaults()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_with_data()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-unpause()]] - code - gateway/runtime/engine.py
-- [[dot-volume_create()]] - code - gateway/runtime/engine.py
-- [[dot-volume_rm()]] - code - gateway/runtime/engine.py
-- [[ABC]] - code
-- [[Any_3]] - code
-- [[Bring up services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[Build an image. Returns the image idtag.]] - rationale - gateway/runtime/engine.py
-- [[CompletedProcess]] - code
-- [[ContainerEngine]] - code - gateway/runtime/engine.py
-- [[ContainerInfo]] - code - gateway/runtime/engine.py
-- [[Execute a command inside a running container.]] - rationale - gateway/runtime/engine.py
-- [[Lightweight container metadata returned by psinspect.]] - rationale - gateway/runtime/engine.py
-- [[Multi-runtime container abstraction layer. Supports Docker, Podman, and Apple…]] - rationale - gateway/runtime/__init__.py
-- [[Pull an image from a registry.]] - rationale - gateway/runtime/engine.py
-- [[Push an image to a registry.]] - rationale - gateway/runtime/engine.py
-- [[Retrieve container logs.]] - rationale - gateway/runtime/engine.py
-- [[Return True if the runtime is available and responsive.]] - rationale - gateway/runtime/engine.py
-- [[Return detailed container metadata.]] - rationale - gateway/runtime/engine.py
-- [[Run a CLI command and return the result.]] - rationale - gateway/runtime/engine.py
-- [[Start a container. Returns container id.]] - rationale - gateway/runtime/engine.py
-- [[Stop a running container.]] - rationale - gateway/runtime/engine.py
-- [[Tear down services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[TestContainerInfo]] - code - gateway/tests/test_runtime_engines.py
-- [[Unified interface for container runtimes (Docker  Podman  Apple Containers).]] - rationale - gateway/runtime/engine.py
-- [[apple_engine.py]] - code - gateway/runtime/apple_engine.py
-- [[docker_engine.py]] - code - gateway/runtime/docker_engine.py
-- [[engine.py]] - code - gateway/runtime/engine.py
-- [[podman_engine.py]] - code - gateway/runtime/podman_engine.py
-- [[runtime__init__.py]] - code - gateway/runtime/__init__.py
+- [[.__init__()_32]] - code - gateway/proxy/a2a_proxy.py
+- [[._audit()]] - code - gateway/proxy/a2a_proxy.py
+- [[._record_trust_violation()]] - code - gateway/proxy/a2a_proxy.py
+- [[.extract_text_for_pii_scan()]] - code - gateway/proxy/a2a_proxy.py
+- [[.forward()]] - code - gateway/proxy/a2a_proxy.py
+- [[.parse_jsonrpc_request()]] - code - gateway/proxy/a2a_proxy.py
+- [[.process_agent_card_request()]] - code - gateway/proxy/a2a_proxy.py
+- [[.process_inbound_request()]] - code - gateway/proxy/a2a_proxy.py
+- [[.resolve_peer_id()]] - code - gateway/proxy/a2a_proxy.py
+- [[A freshly-constructed, un-set result must default to blocked, not     allowed —]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A message with MULTIPLE text parts must not leave a second, unredacted     text]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A2APolicyEngine]] - code - gateway/proxy/a2a_proxy.py
+- [[A2AProxyResult]] - code - gateway/proxy/a2a_proxy.py
+- [[Any_21]] - code - gateway/proxy/a2a_proxy.py
+- [[Flatten an A2A Message's `parts` array to plain text for PII         scanning.]] - rationale - gateway/proxy/a2a_proxy.py
+- [[GET .well-knownagent-card.json — never policy-gated (the A2A         spec requ]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Parse a JSON-RPC 2.0 A2A request body into methodtask_id         callback_url.]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Record a typed violation against the peer's trust score for the         two A2A-]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Resolve peer identity from the Authorization Bearer token.          Never falls]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Result of proxying a single inbound A2A request.]] - rationale - gateway/proxy/a2a_proxy.py
+- [[Return a copy of raw_body with the first text Part's content replaced     by the]] - rationale - gateway/proxy/a2a_proxy.py
+- [[_redact_message_text()]] - code - gateway/proxy/a2a_proxy.py
+- [[test_proxy_result_defaults_are_safe()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_redact_message_text_clears_all_text_parts_not_just_the_first()]] - code - gateway/tests/test_a2a_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,17 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_AppleContainerEngine]]
-- 5 edges to [[_COMMUNITY_DockerEngine]]
-- 5 edges to [[_COMMUNITY_PodmanEngine]]
-- 2 edges to [[_COMMUNITY_get_engine]]
-- 2 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 2 edges to [[_COMMUNITY_detect_runtime]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 16 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 6 edges to [[_COMMUNITY_MCPToolCall]]
+- 4 edges to [[_COMMUNITY_wakeword.c]]
+- 3 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_forward.py]]
 
 ## Top bridge nodes
-- [[runtime__init__.py]] - degree 13, connects to 6 communities
-- [[ContainerEngine]] - degree 30, connects to 4 communities
-- [[ContainerInfo]] - degree 16, connects to 4 communities
-- [[apple_engine.py]] - degree 5, connects to 1 community
-- [[docker_engine.py]] - degree 5, connects to 1 community
+- [[A2AProxyResult]] - degree 14, connects to 4 communities
+- [[Any_21]] - degree 8, connects to 3 communities
+- [[A2APolicyEngine]] - degree 4, connects to 3 communities
+- [[.parse_jsonrpc_request()]] - degree 6, connects to 2 communities
+- [[._audit()]] - degree 5, connects to 2 communities

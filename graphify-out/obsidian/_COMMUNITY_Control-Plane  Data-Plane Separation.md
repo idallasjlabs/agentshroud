@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Control-Plane / Data-Plane Separation
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Control-Plane  Data-Plane Separation]] - rationale - docs/planning/HEXSTRIKE_PROXY_PLAN.md
-- [[HexStrike MCP Proxy Plan]] - document - docs/planning/HEXSTRIKE_PROXY_PLAN.md
+- [[fail()_7]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[pass()_4]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[rc_ctx()]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[test_sunday_prompt_unattended.sh]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
+- [[test_sunday_prompt_unattended.sh script]] - code - tests/startup_smoke/test_sunday_prompt_unattended.sh
 
 ## Live Query (requires Dataview plugin)
 

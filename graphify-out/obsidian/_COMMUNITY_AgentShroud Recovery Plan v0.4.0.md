@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # AgentShroud Recovery Plan v0.4.0
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[0.1 Code Inventory ✅]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[0.2 Current State ✅]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[1.1 The Problem]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[1.2 Fix Shipped ✅]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[AgentShroud Recovery Plan v0.4.0]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[EXECUTIVE SUMMARY_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[PHASE 0 STABILIZATION ✅ COMPLETE]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[PHASE 1 SECURITY FIX ✅ COMPLETE (v0.4.0)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[PHASE 2 NEXT SESSION (v0.5.0)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[RECOVERY_PLAN_PARTIAL]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[RELEASE HISTORY]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[.test_malformed_pointer_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_too_short()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_truncated_after_name()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_valid_a_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_valid_aaaa_query()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_zero_qdcount()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Extract domain name and query type from a DNS query packet.      Returns (domai]] - rationale - gateway/proxy/dns_forwarder.py
+- [[TestParseQuery]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[parse_query()]] - code - gateway/proxy/dns_forwarder.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +24,16 @@ members: 11
 TABLE source_file, type FROM #community/AgentShroud_Recovery_Plan_v040
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
+- 2 edges to [[_COMMUNITY_oracle — best use]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 1 edge to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
+- 1 edge to [[_COMMUNITY_v1.3.0 — Platform Expansion (53 items)]]
+
+## Top bridge nodes
+- [[TestParseQuery]] - degree 9, connects to 3 communities
+- [[parse_query()]] - degree 10, connects to 2 communities
+- [[.test_valid_a_query()]] - degree 3, connects to 1 community
+- [[.test_valid_aaaa_query()]] - degree 3, connects to 1 community

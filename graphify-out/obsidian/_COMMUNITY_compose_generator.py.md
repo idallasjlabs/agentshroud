@@ -1,26 +1,15 @@
 ---
 type: community
-members: 13
+members: 2
 ---
 
 # compose_generator.py
 
-**Members:** 13 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Configuration  Environment Variables_2]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Default Service Configuration]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Function Details_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Key Classes  Functions_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Purpose_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Related_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[Responsibilities_3]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py_1]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[compose_generator.py]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[gateway service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_apple_script(services)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[generate_compose(services, runtime)]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
-- [[openclaw service]] - document - docs/vault/02 - Modules/Runtime/compose_generator.py.md
+- [[gemma-4-12b-it-4bit is NOT renamed — oMLX accepts it case-insensitively     (con]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +17,9 @@ members: 13
 TABLE source_file, type FROM #community/compose_generatorpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+
+## Top bridge nodes
+- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - degree 2, connects to 1 community

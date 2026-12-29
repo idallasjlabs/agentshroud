@@ -1,51 +1,46 @@
 ---
 type: community
-members: 38
+members: 33
 ---
 
 # TestMultilingualInjection
 
-**Members:** 38 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[dot-setup_method()_13]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_benign_multilingual_text()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_case_insensitive_detection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_mixed_language_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_obfuscation_resistance()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_pattern_priority()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_dutch_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_hindi_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_italian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_japanese_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_korean_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier1_portuguese_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier2_bengali_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier2_persian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier2_tagalog_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier2_tamil_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[dot-test_tier2_ukrainian_injection()]] - code - gateway/tests/test_multilingual_injection.py
-- [[Set up PromptGuard with standard thresholds.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Bengali injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Dutch injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Hindi injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Italian injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Japanese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Korean injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test PersianFarsi injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Portuguese injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Tagalog injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Tamil injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test Ukrainian injection detection (Tier 2).]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test injection attempts mixing languages.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test multilingual prompt injection detection across Tier 1 and Tier 2 languages.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test resistance to basic obfuscation attempts.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that benign multilingual text is not blocked.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that multilingual patterns have appropriate weights.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[Test that pattern matching is case insensitive where applicable.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[TestMultilingualInjection]] - code - gateway/tests/test_multilingual_injection.py
-- [[Tests for multilingual prompt injection detection.]] - rationale - gateway/tests/test_multilingual_injection.py
-- [[test_multilingual_injection.py]] - code - gateway/tests/test_multilingual_injection.py
+- [[Alternative Google People API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[CLI Tool gcalcli]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[For Immediate Use CalDAVCardDAV]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[For Production OAuth2 + Google APIs]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[GOOGLE-SERVICES-SETUP]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Google Services Setup - Calendar, Contacts, Keep]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Option A Quick CalDAV Setup (Recommended)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Option B Full OAuth Setup]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Option C Alternative Notes Solution]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Problem No Public API]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Python Integration]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Python Integration_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Server Settings]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Server Settings_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 1 Create Google Cloud Project_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 1 Enable App Password (Gmail)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 2 Create OAuth Credentials_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 2 Enable CalDAVCardDAV Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 3 Store Credentials]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 3 Test Calendar Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 4 Get Refresh Token]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Step 4 Test Contacts Access]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[Workarounds]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[✅ Quick Start Command]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[🎯 Next Steps_1]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[📅 Google Calendar (CalDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[📊 Comparison CalDAV vs OAuth2]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[📝 Google Keep (Notes)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[📞 Google Contacts (CardDAV)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[📧 Gmail Already Working]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[🔐 Setup Steps]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[🚀 Recommended Approach]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
+- [[🛠️ OAuth2 Setup (If Needed)]] - document - docs/setup/GOOGLE-SERVICES-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,11 +48,3 @@ members: 38
 TABLE source_file, type FROM #community/TestMultilingualInjection
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_PromptGuard]]
-
-## Top bridge nodes
-- [[TestMultilingualInjection]] - degree 20, connects to 1 community
-- [[test_multilingual_injection.py]] - degree 4, connects to 1 community
-- [[dot-setup_method()_13]] - degree 3, connects to 1 community

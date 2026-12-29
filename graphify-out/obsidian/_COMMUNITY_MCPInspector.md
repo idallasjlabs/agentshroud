@@ -1,38 +1,53 @@
 ---
 type: community
-members: 25
+members: 40
 ---
 
 # MCPInspector
 
-**Members:** 25 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[dot-__init__()_208]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-_redact_pii()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-_scan_text()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-_scan_value()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-_should_block()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
-- [[dot-test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_generate_report()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[A single finding from inspection.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Any_73]] - code
-- [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[InspectionFinding]] - code - gateway/proxy/mcp_inspector.py
-- [[Inspects MCP tool calls and responses for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[MCPInspector]] - code - gateway/proxy/mcp_inspector.py
-- [[Recursively redact HIGH-severity PII from a value.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Recursively scan a value, appending findings in-place.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[Scan a single string for all threat types.]] - rationale - gateway/proxy/mcp_inspector.py
-- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
+- [[.__init__()_73]] - code - gateway/security/canary_tripwire.py
+- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
+- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
+- [[._normalize()]] - code - gateway/security/canary_tripwire.py
+- [[._record()_1]] - code - gateway/security/canary_tripwire.py
+- [[.detection_count()]] - code - gateway/security/canary_tripwire.py
+- [[.register_canary()]] - code - gateway/security/canary_tripwire.py
+- [[.scan()_2]] - code - gateway/security/canary_tripwire.py
+- [[.scan_response()_1]] - code - gateway/security/canary_tripwire.py
+- [[.setup_method()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_api_key_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_base64_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_case_insensitive()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_code_word_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_counter_increments()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_custom_config()_1]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_empty_input()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_no_canaries()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_normal_content_passes()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_plain_canary_detected()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_reversed_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_rot13_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_blocks_on_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_no_block_when_block_disabled()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_passes_clean_text()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_records_scan_method()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_scan_response_returns_tripwire_response()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_spaced_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_url_encoded_canary()]] - code - gateway/tests/test_canary_tripwire.py
+- [[.test_zero_width_bypass()]] - code - gateway/tests/test_canary_tripwire.py
+- [[Bridge result returned by scan_response() for pipeline compatibility.]] - rationale - gateway/security/canary_tripwire.py
+- [[CanaryConfig]] - code - gateway/security/canary_tripwire.py
+- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
+- [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
+- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
+- [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
+- [[TestCanaryTripwire]] - code - gateway/tests/test_canary_tripwire.py
+- [[TripwireResponse]] - code - gateway/security/canary_tripwire.py
+- [[canary_tripwire.py]] - code - gateway/security/canary_tripwire.py
+- [[test_canary_tripwire.py]] - code - gateway/tests/test_canary_tripwire.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +57,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 3 edges to [[_COMMUNITY_MCPToolCall]]
-- 1 edge to [[_COMMUNITY_make_proxy]]
+- 8 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 7 edges to [[_COMMUNITY_server.py]]
+- 6 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 3 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 3 edges to [[_COMMUNITY_TestProcScans]]
+- 3 edges to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_main.rs]]
 
 ## Top bridge nodes
-- [[MCPInspector]] - degree 22, connects to 3 communities
-- [[TestAuditQueries]] - degree 7, connects to 1 community
-- [[dot-inspect_tool_call()]] - degree 7, connects to 1 community
-- [[InspectionFinding]] - degree 6, connects to 1 community
-- [[dot-inspect_tool_result()]] - degree 6, connects to 1 community
+- [[CanaryTripwire]] - degree 52, connects to 11 communities

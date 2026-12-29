@@ -1,31 +1,50 @@
 ---
 type: community
-members: 18
+members: 37
 ---
 
 # AgentShroud Schema Documentation
 
-**Members:** 18 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[AgentShroud Schema Documentation]] - document - docs/data/schema-documentation.md
-- [[Approval Queue Schema]] - document - docs/data/schema-documentation.md
-- [[Audit Chain State]] - document - docs/data/schema-documentation.md
-- [[Configuration File Schemas]] - document - docs/data/schema-documentation.md
-- [[Database Connection Configuration]] - document - docs/data/schema-documentation.md
-- [[Docker Secrets Structure]] - document - docs/data/schema-documentation.md
-- [[Egress Configuration (egress-config.yml)]] - document - docs/data/schema-documentation.md
-- [[In-Memory Data Structures]] - document - docs/data/schema-documentation.md
-- [[MCP Configuration (mcp-config.yml)]] - document - docs/data/schema-documentation.md
-- [[Main Configuration (agentshroud.yaml)]] - document - docs/data/schema-documentation.md
-- [[Rate Limiter State]] - document - docs/data/schema-documentation.md
-- [[SQLite Database Schema]] - document - docs/data/schema-documentation.md
-- [[Secret Content Examples]] - document - docs/data/schema-documentation.md
-- [[Secret Definitions (docker-compose.yml)]] - document - docs/data/schema-documentation.md
-- [[Secret File Structure]] - document - docs/data/schema-documentation.md
-- [[Secret Rotation Script]] - document - docs/data/schema-documentation.md
-- [[Trust Level Cache]] - document - docs/data/schema-documentation.md
-- [[schema-documentation]] - document - docs/data/schema-documentation.md
+- [[1. Approval Queue (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[2. PII Sanitization (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[3. Audit Ledger (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[4. Persona System (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[5. Docker Isolation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[6. Separate Bot Accounts (iCloud, Gmail)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[7. Ultra-Conservative Credential Policy]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[8. Seccomp Profiles (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[9. Read-Only Filesystem (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[AgentShroud Security Value Proposition]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[CRITICAL (Do First)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Comparison Three Deployment Options]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[HIGH VALUE]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Is AgentShroud worth the effort]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[LOW VALUE (Maybe Later)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[MEDIUM VALUE]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[My Recommendation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option 1 OpenClaw Directly on Mac (Non-Admin User)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option 2 OpenClaw in Basic Docker Container]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option 3 AgentShroud (Current Architecture)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option A MVP (Minimum Viable Product)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option B Full Vision (All Phase 3+ Features)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Option C Abandon AgentShroud]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Phase 3 Plan Reality Check]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[SECURITY_VALUE_PROPOSITION]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[SKIP (Over-Engineering)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[TL;DR - The Honest Answer]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[The Bottom Line]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[The Honest Assessment]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[The Real Security Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[What Makes AgentShroud Different]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[What Should You Do Next]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[What's Worth the Effort]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[Where's The REAL Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[⚖️ Medium-Value Features (Nice to Have)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[❓ Low-Value Features (Questionable ROI)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[🎯 High-Value Features (Justify the Effort)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
 
 ## Live Query (requires Dataview plugin)
 

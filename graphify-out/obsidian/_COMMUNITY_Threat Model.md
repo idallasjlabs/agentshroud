@@ -1,23 +1,14 @@
 ---
 type: community
-members: 10
+members: 1
 ---
 
 # Threat Model
 
-**Members:** 10 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[1. Command Injection]] - document - docs/ssh-security-review.md
-- [[2. Host Spoofing  Man-in-the-Middle]] - document - docs/ssh-security-review.md
-- [[3. Credential Theft]] - document - docs/ssh-security-review.md
-- [[4. Privilege Escalation]] - document - docs/ssh-security-review.md
-- [[5. Denial of Service]] - document - docs/ssh-security-review.md
-- [[6. Audit Log Tampering  PII Leakage]] - document - docs/ssh-security-review.md
-- [[D - Denial of Service]] - document - docs/security/threat-model.md
-- [[Threat Model]] - document - docs/ssh-security-review.md
-- [[Threat Context Window Stuffing]] - document - docs/security/threat-model.md
-- [[Threat Resource Exhaustion]] - document - docs/security/threat-model.md
+- [[verify-security.sh (13 Security Checks)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +16,3 @@ members: 10
 TABLE source_file, type FROM #community/Threat_Model
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Recommendations for Production Deployment]]
-- 1 edge to [[_COMMUNITY_STRIDE Threat Analysis]]
-
-## Top bridge nodes
-- [[Threat Model]] - degree 8, connects to 1 community
-- [[D - Denial of Service]] - degree 4, connects to 1 community

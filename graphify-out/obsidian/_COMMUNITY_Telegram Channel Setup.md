@@ -1,25 +1,15 @@
 ---
 type: community
-members: 12
+members: 2
 ---
 
 # Telegram Channel Setup
 
-**Members:** 12 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Prerequisites]] - document - docs/setup-telegram.md
-- [[Step 1 Create a Bot]] - document - docs/setup-telegram.md
-- [[Step 2 Write the Token to Secrets]] - document - docs/setup-telegram.md
-- [[Step 3 Find Your Telegram User ID]] - document - docs/setup-telegram.md
-- [[Step 4 Configure Environment]] - document - docs/setup-telegram.md
-- [[Step 5 Configure agentshroud.yaml]] - document - docs/setup-telegram.md
-- [[Step 6 Rebuild and Start]] - document - docs/setup-telegram.md
-- [[Step 7 Verify]] - document - docs/setup-telegram.md
-- [[Step 8 Configure Environment]] - document - docs/setup-slack.md
-- [[Telegram Channel Setup]] - document - docs/setup-telegram.md
-- [[Troubleshooting_1]] - document - docs/setup-telegram.md
-- [[setup-telegram]] - document - docs/setup-telegram.md
+- [[Returns a copy — never mutates the caller's headers dict in place.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_backend_headers_does_not_mutate_input()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Slack Channel Setup]]
-- 1 edge to [[_COMMUNITY_Collaborators]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[Telegram Channel Setup]] - degree 12, connects to 1 community
-- [[Step 8 Configure Environment]] - degree 2, connects to 1 community
+- [[test_local_backend_headers_does_not_mutate_input()]] - degree 2, connects to 1 community

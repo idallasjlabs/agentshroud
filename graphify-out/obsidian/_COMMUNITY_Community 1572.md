@@ -1,15 +1,18 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 1572
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
 - [[FreeRTOS.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/FreeRTOS.h
 - [[TickType_t_2]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/FreeRTOS.h
+- [[TickType_t_3]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
+- [[task.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
+- [[vTaskDelay()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/task.h
 - [[xTaskGetTickCount()_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/freertos/FreeRTOS.h
 
 ## Live Query (requires Dataview plugin)

@@ -1,98 +1,71 @@
 ---
 type: community
-members: 85
+members: 58
 ---
 
 # HTTPConnectProxy
 
-**Members:** 85 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[dot-__init__()_205]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_21]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_22]] - code - gateway/tests/test_http_proxy.py
-- [[dot-drain()_2]] - code - gateway/tests/test_http_proxy.py
-- [[dot-drain()_3]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_extra_info()_1]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_stats()_13]] - code - gateway/proxy/http_proxy.py
-- [[dot-start()_1]] - code - gateway/proxy/http_proxy.py
-- [[dot-stop()_10]] - code - gateway/proxy/http_proxy.py
-- [[dot-write()_2]] - code - gateway/tests/test_http_proxy.py
-- [[dot-write()_3]] - code - gateway/tests/test_http_proxy.py
-- [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - rationale - gateway/proxy/http_proxy.py
-- [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
-- [[HTTPConnectProxy]] - code - gateway/proxy/http_proxy.py
-- [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
-- [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Return proxy traffic statistics.]] - rationale - gateway/proxy/http_proxy.py
-- [[Second call for same IP uses cache; rDNS is only called once, fDNS never.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Start the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
-- [[Startup registry hit returns correct bot_id immediately.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Stop the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
-- [[System bypass domains should be logged to the SOC decision history.]] - rationale - gateway/tests/test_http_proxy.py
-- [[System bypass domains should not error when egress_filter is None.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Tests for HTTPConnectProxy — CONNECT tunnel server on port 8181.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label,…]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[_DummyTargetWriter_1]] - code - gateway/tests/test_http_proxy.py
-- [[_MockWriter_1]] - code - gateway/tests/test_http_proxy.py
-- [[_fake_clamscan()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_1]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_2]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_3]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fdns()]] - code - gateway/tests/test_http_proxy.py
-- [[_make_stream()_1]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_3]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_4]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_5]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_6]] - code - gateway/tests/test_http_proxy.py
-- [[_rdns()]] - code - gateway/tests/test_http_proxy.py
-- [[api.telegram.org must NOT be a system bypass domain. Direct CONNECT tunnels to…]] - rationale - gateway/tests/test_http_proxy.py
-- [[asyncio_78]] - code
-- [[check_async()_63]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_64]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_65]] - code - gateway/tests/test_http_proxy.py
-- [[clamscan binary missing (sidecar down) - no exception, temp file removed.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[log_external_decision()_1]] - code - gateway/tests/test_http_proxy.py
-- [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS fails; forward DNS resolves to a DIFFERENT IP → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS failure + fDNS failure → generic label, cached, no exception.]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS returns non-matching hostname; forward DNS matches → correct bot_id cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_cached_after_first_lookup()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_known_ip()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_error()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_miss()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_none_peer()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_rdns_miss_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_unknown_no_hostnames()]] - code - gateway/tests/test_http_proxy.py
-- [[test_blocked_domain_is_tracked_in_recent()]] - code - gateway/tests/test_http_proxy.py
-- [[test_clamav_scan_clean_records_nothing()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_infected_records_stats()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_unavailable_degrades_silently()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_unlink_failure_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_connect_blocked_domain_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_denied_by_egress_filter_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - code - gateway/tests/test_http_proxy.py
-- [[test_default_allowed_domains_non_empty()]] - code - gateway/tests/test_http_proxy.py
-- [[test_http_proxy.py]] - code - gateway/tests/test_http_proxy.py
-- [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
-- [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
-- [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
-- [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
-- [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
-- [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
-- [[test_telegram_is_force_blocked_not_bypass()]] - code - gateway/tests/test_http_proxy.py
+- [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_bad_token_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_cookie_auth_serves_html()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_no_auth_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_dashboard_token_sets_cookie_and_redirects()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_status_returns_current_version()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_valid_cookie()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_without_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
+- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard should set httpOnly cookie and redirect to clean URL]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with invalid cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with no auth returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with bad cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with valid cookie returns token]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token without cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=valid sets cookie and redirects to dashboard]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardtoken=wrong returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
+- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
+- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
+- [[TestDashboardCookieAuth]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardSecureCookie]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardWSToken]] - code - gateway/tests/test_security_fixes.py
+- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
+- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
+- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
+- [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
+- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
+- [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the         mast]] - rationale - gateway/tests/test_security_fixes.py
+- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
+- [[client()_13]] - code - gateway/tests/test_security_fixes.py
+- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
+- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -102,16 +75,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 22 edges to [[_COMMUNITY_WebProxy]]
-- 7 edges to [[_COMMUNITY_EgressFilter]]
-- 7 edges to [[_COMMUNITY_dot-_relay]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 10 edges to [[_COMMUNITY_DelegationManager]]
+- 8 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 8 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 4 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_mcp_oauth_preflight.py]]
 
 ## Top bridge nodes
-- [[HTTPConnectProxy]] - degree 84, connects to 6 communities
-- [[test_http_proxy.py]] - degree 41, connects to 2 communities
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - degree 11, connects to 2 communities
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - degree 10, connects to 2 communities
-- [[test_connect_denied_by_egress_filter_returns_403()]] - degree 9, connects to 2 communities
+- [[TestWebSocketHandshakeAuth]] - degree 12, connects to 4 communities
+- [[TestManagementWSTokenScoping]] - degree 9, connects to 4 communities
+- [[TestTelegramProxyClientDisconnect]] - degree 6, connects to 4 communities
+- [[TestDashboardCookieAuth]] - degree 10, connects to 3 communities
+- [[TestDashboardWSToken]] - degree 8, connects to 3 communities

@@ -1,57 +1,41 @@
 ---
 type: community
-members: 44
+members: 28
 ---
 
 # TestNormalizeForSpeech
 
-**Members:** 44 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-_n()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_agent_reply_from_log()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_angle_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_blockquote_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_bold_double_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_bold_double_underscore_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_bullet_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_code_fence_delimiter_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_credential_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_credential_var_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_email_address_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_heading_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_horizontal_rule_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_image_link_reduced_to_alt()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_inline_code_backtick_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_internal_host_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_internal_url_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_italic_star_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_lock_emoji_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_lowercase_bracket_not_matched()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_markdown_link_reduced_to_text()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_model_info_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_numbered_list_marker_stripped()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_person_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_phone_number_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_plain_prose_unchanged()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_port_inline_colon()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_port_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_raw_secret_value_not_present_after_normalise()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_secret_path_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_security_module_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_tool_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_unknown_angle_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_unknown_bracket_token_fallback()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_us_ssn_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_user_id_redacted_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[dot-test_user_id_spoken()]] - code - gateway/tests/test_voice_gateway.py
-- [[If a secret somehow reaches normalise (shouldn't — pipeline redacted it), the…]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Reproduces the 2026-06-27 1238 agent reply that triggered SCRUM-46.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[Reproduces the exact log pattern httpgatewayPORT]] - rationale - gateway/tests/test_voice_gateway.py
-- [[TestNormalizeForSpeech]] - code - gateway/tests/test_voice_gateway.py
-- [[Unit tests for voice_gateway.tts.normalize_for_speech.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[1, possible, note — not uppercase-only, must not be touched.]] - rationale - gateway/tests/test_voice_gateway.py
-- [[🔒 REDACTED Credentials cannot be displayed via Telegram]] - rationale - gateway/tests/test_voice_gateway.py
+- [[.__init__()_236]] - code - widget_relay/relay.py
+- [[.__init__()_237]] - code - widget_relay/relay.py
+- [[._default_fetchers()]] - code - widget_relay/relay.py
+- [[._run()_5]] - code - widget_relay/relay.py
+- [[.get_all()]] - code - widget_relay/relay.py
+- [[.load()]] - code - widget_relay/relay.py
+- [[.redirect_request()]] - code - widget_relay/relay.py
+- [[Cache]] - code - widget_relay/relay.py
+- [[Carries a short, secret-free reason.]] - rationale - widget_relay/relay.py
+- [[Config]] - code - widget_relay/relay.py
+- [[ConfigError]] - code - widget_relay/relay.py
+- [[Per-source cache; failures are cached too, so a dead gateway is not hammered.]] - rationale - widget_relay/relay.py
+- [[Pure results dict - flat widget JSON. A failed source nulls its own field.]] - rationale - widget_relay/relay.py
+- [[Read a secret file. Errors never include its contents.]] - rationale - widget_relay/relay.py
+- [[SourceError]] - code - widget_relay/relay.py
+- [[_NoRedirect]] - code - widget_relay/relay.py
+- [[_num()]] - code - widget_relay/relay.py
+- [[`docker ps -a`, kept to names starting with the prefix.]] - rationale - widget_relay/relay.py
+- [[build_summary()]] - code - widget_relay/relay.py
+- [[container_ok()]] - code - widget_relay/relay.py
+- [[fetch_containers()]] - code - widget_relay/relay.py
+- [[fetch_json()]] - code - widget_relay/relay.py
+- [[load_env_file()]] - code - widget_relay/relay.py
+- [[main()_31]] - code - widget_relay/relay.py
+- [[make_handler()]] - code - widget_relay/relay.py
+- [[read_secret()]] - code - widget_relay/relay.py
+- [[relay.py]] - code - widget_relay/relay.py
+- [[serve()]] - code - widget_relay/relay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,9 +45,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_tts.py]]
+- 2 edges to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
 
 ## Top bridge nodes
-- [[TestNormalizeForSpeech]] - degree 39, connects to 1 community
-- [[dot-_n()]] - degree 38, connects to 1 community
+- [[SourceError]] - degree 6, connects to 1 community
+- [[.load()]] - degree 4, connects to 1 community
+- [[ConfigError]] - degree 3, connects to 1 community

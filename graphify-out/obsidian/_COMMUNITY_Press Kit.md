@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Press Kit
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[About AgentShroud™]] - document - branding/guidelines/brand-guidelines.md
-- [[Approved Logo Assets for Media]] - document - branding/guidelines/brand-guidelines.md
-- [[Key Facts]] - document - branding/guidelines/brand-guidelines.md
-- [[Media Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[Press Kit]] - document - branding/guidelines/brand-guidelines.md
+- [[.test_ollama_auth_required_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Ollama auth errors should map to concise operator guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[Press Kit]] - degree 5, connects to 1 community
+- [[.test_ollama_auth_required_error_is_sanitized()]] - degree 4, connects to 3 communities

@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # OpenClaw
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Config Location]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Key Intercepted Paths]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[OpenClaw_1]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Purpose_23]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Related Notes_34]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Role in AgentShroud]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[Version Note]] - document - docs/vault/05 - Dependencies/openclaw.md
-- [[openclaw]] - document - docs/vault/05 - Dependencies/openclaw.md
+- [[MiddlewareManager (35 Modules)]] - concept - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 

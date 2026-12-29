@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # SOUL
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Current Focus (AgentShroud v1.7.x)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Decision-Making Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[How to Represent Isaiah]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Identity_4]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Long-Term Goals]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[SOUL]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Thinking Style]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[Values]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
-- [[collaborator-workspaceSOUL]] - document - docker/bots/openclaw/workspace/collaborator-workspace/SOUL.md
+- [[LVGL Animated Face State Machine]] - concept - firmware/voice-terminal/SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

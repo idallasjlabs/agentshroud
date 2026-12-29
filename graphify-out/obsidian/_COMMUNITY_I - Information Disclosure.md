@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # I - Information Disclosure
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[I - Information Disclosure]] - document - docs/security/threat-model.md
-- [[Threat DNS Data Exfiltration]] - document - docs/security/threat-model.md
-- [[Threat Environment Variable Leakage]] - document - docs/security/threat-model.md
-- [[Threat PII Leakage in Logs]] - document - docs/security/threat-model.md
-- [[Threat SSRF (Server-Side Request Forgery)]] - document - docs/security/threat-model.md
+- [[.test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass content filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_STRIDE Threat Analysis]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[I - Information Disclosure]] - degree 5, connects to 1 community
+- [[.test_json_without_content_type_empty_text_with_content_is_still_filtered()]] - degree 4, connects to 3 communities

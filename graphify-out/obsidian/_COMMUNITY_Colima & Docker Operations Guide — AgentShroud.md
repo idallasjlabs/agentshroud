@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Colima & Docker Operations Guide — AgentShroud
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[1. Environment Overview]] - document - docs/runbooks/colima-docker-guide.md
-- [[10. Port Forwarding — Dual-Stack Bind Race (silently unreachable host port)]] - document - docs/runbooks/colima-docker-guide.md
-- [[11. Common Errors — Quick Reference]] - document - docs/runbooks/colima-docker-guide.md
-- [[12. Dev Account (agentshroud-bot) Operations]] - document - docs/runbooks/colima-docker-guide.md
-- [[2. `asb` Helper — Primary Interface]] - document - docs/runbooks/colima-docker-guide.md
-- [[3. Colima VM Lifecycle]] - document - docs/runbooks/colima-docker-guide.md
-- [[4. Disk & Resource Monitoring]] - document - docs/runbooks/colima-docker-guide.md
-- [[5. Container Management]] - document - docs/runbooks/colima-docker-guide.md
-- [[6. Volume Management]] - document - docs/runbooks/colima-docker-guide.md
-- [[8. Docker System Pruning]] - document - docs/runbooks/colima-docker-guide.md
-- [[9. VPN Networking Fix (Cisco AnyConnect)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Accounts on Marvin]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check Docker disk usage from host]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check VM disk usage]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check container resource usage (live)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Check what would be removed (dry run)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Colima & Docker Operations Guide — AgentShroud]] - document - docs/runbooks/colima-docker-guide.md
-- [[Compose Files]] - document - docs/runbooks/colima-docker-guide.md
-- [[Container Names]] - document - docs/runbooks/colima-docker-guide.md
-- [[Exec into a container]] - document - docs/runbooks/colima-docker-guide.md
-- [[Health status]] - document - docs/runbooks/colima-docker-guide.md
-- [[Inspect a volume (find its mount path in the VM)]] - document - docs/runbooks/colima-docker-guide.md
-- [[List volumes]] - document - docs/runbooks/colima-docker-guide.md
-- [[Logs_1]] - document - docs/runbooks/colima-docker-guide.md
-- [[Named volumes for this project]] - document - docs/runbooks/colima-docker-guide.md
-- [[Nuclear prune (removes everything including volumes)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Port Mappings]] - document - docs/runbooks/colima-docker-guide.md
-- [[Prune from inside Colima VM (use when host-side prune hangs)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Reclaim space from dangling layers in overlay2]] - document - docs/runbooks/colima-docker-guide.md
-- [[Remove specific volumes]] - document - docs/runbooks/colima-docker-guide.md
-- [[Restart a single container]] - document - docs/runbooks/colima-docker-guide.md
-- [[SSH into the VM]] - document - docs/runbooks/colima-docker-guide.md
-- [[Safe prune (removes only stopped containers + unused images + build cache)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Start (required flags)]] - document - docs/runbooks/colima-docker-guide.md
-- [[Status & Info]] - document - docs/runbooks/colima-docker-guide.md
-- [[Stop  Restart]] - document - docs/runbooks/colima-docker-guide.md
+- [[.__call__()_15]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.__init__()_124]] - code - gateway/security/rate_limit_guard.py
+- [[.__init__()_204]] - code - gateway/tests/test_rate_limit_guard.py
+- [[._burst_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[._sustained_limit()]] - code - gateway/security/rate_limit_guard.py
+- [[.advance()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[.check()_6]] - code - gateway/security/rate_limit_guard.py
+- [[.get_stats()_19]] - code - gateway/security/rate_limit_guard.py
+- [[Adaptive per-agent  per-tool sliding-window rate limiter with burst detection.]] - rationale - gateway/security/rate_limit_guard.py
+- [[Build a SecurityPipeline with only the guards needed to exercise the     RateLim]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[Configuration for class`RateLimitGuard`.      All windows are per (agent_id, t]] - rationale - gateway/security/rate_limit_guard.py
+- [[FakeClock_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[No injected clock the guard falls back to time.monotonic and still works.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[RateLimitConfig]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitDecision]] - code - gateway/security/rate_limit_guard.py
+- [[RateLimitGuard]] - code - gateway/security/rate_limit_guard.py
+- [[Record one request for (agent_id, tool) and decide allowblock.          Fail-cl]] - rationale - gateway/security/rate_limit_guard.py
+- [[Structured verdict returned by meth`RateLimitGuard.check`.]] - rationale - gateway/security/rate_limit_guard.py
+- [[_make_pipeline()_3]] - code - gateway/tests/test_rate_limit_guard.py
+- [[clock()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[config-off equivalence absent guard leaves inbound behaviour identical.]] - rationale - gateway/tests/test_rate_limit_guard.py
+- [[rate_limit_guard.py]] - code - gateway/security/rate_limit_guard.py
+- [[test_burst_clears_after_burst_window()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_burst_detection_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_default_clock_is_monotonic()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_disabled_never_blocks()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_fail_closed_on_internal_error()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_agent()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_limits_are_per_tool()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_per_tool_override()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_blocks_and_downstream_not_reached()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_disabled_guard_passthrough()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_pipeline_no_guard_is_unchanged()_1]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_rate_limit_guard.py]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_stats_counts_blocks()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_sustained_limit_blocks_on_overflow()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_under_limit_allows()]] - code - gateway/tests/test_rate_limit_guard.py
+- [[test_window_slides_and_allows_again()]] - code - gateway/tests/test_rate_limit_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,8 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_7. Build Troubleshooting]]
-- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
+- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY_gen.py]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
 
 ## Top bridge nodes
-- [[Colima & Docker Operations Guide — AgentShroud]] - degree 13, connects to 2 communities
+- [[_make_pipeline()_3]] - degree 6, connects to 2 communities
+- [[test_pipeline_no_guard_is_unchanged()_1]] - degree 4, connects to 2 communities
+- [[RateLimitGuard]] - degree 23, connects to 1 community
+- [[RateLimitConfig]] - degree 19, connects to 1 community
+- [[FakeClock_1]] - degree 8, connects to 1 community

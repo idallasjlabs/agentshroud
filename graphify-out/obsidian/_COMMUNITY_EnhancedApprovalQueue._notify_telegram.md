@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # EnhancedApprovalQueue._notify_telegram
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[EnhancedApprovalQueue._notify_telegram]] - code - gateway/approval_queue/enhanced_queue.py
+- [[impact-map.sh]] - code - scripts/testing/impact-map.sh
+- [[impact-map.sh script]] - code - scripts/testing/impact-map.sh
+- [[jarr()]] - code - scripts/testing/impact-map.sh
+- [[list()]] - code - scripts/testing/impact-map.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 2041
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
 - [[OTA Promotion Gate Rationale (2026-07-27 incident)]] - rationale - scripts/promote-firmware.sh
-- [[promote-firmware.sh]] - code - scripts/promote-firmware.sh
-- [[promote-firmware.sh script]] - code - scripts/promote-firmware.sh
 
 ## Live Query (requires Dataview plugin)
 

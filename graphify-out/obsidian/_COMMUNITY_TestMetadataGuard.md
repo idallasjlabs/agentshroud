@@ -1,16 +1,23 @@
 ---
 type: community
-members: 3
+members: 10
 ---
 
 # TestMetadataGuard
 
-**Members:** 3 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-test_headers_sanitized()]] - code - gateway/tests/test_middleware_coverage.py
-- [[dot-test_metadata_exception_non_blocking()]] - code - gateway/tests/test_middleware_coverage.py
-- [[TestMetadataGuard]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_export_config_delegates_to_get()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_reads_yaml()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_get_config_when_file_missing()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_import_config_delegates_to_update()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_rejects_unknown_keys()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_round_trips_bots_key()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_without_existing_file_skips_backup()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_update_config_writes_yaml_and_backs_up()]] - code - gateway/tests/test_web_api_coverage.py
+- [[SCRUM-107 the `bots` top-level key must be allowed through PUT         apicon]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[TestConfig_1]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__req]]
-- 1 edge to [[_COMMUNITY_test_middleware_coverage.py]]
+- 4 edges to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[TestMetadataGuard]] - degree 3, connects to 1 community
-- [[dot-test_headers_sanitized()]] - degree 2, connects to 1 community
-- [[dot-test_metadata_exception_non_blocking()]] - degree 2, connects to 1 community
+- [[TestConfig_1]] - degree 12, connects to 1 community

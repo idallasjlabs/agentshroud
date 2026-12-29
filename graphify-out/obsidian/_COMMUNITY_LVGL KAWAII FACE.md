@@ -1,25 +1,15 @@
 ---
 type: community
-members: 12
+members: 2
 ---
 
 # LVGL KAWAII FACE
 
-**Members:** 12 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1. Create a parent panel]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[2. Initialise]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[3. Set an emotion]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[4. Reposition]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Adding to your project]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Emotions]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[LVGL KAWAII FACE]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[License_4]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Requirements_1]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Thread safety]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[Usage_4]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
-- [[lvgl_kawaii_faceREADME]] - document - firmware/voice-terminal/components/lvgl_kawaii_face/README.md
+- [[.test_revoked_user_messages_require_owner_reapproval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Revoked users should be routed into owner re-approval workflow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +17,10 @@ members: 12
 TABLE source_file, type FROM #community/LVGL_KAWAII_FACE
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+
+## Top bridge nodes
+- [[.test_revoked_user_messages_require_owner_reapproval()]] - degree 7, connects to 2 communities

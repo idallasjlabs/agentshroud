@@ -1,23 +1,27 @@
 ---
 type: community
-members: 10
+members: 14
 ---
 
 # TestAuditStore
 
-**Members:** 10 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-test_hash_chain_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_log_event()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_query_events()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_stats()]] - code - gateway/tests/test_audit_export.py
-- [[Test AuditStore functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test audit store statistics.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test hash chain maintains integrity.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test logging audit events.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test querying events with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditStore]] - code - gateway/tests/test_audit_export.py
+- [[AgentShroud™ Brand Guidelines_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[BRAND_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Brand Identity_2]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Colors_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Communication Templates_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Elevator pitch_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Key Messaging_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[License_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Logo Usage_3]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[One-liner_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Social Handles_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Trademark_1]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[Voice & Tone_2]] - document - docker/config/openclaw/workspace/BRAND.md
+- [[What it is NOT_1]] - document - docker/config/openclaw/workspace/BRAND.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +29,3 @@ members: 10
 TABLE source_file, type FROM #community/TestAuditStore
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_asyncio_2]]
-- 2 edges to [[_COMMUNITY_AuditStore]]
-- 1 edge to [[_COMMUNITY_AuditEvent]]
-
-## Top bridge nodes
-- [[TestAuditStore]] - degree 8, connects to 2 communities
-- [[dot-test_hash_chain_integrity()]] - degree 3, connects to 1 community
-- [[dot-test_log_event()]] - degree 3, connects to 1 community
-- [[dot-test_query_events()]] - degree 3, connects to 1 community
-- [[dot-test_stats()]] - degree 3, connects to 1 community

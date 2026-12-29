@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # TestLeakDetection
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-test_aws_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_clean_content_passes()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_github_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_jwt_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_leak_detection_disabled()_1]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_openai_key_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_slack_token_detected()]] - code - gateway/tests/test_credential_injector.py
-- [[TestLeakDetection]] - code - gateway/tests/test_credential_injector.py
+- [[.__init__()_113]] - code - gateway/security/multi_turn_tracker.py
+- [[._compile_detection_patterns()]] - code - gateway/security/multi_turn_tracker.py
+- [[.get_global_stats()]] - code - gateway/security/multi_turn_tracker.py
+- [[.get_session_stats()]] - code - gateway/security/multi_turn_tracker.py
+- [[Any_56]] - code - gateway/security/multi_turn_tracker.py
+- [[Compile regex patterns for detecting disclosure categories.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Configuration for alert thresholds.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Get global tracking statistics.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Get statistics for a session.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Initialize the multi-turn tracker.          Args             config Configurat]] - rationale - gateway/security/multi_turn_tracker.py
+- [[ThresholdConfig]] - code - gateway/security/multi_turn_tracker.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
-- 1 edge to [[_COMMUNITY_test_credential_injector.py]]
-- 1 edge to [[_COMMUNITY_CredentialInjector]]
+- 4 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
 
 ## Top bridge nodes
-- [[TestLeakDetection]] - degree 10, connects to 3 communities
-- [[dot-test_leak_detection_disabled()_1]] - degree 2, connects to 1 community
+- [[.__init__()_113]] - degree 5, connects to 1 community
+- [[ThresholdConfig]] - degree 3, connects to 1 community
+- [[._compile_detection_patterns()]] - degree 3, connects to 1 community
+- [[.get_session_stats()]] - degree 3, connects to 1 community
+- [[.get_global_stats()]] - degree 3, connects to 1 community

@@ -1,35 +1,28 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # AuditEvent
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-__init__()_149]] - code - gateway/security/audit_store.py
-- [[dot-_generate_event_id()]] - code - gateway/security/audit_store.py
-- [[dot-compute_content_hash()]] - code - gateway/security/audit_store.py
-- [[dot-compute_entry_hash()]] - code - gateway/security/audit_store.py
-- [[dot-test_content_hash()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_entry_hash_chain()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_event_creation()]] - code - gateway/tests/test_audit_export.py
-- [[dot-to_dict()_12]] - code - gateway/security/audit_store.py
-- [[AuditEvent]] - code - gateway/security/audit_store.py
-- [[Compute SHA-256 hash of event content (excluding hashes).]] - rationale - gateway/security/audit_store.py
-- [[Compute entry hash including previous hash (chain).]] - rationale - gateway/security/audit_store.py
-- [[Convert to dictionary representation.]] - rationale - gateway/security/audit_store.py
-- [[Generate a unique event ID based on timestamp + random.]] - rationale - gateway/security/audit_store.py
-- [[Represents a single audit event. The ``bot_id`` field identifies which bot…]] - rationale - gateway/security/audit_store.py
-- [[Test AuditEvent functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test basic audit event creation.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test content hash computation.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test hash chain computation.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditEvent]] - code - gateway/tests/test_audit_export.py
-- [[audit_export.py]] - code - gateway/security/audit_export.py
-- [[audit_store.py]] - code - gateway/security/audit_store.py
-- [[test_audit_export.py]] - code - gateway/tests/test_audit_export.py
+- [[Configuration_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._is_private_ip(host)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter._record(agent_id, dest, port, action, rule)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressFilter.check(agent_id, destination, port)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[EgressPolicy.matches_domain(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Environment Variables_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Function Details_35]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Mode Enforce vs Monitor_6]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Purpose_45]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Related_47]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Responsibilities_40]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[Threat Model_11]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
+- [[egress_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +30,3 @@ members: 22
 TABLE source_file, type FROM #community/AuditEvent
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 7 edges to [[_COMMUNITY_AuditExporter]]
-- 6 edges to [[_COMMUNITY_AuditStore]]
-- 3 edges to [[_COMMUNITY_dot-test_concurrent_log_event_two_connections_keeps_linear_chain]]
-- 2 edges to [[_COMMUNITY_AuditExportConfig]]
-- 2 edges to [[_COMMUNITY_asyncio_2]]
-- 2 edges to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_TestAuditStore]]
-- 1 edge to [[_COMMUNITY_aiosqlite]]
-
-## Top bridge nodes
-- [[test_audit_export.py]] - degree 14, connects to 6 communities
-- [[audit_store.py]] - degree 7, connects to 3 communities
-- [[audit_export.py]] - degree 6, connects to 3 communities
-- [[AuditEvent]] - degree 20, connects to 2 communities

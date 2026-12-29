@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # MCP AWS Profile Configuration README
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-agentsskillsi-mcpm-aws-profileREADME]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration README]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[MCP AWS Profile Configuration Skill]] - document - .agents/skills/i-mcpm-aws-profile/SKILL.md
-- [[Purpose_26]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[Related Skills_1]] - document - .agents/skills/i-mcpm-aws-profile/README.md
-- [[Usage_4]] - document - .agents/skills/i-mcpm-aws-profile/README.md
+- [[A. One-Click Install & Updates]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[B. Professional Branded Web Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[C. TextCLI Command Center]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[D. SSH Chat Interface]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[E. Full Documentation]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[F. Final Hardening + Release]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[G. Trademark  IP]] - document - docs/planning/MASTER-FEATURE-LIST.md
+- [[v1.0.0 — Fortress (Polish + Public Release)]] - document - docs/planning/MASTER-FEATURE-LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
+- 1 edge to [[_COMMUNITY_Hermes Service]]
 
 ## Top bridge nodes
-- [[MCP AWS Profile Configuration README]] - degree 6, connects to 1 community
+- [[v1.0.0 — Fortress (Polish + Public Release)]] - degree 8, connects to 1 community

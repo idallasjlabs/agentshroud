@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # block_credential_write.sh
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[PATTERNS]] - code - .claude/scripts/claude-hooks/block_credential_write.sh
-- [[block_credential_write.sh]] - code - .claude/scripts/claude-hooks/block_credential_write.sh
-- [[block_credential_write.sh script]] - code - .claude/scripts/claude-hooks/block_credential_write.sh
+- [[.test_runtime_profile_memory_error_text_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Previously emitted runtime-profile memory text should be normalized to generic g]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,11 @@ members: 3
 TABLE source_file, type FROM #community/block_credential_writesh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_runtime_profile_memory_error_text_is_rewritten_generic()]] - degree 4, connects to 3 communities

@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # activate-lockdown.sh
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[activate-lockdown.sh]] - code - scripts/activate-lockdown.sh
-- [[activate-lockdown.sh script]] - code - scripts/activate-lockdown.sh
+- [[entries]] - code - docker/config/hermes/manifest.json
+- [[generated_at]] - code - docker/config/hermes/manifest.json
+- [[manifest.json_1]] - code - docker/config/hermes/manifest.json
+- [[version_2]] - code - docker/config/hermes/manifest.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,20 +1,14 @@
 ---
 type: community
-members: 7
+members: 1
 ---
 
 # Docker Compose (infra diagram)
 
-**Members:** 7 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Docker Compose (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[Docker Secrets (infra diagram)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[Docker Secrets Management (deployment doc)]] - concept - docs/architecture/deployment-diagram.md
-- [[Docker Secrets Structure (runsecrets)]] - concept - docs/data/schema-documentation.md
-- [[Named Docker Volumes]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[agentshroud-internal network (172.20.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
-- [[agentshroud-isolated network (172.21.0.016)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[CVE-2026-32922 — Token Scope Expansion via device.token.rotate]] - rationale - docs/security/cve-mitigation-matrix.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # Community 1306
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Check Status_1]] - document - docker/README.md
-- [[Hermes  HCI]] - document - docker/README.md
-- [[Port Reference]] - document - docker/README.md
-- [[Start the Stack]] - document - docker/README.md
-- [[Stop the Stack_1]] - document - docker/README.md
-- [[Test Chat]] - document - docker/README.md
-- [[Usage_56]] - document - docker/README.md
-- [[View Logs]] - document - docker/README.md
+- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[First NO_REPLY payload should send safe wait guidance to Telegram.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 654]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[Usage_56]] - degree 8, connects to 1 community
+- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - degree 4, connects to 3 communities

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Roadmap (v0.9.5 → v0.9.8 → v1.0.0 → Post-v1.0.0)
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Roadmap (v0.9.5 → v0.9.8 → v1.0.0 → Post-v1.0.0)]] - concept - docs/agentshroud-knowledge.md
+- [[Credential Isolation Planning]] - document - docs/planning/redteam/05-credential-isolation.md
+- [[Enterprise Security Feature Priorities]] - document - docs/planning/redteam/feature-priorities.md
+- [[Outbound Information Filter Planning]] - document - docs/planning/redteam/06-outbound-info-filter.md
+- [[Separation of Privilege Planning]] - document - docs/planning/redteam/04-separation-of-privilege.md
 
 ## Live Query (requires Dataview plugin)
 

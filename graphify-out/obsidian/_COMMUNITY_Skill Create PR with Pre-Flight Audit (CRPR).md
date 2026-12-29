@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Skill: Create PR with Pre-Flight Audit (CRPR)
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-agentsagentsi-crpr]] - document - .agents/agents/i-crpr.md
-- [[Guardrails_27]] - document - .agents/agents/i-crpr.md
-- [[Invocation_17]] - document - .agents/agents/i-crpr.md
-- [[Role_249]] - document - .agents/agents/i-crpr.md
-- [[Skill Create PR with Pre-Flight Audit (CRPR)]] - document - .agents/agents/i-crpr.md
-- [[Step 0 — Pre-flight checks]] - document - .agents/agents/i-crpr.md
-- [[Step 1 — Check for an in-progress merge]] - document - .agents/agents/i-crpr.md
-- [[Step 2 — Merge without committing]] - document - .agents/agents/i-crpr.md
-- [[Step 3 — Audit the pending merge]] - document - .agents/agents/i-crpr.md
-- [[Step 3a — Present and resolve confirmed regressions]] - document - .agents/agents/i-crpr.md
-- [[Step 3b — Re-audit to confirm clean]] - document - .agents/agents/i-crpr.md
-- [[Step 3c — Commit the merge]] - document - .agents/agents/i-crpr.md
-- [[Step 4 — Push the branch]] - document - .agents/agents/i-crpr.md
-- [[Step 5 — Generate the PR description]] - document - .agents/agents/i-crpr.md
-- [[Step 6 — Create the PR]] - document - .agents/agents/i-crpr.md
+- [[Configuration  Environment Variables_18]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Function Details_24]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Key Classes  Functions_27]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Key Differences from DockerEngine]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.__init__(cli)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine._detect_compose()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.generate_systemd(name)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[PodmanEngine.run(image, name, , volumes, ...)]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Purpose_34]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Related_36]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[Responsibilities_29]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[podman_engine.py_2]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
+- [[podman_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/podman_engine.py.md
 
 ## Live Query (requires Dataview plugin)
 

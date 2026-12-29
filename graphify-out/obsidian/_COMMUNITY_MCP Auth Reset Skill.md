@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # MCP Auth Reset Skill
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[MCP AWS Profile Configuration Skill_1]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/SKILL.md
-- [[MCP Auth Reset Skill]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/SKILL.md
-- [[MCP Tools Usage Skill]] - document - docker/config/openclaw/skills/i-mcpm/SKILL.md
-- [[i-mcpm README (MCP Tools Usage)]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[i-mcpm-auth-reset README]] - document - docker/config/openclaw/skills/i-mcpm-auth-reset/README.md
-- [[i-mcpm-aws-profile README]] - document - docker/config/openclaw/skills/i-mcpm-aws-profile/README.md
-- [[mcpm-doctor Skill (referenced, sibling dir)]] - document - docker/config/openclaw/skills/i-mcpm-doctor/SKILL.md
+- [[.__init__()_161]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.conduit_head()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.conduit_plugin_yaml()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.debian_version()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.dependabot_prs()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.github_versions()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.hub_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.url_ok()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[FakeSources]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +24,9 @@ members: 7
 TABLE source_file, type FROM #community/MCP_Auth_Reset_Skill
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_LLMProxy]]
+
+## Top bridge nodes
+- [[FakeSources]] - degree 10, connects to 1 community

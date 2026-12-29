@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Mode B — Comprehensive review sweep
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Mode B — Comprehensive review sweep_2]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 1 — One branch + worktree for the whole sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 2 — Work through directories one at a time]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[Step 3 — After the last directory (or a natural stopping point)]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
-- [[i-hdevreferencesmode-b-sweep]] - document - .agents/skills/i-hdev/references/mode-b-sweep.md
+- [[AgentShroud Text Interfaces]] - document - src/interfaces/README.md
+- [[Control Center]] - document - src/interfaces/README.md
+- [[Controls]] - document - src/interfaces/README.md
+- [[Future Interfaces]] - document - src/interfaces/README.md
+- [[README_21]] - document - src/interfaces/README.md
+- [[Usage_10]] - document - src/interfaces/README.md
+- [[What it Shows]] - document - src/interfaces/README.md
 
 ## Live Query (requires Dataview plugin)
 

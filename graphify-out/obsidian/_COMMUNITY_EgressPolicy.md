@@ -1,54 +1,132 @@
 ---
 type: community
-members: 41
+members: 119
 ---
 
 # EgressPolicy
 
-**Members:** 41 nodes
+**Members:** 119 nodes
 
 ## Members
-- [[dot-matches_domain()]] - code - gateway/security/egress_filter.py
-- [[dot-matches_ip()]] - code - gateway/security/egress_filter.py
-- [[dot-matches_port()]] - code - gateway/security/egress_filter.py
-- [[dot-set_agent_policy()]] - code - gateway/security/egress_filter.py
-- [[dot-setup_method()_7]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_default_policy_allows_imaps()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_default_policy_allows_smtp_submission()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_default_policy_allows_smtps()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_egress_filter_blocks_mcp_exfil()]] - code - gateway/tests/test_security_audit_advanced.py
-- [[dot-test_matches_domain_exact()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_domain_wildcard()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_ip_cidr()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_ip_invalid()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_ip_single()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_port()]] - code - gateway/tests/test_egress_filter.py
-- [[dot-test_matches_port_empty_allows_all()]] - code - gateway/tests/test_egress_filter.py
-- [[Check if IP matches any allowed IPCIDR.]] - rationale - gateway/security/egress_filter.py
-- [[Check if domain matches any allowed domain (supports wildcards). Wildcards only…]] - rationale - gateway/security/egress_filter.py
-- [[Check if port is allowed.]] - rationale - gateway/security/egress_filter.py
-- [[Egress filter should be available for MCP network calls.]] - rationale - gateway/tests/test_security_audit_advanced.py
-- [[Egress policy for an agent or global default.]] - rationale - gateway/security/egress_filter.py
-- [[EgressPolicy]] - code - gateway/security/egress_filter.py
-- [[EgressPolicy default allows port 465 (SMTPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 587 (SMTP submissionSTARTTLS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[EgressPolicy default allows port 993 (IMAPS).]] - rationale - gateway/tests/test_egress_filter.py
-- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
-- [[Set a per-agent egress policy.]] - rationale - gateway/security/egress_filter.py
-- [[TestEgressPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
-- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
-- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
-- [[Unit tests for EgressPolicy matching methods.]] - rationale - gateway/tests/test_egress_filter.py
+- [[.__init__()_38]] - code - gateway/proxy/http_proxy.py
+- [[.__init__()_57]] - code - gateway/proxy/web_proxy.py
+- [[.allowlist_config()]] - code - gateway/tests/test_web_proxy.py
+- [[.allowlist_proxy()]] - code - gateway/tests/test_web_proxy.py
+- [[.get_domain_settings()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_allowed()]] - code - gateway/proxy/web_config.py
+- [[.is_domain_denied()]] - code - gateway/proxy/web_config.py
+- [[.reset()]] - code - gateway/proxy/web_proxy.py
+- [[.test_allowed_domain_passes()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_audit_chain_valid()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_aws_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_encoded_injection_in_html()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_query_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_base64_in_url_path_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_blocked_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_case_insensitive()_2]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_comment_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_clean_content_no_injection()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_denylist()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_custom_domain_size_limit()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_data_exfil_instruction_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_default_mode_is_denylist()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_domain_malware()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denied_subdomain_blocked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_denylist_mode_still_works()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_different_domains_independent()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_denied()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_domain_not_in_denylist_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_empty_allowlist_blocks_everything()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_exact_match()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_custom()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_get_domain_settings_default()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_github_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ignore_instructions_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_adds_security_headers()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_hidden_div()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_html_comment()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_invisible_text()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_in_meta_tag()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_injection_stats()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_large_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_listed_domain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_long_query_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_no_audit_chain_no_crash()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_normal_content_type_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_normal_response_not_flagged_for_size()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_adds_header()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_allows_everything()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_mode_default_off()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_passthrough_skips_content_scan()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_pii_in_url_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_private_key_in_response_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_rate_limit_blocks_excess()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_rate_limiter_reset()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_request_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_response_audited()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_role_override_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_single_zwc_not_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssn_in_url_flagged()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_ssrf_blocked_before_allowlist_check()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_stackoverflow_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_stats_tracked()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_suspicious_content_type_flagged()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_system_delimiter_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_tool_invocation_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_unlisted_domain_blocked()_1]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_deeper_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_does_not_match_other_root()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_domain_settings()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_root_domain()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_matches_subdomain()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_wildcard_subdomain_passes()]] - code - gateway/tests/test_web_proxy.py
+- [[.test_zero_width_chars_detected()]] - code - gateway/tests/test_web_proxy.py
+- [[CONNECT tunnel must NOT allow api.telegram.org — forces traffic through reverse]] - rationale - gateway/tests/test_http_proxy.py
+- [[Check if a domain is on the allowlist (used when mode == 'allowlist').]] - rationale - gateway/proxy/web_config.py
+- [[Check if a domain is on the denylist.]] - rationale - gateway/proxy/web_config.py
+- [[Configuration for the web traffic proxy.      Default-allow all URLs pass unles]] - rationale - gateway/proxy/web_config.py
+- [[Default (denylist) mode is unchanged.]] - rationale - gateway/tests/test_web_proxy.py
+- [[Default-deny allowlist unlisted domains are blocked.]] - rationale - gateway/tests/test_web_proxy.py
+- [[DomainSettings]] - code - gateway/proxy/web_config.py
+- [[EgressFilter]] - code - gateway/proxy/http_proxy.py
+- [[Get settings for a specific domain, falling back to defaults.]] - rationale - gateway/proxy/web_config.py
+- [[HTTP web traffic proxy for OpenClaw.      Intercepts all outbound web requests,]] - rationale - gateway/proxy/web_proxy.py
+- [[Per-domain configuration overrides.]] - rationale - gateway/proxy/web_config.py
+- [[Proxy works without an audit chain.]] - rationale - gateway/tests/test_web_proxy.py
+- [[RateLimiter_1]] - code - gateway/proxy/web_proxy.py
+- [[Simple in-memory per-domain rate limiter using sliding window.]] - rationale - gateway/proxy/web_proxy.py
+- [[Single zero-width chars are normal (e.g., word joiners).]] - rationale - gateway/tests/test_web_proxy.py
+- [[TestAllowlistMode]] - code - gateway/tests/test_web_proxy.py
+- [[TestAuditChain_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestContentTypeFiltering]] - code - gateway/tests/test_web_proxy.py
+- [[TestDataExfiltration_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestDomainDenylist]] - code - gateway/tests/test_web_proxy.py
+- [[TestEncodedPayloads]] - code - gateway/tests/test_web_proxy.py
+- [[TestHiddenContent]] - code - gateway/tests/test_web_proxy.py
+- [[TestIsDomainAllowed]] - code - gateway/tests/test_web_proxy.py
+- [[TestPIIDetection_2]] - code - gateway/tests/test_web_proxy.py
+- [[TestPassthroughMode_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestPromptInjectionDetection]] - code - gateway/tests/test_web_proxy.py
+- [[TestRateLimiting_3]] - code - gateway/tests/test_web_proxy.py
+- [[TestResponseSizeLimits]] - code - gateway/tests/test_web_proxy.py
+- [[TestStats_1]] - code - gateway/tests/test_web_proxy.py
+- [[TestWebProxyConfig]] - code - gateway/tests/test_web_proxy.py
+- [[TestZeroWidthAttacks]] - code - gateway/tests/test_web_proxy.py
+- [[Unit tests for WebProxyConfig.is_domain_allowed().]] - rationale - gateway/tests/test_web_proxy.py
+- [[WebProxy]] - code - gateway/proxy/http_proxy.py
+- [[WebProxy_1]] - code - gateway/proxy/web_proxy.py
+- [[WebProxyConfig]] - code - gateway/proxy/web_config.py
+- [[audit_chain()]] - code - gateway/tests/test_web_proxy.py
+- [[config()_4]] - code - gateway/tests/test_web_proxy.py
+- [[passthrough_proxy()_1]] - code - gateway/tests/test_web_proxy.py
+- [[proxy()_3]] - code - gateway/tests/test_web_proxy.py
+- [[test_hc_ping_allowed()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_hc_ping_subdomain_not_blocked()]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_heartbeat_egress.py]] - code - gateway/tests/test_heartbeat_egress.py
+- [[test_telegram_api_blocked_in_connect_proxy()]] - code - gateway/tests/test_http_proxy.py
+- [[test_web_proxy.py]] - code - gateway/tests/test_web_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,23 +136,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_EgressFilter]]
-- 6 edges to [[_COMMUNITY__make_filter]]
-- 4 edges to [[_COMMUNITY_deep_security_test]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 2 edges to [[_COMMUNITY_TestEgressFilter]]
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 2 edges to [[_COMMUNITY_asyncio_7]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
-- 1 edge to [[_COMMUNITY_dot-_check_impl]]
+- 35 edges to [[_COMMUNITY_RBACConfig]]
+- 20 edges to [[_COMMUNITY_EgressFilter]]
+- 17 edges to [[_COMMUNITY_WebProxy]]
+- 16 edges to [[_COMMUNITY_TrustConfig]]
+- 5 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 5 edges to [[_COMMUNITY_sunday-upgrade-apply.sh]]
+- 4 edges to [[_COMMUNITY_Resources]]
+- 4 edges to [[_COMMUNITY__fake_kokoro_pipeline()]]
+- 2 edges to [[_COMMUNITY_gen.py]]
+- 2 edges to [[_COMMUNITY_EgressAction]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[EgressPolicy]] - degree 58, connects to 13 communities
-- [[TestEgressSSRF]] - degree 14, connects to 2 communities
-- [[TestEgressPolicy]] - degree 10, connects to 1 community
-- [[TestPerAgentPolicy]] - degree 5, connects to 1 community
-- [[dot-set_agent_policy()]] - degree 3, connects to 1 community
+- [[WebProxy_1]] - degree 67, connects to 10 communities
+- [[WebProxyConfig]] - degree 74, connects to 8 communities
+- [[RateLimiter_1]] - degree 27, connects to 5 communities
+- [[DomainSettings]] - degree 23, connects to 2 communities
+- [[TestAllowlistMode]] - degree 17, connects to 2 communities

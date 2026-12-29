@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # camsnap/SKILL.md
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[camsnap]] - document - skills/openclaw/camsnap/SKILL.md
-- [[camsnap CLI]] - concept - skills/openclaw/camsnap/SKILL.md
-- [[camsnapSKILL]] - document - skills/openclaw/camsnap/SKILL.md
-- [[ffmpeg dependency]] - concept - skills/openclaw/camsnap/SKILL.md
+- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner form messages still pass through when the pipeline crashes.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +17,11 @@ members: 4
 TABLE source_file, type FROM #community/camsnap/SKILLmd
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_form_outbound_owner_exempt_from_fail_closed()]] - degree 4, connects to 3 communities

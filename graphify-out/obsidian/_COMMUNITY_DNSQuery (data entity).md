@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # DNSQuery (data entity)
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[DNSQuery (data entity)]] - concept - docs/data/data-dictionary.md
+- [[.test_full_stack()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_missing_auth_module_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +18,11 @@ members: 1
 TABLE source_file, type FROM #community/DNSQuery_data_entity
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
+- 1 edge to [[_COMMUNITY_SCLClient]]
+
+## Top bridge nodes
+- [[TestIdentityAuth]] - degree 3, connects to 1 community
+- [[.test_full_stack()_1]] - degree 2, connects to 1 community

@@ -1,55 +1,52 @@
 ---
 type: community
-members: 42
+members: 39
 ---
 
 # asyncio
 
-**Members:** 42 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[dot-test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_enforce_retention_deletes_expired()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_hash_is_sha256()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_hash_matches_content()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
-- [[dot-test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
-- [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Chain with many entries — verify integrity.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
-- [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Different content should produce different hashes.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Export chain and re-verify.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Filter entries by source.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Paginated queries return correct subsets.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Retention enforcement removes expired entries.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Retention enforcement.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
-- [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
-- [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
-- [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
-- [[TestRetention]] - code - gateway/tests/test_audit_chain.py
-- [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
-- [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
-- [[asyncio_22]] - code
-- [[read()_2]] - code - gateway/tests/test_audit_chain.py
-- [[write()]] - code - gateway/tests/test_audit_chain.py
-- [[write_entry()]] - code - gateway/tests/test_audit_chain.py
+- [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
+- [[Any_84]] - code - scripts/discover_upstream_versions.py
+- [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - rationale - scripts/discover_upstream_versions.py
+- [[Merge each Dependabot PR whose CI is green into the run's branch, so its     bum]] - rationale - scripts/discover_upstream_versions.py
+- [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
+- [[Path_55]] - code - scripts/discover_upstream_versions.py
+- [[Pattern_3]] - code - scripts/discover_upstream_versions.py
+- [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - rationale - scripts/discover_upstream_versions.py
+- [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
+- [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
+- [[Write every BEHIND row's edits, without committing.]] - rationale - scripts/discover_upstream_versions.py
+- [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no     longer ma]] - rationale - scripts/discover_upstream_versions.py
+- [[_agent_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_apply_row()]] - code - scripts/discover_upstream_versions.py
+- [[_arg_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_conduit_row()]] - code - scripts/discover_upstream_versions.py
+- [[_digest_for_tag()]] - code - scripts/discover_upstream_versions.py
+- [[_edit()]] - code - scripts/discover_upstream_versions.py
+- [[_image_rows()]] - code - scripts/discover_upstream_versions.py
+- [[_numeric()]] - code - scripts/discover_upstream_versions.py
+- [[_pin_files()]] - code - scripts/discover_upstream_versions.py
+- [[_read_env()_1]] - code - scripts/discover_upstream_versions.py
+- [[_row()]] - code - scripts/discover_upstream_versions.py
+- [[_tag_pattern()]] - code - scripts/discover_upstream_versions.py
+- [[_vkey()]] - code - scripts/discover_upstream_versions.py
+- [[_wazuh_row()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_list()]] - code - scripts/discover_upstream_versions.py
+- [[_yaml_scalar()]] - code - scripts/discover_upstream_versions.py
+- [[apply_and_commit()]] - code - scripts/discover_upstream_versions.py
+- [[apply_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[build_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
+- [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
+- [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
+- [[main()_16]] - code - scripts/discover_upstream_versions.py
+- [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
+- [[render_markdown()]] - code - scripts/discover_upstream_versions.py
+- [[run_inventory()]] - code - scripts/discover_upstream_versions.py
+- [[v5.2.2'  'clamav-1.5.5' - '5.2.2'.]] - rationale - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,11 +56,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_test_security_integration.py]]
+- 17 edges to [[_COMMUNITY_vTaskDelay()]]
+- 5 edges to [[_COMMUNITY_Shutdown & Recovery]]
+- 5 edges to [[_COMMUNITY_Pre-Purge Secret Rotation Checklist]]
+- 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
+- 2 edges to [[_COMMUNITY_Community 1602]]
+- 2 edges to [[_COMMUNITY_Phase 2 Development Tools]]
+- 1 edge to [[_COMMUNITY_6. System Updates]]
 
 ## Top bridge nodes
-- [[asyncio_22]] - degree 15, connects to 1 community
-- [[TestAuditChainIntegrity]] - degree 6, connects to 1 community
-- [[TestTamperDetection]] - degree 6, connects to 1 community
-- [[TestChainExportAndVerification]] - degree 5, connects to 1 community
-- [[TestConcurrentWrites]] - degree 4, connects to 1 community
+- [[discover_upstream_versions.py]] - degree 36, connects to 7 communities
+- [[Any_84]] - degree 19, connects to 3 communities
+- [[_wazuh_row()]] - degree 13, connects to 3 communities
+- [[run_inventory()]] - degree 11, connects to 2 communities
+- [[_arg_rows()]] - degree 10, connects to 2 communities

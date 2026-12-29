@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Restart Procedure
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[After Config Change]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[After Secret Rotation]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Bot Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Full Stack Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Gateway Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Related Notes_17]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Restart Procedure]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Restart Verification]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[When to Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
-- [[Zero-Downtime Restart (Advanced)]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[.test_masks_bearer()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_masks_password()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_masks_token()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_no_mask_short_values()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_plain_text_unchanged()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[Mask sensitive credentials in text output.]] - rationale - gateway/tools/agentshroud_manager.py
+- [[TestMaskCredentials]] - code - gateway/tests/test_agentshroud_manager.py
+- [[mask_credentials()]] - code - gateway/tools/agentshroud_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 2 edges to [[_COMMUNITY_trivy_report.py]]
+- 1 edge to [[_COMMUNITY__process_inbound()]]
 
 ## Top bridge nodes
-- [[Restart Procedure]] - degree 10, connects to 1 community
+- [[mask_credentials()]] - degree 8, connects to 1 community
+- [[TestMaskCredentials]] - degree 6, connects to 1 community

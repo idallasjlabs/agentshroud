@@ -1,28 +1,18 @@
 ---
 type: community
-members: 15
+members: 5
 ---
 
 # Apple Reminders CLI (remindctl)
 
-**Members:** 15 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Apple Reminders CLI (remindctl)]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Clawdbot cron tool as reminder alternative]] - rationale - skills/openclaw/apple-reminders/SKILL.md
-- [[Common Commands_2]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[CompleteDelete]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Create Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Date Formats]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Example Clarifying User Intent]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Manage Lists]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Output Formats_1]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[Setup_13]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[View Reminders]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When NOT to Use_2]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[When to Use_3]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[apple-remindersSKILL]] - document - skills/openclaw/apple-reminders/SKILL.md
-- [[remindctl CLI]] - concept - skills/openclaw/apple-reminders/SKILL.md
+- [[10. AppArmorSELinux Policies]] - document - docs/security/security-architecture.md
+- [[11. Linux Capability Dropping]] - document - docs/security/security-architecture.md
+- [[12. User Namespace Isolation]] - document - docs/security/security-architecture.md
+- [[9. seccomp Profiles]] - document - docs/security/security-architecture.md
+- [[Layer 3 Operating System Security (4 Modules)]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +20,9 @@ members: 15
 TABLE source_file, type FROM #community/Apple_Reminders_CLI_remindctl
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
+
+## Top bridge nodes
+- [[Layer 3 Operating System Security (4 Modules)]] - degree 5, connects to 1 community

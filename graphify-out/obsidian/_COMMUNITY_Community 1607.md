@@ -21,7 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_TestEgressTargetExtraction]]
+- 1 edge to [[_COMMUNITY_TestAuth]]
 
 ## Top bridge nodes
 - [[CollabMode]] - degree 3, connects to 1 community

@@ -1,54 +1,48 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
-# AgentShroud Security Value Proposition - Revised
+# AgentShroud Security Value Proposition - REVISED
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[1. Re-enable Seccomp Profiles]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[2. Enable Read-Only Filesystem]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[3. Remove NET_RAW Capability]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[4. Disable mDNSBonjour Broadcasting]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[5. Set DM Policy to Allowlist]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[AgentShroud Security Value Proposition - REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[AgentShroud Security Value Proposition - Revised_1]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Bottom Line (Corrected)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Create scan.sh Script]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Critical Context (What I Missed)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Immediate Action Plan (Phase 3A - Completion)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Immediate Next Steps (This Session)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[NOTHING is over-engineered. Everything has a purpose.]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[OpenSCAP & IEC 62443 Compliance - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 1 Fix Broken Security (CRITICAL)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 2 Add OpenSCAP Scanning (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 3 Create IEC 62443 Compliance Matrix (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Priority 4 Create Security Verification Script (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Read-Only Filesystem - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Revised Assessment Nothing is Over-Engineered]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Revised Threat Model]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[SECURITY_VALUE_PROPOSITION_REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 1 Multi-User Bot Access]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 2 External Hosting (AWSGCP)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 3 Prompt Injection → System Compromise]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Scenario 4 Supply Chain Attack (Malicious Skill)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Seccomp Profiles - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[This is NOT a Personal Tool]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[Ultra-Conservative Credential Policy - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
-- [[What's Actually Over-Engineered (Revised Answer)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Build (url, body, headers) for a POST to the gateway op-proxy.      Mirrors emai]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Build the Atlassian Document Format (ADF) body for POST ...comment.      The RE]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Build the REST v3 add-comment URL against the cloud-id gateway.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Compose the human-readable weekly summary posted as the comment.      - commits]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Extract SCRUM-n keys mentioned in commit subjects.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Fetch one secret field from the gateway op-proxy. Returns the value._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[GET and return (status_code, response_text). HTTPError is treated as a     norma]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[POST and return (status_code, response_text). Raises urllib errors up.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[POST the ADF comment to Jira with Basic auth. Returns (status, text).]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Resolve a site domain to its Atlassian cloud ID via the public,     unauthentica_1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Return 'shorthash subject' lines for commits in the last 7 days.      Degrades t]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Return the HTTP Basic auth header value base64(emailtoken)._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[Unauthenticated site-to-cloud-ID discovery URL._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
+- [[_adf_paragraph()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[_git_commits_last_week()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[_http_get()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[_http_post_json()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_basic_auth_header()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_comment_payload()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_comment_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_op_proxy_request()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_tenant_info_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[build_weekly_summary()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[datetime]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[extract_scrum_items()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[fetch_op_secret()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[jira_weekly_review.py]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[post_comment()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[resolve_cloud_id()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[run()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
 
 ## Live Query (requires Dataview plugin)
 
 ```dataview
-TABLE source_file, type FROM #community/AgentShroud_Security_Value_Proposition_-_Revised
+TABLE source_file, type FROM #community/AgentShroud_Security_Value_Proposition_-_REVISED
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
-- 1 edge to [[_COMMUNITY_docsREADME]]
-
-## Top bridge nodes
-- [[AgentShroud Security Value Proposition - Revised_1]] - degree 9, connects to 2 communities

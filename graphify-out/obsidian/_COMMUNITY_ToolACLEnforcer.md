@@ -1,118 +1,93 @@
 ---
 type: community
-members: 105
+members: 80
 ---
 
 # ToolACLEnforcer
 
-**Members:** 105 nodes
+**Members:** 80 nodes
 
 ## Members
-- [[dot-_can_use_tool_impl()]] - code - gateway/security/tool_acl.py
-- [[dot-_get_group_tool_allowlist()]] - code - gateway/security/tool_acl.py
-- [[dot-_get_role()]] - code - gateway/security/tool_acl.py
-- [[dot-can_use_tool()_1]] - code - gateway/security/tool_acl.py
-- [[dot-can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
-- [[dot-can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
-- [[dot-check_tool_rate_limit()]] - code - gateway/security/tool_acl.py
-- [[dot-get_allowed_tools()]] - code - gateway/security/tool_acl.py
-- [[dot-get_denial_counts()]] - code - gateway/security/tool_acl.py
-- [[dot-get_denied_tools()]] - code - gateway/security/tool_acl.py
-- [[dot-get_next_trust_level()]] - code - gateway/security/progressive_trust_config.py
-- [[dot-get_previous_trust_level()]] - code - gateway/security/progressive_trust_config.py
-- [[dot-get_trust_level_order()]] - code - gateway/security/progressive_trust_config.py
-- [[dot-is_tool_allowed()_1]] - code - gateway/security/progressive_trust_config.py
-- [[dot-test_default_mode_is_enforce()_3]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_default_penalties_cover_all_violation_types()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_demotion_recorded_in_history()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_enforce_mode_blocks()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_enforcer_without_trust_manager_unchanged()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_everything_else_fails_closed_to_enforce()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_full_level_wildcard_allows_everything()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_get_trust_respects_stored_ceiling()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_is_tool_allowed_per_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_is_tool_allowed_returns_none_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_is_tool_allowed_wildcard()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_level_order()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_mapping_is_bijective_and_total()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_monitor_mode_logs_but_does_not_block_via_trust_gate()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_monitor_mode_still_allows_permitted_tools()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_monitor_token_resolves_monitor()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_next_and_previous_levels()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_no_rbac_allows_read()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_no_rbac_defaults_to_viewer()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_non_severe_typed_violation_does_not_force_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_promotion_granted_once_thresholds_met()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_renamed_rungs_map_correctly()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_score_alone_cannot_promote_with_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_score_alone_promotes_without_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_severe_violation_forces_demotion()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_tool_allowed_at_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_tool_denied_above_level()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_trust_deny_wins_over_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_typed_penalty_from_config()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unknown_tool_falls_through_to_acl()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unknown_tool_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_unregistered_agent_returns_none()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_untyped_violation_uses_legacy_points()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[dot-test_vouching_required_for_top_rung()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[A ladder with thresholds small enough for unit tests.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Authorize a tool call, refusing owner elevation over an unverified origin. WHY…]] - rationale - gateway/security/tool_acl.py
-- [[Check if a tool is allowed for the given trust level.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Check whether user_id may invoke the named tool. Returns (allowed bool,…]] - rationale - gateway/security/tool_acl.py
-- [[Check whether user_id may invoke tool_name when acting inside a group…]] - rationale - gateway/security/tool_acl.py
-- [[Collect additional tools granted to the user via their group memberships.]] - rationale - gateway/security/tool_acl.py
-- [[Configuration for the progressive trust system.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Enforces tool-level access control based on user role and group membership.…]] - rationale - gateway/security/tool_acl.py
-- [[Enum_26]] - code
-- [[Fail-closed resolver for the enforcement-mode env var (SCRUM-78). Returns…]] - rationale - gateway/security/progressive_trust_config.py
-- [[First-ever unit tests for the config object itself.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Get the next trust level for promotion, or None if already at max.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Get the previous trust level for demotion, or None if already at min.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Get trust levels in ascending order.]] - rationale - gateway/security/progressive_trust_config.py
-- [[High score with too few interactions must NOT climb the ladder.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[MALICIOUS_INTENT drops a level even when the score would not.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[ProgressiveTrustConfig]] - code - gateway/security/progressive_trust_config.py
-- [[ProgressiveTrustConfig → TrustManager integration tests. The trust ladder…]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[PromotionThreshold]] - code - gateway/security/progressive_trust_config.py
-- [[Public entry — records the decision for the SOC heat-map (SCRUM-80), then…_1]] - rationale - gateway/security/tool_acl.py
-- [[Return True if the user is within rate limits for the given tool. Side-effect…]] - rationale - gateway/security/tool_acl.py
-- [[Return per-user tool denial counts since last restart (V9-2 SOC correlation).]] - rationale - gateway/security/tool_acl.py
-- [[Return the list of tools the user is allowed to use (union of all sets).]] - rationale - gateway/security/tool_acl.py
-- [[Return tools explicitly denied for this user.]] - rationale - gateway/security/tool_acl.py
-- [[SCRUM-78 — operational monitor↔enforce lever.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[SCRUM-78 — the env-var resolver must fail CLOSED (enforce).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Seed stored scorelevel directly (same technique lifespan.py uses).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Stored level is the promotion ceiling when the ladder is active.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[TestBackwardCompat]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnforcementMode]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnforcementModeResolver]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestEnumMapping]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestGatedPromotion]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestNoRBACConfig]] - code - gateway/tests/test_tool_acl.py
-- [[TestProgressiveTrustConfigUnit]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolACLComposition]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestToolGating]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[TestTypedViolations]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[Threshold for promoting to a trust level.]] - rationale - gateway/security/progressive_trust_config.py
-- [[ToolACLEnforcer]] - code - gateway/security/tool_acl.py
-- [[Tools outside the ladder vocabulary get no opinion (ACL decides).]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Trust levels from untrusted to verified.]] - rationale - gateway/security/progressive_trust_config.py
-- [[TrustLevel_1]] - code - gateway/security/progressive_trust_config.py
-- [[TrustManager WITHOUT a progressive config must behave exactly as before.]] - rationale - gateway/tests/test_progressive_trust_integration.py
-- [[Types of security violations.]] - rationale - gateway/security/progressive_trust_config.py
-- [[Unambiguous malicious intent — immediate demotion, not a slow decay.]] - rationale - gateway/tests/test_a2a_trust_scoring.py
-- [[ViolationType]] - code - gateway/security/progressive_trust_config.py
-- [[_fast_ladder()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_make_tm()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[_set_state()]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[progressive_trust_config.py]] - code - gateway/security/progressive_trust_config.py
-- [[resolve_enforcement_mode()]] - code - gateway/security/progressive_trust_config.py
-- [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_ssrf_callback_penalty_matches_malicious_intent_tier()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_a2a_task_ownership_violation_has_a_configured_penalty_heavier_than_generic_policy()]] - code - gateway/tests/test_a2a_trust_scoring.py
-- [[test_progressive_trust_integration.py]] - code - gateway/tests/test_progressive_trust_integration.py
-- [[trust_manager.py]] - code - gateway/security/trust_manager.py
+- [[.__init__()_176]] - code - gateway/tests/test_egress_filter.py
+- [[.log_event()_2]] - code - gateway/tests/test_egress_filter.py
+- [[.test_agent_specific_policy()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allow_is_not_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_cidr()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_passes()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_domain_still_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowed_ip()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_allowlisted_domain_still_prompts_when_approval_all_enabled()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_attempt_fields()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_bare_hostname()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_denied_domain_overrides_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_has_details()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_deny_is_persisted_to_audit_store()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_emits_egress_event_to_event_bus()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_full_url()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_host_port_format()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_ipv4_mapped_ipv6_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_localhost_hostname_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_filters_by_agent()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_records_attempts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_log_size_limit()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_port_not_allowed()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_allowed_if_in_policy_allowlist()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_private_ip_blocked_ssrf()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_stats_counts()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_allowed_when_approved()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unknown_domain_denied_when_denied()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_allowed_in_monitor()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_unlisted_domain_blocked()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_does_not_match_deep_subdomain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_matches_base_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[.test_wildcard_one_level()]] - code - gateway/tests/test_egress_filter.py
+- [[A domain with an active timed approval should be allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[An expired timed approval should be evicted and the domain denied.]] - rationale - gateway/tests/test_egress_filter.py
+- [[ApprovalResult]] - code - gateway/security/egress_approval.py
+- [[CIDR in policy allowlist should match.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Create an EgressFilter with a simple config.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressAction]] - code - gateway/security/egress_filter.py
+- [[EgressAttempt stores the right fields.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter_2]] - code - gateway/tests/test_egress_filter.py
+- [[EgressFilter correctly parses URLs, hostport, and bare hostnames.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in enforce mode should block unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter in monitor mode should allow but log unlisted destinations.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must NOT notify when domain is allowed.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter must call notifier when blocking an unknown domain.]] - rationale - gateway/tests/test_egress_filter.py
+- [[EgressFilter records attempts and provides stats.]] - rationale - gateway/tests/test_egress_filter.py
+- [[FakeAuditStore]] - code - gateway/tests/test_egress_filter.py
+- [[IP allowlist and private-IP SSRF protection.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Interactive egress approval flow (allow once  deny).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Only DENY decisions are persisted to the tamper-evident audit store.      ALLOW]] - rationale - gateway/tests/test_egress_filter.py
+- [[Per-agent policies override the default.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs are blocked by default to prevent SSRF.]] - rationale - gateway/tests/test_egress_filter.py
+- [[Private IPs pass if explicitly in the EgressPolicy allowlist (SSRF check).]] - rationale - gateway/tests/test_egress_filter.py
+- [[Result of an approval request.]] - rationale - gateway/security/egress_approval.py
+- [[TestAuditStorePersistence]] - code - gateway/tests/test_egress_filter.py
+- [[TestEgressAttempt]] - code - gateway/tests/test_egress_filter.py
+- [[TestEnforceMode]] - code - gateway/tests/test_egress_filter.py
+- [[TestIPRules]] - code - gateway/tests/test_egress_filter.py
+- [[TestInteractiveApproval]] - code - gateway/tests/test_egress_filter.py
+- [[TestLogging]] - code - gateway/tests/test_egress_filter.py
+- [[TestMonitorMode_2]] - code - gateway/tests/test_egress_filter.py
+- [[TestPerAgentPolicy]] - code - gateway/tests/test_egress_filter.py
+- [[TestURLParsing]] - code - gateway/tests/test_egress_filter.py
+- [[Timed approval for one domain must not allow other domains.]] - rationale - gateway/tests/test_egress_filter.py
+- [[_make_deny_all_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[_make_filter()]] - code - gateway/tests/test_egress_filter.py
+- [[egress_filter.py]] - code - gateway/security/egress_filter.py
+- [[flush_notifications with no notifier set should not crash.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval should purge expired entries on each call.]] - rationale - gateway/tests/test_egress_filter.py
+- [[grant_timed_approval with a malformed date should not raise or store anything.]] - rationale - gateway/tests/test_egress_filter.py
+- [[test_egress_filter.py]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_flush_without_notifier()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_no_notification_on_allow()]] - code - gateway/tests/test_egress_filter.py
+- [[test_egress_filter_notifies_on_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_allows_domain()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_cleans_stale_entries()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_does_not_affect_other_domains()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_expired_falls_back_to_deny()]] - code - gateway/tests/test_egress_filter.py
+- [[test_grant_timed_approval_invalid_iso_is_ignored()]] - code - gateway/tests/test_egress_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -122,28 +97,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_TrustLevel]]
-- 14 edges to [[_COMMUNITY_test_tool_acl.py]]
-- 13 edges to [[_COMMUNITY_A2APolicyConfig]]
-- 8 edges to [[_COMMUNITY_TrustManager]]
-- 7 edges to [[_COMMUNITY_lifespan.py]]
-- 5 edges to [[_COMMUNITY_test_module_stats.py]]
-- 4 edges to [[_COMMUNITY_GroupRoleResolver]]
-- 4 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 2 edges to [[_COMMUNITY_A2AProxy]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_SecurityPipeline]]
-- 1 edge to [[_COMMUNITY_Role]]
-- 1 edge to [[_COMMUNITY_ContainerSnapshot]]
+- 42 edges to [[_COMMUNITY_SSHProxy]]
+- 29 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 13 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 4 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 4 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 3 edges to [[_COMMUNITY_TeamsConfig]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Policy - Final Decision]]
+- 2 edges to [[_COMMUNITY_EgressFilter]]
+- 2 edges to [[_COMMUNITY_forward.py]]
+- 2 edges to [[_COMMUNITY_chatbotmain.py]]
+- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
 - 1 edge to [[_COMMUNITY_RBACConfig]]
-- 1 edge to [[_COMMUNITY_test_e2e_watchtower.py]]
-- 1 edge to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_test_redteam_probes.py]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
+- 1 edge to [[_COMMUNITY_troubleshooting]]
+- 1 edge to [[_COMMUNITY_test_security_audit.py]]
+- 1 edge to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_AuditExporter]]
+- 1 edge to [[_COMMUNITY_TestSSRFDetection]]
+- 1 edge to [[_COMMUNITY_TestOriginAwareAuthorization]]
 
 ## Top bridge nodes
-- [[trust_manager.py]] - degree 24, connects to 12 communities
-- [[ViolationType]] - degree 18, connects to 6 communities
-- [[ToolACLEnforcer]] - degree 44, connects to 5 communities
-- [[ProgressiveTrustConfig]] - degree 24, connects to 4 communities
-- [[_make_tm()]] - degree 24, connects to 2 communities
+- [[EgressAction]] - degree 37, connects to 13 communities
+- [[ApprovalResult]] - degree 20, connects to 6 communities
+- [[egress_filter.py]] - degree 8, connects to 6 communities
+- [[EgressFilter_2]] - degree 21, connects to 3 communities
+- [[TestEnforceMode]] - degree 15, connects to 3 communities

@@ -1,26 +1,15 @@
 ---
 type: community
-members: 13
+members: 2
 ---
 
 # Technical Illustrator (i-ti)
 
-**Members:** 13 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-agentsskillsi-tiREADME]] - document - .agents/skills/i-ti/README.md
-- [[Mindmap Architect (MM)]] - document - .agents/skills/i-mm/SKILL.md
-- [[Purpose_189]] - document - .agents/skills/i-ti/README.md
-- [[Purpose_190]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[Related Skills_128]] - document - .agents/skills/i-ti/README.md
-- [[Related Skills_129]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[Technical Illustrator (TI)_1]] - document - .agents/skills/i-ti/README.md
-- [[Technical Illustrator (TI)_2]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[Technical Illustrator (i-ti)]] - document - .agents/skills/i-ti/SKILL.md
-- [[Technical Writing (i-tw)]] - document - .agents/skills/i-tw/SKILL.md
-- [[Usage_141]] - document - .agents/skills/i-ti/README.md
-- [[Usage_142]] - document - docker/config/hermes/skills/i-ti/README.md
-- [[hermesskillsi-tiREADME]] - document - docker/config/hermes/skills/i-ti/README.md
+- [[run-integration.sh]] - code - scripts/testing/run-integration.sh
+- [[run-integration.sh script]] - code - scripts/testing/run-integration.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +17,3 @@ members: 13
 TABLE source_file, type FROM #community/Technical_Illustrator_i-ti
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-
-## Top bridge nodes
-- [[Technical Illustrator (i-ti)]] - degree 10, connects to 2 communities

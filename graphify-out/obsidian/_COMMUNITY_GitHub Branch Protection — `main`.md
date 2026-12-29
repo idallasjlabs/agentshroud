@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # GitHub Branch Protection — `main`
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[BRANCH_PROTECTION]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[GitHub Branch Protection — `main`]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[Local Enforcement (already active)]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[Required Settings]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[Required Status Checks]] - document - docs/governance/BRANCH_PROTECTION.md
-- [[Verification_3]] - document - docs/governance/BRANCH_PROTECTION.md
+- [[__init__.py_3]] - code - gateway/cli/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

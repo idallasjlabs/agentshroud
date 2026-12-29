@@ -23,8 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 768]]
-- 1 edge to [[_COMMUNITY_Community 1199]]
+- 1 edge to [[_COMMUNITY_1. GitHub MCP Authentication Reset]]
+- 1 edge to [[_COMMUNITY_Available MCP Servers]]
 
 ## Top bridge nodes
 - [[PHASE 1 SECURITY FIX (CURRENT PRIORITY)]] - degree 7, connects to 2 communities

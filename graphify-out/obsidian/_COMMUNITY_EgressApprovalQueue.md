@@ -1,41 +1,131 @@
 ---
 type: community
-members: 28
+members: 118
 ---
 
 # EgressApprovalQueue
 
-**Members:** 28 nodes
+**Members:** 118 nodes
 
 ## Members
-- [[dot-_rule_to_dict()]] - code - gateway/security/egress_approval.py
-- [[dot-_save_rules()]] - code - gateway/security/egress_approval.py
-- [[dot-assess_risk()]] - code - gateway/security/egress_approval.py
-- [[dot-cleanup_expired()_1]] - code - gateway/security/egress_approval.py
-- [[dot-get_all_rules()]] - code - gateway/security/egress_approval.py
-- [[dot-get_decision_log()]] - code - gateway/security/egress_approval.py
-- [[dot-get_emergency_status()]] - code - gateway/security/egress_approval.py
-- [[dot-get_pending_requests()]] - code - gateway/security/egress_approval.py
-- [[dot-log_external_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-remove_rule()]] - code - gateway/security/egress_approval.py
-- [[dot-revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-set_emergency_block_all()]] - code - gateway/security/egress_approval.py
-- [[dot-set_event_bus()_2]] - code - gateway/security/egress_approval.py
-- [[Assess risk level for a domainport combination. Returns RiskLevel.GREEN…]] - rationale - gateway/security/egress_approval.py
-- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
-- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
-- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
-- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
-- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
-- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).…]] - rationale - gateway/security/egress_approval.py
-- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
-- [[Remove an egress rule. Args domain Domain to remove rule for Returns True if…]] - rationale - gateway/security/egress_approval.py
-- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
-- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
-- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
-- [[Thread-safe asyncio queue for managing egress approval requests. Features -…]] - rationale - gateway/security/egress_approval.py
+- [[.__init__()_116]] - code - gateway/security/outbound_filter.py
+- [[._classify_response_risk()]] - code - gateway/security/outbound_filter.py
+- [[._compile_patterns()_1]] - code - gateway/security/outbound_filter.py
+- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[._is_allowed_for_trust()]] - code - gateway/security/outbound_filter.py
+- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[.filter_response()]] - code - gateway/security/outbound_filter.py
+- [[.get_stats()_17]] - code - gateway/security/outbound_filter.py
+- [[.setup_method()_17]] - code - gateway/tests/test_outbound_filter.py
+- [[.setup_method()_18]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_admin_private_service_data_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_agentshroud_name_not_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_case_insensitive()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_category_is_operational()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_code_block_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_collaborator_name_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_comprehensive_attack_scenarios()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_custom_patterns()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_edge_cases()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_initialization_default()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_initialization_with_config()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_internal_url_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_mcp_tool_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_monitor_mode()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_multiple_categories()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_operational_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_partial_xml_tool_tag_is_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_pattern_overlaps()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_private_ip_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_redaction_applied()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_risk_classification()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_security_architecture_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_stats()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_tailnet_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_tailscale_hostname_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_trust_level_overrides()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_workspace_internal_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
+- [[Admin-private service references should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[AgentShroud brand name must pass through unredacted (Fix C).]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Any_58]] - code - gateway/security/outbound_filter.py
+- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
+- [[Check if a disclosure category is permitted for the user's trust level.]] - rationale - gateway/security/outbound_filter.py
+- [[Classify the risk level of a response based on info disclosure density.]] - rationale - gateway/security/outbound_filter.py
+- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
+- [[Filter agent response for sensitive information disclosure.          Args]] - rationale - gateway/security/outbound_filter.py
+- [[FilterMatch]] - code - gateway/security/outbound_filter.py
+- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
+- [[InfoCategory]] - code - gateway/security/outbound_filter.py
+- [[Initialize the outbound information filter.          Args             config C]] - rationale - gateway/security/outbound_filter.py
+- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Known collaborator names should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Main outbound information filtering engine.      Uses compiled regex patterns to]] - rationale - gateway/security/outbound_filter.py
+- [[Matched text is replaced with RESPONSE_FILTERED.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[OutboundInfoFilter]] - code - gateway/security/outbound_filter.py
+- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is in the OPERATIONAL category.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Set up test fixtures.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Split-fragment XML tags must still be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test adding custom filter patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test against realistic attack scenarios.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test edge cases and boundary conditions.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter initializes with custom configuration.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter initializes with default configuration.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter statistics.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filtering with multiple information categories.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test handling of overlapping patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test response risk level classification.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test suite for the outbound information filter.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that Tailscale hostnames are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that Telegram user IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that common English words are not filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that credential paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that function_calls XML blocks are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that internal URLs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that internal file paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that monitor mode logs but doesn't redact.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that private IP addresses are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that security module references are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that sensitive MCP tool names are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that tailnet IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that trust level overrides work correctly.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
+- [[TestIntegration]] - code - gateway/tests/test_outbound_filter.py
+- [[TestOutboundInfoFilter]] - code - gateway/tests/test_outbound_filter.py
+- [[Workspace runtime paths should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
+- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +135,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EgressRule]]
-- 6 edges to [[_COMMUNITY_EgressScope]]
-- 5 edges to [[_COMMUNITY_ApprovalMode]]
-- 2 edges to [[_COMMUNITY_fixture]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_asyncio_6]]
-- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
-- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 13 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 2 edges to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[EgressApprovalQueue]] - degree 32, connects to 7 communities
-- [[dot-_save_rules()]] - degree 9, connects to 2 communities
-- [[dot-_rule_to_dict()]] - degree 4, connects to 2 communities
-- [[dot-assess_risk()]] - degree 4, connects to 1 community
+- [[OutboundInfoFilter]] - degree 34, connects to 4 communities
+- [[outbound_filter.py]] - degree 5, connects to 2 communities
+- [[InfoCategory]] - degree 8, connects to 1 community
+- [[.filter_response()]] - degree 6, connects to 1 community

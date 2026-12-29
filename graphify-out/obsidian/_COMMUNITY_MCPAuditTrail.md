@@ -1,47 +1,39 @@
 ---
 type: community
-members: 34
+members: 26
 ---
 
 # MCPAuditTrail
 
-**Members:** 34 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-__init__()_97]] - code - gateway/proxy/mcp_audit.py
-- [[dot-__len__()_1]] - code - gateway/proxy/mcp_audit.py
-- [[dot-_compute_chain_hash()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-entries()_1]] - code - gateway/proxy/mcp_audit.py
-- [[dot-generate_report()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-get_blocked_entries()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-get_entries_for_agent()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-get_entries_for_server()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-get_entries_for_tool()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-get_failed_entries()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-last_hash()_1]] - code - gateway/proxy/mcp_audit.py
-- [[dot-log_tool_call()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-log_tool_result()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-start_call()]] - code - gateway/proxy/mcp_audit.py
-- [[dot-test_default_window_is_10k()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_report_total_reflects_all_appended()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_tamper_in_retained_window_detected()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_verify_chain_valid_after_wrap()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_window_capped_at_max_entries()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-total_appended()_1]] - code - gateway/proxy/mcp_audit.py
-- [[dot-verify_chain()_1]] - code - gateway/proxy/mcp_audit.py
-- [[A single MCP tool call audit entry.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Any_29]] - code
-- [[Audit trail for MCP tool calls, integrated with SHA-256 hash chain.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Compute hash chain values. Returns (content_hash, chain_hash).]] - rationale - gateway/proxy/mcp_audit.py
-- [[Generate an MCP audit report summary.]] - rationale - gateway/proxy/mcp_audit.py
-- [[In-memory MCP audit window must be bounded (mirrors AuditChain).]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Log an incoming MCP tool result.]] - rationale - gateway/proxy/mcp_audit.py
-- [[Log an outgoing MCP tool call.]] - rationale - gateway/proxy/mcp_audit.py
-- [[MCPAuditEntry]] - code - gateway/proxy/mcp_audit.py
-- [[MCPAuditTrail]] - code - gateway/proxy/mcp_audit.py
-- [[Record the start time of a tool call for duration tracking.]] - rationale - gateway/proxy/mcp_audit.py
-- [[TestAuditTrailBounded]] - code - gateway/tests/test_mcp_proxy.py
-- [[Verify integrity of the retained MCP audit hash-chain window. Anchors at the…]] - rationale - gateway/proxy/mcp_audit.py
+- [[.__init__()_61]] - code - gateway/runtime/docker_engine.py
+- [[._cmd()_1]] - code - gateway/runtime/docker_engine.py
+- [[.build()_1]] - code - gateway/runtime/docker_engine.py
+- [[.compose_down()_1]] - code - gateway/runtime/docker_engine.py
+- [[.compose_up()_1]] - code - gateway/runtime/docker_engine.py
+- [[.exec()_1]] - code - gateway/runtime/docker_engine.py
+- [[.health_check()_3]] - code - gateway/runtime/docker_engine.py
+- [[.inspect()_1]] - code - gateway/runtime/docker_engine.py
+- [[.logs()_1]] - code - gateway/runtime/docker_engine.py
+- [[.network_create()_1]] - code - gateway/runtime/docker_engine.py
+- [[.network_rm()_1]] - code - gateway/runtime/docker_engine.py
+- [[.pause()_1]] - code - gateway/runtime/docker_engine.py
+- [[.ps()_1]] - code - gateway/runtime/docker_engine.py
+- [[.pull()_1]] - code - gateway/runtime/docker_engine.py
+- [[.push()_1]] - code - gateway/runtime/docker_engine.py
+- [[.rm()_1]] - code - gateway/runtime/docker_engine.py
+- [[.run()_7]] - code - gateway/runtime/docker_engine.py
+- [[.stop()_6]] - code - gateway/runtime/docker_engine.py
+- [[.unpause()_1]] - code - gateway/runtime/docker_engine.py
+- [[.volume_create()_1]] - code - gateway/runtime/docker_engine.py
+- [[.volume_rm()_1]] - code - gateway/runtime/docker_engine.py
+- [[Any_36]] - code - gateway/runtime/docker_engine.py
+- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
+- [[ContainerEngine_1]] - code
+- [[ContainerInfo_1]] - code - gateway/runtime/docker_engine.py
+- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,11 +43,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 3 edges to [[_COMMUNITY_MCPToolCall]]
-- 1 edge to [[_COMMUNITY_make_proxy]]
+- 8 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_PermissionLevel]]
+- 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 2 edges to [[_COMMUNITY_Phase 3 Requirements Working Chat Container]]
+- 1 edge to [[_COMMUNITY_PodmanEngine]]
+- 1 edge to [[_COMMUNITY_run_test()]]
+- 1 edge to [[_COMMUNITY_UserSession]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPersistence]]
+- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 1 edge to [[_COMMUNITY__sync()]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
+- 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
 
 ## Top bridge nodes
-- [[MCPAuditTrail]] - degree 36, connects to 3 communities
-- [[MCPAuditEntry]] - degree 11, connects to 1 community
-- [[TestAuditTrailBounded]] - degree 8, connects to 1 community
+- [[DockerEngine]] - degree 41, connects to 11 communities
+- [[ContainerEngine_1]] - degree 3, connects to 2 communities
+- [[ContainerInfo_1]] - degree 3, connects to 2 communities
+- [[Any_36]] - degree 3, connects to 2 communities

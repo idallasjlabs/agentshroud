@@ -1,82 +1,85 @@
 ---
 type: community
-members: 69
+members: 72
 ---
 
 # GroupRoleResolver
 
-**Members:** 69 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[dot-__init__()_147]] - code - gateway/security/group_rbac.py
-- [[dot-can_use_high_risk()]] - code - gateway/security/group_rbac.py
-- [[dot-get_all_roles()]] - code - gateway/security/group_rbac.py
-- [[dot-get_role()]] - code - gateway/security/group_rbac.py
-- [[dot-is_high_risk_tool()]] - code - gateway/security/group_rbac.py
-- [[dot-is_member_or_higher()]] - code - gateway/security/group_rbac.py
-- [[dot-is_owner()_1]] - code - gateway/security/group_rbac.py
-- [[dot-rank()]] - code - gateway/security/group_rbac.py
-- [[dot-remove_role()]] - code - gateway/security/group_rbac.py
-- [[dot-set_role()]] - code - gateway/security/group_rbac.py
-- [[dot-test_can_use_high_risk_member()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_can_use_high_risk_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_can_use_high_risk_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_get_all_roles_empty_for_unknown_group()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_get_all_roles_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_get_all_roles_returns_all_entries()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_get_role_invalid_string_defaults_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_is_member_or_higher_false_for_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_is_member_or_higher_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_is_member_or_higher_for_owner()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_is_owner_false_for_member()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_is_owner_true()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_owner_allowed_all_tools_in_group()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_owner_unrestricted_matches_dm_behavior()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_rank_member_middle()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_rank_owner_highest()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_rank_readonly_lowest()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_remove_role_falls_back_to_readonly()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_remove_role_noop_for_missing_user()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_set_role_creates_new_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[dot-test_set_role_updates_existing_entry()]] - code - gateway/tests/test_group_rbac.py
-- [[An invalid role string in the map falls back to READ_ONLY.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Enum_25]] - code
-- [[Group-context RBAC — per-member role resolution for Telegram group workspaces.…]] - rationale - gateway/security/group_rbac.py
-- [[GroupRole]] - code - gateway/security/group_rbac.py
-- [[GroupRoleResolver]] - code - gateway/security/group_rbac.py
-- [[Numeric rank for comparison — higher is more privileged.]] - rationale - gateway/security/group_rbac.py
-- [[Owner group-context check must match standard can_use_tool result.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Owner is allowed ALL tools in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Owner must have unrestricted access even in group context.]] - rationale - gateway/tests/test_group_rbac.py
-- [[Per-group roles for Telegram group workspace members. Hierarchy (highest to…]] - rationale - gateway/security/group_rbac.py
-- [[Per-tool call rate limit configuration.]] - rationale - gateway/security/tool_acl.py
-- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
-- [[Resolve per-group roles for Telegram group workspace members. Args…]] - rationale - gateway/security/group_rbac.py
-- [[Return True if the tool is classified as high-risk. High-risk tools require…]] - rationale - gateway/security/group_rbac.py
-- [[Return True if this role is permitted to REQUEST high-risk tools. OWNER…]] - rationale - gateway/security/group_rbac.py
-- [[Return True if user_id is at least a member (member or owner).]] - rationale - gateway/security/group_rbac.py
-- [[Return True if user_id is the owner in group_chat_id.]] - rationale - gateway/security/group_rbac.py
-- [[Return all user→role mappings for a group.]] - rationale - gateway/security/group_rbac.py
-- [[Return the GroupRole for user_id in group_chat_id. Returns GroupRole.READ_ONLY…]] - rationale - gateway/security/group_rbac.py
-- [[Set or update the role for a user in a specific group.]] - rationale - gateway/security/group_rbac.py
-- [[TDD — Workstream A (v1.2.0) Per-member RBAC in group context. Tests that -…]] - rationale - gateway/tests/test_group_rbac.py
-- [[Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.]] - rationale - gateway/tests/test_group_rbac.py
-- [[TestGroupRoleProperties]] - code - gateway/tests/test_group_rbac.py
-- [[TestOwnerGroupContext]] - code - gateway/tests/test_group_rbac.py
-- [[Tool-Level Access Control (v0.9.0 Tranche 2) Enforces per-user, per-group tool…]] - rationale - gateway/security/tool_acl.py
-- [[ToolRateLimit]] - code - gateway/security/tool_acl.py
-- [[acl_config()]] - code - gateway/tests/test_group_rbac.py
-- [[enforcer()_2]] - code - gateway/tests/test_group_rbac.py
-- [[fixture_83]] - code
-- [[get_all_roles with an invalid role string falls back to READ_ONLY per entry.]] - rationale - gateway/tests/test_group_rbac.py
-- [[group_rbac.py]] - code - gateway/security/group_rbac.py
-- [[group_role_resolver()]] - code - gateway/tests/test_group_rbac.py
-- [[rbac()_4]] - code - gateway/tests/test_group_rbac.py
-- [[remove_role on a user not in map is a no-op (no exception).]] - rationale - gateway/tests/test_group_rbac.py
-- [[str_13]] - code
-- [[teams()_2]] - code - gateway/tests/test_group_rbac.py
-- [[test_group_rbac.py]] - code - gateway/tests/test_group_rbac.py
-- [[tool_acl.py]] - code - gateway/security/tool_acl.py
+- [[.test_agent_failed_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_caption_tool_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_block_notice_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_embedded_tool_call_json_is_removed_from_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_form_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_forward_to_telegram_handles_http_error_non_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_forward_to_telegram_returns_http_error_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_is_rewritten_for_json_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_llm_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_error_without_error_keyword_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_hyphen_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_underscore_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_explicit_md_tld_domain_still_queues_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_invalid_host_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_ip_host_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_url_with_percent_encoded_control_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_sanitize_reason_hides_internal_paths()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_timeout_error_is_sanitized_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_plain_no_reply_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Agent timeout prefix variants should also map to retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator outbound HTML codepre markup should be stripped to plain text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Consecutive-dot domains should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Domains containing invalid hostname characters must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider hints without explicit error marker should not trigger rewrit]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Explicitly schemed domains should still queue approvals even for .md ccTLD.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form caption field should be filtered the same as textdraftmessage fields.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload embeddingprovider hints without 'error' should keep original text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload legacy notices should normalize to Protect wording.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload plain NO_REPLY should map to deterministic wait guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form-encoded sendMessage bodies must also be scanned by the pipeline.          R]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[HTTPError JSON payloads should be returned as structured API responses.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck sandbox SKILL.md errors should rewrite when payload uses content fie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck tool-call JSON should be rewritten to friendly status text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Hyphen-separated embedding-provider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[If pipeline crashes, owner messages should still go through.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[If tool-call JSON is embedded in prose, strip JSON block before delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON message field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON message field should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON message field with embeddingprovider hints but no error keyword should rem]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Literal IP targets should not enter interactive domain approval flow.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory provider runtime errors should rewrite when payload uses message field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass message filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type must not bypass form caption leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Non-JSON HTTPError payloads should still produce a safe fallback dict.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Non-domain hosts should not queue egress approval requests.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Percent-encoded control bytes should be rejected before queueing approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw model capability errors should be rewritten to actionable guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw timeout errors should be rewritten to deterministic retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Sandbox SKILL.md messages must include healthcheck context before rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestOutboundPipelineIntegration]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests that _filter_outbound calls the full security pipeline.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Timeout rewrites should apply to urlencoded Telegram payloads too.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Underscore-delimited embedding_provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[User-facing block reasons should not expose modules or file paths.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Whitespace in leaked URL should queue approval using first URL token.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,18 +89,121 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_RBACConfig]]
-- 4 edges to [[_COMMUNITY_test_tool_acl.py]]
-- 4 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 4 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_TestGroupRoleResolver]]
-- 1 edge to [[_COMMUNITY_TestMemberGroupContext]]
-- 1 edge to [[_COMMUNITY_TestReadOnlyMemberGroupContext]]
-- 1 edge to [[_COMMUNITY_test_module_stats.py]]
+- 55 edges to [[_COMMUNITY_SlackAPIProxy]]
+- 53 edges to [[_COMMUNITY_asyncio]]
+- 2 edges to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud System Status Report]]
+- 1 edge to [[_COMMUNITY_Community 1175]]
+- 1 edge to [[_COMMUNITY_TestOutputTrustScoring]]
+- 1 edge to [[_COMMUNITY_Key Messaging]]
+- 1 edge to [[_COMMUNITY__skills_reload_impl()]]
+- 1 edge to [[_COMMUNITY_AgentShroud Sequence Diagrams]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorAccess]]
+- 1 edge to [[_COMMUNITY_canary-deploy.sh]]
+- 1 edge to [[_COMMUNITY_Community 2195]]
+- 1 edge to [[_COMMUNITY_VII. v0.8.0 Remediation]]
+- 1 edge to [[_COMMUNITY_TestToolAuthorization]]
+- 1 edge to [[_COMMUNITY_Startup Flow Diagram]]
+- 1 edge to [[_COMMUNITY_deploy-crush.sh — global Crush skill deployment]]
+- 1 edge to [[_COMMUNITY_kaizen Skill (stub)]]
+- 1 edge to [[_COMMUNITY_Hermes Podcast Production Orchestrator README]]
+- 1 edge to [[_COMMUNITY_BROWSER_FETCH_SKILL]]
+- 1 edge to [[_COMMUNITY_11. Current status (v1.2.0)]]
+- 1 edge to [[_COMMUNITY_HeuristicClassifier]]
+- 1 edge to [[_COMMUNITY_TestAccessControl]]
+- 1 edge to [[_COMMUNITY_graphify reference transcribe video and audio]]
+- 1 edge to [[_COMMUNITY_Mode B — Comprehensive review sweep]]
+- 1 edge to [[_COMMUNITY_camsnapSKILL]]
+- 1 edge to [[_COMMUNITY_Community 2152]]
+- 1 edge to [[_COMMUNITY_Community 2282]]
+- 1 edge to [[_COMMUNITY_Community 2302]]
+- 1 edge to [[_COMMUNITY_§5 — Trivy Container Scan Results]]
+- 1 edge to [[_COMMUNITY_AGENTSHROUD_CONFIG]]
+- 1 edge to [[_COMMUNITY_Available MCP Servers]]
+- 1 edge to [[_COMMUNITY_.__init__()]]
+- 1 edge to [[_COMMUNITY_TestParserAndCommandResolution]]
+- 1 edge to [[_COMMUNITY_aiosqlite]]
+- 1 edge to [[_COMMUNITY_test_telegram_executor.py]]
+- 1 edge to [[_COMMUNITY_TestSpawnAuthorization]]
+- 1 edge to [[_COMMUNITY_active]]
+- 1 edge to [[_COMMUNITY_Community 2206]]
+- 1 edge to [[_COMMUNITY_TestComplianceMaths]]
+- 1 edge to [[_COMMUNITY_middleware.py]]
+- 1 edge to [[_COMMUNITY_CVE Triage — Gaps & Development Plan (OpenClaw)]]
+- 1 edge to [[_COMMUNITY_I - Information Disclosure]]
+- 1 edge to [[_COMMUNITY_Community 1300]]
+- 1 edge to [[_COMMUNITY__score_secure_development()]]
+- 1 edge to [[_COMMUNITY_MCP Doctor (MCPM-DOCTOR)]]
+- 1 edge to [[_COMMUNITY_Security Review (SEC)]]
+- 1 edge to [[_COMMUNITY_5. Test Results]]
+- 1 edge to [[_COMMUNITY_Apple Platform Integration]]
+- 1 edge to [[_COMMUNITY_OPENCLAW_DISABLE_HOST_FILESYSTEM]]
+- 1 edge to [[_COMMUNITY_Community 1434]]
+- 1 edge to [[_COMMUNITY_SECTION 9 IMPORTANT NOTES]]
+- 1 edge to [[_COMMUNITY_TestToolAuthorization]]
+- 1 edge to [[_COMMUNITY_Community 1432]]
+- 1 edge to [[_COMMUNITY_DELIVERABLE 3 — v0.8.0 Implementation Items]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorAccess]]
+- 1 edge to [[_COMMUNITY_Claude Code (PRIMARY agent)]]
+- 1 edge to [[_COMMUNITY_Jira Weekly Review]]
+- 1 edge to [[_COMMUNITY_statusline.sh]]
+- 1 edge to [[_COMMUNITY_Press Kit]]
+- 1 edge to [[_COMMUNITY_TestRecommendedConfig]]
+- 1 edge to [[_COMMUNITY_MCP tools available — GitHub (reposPRsissues),]]
+- 1 edge to [[_COMMUNITY_devices.sh]]
+- 1 edge to [[_COMMUNITY_Awesome-List PR Templates]]
+- 1 edge to [[_COMMUNITY_CRITICAL — Must Fix Before Release]]
+- 1 edge to [[_COMMUNITY_HIGH — Should Fix]]
+- 1 edge to [[_COMMUNITY_AgentShroud Config with Tool Risk Tiers (example]]
+- 1 edge to [[_COMMUNITY_API Documentation]]
+- 1 edge to [[_COMMUNITY_TestOpenscapSummary]]
+- 1 edge to [[_COMMUNITY_TestGetSbom]]
+- 1 edge to [[_COMMUNITY_Community 1306]]
+- 1 edge to [[_COMMUNITY_OKE Channel — CPA Exam Prep Dialogue Guidelines]]
+- 1 edge to [[_COMMUNITY_TestTextReaders]]
+- 1 edge to [[_COMMUNITY_Community 1308]]
+- 1 edge to [[_COMMUNITY_8D Root Cause Analysis Skill]]
+- 1 edge to [[_COMMUNITY_Voice Gateway Service]]
+- 1 edge to [[_COMMUNITY_TestAlreadyCheckedUpstreamToday]]
+- 1 edge to [[_COMMUNITY_.test_owner_revoke_command_requires_target_user_]]
+- 1 edge to [[_COMMUNITY_Deliverables]]
+- 1 edge to [[_COMMUNITY_Branding Specialist (BS)]]
+- 1 edge to [[_COMMUNITY_AWS Cloud Management & FinOps]]
+- 1 edge to [[_COMMUNITY_test_canvas_proxy.py]]
+- 1 edge to [[_COMMUNITY_Mode B — Comprehensive review sweep]]
+- 1 edge to [[_COMMUNITY_i-vulcan SKILL.md (Subject Matter Auditor, podca]]
+- 1 edge to [[_COMMUNITY_Red Team Adversarial Tester (SEC-OFFENSE)]]
+- 1 edge to [[_COMMUNITY_bsp_iot_button_create()]]
+- 1 edge to [[_COMMUNITY_TestLifecycle]]
+- 1 edge to [[_COMMUNITY_5. API Key Rotation]]
+- 1 edge to [[_COMMUNITY_.record()]]
+- 1 edge to [[_COMMUNITY_Technical Details]]
+- 1 edge to [[_COMMUNITY_Manual Usage (Current Method)]]
+- 1 edge to [[_COMMUNITY_bsp_iot_button_create()]]
+- 1 edge to [[_COMMUNITY_🎨 Customize Skill Page (Optional)]]
+- 1 edge to [[_COMMUNITY_test-get-credential.sh]]
+- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
+- 1 edge to [[_COMMUNITY_TestEnforcementModeResolver]]
+- 1 edge to [[_COMMUNITY_block_credential_write.sh]]
+- 1 edge to [[_COMMUNITY_Remediation]]
+- 1 edge to [[_COMMUNITY_description of what this does]]
+- 1 edge to [[_COMMUNITY_FY26 Cost Reduction Context]]
+- 1 edge to [[_COMMUNITY_graphify reference GitHub clone and cross-repo]]
+- 1 edge to [[_COMMUNITY_Community 1440]]
+- 1 edge to [[_COMMUNITY_Community 2342]]
+- 1 edge to [[_COMMUNITY_TestClamavSummary]]
+- 1 edge to [[_COMMUNITY_agentshroud-manage.sh]]
+- 1 edge to [[_COMMUNITY_openclaw_triage.sh]]
+- 1 edge to [[_COMMUNITY_launch-instance.sh]]
+- 1 edge to [[_COMMUNITY_Community 2146]]
+- 1 edge to [[_COMMUNITY_TestPeerManagement]]
 
 ## Top bridge nodes
-- [[test_group_rbac.py]] - degree 21, connects to 7 communities
-- [[tool_acl.py]] - degree 13, connects to 5 communities
-- [[GroupRole]] - degree 14, connects to 2 communities
-- [[acl_config()]] - degree 3, connects to 1 community
-- [[enforcer()_2]] - degree 3, connects to 1 community
+- [[TestOutboundPipelineIntegration]] - degree 188, connects to 111 communities
+- [[.test_outbound_owner_exempt_from_fail_closed()]] - degree 4, connects to 2 communities
+- [[.test_form_outbound_pipeline_called_when_available()]] - degree 4, connects to 2 communities
+- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - degree 4, connects to 2 communities
+- [[.test_collaborator_legacy_block_notice_is_normalized_form()]] - degree 4, connects to 2 communities

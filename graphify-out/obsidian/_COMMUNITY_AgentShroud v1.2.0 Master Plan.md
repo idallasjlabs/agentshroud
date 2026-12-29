@@ -1,22 +1,27 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # AgentShroud v1.2.0 Master Plan
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud v1.2.0 Master Plan]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[AgentShroud v1.2.0 — Master Plan]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Cross-cutting branches + PR train]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Open clarifications before coding starts]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Out of scope for v1.2.0]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Tracking + cadence]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Why v1.2.0]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[Workstream D Sync SkillsMCP from ~.llm_settings]] - concept - docs/planning/v1.2/v1.2.0-master-plan.md
-- [[v1.2.0-master-plan]] - document - docs/planning/v1.2/v1.2.0-master-plan.md
+- [[.test_client_secret_is_sealed_at_rest()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_consent_view_shows_vendor_not_client_supplied_text()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_dcr_off_in_profile()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_disabled_vendor_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_redirect_must_be_allowlisted()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_requires_open_enrollment_window()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_vendor_without_redirects_cannot_register()]] - code - gateway/tests/test_edge_oauth.py
+- [[.test_wrong_enrollment_code_and_attempt_limit()]] - code - gateway/tests/test_edge_oauth.py
+- [[TestRegistration]] - code - gateway/tests/test_edge_oauth.py
+- [[_client_info()]] - code - gateway/tests/test_edge_oauth.py
+- [[_pkce()]] - code - gateway/tests/test_edge_oauth.py
+- [[_profile()]] - code - gateway/tests/test_edge_oauth.py
+- [[svc()_1]] - code - gateway/tests/test_edge_oauth.py
+- [[test_edge_oauth.py]] - code - gateway/tests/test_edge_oauth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Workstream D — Sync agentsskillsMCP from `~.llm_settings` into both bots]]
-- 2 edges to [[_COMMUNITY_Workstream B Security Features from Competitive Intel]]
-- 1 edge to [[_COMMUNITY_Workstream C — Full local-model parity for both bots]]
-- 1 edge to [[_COMMUNITY_Workstream E — Blue + red team security scan, both bots]]
-- 1 edge to [[_COMMUNITY_Planning Docs Index (redteam, reviews, recovery, version buckets)]]
-- 1 edge to [[_COMMUNITY_Red Team Assessment v1.2.0]]
+- 9 edges to [[_COMMUNITY_All Dependencies]]
+- 4 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 2 edges to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY__w()]]
+- 1 edge to [[_COMMUNITY_Community 2909]]
 
 ## Top bridge nodes
-- [[AgentShroud v1.2.0 Master Plan]] - degree 14, connects to 4 communities
-- [[AgentShroud v1.2.0 — Master Plan]] - degree 11, connects to 4 communities
+- [[svc()_1]] - degree 7, connects to 4 communities
+- [[TestRegistration]] - degree 10, connects to 2 communities
+- [[_client_info()]] - degree 11, connects to 1 community
+- [[test_edge_oauth.py]] - degree 9, connects to 1 community
+- [[_pkce()]] - degree 4, connects to 1 community

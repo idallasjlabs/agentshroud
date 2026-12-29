@@ -1,46 +1,35 @@
 ---
 type: community
-members: 33
+members: 22
 ---
 
 # Mac App Discovery Skill
 
-**Members:** 33 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[1. System Profiler (most comprehensive single source)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[10. Spotlight Catch-All]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[2. Applications Folders (catch drag-and-drop installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[3. Homebrew (formulae + casks)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[4. Mac App Store (via `mas` CLI)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[5. Setapp Detection]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[6. Package Receipts (direct .pkg installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[7. CLI Tools & Utilities (non-.app installs)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[8. Launch Agents & Daemons (background services)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[9. Browser Extensions (optional but useful)]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[A. `mac_app_catalog.json` — Machine-readable manifest]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[B. `mac_app_catalog.md` — Human-readable catalog]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Discovery Strategy]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Error Handling]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Error Handling_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Future Extensions (for collaborative sharing)]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Future Extensions (for collaborative sharing)_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Mac App Discovery Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Mac App Discovery Skill_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Performance Notes]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[Performance Notes_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Phase 1 — Raw Collection]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Phase 2 — Deduplication & Normalization]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Phase 3 — Categorization]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Phase 4 — Enrichment]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[Phase 5 — Output Generation]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[When to Use This Skill]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[When to Use This Skill_1]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[hermesskillsi-macSKILL]] - document - docker/config/hermes/skills/i-mac/SKILL.md
-- [[i-mac README (macOS System Administrator)]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[mac_app_catalog.json output artifact]] - concept - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[mac_app_catalog.md output artifact]] - concept - docker/config/openclaw/skills/i-mac/SKILL.md
-- [[openclawskillsi-macSKILL]] - document - docker/config/openclaw/skills/i-mac/SKILL.md
+- [[.test_bot_id_filter_matches_bot_image()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_bot_id_filter_unknown_bot_returns_all()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_corrupt_report_file_is_skipped()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_critical_report_status_is_critical()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_each_entry_has_image_key()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_ignores_non_image_prefixed_files()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_list_when_dir_missing()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_empty_when_no_image_reports()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_one_entry_per_report_file()]] - code - gateway/tests/test_scanner_integration.py
+- [[A JSON-corrupt file is silently skipped, others are still returned.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Directory exists but contains only fs scan files — returns .]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Files named trivy-.json (fs scans) are not included.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Path_44]] - code - gateway/tests/test_scanner_integration.py
+- [[Return per-image Trivy scan summaries from saved image reports.      Reads repor]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetTrivyImageSummaries]] - code - gateway/tests/test_scanner_integration.py
+- [[Unknown bot_id with no config match falls through and returns all entries.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[Write a fake image report file in the expected filename format.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[_clean_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_critical_trivy_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[_write_image_report()]] - code - gateway/tests/test_scanner_integration.py
+- [[bot_id + config param restricts results to that bot's image.]] - rationale - gateway/tests/test_scanner_integration.py
+- [[get_trivy_image_summaries()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,10 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_openclawskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection_6]]
+- 7 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 3 edges to [[_COMMUNITY_ControlCenter]]
+- 2 edges to [[_COMMUNITY_app_main.c]]
+- 2 edges to [[_COMMUNITY_.scan()]]
+- 2 edges to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
+- 1 edge to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
 
 ## Top bridge nodes
-- [[Mac App Discovery Skill]] - degree 16, connects to 3 communities
-- [[Mac App Discovery Skill_1]] - degree 7, connects to 1 community
+- [[Path_44]] - degree 18, connects to 5 communities
+- [[get_trivy_image_summaries()]] - degree 13, connects to 3 communities
+- [[_write_image_report()]] - degree 11, connects to 1 community
+- [[_clean_trivy_report()]] - degree 10, connects to 1 community
+- [[TestGetTrivyImageSummaries]] - degree 10, connects to 1 community

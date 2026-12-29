@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # Management Dashboard
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[apiconfig]] - concept - gateway/web/templates/management.html
-- [[apikillswitch{mode}]] - concept - gateway/web/templates/management.html
-- [[apilogs]] - concept - gateway/web/templates/management.html
-- [[apirebuild]] - concept - gateway/web/templates/management.html
-- [[apisecurityreport]] - concept - gateway/web/templates/management.html
-- [[apiservices{name}{action}]] - concept - gateway/web/templates/management.html
-- [[apistatus]] - concept - gateway/web/templates/management.html
-- [[apiupdatesbotopenclaw]] - concept - gateway/web/templates/management.html
-- [[Management Dashboard]] - code - gateway/web/templates/management.html
+- [[trillian (lab host)]] - concept - docker/config/hermes/SOUL.md
 
 ## Live Query (requires Dataview plugin)
 

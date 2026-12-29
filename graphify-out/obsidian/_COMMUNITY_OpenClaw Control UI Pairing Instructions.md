@@ -1,28 +1,15 @@
 ---
 type: community
-members: 15
+members: 2
 ---
 
 # OpenClaw Control UI Pairing Instructions
 
-**Members:** 15 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[After Pairing]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Alternative Auto-Pairing URL]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Cannot save token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Get Token Again]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[OpenClaw Control UI Pairing Instructions]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Security Note_3]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Step 1 Open the Control UI]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Step 2 Open Settings]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Step 3 Enter the Gateway Token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[Troubleshooting_61]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
-- [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Synthetic ids are unique and numbered 1..N in list order for each agent.]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[test_ash_ids_are_unique_and_stable_order()]] - code - gateway/tests/test_agent_cve_registry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_docsREADME]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 
 ## Top bridge nodes
-- [[PAIRING_INSTRUCTIONS]] - degree 2, connects to 1 community
+- [[test_ash_ids_are_unique_and_stable_order()]] - degree 2, connects to 1 community

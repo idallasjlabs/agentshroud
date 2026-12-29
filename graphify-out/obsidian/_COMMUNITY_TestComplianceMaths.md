@@ -1,19 +1,15 @@
 ---
 type: community
-members: 6
+members: 2
 ---
 
 # TestComplianceMaths
 
-**Members:** 6 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_compliance_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_iec_sl_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_weighted_subscore_empty_map()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_weighted_subscore_partial()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComplianceMaths]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[parametrize_8]] - code
+- [[.test_html_parse_mode_preserved_without_redaction_placeholders()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner HTML formatting should preserve parse_mode.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[TestComplianceMaths]] - degree 5, connects to 1 community
+- [[.test_html_parse_mode_preserved_without_redaction_placeholders()]] - degree 4, connects to 3 communities

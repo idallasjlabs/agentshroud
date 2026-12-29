@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # TestScoreRuntimeProtection
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-test_five_running_zero_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_four_running_with_noncritical_findings()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_one_when_not_run()_1]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_two_with_criticals()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreRuntimeProtection]] - code - gateway/tests/test_scorecard_scoring.py
+- [[$id]] - code - config/inbound-edge/schema.json
+- [[$schema]] - code - config/inbound-edge/schema.json
+- [[additionalProperties]] - code - config/inbound-edge/schema.json
+- [[required]] - code - config/inbound-edge/schema.json
+- [[schema.json]] - code - config/inbound-edge/schema.json
+- [[title]] - code - config/inbound-edge/schema.json
+- [[type]] - code - config/inbound-edge/schema.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
+- 1 edge to [[_COMMUNITY_Socrates — Dialogue Architect]]
 
 ## Top bridge nodes
-- [[TestScoreRuntimeProtection]] - degree 5, connects to 1 community
+- [[schema.json]] - degree 7, connects to 1 community

@@ -1,27 +1,44 @@
 ---
 type: community
-members: 14
+members: 31
 ---
 
 # ToolResultSanitizer
 
-**Members:** 14 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[dot-__init__()_235]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-_extract_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-_restore_code_blocks()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-sanitize()_4]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-sanitize_links()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[dot-test_warn_mode()]] - code - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[Enhanced markdown sanitizer with configurable domain allowlist.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Extract code blocks to preserve them during sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Remove or warn about markdown links pointing to non-allowlisted domains.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Restore code blocks after sanitization.]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Sanitize tool result content by filtering markdown links and images. Args…]] - rationale - gateway/security/tool_result_sanitizer_enhanced.py
-- [[Test warn mode that marks but preserves external content.]] - rationale - gateway/tests/test_tool_result_sanitizer_enhanced.py
-- [[ToolResultSanitizer_1]] - code - gateway/security/tool_result_sanitizer_enhanced.py
-- [[replace_code_block()]] - code - gateway/security/tool_result_sanitizer_enhanced.py
+- [[ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in     t]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Freshly-synced advisories must never arrive pre-marked as mitigated —     that r]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes]] - rationale - gateway/tests/test_agent_cve_registry.py
+- [[_hermes_by_title()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_agent_cve_registries_contains_both()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_agent_cve_registries_objects_match_lists()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_agent_cve_registry.py]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_agent_cve_registry_alias_is_openclaw_list()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_agent_cve_registry_alias_nonempty()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_every_security_tool_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_all_cvss_are_numeric()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_all_required_titles_present()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_all_severities_valid()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_all_statuses_valid()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_audited_entries_are_never_dropped()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_auth_entries_use_gateway_auth_gate()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_command_injection_high_severity()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_cve_registry_public_alias()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_symlink_entry_upstream_fix()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_verified_ids_are_never_fabricated()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_hermes_wechat_adapter_fully_mitigated()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_openclaw_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_openclaw_all_severities_valid()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_openclaw_all_statuses_valid()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_security_tool_entries_ghsa_and_cve_ids_well_formed()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_security_tool_entries_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_security_tool_entries_have_valid_status_and_severity()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_security_tool_entries_start_as_under_review_never_pre_claimed_mitigated()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_security_tool_registries_present_in_registries_dict()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[test_wrapped_agent_constant_unchanged()]] - code - gateway/tests/test_agent_cve_registry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +48,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ToolResultSanitizerConfig]]
-- 7 edges to [[_COMMUNITY_dot-_is_domain_allowed]]
-- 2 edges to [[_COMMUNITY_TestToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_dot-setup_method]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
+- 18 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 6 edges to [[_COMMUNITY_test_ptt_state.c]]
+- 6 edges to [[_COMMUNITY_TestFullAccessMiddlewareBypass]]
+- 4 edges to [[_COMMUNITY_OpenClaw cron AgentShroud Daily Check-in (disab]]
+- 3 edges to [[_COMMUNITY_TestInspectorEdgeCases]]
+- 3 edges to [[_COMMUNITY_Skill Mindmap Architect (MM)]]
+- 1 edge to [[_COMMUNITY_OpenClaw Control UI Pairing Instructions]]
+- 1 edge to [[_COMMUNITY_TestTelegramWebhook]]
 
 ## Top bridge nodes
-- [[ToolResultSanitizer_1]] - degree 22, connects to 6 communities
-- [[dot-test_warn_mode()]] - degree 4, connects to 2 communities
-- [[dot-sanitize()_4]] - degree 6, connects to 1 community
-- [[dot-sanitize_links()]] - degree 4, connects to 1 community
-- [[dot-__init__()_235]] - degree 2, connects to 1 community
+- [[test_agent_cve_registry.py]] - degree 69, connects to 8 communities

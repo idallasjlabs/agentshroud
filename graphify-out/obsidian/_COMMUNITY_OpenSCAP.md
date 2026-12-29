@@ -1,25 +1,18 @@
 ---
 type: community
-members: 12
+members: 5
 ---
 
 # OpenSCAP
 
-**Members:** 12 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Configuration_2]] - document - docs/api/integration-guide.md
-- [[Installation in Gateway]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Integration Point]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Integration Testing]] - document - docs/api/integration-guide.md
-- [[Key Commands]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[OpenClaw Integration (Primary Target)]] - document - docs/api/integration-guide.md
-- [[OpenSCAP_1]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Purpose_21]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Related Notes_28]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[Relationship to Other Security Tools]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[What It Checks]] - document - docs/vault/05 - Dependencies/openscap.md
-- [[openscap]] - document - docs/vault/05 - Dependencies/openscap.md
+- [[Append new_entries to AGENT_CVE_REGISTRY (OpenClaw).  Returns count appended.]] - rationale - scripts/sync-cve-registry.py
+- [[Append new_entries to _HERMES_CVE_REGISTRY.  Returns count appended.]] - rationale - scripts/sync-cve-registry.py
+- [[_append_nvd_entries()]] - code - scripts/sync-cve-registry.py
+- [[append_to_hermes_registry()]] - code - scripts/sync-cve-registry.py
+- [[append_to_registry()]] - code - scripts/sync-cve-registry.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Integration Guide]]
-- 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomous AI Agents]]
+- 3 edges to [[_COMMUNITY_StdioConnection]]
+- 1 edge to [[_COMMUNITY_TestScoreIncidentResponse]]
 
 ## Top bridge nodes
-- [[OpenClaw Integration (Primary Target)]] - degree 4, connects to 2 communities
+- [[_append_nvd_entries()]] - degree 4, connects to 2 communities
+- [[append_to_registry()]] - degree 3, connects to 1 community
+- [[append_to_hermes_registry()]] - degree 3, connects to 1 community

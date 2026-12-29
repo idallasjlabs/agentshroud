@@ -1,78 +1,54 @@
 ---
 type: community
-members: 65
+members: 41
 ---
 
 # URLAnalyzer
 
-**Members:** 65 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-__init__()_13]] - code - gateway/proxy/url_analyzer.py
-- [[dot-_check_base64()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-_is_private_ip()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-_is_ssrf()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-_resolve_host()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-analyze()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-flagged()]] - code - gateway/proxy/url_analyzer.py
-- [[dot-test_actual_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_all_lowercase_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_api_endpoint_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_base64_in_path_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_base64_in_query_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_credit_card_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_docs_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_email_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_empty_url()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_github_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_https_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_long_query_string_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_many_params_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_news_site_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_no_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_non_base64_chars()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_normal_query_not_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_phone_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_public_ip_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_short_base64_not_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_short_string_not_base64()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ssn_in_url_flagged()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_stackoverflow_allowed()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_weird_scheme()]] - code - gateway/tests/test_url_analyzer.py
-- [[A single finding from URL analysis.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Analyze URLs for SSRF, data exfiltration, and suspicious patterns.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Analyze a URL for security issues. Returns URLAnalysisResult with verdict and…]] - rationale - gateway/proxy/url_analyzer.py
-- [[Args resolve_dns If True, resolve hostnames to IPs and check those too.…]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check for base64-encoded data in URL path and query values.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if an IP address is privatereservedloopback.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Check if hostname is a privatereserved address (SSRF attempt).]] - rationale - gateway/proxy/url_analyzer.py
-- [[Data exfiltration patterns in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Edge cases and malformed URLs.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Ensure normal browsing URLs pass through.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Enum_1]] - code
-- [[Heuristic does this string look like base64-encoded data]] - rationale - gateway/proxy/url_analyzer.py
-- [[PII detection in URLs — flagged, not blocked.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Resolve hostname to IP. Returns None on failure. NOTE DNS rebinding attacks…]] - rationale - gateway/proxy/url_analyzer.py
-- [[Result of analyzing a URL.]] - rationale - gateway/proxy/url_analyzer.py
-- [[Short base64 strings are normal (e.g., API tokens in URLs).]] - rationale - gateway/tests/test_url_analyzer.py
-- [[Test the _looks_like_base64 helper.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestBase64Heuristic]] - code - gateway/tests/test_url_analyzer.py
-- [[TestDataExfiltration]] - code - gateway/tests/test_url_analyzer.py
-- [[TestLegitimateURLsAllowed]] - code - gateway/tests/test_url_analyzer.py
-- [[TestMalformedURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[TestPIIInURLs]] - code - gateway/tests/test_url_analyzer.py
-- [[Tests for URL Analyzer — SSRF detection, PII in URLs, data exfiltration.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[URL Analyzer — detect SSRF, data exfiltration, and suspicious URL patterns.…]] - rationale - gateway/proxy/url_analyzer.py
-- [[URLAnalysisResult]] - code - gateway/proxy/url_analyzer.py
-- [[URLAnalyzer]] - code - gateway/proxy/url_analyzer.py
-- [[URLFinding]] - code - gateway/proxy/url_analyzer.py
-- [[URLVerdict]] - code - gateway/proxy/url_analyzer.py
-- [[_looks_like_base64()]] - code - gateway/proxy/url_analyzer.py
-- [[analyzer()]] - code - gateway/tests/test_url_analyzer.py
-- [[fixture_10]] - code
-- [[str_1]] - code
-- [[test_url_analyzer.py]] - code - gateway/tests/test_url_analyzer.py
-- [[url_analyzer.py]] - code - gateway/proxy/url_analyzer.py
+- [[._make_monitor()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_anomaly_detection_excessive_tool_calls()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_anomaly_detection_normal()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_default_config()_3]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_dry_run_true_does_not_kill()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_duration_is_non_negative()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_get_status()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_heartbeat_check()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_init()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.test_killswitch_dry_run_disabled()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_overall_status_is_valid_value()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_result_has_required_fields()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_script_exists_test_is_present()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_verification_log_written()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_verify_killswitch_script_not_exists()]] - code - gateway/tests/test_killswitch_monitor.py
+- [[.to_dict()_9]] - code - gateway/security/killswitch_config.py
+- [[Any_51]] - code - gateway/security/killswitch_config.py
+- [[Automated verification that verify_killswitch() returns required fields.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Configuration for kill switch monitoring and verification.]] - rationale - gateway/security/killswitch_config.py
+- [[Convert configuration to dictionary for serialization.]] - rationale - gateway/security/killswitch_config.py
+- [[Kill switch dry_run must be False — real termination on anomaly.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[KillSwitchConfig]] - code - gateway/security/killswitch_config.py
+- [[Path_42]] - code - gateway/tests/test_observatory_mode.py
+- [[Test anomaly detection with excessive tool calls.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test anomaly detection with normal metrics.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test basic heartbeat functionality.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test default configuration values._2]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test kill switch configuration.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test kill switch monitor functionality.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test monitor initialization.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test status retrieval.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[Test verification when kill switch script does not exist.]] - rationale - gateway/tests/test_killswitch_monitor.py
+- [[TestKillSwitchConfig_1]] - code - gateway/tests/test_killswitch_monitor.py
+- [[TestKillSwitchMonitor]] - code - gateway/tests/test_killswitch_monitor.py
+- [[TestKillSwitchVerification]] - code - gateway/tests/test_observatory_mode.py
+- [[config()_1]] - code - gateway/tests/test_killswitch_monitor_behavior.py
+- [[dry_run=True must never trigger actual kill switch execution.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[killswitch_config.py]] - code - gateway/security/killswitch_config.py
+- [[killswitch_monitor.py]] - code - gateway/security/killswitch_monitor.py
+- [[test_killswitch_monitor.py]] - code - gateway/tests/test_killswitch_monitor.py
+- [[verify_killswitch() must write a log entry for auditability.]] - rationale - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,11 +58,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_WebProxy]]
-- 2 edges to [[_COMMUNITY_TestSSRFDetection]]
+- 21 edges to [[_COMMUNITY_test_security_integration.py]]
+- 7 edges to [[_COMMUNITY_Community 1406]]
+- 5 edges to [[_COMMUNITY_Canvas Skill]]
+- 3 edges to [[_COMMUNITY_Community 1996]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_brand-guidelines]]
 
 ## Top bridge nodes
-- [[URLAnalyzer]] - degree 13, connects to 1 community
-- [[test_url_analyzer.py]] - degree 12, connects to 1 community
-- [[url_analyzer.py]] - degree 9, connects to 1 community
-- [[URLVerdict]] - degree 8, connects to 1 community
+- [[KillSwitchConfig]] - degree 38, connects to 6 communities
+- [[TestKillSwitchVerification]] - degree 13, connects to 4 communities
+- [[Path_42]] - degree 5, connects to 3 communities
+- [[TestKillSwitchMonitor]] - degree 10, connects to 1 community
+- [[._make_monitor()]] - degree 10, connects to 1 community

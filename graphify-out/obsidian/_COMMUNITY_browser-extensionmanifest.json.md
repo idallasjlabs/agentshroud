@@ -1,34 +1,29 @@
 ---
 type: community
-members: 21
+members: 16
 ---
 
 # browser-extension/manifest.json
 
-**Members:** 21 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[128]] - code - browser-extension/manifest.json
-- [[48]] - code - browser-extension/manifest.json
-- [[action_1]] - code - browser-extension/manifest.json
-- [[background]] - code - browser-extension/manifest.json
-- [[browser-extensionmanifest.json]] - code - browser-extension/manifest.json
-- [[browser_specific_settings]] - code - browser-extension/manifest.json
-- [[default_popup]] - code - browser-extension/manifest.json
-- [[default_title]] - code - browser-extension/manifest.json
-- [[description_10]] - code - browser-extension/manifest.json
-- [[gecko]] - code - browser-extension/manifest.json
-- [[host_permissions]] - code - browser-extension/manifest.json
-- [[icons]] - code - browser-extension/manifest.json
-- [[id]] - code - browser-extension/manifest.json
-- [[manifest_version]] - code - browser-extension/manifest.json
-- [[name_4]] - code - browser-extension/manifest.json
-- [[open_in_tab]] - code - browser-extension/manifest.json
-- [[options_ui]] - code - browser-extension/manifest.json
-- [[page]] - code - browser-extension/manifest.json
-- [[permissions_1]] - code - browser-extension/manifest.json
-- [[service_worker]] - code - browser-extension/manifest.json
-- [[version_6]] - code - browser-extension/manifest.json
+- [[.test_falls_back_to_op_signin_when_account_add_fails()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[.test_falls_back_to_secrets_when_op_read_fails()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[.test_falls_back_to_secrets_when_op_session_absent()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[.test_returns_none_when_all_paths_fail()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[.test_returns_none_when_no_session_and_no_secrets()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[.test_uses_existing_session_when_op_read_succeeds()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[CompletedProcess_6]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[Core regression test empty OP_SESSION must NOT short-circuit the secrets path.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
+- [[OP_SESSION absent — must fall back to mounted secrets.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
+- [[OP_SESSION is set — primary op read path.]] - rationale - gateway/tests/test_gmail_credential_retrieval.py
+- [[Read Gmail app password from 1Password using the gateway's cached session.]] - rationale - gateway/ingest_api/routes/forward.py
+- [[TestGetGmailAppPasswordNoSession]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[TestGetGmailAppPasswordWithSession]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[_completed()]] - code - gateway/tests/test_gmail_credential_retrieval.py
+- [[_get_gmail_app_password()]] - code - gateway/ingest_api/routes/forward.py
+- [[test_gmail_credential_retrieval.py]] - code - gateway/tests/test_gmail_credential_retrieval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes
-- [[browser-extensionmanifest.json]] - degree 12, connects to 1 community
+- [[_get_gmail_app_password()]] - degree 9, connects to 2 communities

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Vulcan (i-vulcan skill, script approver)
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Vulcan (i-vulcan skill, script approver)]] - concept - docker/config/hermes/skills/i-apollo/SKILL.md
+- [[I - Information Disclosure]] - document - docs/security/threat-model.md
+- [[Threat DNS Data Exfiltration]] - document - docs/security/threat-model.md
+- [[Threat Environment Variable Leakage]] - document - docs/security/threat-model.md
+- [[Threat PII Leakage in Logs]] - document - docs/security/threat-model.md
+- [[Threat SSRF (Server-Side Request Forgery)]] - document - docs/security/threat-model.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +20,9 @@ members: 1
 TABLE source_file, type FROM #community/Vulcan_i-vulcan_skill_script_approver
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_security-entrypoint.sh]]
+
+## Top bridge nodes
+- [[I - Information Disclosure]] - degree 5, connects to 1 community
