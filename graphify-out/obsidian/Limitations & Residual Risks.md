@@ -12,6 +12,7 @@ tags:
 # Limitations & Residual Risks
 
 ## Connections
+- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 - [[Known Issues (Accepted Risks)]] - `contains` [EXTRACTED]
 - [[What AgentShroud DOES NOT Protect Against]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "rationale"
-community: "test_daily_cve_report.py"
+community: "test_trust_manager.py"
 location: "L329"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_daily_cve_reportpy
+  - community/test_trust_managerpy
 ---
 
 # Every pipeline operation must produce an audit chain entry.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_audit_chain_records_all_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_daily_cve_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

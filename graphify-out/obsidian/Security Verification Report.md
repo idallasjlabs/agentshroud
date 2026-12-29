@@ -12,13 +12,13 @@ tags:
 # Security Verification Report
 
 ## Connections
-- [[Conclusion]] - `contains` [EXTRACTED]
-- [[Emergency Procedures]] - `contains` [EXTRACTED]
+- [[Conclusion_2]] - `contains` [EXTRACTED]
+- [[Emergency Procedures_1]] - `contains` [EXTRACTED]
 - [[Gitignore Protection (Multi-Layer)]] - `contains` [EXTRACTED]
-- [[Related_3]] - `contains` [EXTRACTED]
+- [[Related_4]] - `contains` [EXTRACTED]
 - [[SECURITY_VERIFICATION]] - `contains` [EXTRACTED]
 - [[Security Guarantees]] - `contains` [EXTRACTED]
-- [[Summary]] - `contains` [EXTRACTED]
+- [[Summary_17]] - `contains` [EXTRACTED]
 - [[Verification Tests]] - `contains` [EXTRACTED]
 - [[What Is Protected (Never Committed)]] - `contains` [EXTRACTED]
 - [[What Users Need to Do]] - `contains` [EXTRACTED]

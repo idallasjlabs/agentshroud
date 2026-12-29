@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.svg"
 type: "image"
-community: ".analyze_message()"
+community: "SessionContext"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/SessionContext
 ---
 
 # Approval Queue (gateway diagram)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Approval Queue (SQLite)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/analyze_message
+#graphify/image #graphify/EXTRACTED #community/SessionContext

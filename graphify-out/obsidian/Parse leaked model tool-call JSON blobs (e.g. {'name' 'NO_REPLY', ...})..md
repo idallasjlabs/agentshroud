@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestCheckCommandExecution"
+community: "DifferentialPIIDetector"
 location: "L2771"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCheckCommandExecution
+  - community/DifferentialPIIDetector
 ---
 
 # Parse leaked model tool-call JSON blobs (e.g. {'name': 'NO_REPLY', ...}).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._parse_tool_call_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCheckCommandExecution
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

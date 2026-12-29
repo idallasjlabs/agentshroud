@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "TestProcScans"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/TestProcScans
 ---
 
 # ApprovalQueue
@@ -53,9 +53,15 @@ tags:
 - [[client()_18]] - `calls` [EXTRACTED]
 - [[queue()]] - `calls` [EXTRACTED]
 - [[queue.py]] - `contains` [EXTRACTED]
+- [[test_approval_queue.py]] - `imports` [EXTRACTED]
+- [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_cleanup_decided_persists_removal_to_disk()]] - `calls` [EXTRACTED]
+- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 - [[test_persist_pending_store_writes_atomically()]] - `calls` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_store_persists_submit_and_decision()]] - `calls` [EXTRACTED]
 - [[test_store_restores_items_on_init()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

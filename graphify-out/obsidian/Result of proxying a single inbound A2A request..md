@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "rationale"
-community: "ContainerEngine"
+community: "AgentShroud™ README"
 location: "L84"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ContainerEngine
+  - community/AgentShroud_README
 ---
 
 # Result of proxying a single inbound A2A request.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2AProxyResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_README

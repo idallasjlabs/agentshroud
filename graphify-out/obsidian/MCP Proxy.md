@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "concept"
-community: ".analyze_message()"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/SessionContext
 ---
 
 # MCP Proxy
@@ -15,4 +15,4 @@ tags:
 - [[mcp-config.yml]] - `conceptually_related_to` [EXTRACTED]
 - [[mcp_proxy.py (MCP tool call gate)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/analyze_message
+#graphify/concept #graphify/EXTRACTED #community/SessionContext

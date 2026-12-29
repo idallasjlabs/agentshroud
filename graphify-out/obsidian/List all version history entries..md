@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "rationale"
-community: "Skill: UI Expert (UI)"
+community: "trivy_report.py"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/trivy_reportpy
 ---
 
 # List all version history entries.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[list_versions()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/rationale #graphify/EXTRACTED #community/trivy_reportpy

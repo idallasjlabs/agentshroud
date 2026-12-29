@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "A2AMethod"
+community: "WebhookReceiver"
 location: "L341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/WebhookReceiver
 ---
 
 # Test complete lifecycle maintenance run.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_lifecycle_maintenance()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/WebhookReceiver

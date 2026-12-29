@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "A2AMethod"
+community: "test_runtime_engines.py"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/test_runtime_enginespy
 ---
 
 # ContentThreat
@@ -25,5 +25,6 @@ tags:
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
+- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AMethod
+#graphify/code #graphify/EXTRACTED #community/test_runtime_enginespy

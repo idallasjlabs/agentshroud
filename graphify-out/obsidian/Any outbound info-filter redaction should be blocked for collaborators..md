@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "middleware.py"
+community: "SlackAPIProxy"
 location: "L330"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/middlewarepy
+  - community/SlackAPIProxy
 ---
 
 # Any outbound info-filter redaction should be blocked for collaborators.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/middlewarepy
+#graphify/rationale #graphify/EXTRACTED #community/SlackAPIProxy

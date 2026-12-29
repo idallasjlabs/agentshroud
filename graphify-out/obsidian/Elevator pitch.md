@@ -1,12 +1,12 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "TrustLevel"
+community: "Security Module Inventory"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Security_Module_Inventory
 ---
 
 # Elevator pitch
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Key Messaging]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TrustLevel
+#graphify/document #graphify/EXTRACTED #community/Security_Module_Inventory

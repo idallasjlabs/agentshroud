@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "gen.py"
+community: "_make_cve()"
 location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_make_cve
 ---
 
 # TestGroupRegistry
@@ -34,4 +34,4 @@ tags:
 - [[ToolTier_1]] - `uses` [INFERRED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/_make_cve

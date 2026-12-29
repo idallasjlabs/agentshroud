@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "ContainerEngine"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/ContainerEngine
 ---
 
 # Create a temporary workspace.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.temp_workspace()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "A2AMethod"
+community: "MCPAuditTrail"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2AMethod
+  - community/MCPAuditTrail
 ---
 
 # MemoryIntegrityConfig
@@ -15,4 +15,4 @@ tags:
 - [[.__init__()_108]] - `references` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/A2AMethod
+#graphify/code #graphify/INFERRED #community/MCPAuditTrail

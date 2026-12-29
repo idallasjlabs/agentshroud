@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # Analyze an approval request for potential deception or social engineering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.analyze_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

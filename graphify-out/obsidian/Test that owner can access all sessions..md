@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "AlertTelegramRelay"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/AlertTelegramRelay
 ---
 
 # Test that owner can access all sessions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_owner_access_control()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay

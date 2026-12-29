@@ -1,12 +1,12 @@
 ---
 source_file: "CONTRIBUTING.md"
 type: "document"
-community: "Skill: UI Expert (UI)"
+community: "iCloud Services"
 location: "L56"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/iCloud_Services
 ---
 
 # Requirements
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Pull Request Process]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services

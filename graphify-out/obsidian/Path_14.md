@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "DNSFilterConfig"
+community: "TeamsConfig"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DNSFilterConfig
+  - community/TeamsConfig
 ---
 
 # Path
@@ -15,4 +15,4 @@ tags:
 - [[.__init__()_93]] - `references` [EXTRACTED]
 - [[read_alerts()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

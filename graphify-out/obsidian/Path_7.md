@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "test_security_integration.py"
+community: "test_claude_via_openai_path.py"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/test_claude_via_openai_pathpy
 ---
 
 # Path
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/test_claude_via_openai_pathpy

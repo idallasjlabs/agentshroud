@@ -35,6 +35,8 @@ tags:
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
 - [[enforcer()_2]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
+- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

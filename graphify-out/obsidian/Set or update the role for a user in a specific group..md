@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "TestMCPResultEndpoint"
+community: "SOCWebSocketHandler"
 location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestMCPResultEndpoint
+  - community/SOCWebSocketHandler
 ---
 
 # Set or update the role for a user in a specific group.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.set_role()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestMCPResultEndpoint
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "code"
-community: "PWA Icon 192x192 (AgentShroud logo mark)"
+community: "Canvas Skill"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PWA_Icon_192x192_AgentShroud_logo_mark
+  - community/Canvas_Skill
 ---
 
 # TestNormalDNSResolution
@@ -22,4 +22,4 @@ tags:
 - [[EntropyCalculator]] - `uses` [INFERRED]
 - [[test_dns_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PWA_Icon_192x192_AgentShroud_logo_mark
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

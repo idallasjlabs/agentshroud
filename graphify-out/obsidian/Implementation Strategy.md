@@ -12,6 +12,6 @@ tags:
 # Implementation Strategy
 
 ## Connections
-- [[Decision_3]] - `contains` [EXTRACTED]
+- [[Decision_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Specification

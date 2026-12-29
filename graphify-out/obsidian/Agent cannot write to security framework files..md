@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L83"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # Agent cannot write to security framework files.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_security_module_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

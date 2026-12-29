@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "rationale"
-community: "A2AMethod"
+community: "MCPAuditTrail"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/MCPAuditTrail
 ---
 
 # Configuration for memory file integrity monitoring.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MemoryIntegrityConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail

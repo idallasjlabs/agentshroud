@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Canvas Skill"
+community: "A2AMethod"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/A2AMethod
 ---
 
 # MemoryLifecycleManager
@@ -44,6 +44,9 @@ tags:
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/A2AMethod

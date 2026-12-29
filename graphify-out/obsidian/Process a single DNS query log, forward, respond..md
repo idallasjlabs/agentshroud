@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "rationale"
-community: "test_egress_callback_stale.py"
+community: "AgentShroud Recovery Plan v0.4.0"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_egress_callback_stalepy
+  - community/AgentShroud_Recovery_Plan_v040
 ---
 
 # Process a single DNS query: log, forward, respond.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_egress_callback_stalepy
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Recovery_Plan_v040

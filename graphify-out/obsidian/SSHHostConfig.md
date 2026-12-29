@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ssh_config.py"
 type: "code"
-community: "DelegationManager"
+community: "KillSwitchMonitor"
 location: "L15"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DelegationManager
+  - community/KillSwitchMonitor
 ---
 
 # SSHHostConfig
@@ -51,5 +51,9 @@ tags:
 - [[ssh_config()_1]] - `calls` [EXTRACTED]
 - [[ssh_config()_2]] - `calls` [EXTRACTED]
 - [[ssh_config.py]] - `contains` [EXTRACTED]
+- [[test_security_fixes.py]] - `imports` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
+- [[test_ssh_proxy.py]] - `imports` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DelegationManager
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

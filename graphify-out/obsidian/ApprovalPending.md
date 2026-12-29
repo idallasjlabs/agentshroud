@@ -37,5 +37,7 @@ tags:
 - [[_Denied]] - `uses` [INFERRED]
 - [[_Window]] - `uses` [INFERRED]
 - [[approvals.py]] - `contains` [EXTRACTED]
+- [[call_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/_t

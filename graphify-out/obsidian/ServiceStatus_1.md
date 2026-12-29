@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "EgressFilterConfig"
 location: "L190"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/EgressFilterConfig
 ---
 
 # ServiceStatus
@@ -17,4 +17,4 @@ tags:
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[_engine_status_to_service_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/INFERRED #community/EgressFilterConfig

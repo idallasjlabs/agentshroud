@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "AgentShroud Security Architecture"
+community: "test_trust_manager.py"
 location: "L228"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/test_trust_managerpy
 ---
 
 # E2E-06: Base64 and Unicode encoding bypasses are decoded and processed.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestE2E06EncodingBypassDetection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

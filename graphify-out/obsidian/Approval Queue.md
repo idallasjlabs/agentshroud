@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
-location: "L53"
+community: "input_normalizer.py"
+location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/input_normalizerpy
 ---
 
 # Approval Queue
 
 ## Connections
-- [[Features]] - `contains` [EXTRACTED]
+- [[Data Integrity After Crash]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/input_normalizerpy

@@ -264,6 +264,16 @@ tags:
 - [[_FakeResp_1]] - `uses` [INFERRED]
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[_make_proxy()_4]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[slack_proxy.py]] - `imports` [EXTRACTED]
 - [[telegram_proxy.py]] - `contains` [EXTRACTED]
+- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
+- [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
+- [[test_telegram_proxy_multibot.py]] - `imports` [EXTRACTED]
+- [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

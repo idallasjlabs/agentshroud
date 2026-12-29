@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "rationale"
-community: "discover_upstream_versions.py"
+community: "Pre-Deployment Checklist"
 location: "L1021"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/discover_upstream_versionspy
+  - community/Pre-Deployment_Checklist
 ---
 
 # Get overall credential health score and status summary.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[credentials_health()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/discover_upstream_versionspy
+#graphify/rationale #graphify/EXTRACTED #community/Pre-Deployment_Checklist

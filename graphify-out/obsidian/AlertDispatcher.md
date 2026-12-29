@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "api.py"
+community: "Canvas Skill"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/Canvas_Skill
 ---
 
 # AlertDispatcher
@@ -81,5 +81,10 @@ tags:
 - [[alert_dispatcher.py]] - `contains` [EXTRACTED]
 - [[dispatcher()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_alert_dispatcher_retry.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

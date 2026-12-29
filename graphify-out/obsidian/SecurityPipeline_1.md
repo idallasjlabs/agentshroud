@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_redteam_probes.py"
 type: "code"
-community: "test_daily_cve_report.py"
+community: "test_trust_manager.py"
 location: "L47"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_daily_cve_reportpy
+  - community/test_trust_managerpy
 ---
 
 # SecurityPipeline
@@ -27,4 +27,4 @@ tags:
 - [[_make_full_pipeline()]] - `references` [EXTRACTED]
 - [[test_pipeline_fails_closed_without_pii()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_daily_cve_reportpy
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

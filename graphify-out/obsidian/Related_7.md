@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/ledger.py.md"
 type: "document"
-community: "_DummyTargetWriter"
-location: "L85"
+community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
+location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_DummyTargetWriter
+  - community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR
 ---
 
 # Related
 
 ## Connections
-- [[event_bus.py_2]] - `contains` [EXTRACTED]
+- [[ledger.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_DummyTargetWriter
+#graphify/document #graphify/EXTRACTED #community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR

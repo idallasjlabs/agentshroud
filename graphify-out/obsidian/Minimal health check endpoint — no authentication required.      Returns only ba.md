@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "rationale"
-community: "BlockingPipeline"
+community: "SecurityConfig"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/SecurityConfig
 ---
 
 # Minimal health check endpoint — no authentication required.      Returns only ba
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[health_check()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

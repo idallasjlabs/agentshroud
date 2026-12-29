@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "BlockingPipeline"
+community: "SecurityConfig"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/BlockingPipeline
+  - community/SecurityConfig
 ---
 
 # Request
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[auth_dep()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/BlockingPipeline
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

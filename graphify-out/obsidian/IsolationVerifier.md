@@ -58,5 +58,8 @@ tags:
 - [[Verify container isolation properties.]] - `rationale_for` [EXTRACTED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

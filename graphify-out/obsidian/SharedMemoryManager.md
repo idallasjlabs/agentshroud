@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/shared_memory.py"
 type: "code"
-community: "Enum"
+community: "CronStateMonitor"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Enum
+  - community/CronStateMonitor
 ---
 
 # SharedMemoryManager
@@ -55,11 +55,18 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[WorkspaceContext]] - `uses` [INFERRED]
 - [[get_group_memory()]] - `calls` [EXTRACTED]
+- [[group_workspace.py]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[shared_memory()]] - `calls` [EXTRACTED]
 - [[shared_memory()_1]] - `calls` [EXTRACTED]
 - [[shared_memory()_2]] - `calls` [EXTRACTED]
 - [[shared_memory.py]] - `contains` [EXTRACTED]
 - [[smm()]] - `calls` [EXTRACTED]
 - [[smm()_1]] - `calls` [EXTRACTED]
+- [[test_group_isolation.py]] - `imports` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
+- [[test_shared_memory.py]] - `imports` [EXTRACTED]
+- [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Enum
+#graphify/code #graphify/INFERRED #community/CronStateMonitor

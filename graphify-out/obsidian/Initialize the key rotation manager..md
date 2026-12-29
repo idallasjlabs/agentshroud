@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "CollaboratorGreeter"
+community: "Pre-Deployment Checklist"
 location: "L123"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CollaboratorGreeter
+  - community/Pre-Deployment_Checklist
 ---
 
 # Initialize the key rotation manager.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_101]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CollaboratorGreeter
+#graphify/rationale #graphify/EXTRACTED #community/Pre-Deployment_Checklist

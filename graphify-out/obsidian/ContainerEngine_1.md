@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "MCPAuditTrail"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPAuditTrail
+  - community/PermissionLevel
 ---
 
 # ContainerEngine
@@ -15,4 +15,4 @@ tags:
 - [[DockerEngine]] - `inherits` [EXTRACTED]
 - [[PodmanEngine]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPAuditTrail
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

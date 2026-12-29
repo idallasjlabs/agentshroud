@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "MCPServerConfig"
 location: "L261"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/MCPServerConfig
 ---
 
 # Test cooldown is disabled when feature is disabled.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_cooldown_disabled_when_feature_disabled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "rationale"
-community: "gen.py"
+community: "hermes/skills/i-bs/README.md"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/genpy
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # Subscribe to all events
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.subscribe()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/genpy
+#graphify/rationale #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

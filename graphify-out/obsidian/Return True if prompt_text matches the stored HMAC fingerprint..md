@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "rationale"
-community: "Quick Reference Commands"
+community: "MiddlewareManager"
 location: "L631"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/MiddlewareManager
 ---
 
 # Return True if prompt_text matches the stored HMAC fingerprint.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.verify_system_prompt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,22 +1,22 @@
 ---
-source_file: "docs/planning/v0.9/v0.9.0-release-plan.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "agentshroud-ssh-exec.sh"
-location: "L5"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agentshroud-ssh-execsh
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # Features
 
 ## Connections
-- [[1. Multi-Runtime Testing (Podman + Apple Containers)]] - `contains` [EXTRACTED]
-- [[2. Multi-Host Deployment Orchestration]] - `contains` [EXTRACTED]
-- [[3. ARM32  Low-Resource Support]] - `contains` [EXTRACTED]
-- [[4. Compliance & Standards Alignment]] - `contains` [EXTRACTED]
-- [[AgentShroud v0.9.0 — Release Plan]] - `contains` [EXTRACTED]
-- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
+- [[Approval Queue_1]] - `contains` [EXTRACTED]
+- [[Authentication_2]] - `contains` [EXTRACTED]
+- [[Data Ledger]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[Ingest API]] - `contains` [EXTRACTED]
+- [[PII Sanitizer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agentshroud-ssh-execsh
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

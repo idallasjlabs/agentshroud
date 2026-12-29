@@ -1,17 +1,30 @@
 ---
-source_file: "branding/README.md"
+source_file: "README.md"
 type: "document"
-community: "Dockerfile — Gateway"
+community: "mcp_oauth_preflight.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dockerfile__Gateway
+  - community/mcp_oauth_preflightpy
 ---
 
 # README.md
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[75 Security Modules]] - `contains` [EXTRACTED]
+- [[Acknowledgments]] - `contains` [EXTRACTED]
+- [[Architecture]] - `contains` [EXTRACTED]
+- [[Control Centers]] - `contains` [EXTRACTED]
+- [[Development]] - `contains` [EXTRACTED]
+- [[Documentation]] - `contains` [EXTRACTED]
+- [[Example Configurations]] - `contains` [EXTRACTED]
+- [[Media]] - `contains` [EXTRACTED]
+- [[Quickstart]] - `contains` [EXTRACTED]
+- [[What's New — Local agents, hosted agents, or both the Inbound MCP Edge (in pilot, SCRUM-198)]] - `contains` [EXTRACTED]
+- [[What's New — v1.2.2 (June 2026)]] - `contains` [EXTRACTED]
+- [[What's New — v1.3.0 Reliability (July 2026)]] - `contains` [EXTRACTED]
+- [[Who It's For]] - `contains` [EXTRACTED]
+- [[Why AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway
+#graphify/document #graphify/EXTRACTED #community/mcp_oauth_preflightpy

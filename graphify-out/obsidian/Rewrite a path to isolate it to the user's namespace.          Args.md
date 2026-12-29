@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "soc.js"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/socjs
 ---
 
 # Rewrite a path to isolate it to the user's namespace.          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.rewrite_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/socjs

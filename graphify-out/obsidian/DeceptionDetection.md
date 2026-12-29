@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Canvas Skill"
+community: "test_a2a_proxy.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/test_a2a_proxypy
 ---
 
 # DeceptionDetection
@@ -29,5 +29,6 @@ tags:
 - [[TestDeceptionDetection]] - `uses` [INFERRED]
 - [[TestDeniedRequest]] - `uses` [INFERRED]
 - [[approval_hardening.py]] - `contains` [EXTRACTED]
+- [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/test_a2a_proxypy

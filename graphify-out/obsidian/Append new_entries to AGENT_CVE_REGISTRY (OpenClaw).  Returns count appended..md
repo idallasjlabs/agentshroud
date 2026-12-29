@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "OpenSCAP"
+community: "StdioConnection"
 location: "L295"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/OpenSCAP
+  - community/StdioConnection
 ---
 
 # Append new_entries to AGENT_CVE_REGISTRY (OpenClaw).  Returns count appended.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[append_to_registry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/OpenSCAP
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "rationale"
-community: "PipelineAction"
+community: "TestProcScans"
 location: "L262"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/TestProcScans
 ---
 
 # Test deciding on an expired request raises ValueError
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_decide_expired_request()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PipelineAction
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

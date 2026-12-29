@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "graphify reference: extra exports and benchmark"
+community: "trivy_report.py"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/trivy_reportpy
 ---
 
 # TestCheckCurrentVersion
@@ -17,4 +17,4 @@ tags:
 - [[.test_with_env_var()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

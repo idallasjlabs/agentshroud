@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[ADR-002-default-allow-security-philosophy]] - `contains` [EXTRACTED]
-- [[Consequences]] - `contains` [EXTRACTED]
-- [[Context]] - `contains` [EXTRACTED]
-- [[Decision]] - `contains` [EXTRACTED]
+- [[Consequences_1]] - `contains` [EXTRACTED]
+- [[Context_2]] - `contains` [EXTRACTED]
+- [[Decision_3]] - `contains` [EXTRACTED]
 - [[Related_1]] - `contains` [EXTRACTED]
-- [[Status]] - `contains` [EXTRACTED]
+- [[Status_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

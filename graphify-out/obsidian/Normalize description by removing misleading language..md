@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L166"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # Normalize description by removing misleading language.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._normalize_description()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

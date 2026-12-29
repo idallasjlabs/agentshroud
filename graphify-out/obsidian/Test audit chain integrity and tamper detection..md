@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "api.py"
+community: "test_daily_cve_report.py"
 location: "L760"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/test_daily_cve_reportpy
 ---
 
 # Test audit chain integrity and tamper detection.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestAuditTrail_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/test_daily_cve_reportpy

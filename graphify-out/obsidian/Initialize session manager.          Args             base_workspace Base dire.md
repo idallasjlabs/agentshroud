@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "rationale"
-community: "Function Details"
+community: "KeyVaultConfig"
 location: "L139"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/KeyVaultConfig
 ---
 
 # Initialize session manager.          Args:             base_workspace: Base dire
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_128]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Function_Details
+#graphify/rationale #graphify/EXTRACTED #community/KeyVaultConfig

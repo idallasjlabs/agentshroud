@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
+source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md"
 type: "document"
-community: "2. Security Value Audit — Genuine Protection vs."
-location: "L8"
+community: "Approval Queue (human-in-the-loop)"
+location: "L141"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/2_Security_Value_Audit__Genuine_Protection_vs
+  - community/Approval_Queue_human-in-the-loop
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/2_Security_Value_Audit__Genuine_Protection_vs
+#graphify/document #graphify/EXTRACTED #community/Approval_Queue_human-in-the-loop

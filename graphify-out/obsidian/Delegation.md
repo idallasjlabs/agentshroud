@@ -28,5 +28,6 @@ tags:
 - [[TestRevoke]] - `uses` [INFERRED]
 - [[TestSerialization]] - `uses` [INFERRED]
 - [[delegation.py]] - `contains` [EXTRACTED]
+- [[test_delegation.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

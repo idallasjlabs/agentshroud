@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "TestRunningImageResolution"
+community: "Path"
 location: "L381"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/Path
 ---
 
 # Infer the permission level needed for a tool based on its name.          Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.infer_permission_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/rationale #graphify/EXTRACTED #community/Path

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Athena — Knowledge Distiller"
+community: "test_dashboard.py"
 location: "L7946"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/test_dashboardpy
 ---
 
 # Every collaborator message must produce a response — never a silent drop.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestNoResponseGuarantee]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy

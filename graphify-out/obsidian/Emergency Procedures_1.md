@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECURITY_ARCHITECTURE.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "AgentShroud Security Verification (13-check driv"
-location: "L541"
+community: "Browser — Secure Browser Automation"
+location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Verification_13-check_driv
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Emergency Procedures
 
 ## Connections
-- [[Quick Reference_3]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Verification_13-check_driv
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

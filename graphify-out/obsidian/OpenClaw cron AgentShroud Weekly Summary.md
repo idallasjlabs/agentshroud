@@ -1,11 +1,11 @@
 ---
 source_file: "docker/bots/openclaw/config/cron/jobs.json"
 type: "code"
-community: "TestSpawnAuthorization"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestSpawnAuthorization
+  - community/Skill_UI_Expert_UI
 ---
 
 # OpenClaw cron: AgentShroud Weekly Summary
@@ -16,4 +16,4 @@ tags:
 - [[SHIPPED  FRICTION  IMPROVE Retrospective Format]] - `semantically_similar_to` [INFERRED]
 - [[Telegram Formatting Rule (bold only, no headers or tables)]] - `implements` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestSpawnAuthorization
+#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI

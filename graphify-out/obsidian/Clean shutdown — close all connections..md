@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "DeniedRequest"
+community: "TestRunningImageResolution"
 location: "L856"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/DeniedRequest
+  - community/TestRunningImageResolution
 ---
 
 # Clean shutdown — close all connections.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.shutdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/DeniedRequest
+#graphify/rationale #graphify/EXTRACTED #community/TestRunningImageResolution

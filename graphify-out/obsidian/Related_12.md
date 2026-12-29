@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
 type: "document"
-community: "TestGroupMemoryWriteACL"
-location: "L86"
+community: "System Audit & Documentation"
+location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestGroupMemoryWriteACL
+  - community/System_Audit__Documentation
 ---
 
 # Related
 
 ## Connections
-- [[router.py_3]] - `contains` [EXTRACTED]
+- [[sanitizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryWriteACL
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

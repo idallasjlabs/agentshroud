@@ -12,6 +12,6 @@ tags:
 # Implementation Approach
 
 ## Connections
-- [[Decision]] - `contains` [EXTRACTED]
+- [[Decision_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

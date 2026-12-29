@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # Tail Falco alert files and trigger progressive lockdown on CRITICAL alerts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FalcoAlertWatcher]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mcpjson
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

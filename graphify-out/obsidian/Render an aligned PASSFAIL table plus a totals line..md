@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "TestOutboundClassifierHelpers"
 location: "L153"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/TestOutboundClassifierHelpers
 ---
 
 # Render an aligned PASS/FAIL table plus a totals line.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.render_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers

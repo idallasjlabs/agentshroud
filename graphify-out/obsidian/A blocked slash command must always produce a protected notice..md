@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Athena — Knowledge Distiller"
+community: "test_dashboard.py"
 location: "L7971"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/test_dashboardpy
 ---
 
 # A blocked slash command must always produce a protected notice.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_blocked_command_always_gets_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/rationale #graphify/EXTRACTED #community/test_dashboardpy

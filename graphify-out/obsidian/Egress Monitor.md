@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "concept"
-community: "Socrates — Dialogue Architect"
+community: ".analyze_message()"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Socrates__Dialogue_Architect
+  - community/analyze_message
 ---
 
 # Egress Monitor
@@ -14,4 +14,4 @@ tags:
 - [[DNS Filter]] - `conceptually_related_to` [INFERRED]
 - [[Gateway ManagementControl-Plane API (v1.3.0)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Socrates__Dialogue_Architect
+#graphify/concept #graphify/INFERRED #community/analyze_message

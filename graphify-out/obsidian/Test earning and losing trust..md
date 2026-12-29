@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "_make_tm()"
+community: "test_agent_cve_registry.py"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_tm
+  - community/test_agent_cve_registrypy
 ---
 
 # Test earning and losing trust.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestTrustProgression]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_tm
+#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy

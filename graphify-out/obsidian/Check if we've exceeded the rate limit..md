@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Canvas Skill"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Canvas_Skill
 ---
 
 # Check if we've exceeded the rate limit.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_rate_limited()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

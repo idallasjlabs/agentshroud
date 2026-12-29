@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "rationale"
-community: "AgentShroud™ CVE Mitigation Matrix"
+community: "main.rs"
 location: "L421"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_CVE_Mitigation_Matrix
+  - community/mainrs
 ---
 
 # ASGI guard in front of the SDK: route allowlist, size cap, no JSON-RPC batches.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EdgeGuard]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_CVE_Mitigation_Matrix
+#graphify/rationale #graphify/EXTRACTED #community/mainrs

@@ -33,6 +33,9 @@ tags:
 - [[create_delegation()]] - `calls` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[revoke_delegation()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_delegation.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

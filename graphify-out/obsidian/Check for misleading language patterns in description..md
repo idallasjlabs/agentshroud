@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L255"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # Check for misleading language patterns in description.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._check_misleading_language()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

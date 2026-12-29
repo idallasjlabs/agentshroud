@@ -1,17 +1,20 @@
 ---
-source_file: "gateway/README.md"
+source_file: "browser-extension/README.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
+community: "workspace.sh"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/workspacesh
 ---
 
 # Structure
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[Gateway wiring]] - `contains` [EXTRACTED]
+- [[Safari]] - `contains` [EXTRACTED]
+- [[Tests_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/workspacesh

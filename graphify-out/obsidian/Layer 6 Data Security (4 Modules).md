@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "asb"
+community: "mcp_inspector.py"
 location: "L185"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/asb
+  - community/mcp_inspectorpy
 ---
 
 # Layer 6: Data Security (4 Modules)
@@ -18,4 +18,4 @@ tags:
 - [[24. Audit Trail Manager]] - `contains` [EXTRACTED]
 - [[Security Module Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/asb
+#graphify/document #graphify/EXTRACTED #community/mcp_inspectorpy

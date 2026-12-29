@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "EgressFilterConfig"
 location: "L39"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - graphify/EXTRACTED
+  - community/EgressFilterConfig
 ---
 
 # ServiceStatus
@@ -19,6 +19,11 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[ServiceStatus_1]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
+- [[services.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[test_soc_services.py]] - `imports` [EXTRACTED]
+- [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

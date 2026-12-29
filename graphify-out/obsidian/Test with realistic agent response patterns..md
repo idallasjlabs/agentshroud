@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "AppleContainerEngine"
 location: "L620"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/AppleContainerEngine
 ---
 
 # Test with realistic agent response patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_real_world_agent_responses()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/AppleContainerEngine

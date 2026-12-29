@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "session-prompt-setup.sh"
+community: "MiddlewareManager"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/session-prompt-setupsh
+  - community/MiddlewareManager
 ---
 
 # SystemPromptFingerprint
@@ -22,6 +22,8 @@ tags:
 - [[TestReanchorDelimiters]] - `uses` [INFERRED]
 - [[TestSystemPromptHMAC]] - `uses` [INFERRED]
 - [[TestToolResultScan]] - `uses` [INFERRED]
+- [[context_integrity.py]] - `imports` [EXTRACTED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
+- [[test_prompt_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/session-prompt-setupsh
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

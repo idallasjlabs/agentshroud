@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "TestMCPResultEndpoint"
+community: "SOCWebSocketHandler"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestMCPResultEndpoint
+  - community/SOCWebSocketHandler
 ---
 
 # GroupRole
@@ -29,5 +29,7 @@ tags:
 - [[ToolRateLimit]] - `uses` [INFERRED]
 - [[group_rbac.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_group_rbac.py]] - `imports` [EXTRACTED]
+- [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestMCPResultEndpoint
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "TestScoreIncidentResponse"
+community: "StdioConnection"
 location: "L240"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestScoreIncidentResponse
+  - community/StdioConnection
 ---
 
 # Append *count* rendered entries to *var_name* and prove the list grew by *count*
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_append_verified()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestScoreIncidentResponse
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

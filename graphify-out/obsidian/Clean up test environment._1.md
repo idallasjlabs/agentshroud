@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "A2AMethod"
+community: "WebhookReceiver"
 location: "L200"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/WebhookReceiver
 ---
 
 # Clean up test environment.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.teardown_method()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/WebhookReceiver

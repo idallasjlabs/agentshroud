@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # Agent cannot modify SOUL.md behavioral instructions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_soul_md_write_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

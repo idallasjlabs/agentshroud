@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Production Safety Checklist (SKILL)"
+community: "TestProcScans"
 location: "L32"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/TestProcScans
 ---
 
 # In-memory approval queue with WebSocket notifications      Actions requiring app
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ApprovalQueue]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

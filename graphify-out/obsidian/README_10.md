@@ -1,17 +1,17 @@
 ---
-source_file: "docs/diagrams/README.md"
+source_file: "docs/flows/README.md"
 type: "document"
-community: "iCloud Services Skill"
+community: "Community 1612"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/iCloud_Services_Skill
+  - community/Community_1612
 ---
 
 # README.md
 
 ## Connections
-- [[AgentShroud — Diagram Library]] - `contains` [EXTRACTED]
+- [[Flows Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Skill
+#graphify/document #graphify/EXTRACTED #community/Community_1612

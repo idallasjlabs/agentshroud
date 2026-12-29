@@ -81,5 +81,10 @@ tags:
 - [[env_guard.py]] - `contains` [EXTRACTED]
 - [[get_env_guard()]] - `references` [EXTRACTED]
 - [[guard()_2]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_env_guard_class.py]] - `imports` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/apipy

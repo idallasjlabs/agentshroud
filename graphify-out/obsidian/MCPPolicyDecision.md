@@ -23,5 +23,6 @@ tags:
 - [[The result of evaluating a single MCP tool call against the policy.]] - `rationale_for` [EXTRACTED]
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
+- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_wrap_response

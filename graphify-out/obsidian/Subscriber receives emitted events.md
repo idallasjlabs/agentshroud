@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_event_bus.py"
 type: "rationale"
-community: "TrustManager"
+community: "test_e2e.py"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/test_e2epy
 ---
 
 # Subscriber receives emitted events
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_subscribe_receive_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/test_e2epy

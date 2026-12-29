@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_context_integrity.py"
 type: "rationale"
-community: "compute_scorecard()"
+community: "MiddlewareManager"
 location: "L96"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/compute_scorecard
+  - community/MiddlewareManager
 ---
 
 # Empty segment list should not penalize the score.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_empty_context_scores_clean()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/compute_scorecard
+#graphify/rationale #graphify/EXTRACTED #community/MiddlewareManager

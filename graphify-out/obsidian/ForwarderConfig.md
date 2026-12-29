@@ -19,6 +19,8 @@ tags:
 - [[forwarder()_1]] - `calls` [EXTRACTED]
 - [[forwarder.py]] - `contains` [EXTRACTED]
 - [[healthy_forwarder()]] - `calls` [EXTRACTED]
+- [[test_canary.py]] - `imports` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
 - [[test_forwarder_error_handling()]] - `calls` [EXTRACTED]
 - [[unhealthy_forwarder()]] - `calls` [EXTRACTED]
 

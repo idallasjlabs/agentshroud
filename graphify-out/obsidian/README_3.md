@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/README.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: "workspace.sh"
+community: "Message Composition with MML (MIME Meta Language"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/workspacesh
+  - community/Message_Composition_with_MML_MIME_Meta_Language
 ---
 
 # README.md
 
 ## Connections
-- [[Browser Extension]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/workspacesh
+#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

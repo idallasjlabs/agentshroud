@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/state.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # AppState
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[state.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

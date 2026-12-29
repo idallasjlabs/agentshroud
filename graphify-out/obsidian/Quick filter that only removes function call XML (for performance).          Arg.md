@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "What You Must Do When Invoked"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # Quick filter that only removes function call XML (for performance).          Arg
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.filter_function_calls_only()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

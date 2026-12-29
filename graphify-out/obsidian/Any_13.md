@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "_t()"
 location: "L171"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/_t
 ---
 
 # Any
@@ -30,4 +30,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/_t

@@ -49,7 +49,10 @@ tags:
 - [[_StreamResp]] - `uses` [INFERRED]
 - [[_inject_fetcher()]] - `calls` [EXTRACTED]
 - [[_intel_verifier()]] - `calls` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
+- [[test_citation_verifier.py]] - `imports` [EXTRACTED]
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]
+- [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090

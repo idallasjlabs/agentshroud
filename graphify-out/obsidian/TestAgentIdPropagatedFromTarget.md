@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "test_anthropic_openai_translator.py"
+community: "TestNormalizeForSpeech"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anthropic_openai_translatorpy
+  - community/TestNormalizeForSpeech
 ---
 
 # TestAgentIdPropagatedFromTarget
@@ -22,4 +22,4 @@ tags:
 - [[Verify that the resolved target.name is used as agent_id in pipeline calls.]] - `rationale_for` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

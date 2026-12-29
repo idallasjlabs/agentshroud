@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "Step-by-Step Installation"
+community: "TestLogSanitizer"
 location: "L169"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Step-by-Step_Installation
+  - community/TestLogSanitizer
 ---
 
 # Save a Trivy report to the log directory.      Args:         report: Parsed repo
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[save_report()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Step-by-Step_Installation
+#graphify/rationale #graphify/EXTRACTED #community/TestLogSanitizer

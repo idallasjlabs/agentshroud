@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "_t()"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/_t
 ---
 
 # OAuthFailure
@@ -35,5 +35,8 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[oauth_service.py]] - `contains` [EXTRACTED]
+- [[routes.py]] - `imports` [EXTRACTED]
+- [[test_edge_oauth.py]] - `imports` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/_t

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/engine.py"
 type: "rationale"
-community: "ConfigIntegrityMonitor"
+community: "PermissionLevel"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ConfigIntegrityMonitor
+  - community/PermissionLevel
 ---
 
 # Lightweight container metadata returned by ps/inspect.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ContainerInfo_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ConfigIntegrityMonitor
+#graphify/rationale #graphify/EXTRACTED #community/PermissionLevel

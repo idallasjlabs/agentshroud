@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "AgentShroud Security Architecture"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Check if a disclosure category is permitted for the user's trust level.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_allowed_for_trust()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

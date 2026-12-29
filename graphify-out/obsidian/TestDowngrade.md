@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "A2AGovernanceProxy"
+community: "trivy_report.py"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AGovernanceProxy
+  - community/trivy_reportpy
 ---
 
 # TestDowngrade
@@ -17,4 +17,4 @@ tags:
 - [[.test_successful_downgrade()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AGovernanceProxy
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

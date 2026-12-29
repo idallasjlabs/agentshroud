@@ -35,5 +35,7 @@ tags:
 - [[TrustManager_3]] - `uses` [INFERRED]
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
+- [[pipeline.py]] - `imports` [EXTRACTED]
+- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

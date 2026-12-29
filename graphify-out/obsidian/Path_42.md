@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "code"
-community: "URLAnalyzer"
+community: "wazuh_client.py"
 location: "L268"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/URLAnalyzer
+  - community/wazuh_clientpy
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[ModeRequest]] - `uses` [INFERRED]
 - [[SecurityPipeline]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/URLAnalyzer
+#graphify/code #graphify/INFERRED #community/wazuh_clientpy

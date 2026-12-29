@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "ConfigIntegrityMonitor"
+community: "Skill: UX Expert (UX)"
 location: "L861"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ConfigIntegrityMonitor
+  - community/Skill_UX_Expert_UX
 ---
 
 # TestConfigRoundTrip
@@ -21,4 +21,4 @@ tags:
 - [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ConfigIntegrityMonitor
+#graphify/code #graphify/INFERRED #community/Skill_UX_Expert_UX

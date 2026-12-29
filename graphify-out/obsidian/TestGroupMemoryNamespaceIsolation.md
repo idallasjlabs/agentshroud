@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "Enum"
+community: "Coding Agent (bash-first)"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Enum
+  - community/Coding_Agent_bash-first
 ---
 
 # TestGroupMemoryNamespaceIsolation
@@ -26,4 +26,4 @@ tags:
 - [[Writes in group-A must not be readable from group-B.]] - `rationale_for` [EXTRACTED]
 - [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Enum
+#graphify/code #graphify/EXTRACTED #community/Coding_Agent_bash-first

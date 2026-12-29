@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "ConsentFramework"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/ConsentFramework
 ---
 
 # AlertLevel
@@ -19,5 +19,6 @@ tags:
 - [[TestResponseConsistency]] - `uses` [INFERRED]
 - [[multi_turn_tracker.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_multi_turn_tracker.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

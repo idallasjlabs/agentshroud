@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md"
 type: "document"
-community: "TestKillSwitchVerification"
-location: "L75"
+community: "web_content_scanner.py"
+location: "L105"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestKillSwitchVerification
+  - community/web_content_scannerpy
 ---
 
 # Related
 
 ## Connections
-- [[canary.py_2]] - `contains` [EXTRACTED]
+- [[clamav_scanner.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestKillSwitchVerification
+#graphify/document #graphify/EXTRACTED #community/web_content_scannerpy

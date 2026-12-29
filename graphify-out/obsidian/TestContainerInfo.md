@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "ConfigIntegrityMonitor"
+community: "PermissionLevel"
 location: "L637"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ConfigIntegrityMonitor
+  - community/PermissionLevel
 ---
 
 # TestContainerInfo
@@ -21,4 +21,4 @@ tags:
 - [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ConfigIntegrityMonitor
+#graphify/code #graphify/INFERRED #community/PermissionLevel

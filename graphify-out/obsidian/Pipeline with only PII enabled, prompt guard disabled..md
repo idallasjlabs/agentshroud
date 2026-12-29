@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Browser — Secure Browser Automation (SKILL)"
+community: "test_trust_manager.py"
 location: "L276"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation_SKILL
+  - community/test_trust_managerpy
 ---
 
 # Pipeline with only PII enabled, prompt guard disabled.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_selective_modules()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

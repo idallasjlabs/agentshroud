@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "TestLogSanitizer"
+community: "Skill: Project Management (PM)"
 location: "L1038"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestLogSanitizer
+  - community/Skill_Project_Management_PM
 ---
 
 # TestAlreadyCheckedUpstreamToday
@@ -17,4 +17,4 @@ tags:
 - [[.test_returns_true_when_checked_today()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestLogSanitizer
+#graphify/code #graphify/EXTRACTED #community/Skill_Project_Management_PM

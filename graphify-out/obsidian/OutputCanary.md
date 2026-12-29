@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Canvas Skill"
+community: "9. Deep Security Hardening (v0.9.0)"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/9_Deep_Security_Hardening_v090
 ---
 
 # OutputCanary
@@ -40,6 +40,9 @@ tags:
 - [[TestOutputCanary]] - `uses` [INFERRED]
 - [[TestSecurityConfigDefaults]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_output_canary.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090

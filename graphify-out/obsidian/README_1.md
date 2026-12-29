@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "branding/README.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
+community: "Dockerfile — Gateway"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/Dockerfile__Gateway
 ---
 
 # README.md
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

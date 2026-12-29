@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[Integration Guide]] - `contains` [EXTRACTED]
-- [[Overview]] - `contains` [EXTRACTED]
+- [[Overview_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

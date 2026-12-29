@@ -1,20 +1,21 @@
 ---
-source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
+source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
 type: "document"
-community: "init-openclaw-config.sh"
-location: "L47"
+community: "Technical Specification"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/init-openclaw-configsh
+  - community/Technical_Specification
 ---
 
 # Consequences
 
 ## Connections
-- [[ADR-002 Default-Allow Security Philosophy]] - `contains` [EXTRACTED]
+- [[ADR-001 Transparent Proxy vs Agent Modification]] - `contains` [EXTRACTED]
 - [[Mitigation Strategies]] - `contains` [EXTRACTED]
 - [[Negative Consequences]] - `contains` [EXTRACTED]
 - [[Positive Consequences]] - `contains` [EXTRACTED]
+- [[Risk Assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

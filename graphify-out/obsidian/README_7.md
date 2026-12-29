@@ -1,17 +1,17 @@
 ---
-source_file: "docs/README.md"
+source_file: "docs/api/README.md"
 type: "document"
-community: "lvgl_kawaii_face.c"
+community: "Obsidian Vault Export (opt-in --obsidian)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/lvgl_kawaii_facec
+  - community/Obsidian_Vault_Export_opt-in_--obsidian
 ---
 
 # README.md
 
 ## Connections
-- [[AgentShroud Documentation]] - `contains` [EXTRACTED]
+- [[API Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/lvgl_kawaii_facec
+#graphify/document #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian

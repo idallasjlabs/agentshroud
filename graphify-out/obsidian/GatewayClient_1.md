@@ -24,5 +24,6 @@ tags:
 - [[_provider()]] - `calls` [EXTRACTED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

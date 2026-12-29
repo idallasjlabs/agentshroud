@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # RBACConfig
@@ -17,4 +17,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[ToolTier_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/lifespanpy

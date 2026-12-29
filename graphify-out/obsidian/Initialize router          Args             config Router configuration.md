@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "Production Safety Checklist (SKILL)"
+community: "test_scorecard_integrity.py"
 location: "L57"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/test_scorecard_integritypy
 ---
 
 # Initialize router          Args:             config: Router configuration
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_30]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_integritypy

@@ -12,7 +12,7 @@ tags:
 # Step 3: Update agentshroud.yaml
 
 ## Connections
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Steps]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

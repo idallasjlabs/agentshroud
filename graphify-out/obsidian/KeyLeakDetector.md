@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "AgentShroud Security Architecture"
 location: "L159"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/lifespanpy
+  - community/AgentShroud_Security_Architecture
 ---
 
 # KeyLeakDetector
@@ -41,5 +41,8 @@ tags:
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_key_vault.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

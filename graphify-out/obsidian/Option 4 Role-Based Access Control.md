@@ -12,7 +12,7 @@ tags:
 # Option 4: Role-Based Access Control
 
 ## Connections
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

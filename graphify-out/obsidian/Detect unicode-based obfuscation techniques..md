@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "GitGuard"
 location: "L224"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/GitGuard
 ---
 
 # Detect unicode-based obfuscation techniques.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._detect_unicode_obfuscation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

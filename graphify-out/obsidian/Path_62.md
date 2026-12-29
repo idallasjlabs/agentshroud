@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "MCPServerConfig"
+community: "ConsentFramework"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/ConsentFramework
 ---
 
 # Path
@@ -15,4 +15,4 @@ tags:
 - [[_rel()]] - `references` [EXTRACTED]
 - [[gap_report_path()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

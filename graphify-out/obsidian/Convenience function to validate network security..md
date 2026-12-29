@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "Validation Runner Specialist"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L558"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Validation_Runner_Specialist
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # Convenience function to validate network security.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[validate_network_security()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Validation_Runner_Specialist
+#graphify/rationale #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

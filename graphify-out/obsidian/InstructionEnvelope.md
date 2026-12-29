@@ -33,6 +33,8 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[instruction_envelope.py]] - `contains` [EXTRACTED]
+- [[test_instruction_envelope.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[unwrap_untrusted()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

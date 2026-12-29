@@ -82,8 +82,16 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[default_config()_3]] - `calls` [EXTRACTED]
 - [[enforce_config()]] - `calls` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[strict_config()_1]] - `calls` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_file_sandbox.py]] - `imports` [EXTRACTED]
+- [[test_privilege_separation.py]] - `imports` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/apipy

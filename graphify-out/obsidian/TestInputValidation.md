@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Slack Channel Setup"
+community: "DNSBlocklist"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Slack_Channel_Setup
+  - community/DNSBlocklist
 ---
 
 # TestInputValidation
@@ -20,4 +20,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Slack_Channel_Setup
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

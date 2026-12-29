@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Athena — Knowledge Distiller"
+community: "test_dashboard.py"
 location: "L7945"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Athena__Knowledge_Distiller
+  - community/test_dashboardpy
 ---
 
 # TestNoResponseGuarantee
@@ -21,4 +21,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Athena__Knowledge_Distiller
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

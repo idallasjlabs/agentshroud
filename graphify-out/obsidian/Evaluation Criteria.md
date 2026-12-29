@@ -12,6 +12,6 @@ tags:
 # Evaluation Criteria
 
 ## Connections
-- [[Context]] - `contains` [EXTRACTED]
+- [[Context_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

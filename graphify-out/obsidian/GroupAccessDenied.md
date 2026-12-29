@@ -26,5 +26,6 @@ tags:
 - [[TestMembersShareGroupWorkspace]] - `uses` [INFERRED]
 - [[TestNonMemberDenied]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Enum

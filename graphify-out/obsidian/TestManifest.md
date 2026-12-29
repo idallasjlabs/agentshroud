@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "make_event()"
+community: "TELEGRAM_ISSUES.md"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/TELEGRAM_ISSUESmd
 ---
 
 # TestManifest
@@ -24,4 +24,4 @@ tags:
 - [[.test_wrong_key_refuses()]] - `method` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/TELEGRAM_ISSUESmd

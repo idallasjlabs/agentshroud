@@ -12,6 +12,6 @@ tags:
 # Key Components Referenced (v1.0.0)
 
 ## Connections
-- [[Summary_3]] - `contains` [EXTRACTED]
+- [[Summary_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

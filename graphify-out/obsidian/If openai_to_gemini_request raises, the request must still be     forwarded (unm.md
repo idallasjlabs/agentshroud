@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gemini_via_openai_path.py"
 type: "rationale"
-community: "health_report.py"
+community: "WebProxyConfig"
 location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/health_reportpy
+  - community/WebProxyConfig
 ---
 
 # If openai_to_gemini_request raises, the request must still be     forwarded (unm
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/health_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/WebProxyConfig

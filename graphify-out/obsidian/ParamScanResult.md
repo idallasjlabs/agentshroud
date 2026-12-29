@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "_w()"
 location: "L108"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - graphify/EXTRACTED
+  - community/_w
 ---
 
 # ParamScanResult
@@ -18,6 +18,7 @@ tags:
 - [[TestReversibilityScoring]] - `uses` [INFERRED]
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
 - [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
+- [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/code #graphify/EXTRACTED #community/_w

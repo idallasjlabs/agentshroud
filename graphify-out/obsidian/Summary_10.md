@@ -1,19 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-2026-03-05-r3.md"
+source_file: "docs/planning/reviews/session-issue-register-2026-03-14.md"
 type: "document"
-community: "TestScanParameterAllowlists"
-location: "L11"
+community: "2. Security Value Audit — Genuine Protection vs."
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestScanParameterAllowlists
+  - community/2_Security_Value_Audit__Genuine_Protection_vs
 ---
 
 # Summary
 
 ## Connections
-- [[AgentShroud v0.8.0 Peer Review Round 3 (FINAL)]] - `contains` [EXTRACTED]
-- [[AgentShroud v0.8.0 — Peer Review Round 3 (FINAL)]] - `contains` [EXTRACTED]
-- [[Test Results]] - `contains` [EXTRACTED]
+- [[AgentShroud Session Issue Register — 2026-03-14]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestScanParameterAllowlists
+#graphify/document #graphify/EXTRACTED #community/2_Security_Value_Audit__Genuine_Protection_vs

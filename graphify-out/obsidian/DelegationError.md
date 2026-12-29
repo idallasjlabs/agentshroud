@@ -25,5 +25,6 @@ tags:
 - [[TestSerialization]] - `uses` [INFERRED]
 - [[ValueError]] - `inherits` [EXTRACTED]
 - [[delegation.py]] - `contains` [EXTRACTED]
+- [[test_delegation.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/RateLimiter

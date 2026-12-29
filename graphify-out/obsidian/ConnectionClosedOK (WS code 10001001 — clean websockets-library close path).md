@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "TestVersionRoutes"
+community: "ModeRequest"
 location: "L1741"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestVersionRoutes
+  - community/ModeRequest
 ---
 
 # ConnectionClosedOK (WS code 1000/1001 — clean websockets-library close path)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestVersionRoutes
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

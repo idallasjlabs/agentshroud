@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "code"
-community: "Pre-Deployment Checklist"
+community: "CollaboratorGreeter"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Pre-Deployment_Checklist
+  - community/CollaboratorGreeter
 ---
 
 # CredentialRotationPolicy
@@ -17,4 +17,4 @@ tags:
 - [[CredentialRotationPolicy_1]] - `uses` [INFERRED]
 - [[KeyRotationConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Pre-Deployment_Checklist
+#graphify/code #graphify/EXTRACTED #community/CollaboratorGreeter

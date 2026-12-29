@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "AgentShroud Security Architecture"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/AgentShroud_Security_Architecture
 ---
 
 # EnvelopeSigner
@@ -16,4 +16,4 @@ tags:
 - [[.__init__()_19]] - `references` [EXTRACTED]
 - [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "gen.py"
+community: "hermes/skills/i-bs/README.md"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # EventBus
@@ -36,7 +36,13 @@ tags:
 - [[bus()]] - `calls` [EXTRACTED]
 - [[event_bus.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[state.py]] - `imports` [EXTRACTED]
+- [[test_alert_telegram_relay.py]] - `imports` [EXTRACTED]
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `calls` [EXTRACTED]
+- [[test_e2e.py]] - `imports` [EXTRACTED]
+- [[test_event_bus.py]] - `imports` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 - [[test_subscribed_relay_receives_bus_emissions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

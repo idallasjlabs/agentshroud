@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "AppleContainerEngine"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/AppleContainerEngine
 ---
 
 # Categories of information that may need filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[InfoCategory]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/AppleContainerEngine

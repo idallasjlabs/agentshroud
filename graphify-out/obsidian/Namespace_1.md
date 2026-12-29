@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "agentshroud-bot"
+community: "StdioConnection"
 location: "L736"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agentshroud-bot
+  - community/StdioConnection
 ---
 
 # Namespace
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_run_nvd_sync()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agentshroud-bot
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

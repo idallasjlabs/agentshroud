@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "Production Safety Checklist (SKILL)"
 location: "L422"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # Test configuration loading and validation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfigurationLoading]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

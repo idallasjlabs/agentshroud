@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "GroupRoleResolver"
+community: "MCP Proxy Errors"
 location: "L767"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/MCP_Proxy_Errors
 ---
 
 # Raw timeout errors should be rewritten to deterministic retry guidance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_llm_timeout_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/MCP_Proxy_Errors

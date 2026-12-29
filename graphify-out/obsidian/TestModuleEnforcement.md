@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "test_trust_manager.py"
 location: "L121"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/The_8D_Investigation_Process
+  - community/test_trust_managerpy
 ---
 
 # TestModuleEnforcement
@@ -21,4 +21,4 @@ tags:
 - [[Test that individual modules respect the enforcemonitor mode.]] - `rationale_for` [EXTRACTED]
 - [[test_enforce_defaults.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

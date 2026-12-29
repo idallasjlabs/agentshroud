@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "rationale"
-community: "graphify reference: extra exports and benchmark"
+community: "trivy_report.py"
 location: "L46"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/trivy_reportpy
 ---
 
 # Get SQLite connection for version history.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_get_db()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/rationale #graphify/EXTRACTED #community/trivy_reportpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "AgentShroud Security Verification (13-check driv"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L530"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Verification_13-check_driv
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Security Checklist
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Quick Reference_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Verification_13-check_driv
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

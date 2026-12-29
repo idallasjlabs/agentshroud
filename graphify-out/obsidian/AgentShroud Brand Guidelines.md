@@ -17,8 +17,8 @@ tags:
 - [[File Formats]] - `contains` [EXTRACTED]
 - [[Logos]] - `contains` [EXTRACTED]
 - [[Need Help]] - `contains` [EXTRACTED]
-- [[README]] - `contains` [EXTRACTED]
-- [[Typography]] - `contains` [EXTRACTED]
+- [[README_1]] - `contains` [EXTRACTED]
+- [[Typography_1]] - `contains` [EXTRACTED]
 - [[Usage Guidelines]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

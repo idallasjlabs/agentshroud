@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "api.py"
+community: "SecureBrowser - Enterprise Secure Browser Automa"
 location: "L58"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automa
 ---
 
 # EncryptedStore
@@ -73,5 +73,9 @@ tags:
 - [[encrypted_store()]] - `calls` [EXTRACTED]
 - [[encrypted_store.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "FileSandbox"
+community: "KeyVaultConfig"
 location: "L756"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/FileSandbox
+  - community/KeyVaultConfig
 ---
 
 # TestExtractFilePaths
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/FileSandbox
+#graphify/code #graphify/INFERRED #community/KeyVaultConfig

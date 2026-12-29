@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: ".scan()"
+community: "AgentShroud: Enterprise Governance for Autonomou"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/scan
+  - community/AgentShroud_Enterprise_Governance_for_Autonomou
 ---
 
 # TestGetTrivySummary
@@ -17,4 +17,4 @@ tags:
 - [[.test_returns_generate_summary_output()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/scan
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomou

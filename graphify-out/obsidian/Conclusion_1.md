@@ -1,17 +1,18 @@
 ---
-source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
+source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
 type: "document"
-community: "DNSForwarderProtocol"
-location: "L652"
+community: "Audit Ledger (SHA-256 hash only)"
+location: "L192"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DNSForwarderProtocol
+  - community/Audit_Ledger_SHA-256_hash_only
 ---
 
 # Conclusion
 
 ## Connections
-- [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
+- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol
+#graphify/document #graphify/EXTRACTED #community/Audit_Ledger_SHA-256_hash_only

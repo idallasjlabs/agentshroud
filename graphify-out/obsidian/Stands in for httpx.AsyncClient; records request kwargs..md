@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_canvas_coverage.py"
 type: "rationale"
-community: "v1.3.0 — Platform Expansion (53 items)"
+community: "check_command()"
 location: "L592"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/v130__Platform_Expansion_53_items
+  - community/check_command
 ---
 
 # Stands in for httpx.AsyncClient; records request kwargs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_FakeAsyncClient]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/v130__Platform_Expansion_53_items
+#graphify/rationale #graphify/EXTRACTED #community/check_command

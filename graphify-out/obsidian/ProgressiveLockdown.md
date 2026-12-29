@@ -111,8 +111,16 @@ tags:
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[_app_state()_1]] - `calls` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[progressive_lockdown.py]] - `contains` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 - [[state()]] - `calls` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
+- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
+- [[test_soc_contributors.py]] - `imports` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcpjson

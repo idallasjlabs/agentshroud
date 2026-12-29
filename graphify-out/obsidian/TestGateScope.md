@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "code"
-community: "Validation Runner Specialist"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Validation_Runner_Specialist
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # TestGateScope
@@ -18,4 +18,4 @@ tags:
 - [[post-deploy-check.sh fails ONLY on critical. These tests pin that contract.]] - `rationale_for` [EXTRACTED]
 - [[test_network_validator_gate.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Validation_Runner_Specialist
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

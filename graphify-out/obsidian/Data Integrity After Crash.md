@@ -12,7 +12,7 @@ tags:
 # Data Integrity After Crash
 
 ## Connections
-- [[Approval Queue_1]] - `contains` [EXTRACTED]
+- [[Approval Queue]] - `contains` [EXTRACTED]
 - [[Ledger Database]] - `contains` [EXTRACTED]
 - [[Shutdown & Recovery_1]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "api.py"
+community: "TestNewPatternsV080"
 location: "L274"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TestNewPatternsV080
 ---
 
 # Technical discussion mentioning 'system' shouldn't trigger.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_clean_technical_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080

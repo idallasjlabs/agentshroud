@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/encrypted_store.py.md"
 type: "document"
-community: "forwarder.js"
-location: "L87"
+community: "canvas_proxy_app()"
+location: "L118"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/forwarderjs
+  - community/canvas_proxy_app
 ---
 
 # Related
 
 ## Connections
-- [[egress_monitor.py_2]] - `contains` [EXTRACTED]
+- [[encrypted_store.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/forwarderjs
+#graphify/document #graphify/EXTRACTED #community/canvas_proxy_app

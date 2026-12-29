@@ -1,12 +1,12 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "CREDENTIAL-PROTECTION-IMPLEMENTED.md"
+community: "ConfigIntegrityMonitor"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
+  - community/ConfigIntegrityMonitor
 ---
 
 # AgentShroud™ Security Policy
@@ -22,4 +22,4 @@ tags:
 - [[Supported Versions]] - `contains` [EXTRACTED]
 - [[Upstream Agent CVE Tracking]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
+#graphify/document #graphify/EXTRACTED #community/ConfigIntegrityMonitor

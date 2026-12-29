@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[.sanitize_tool_params()]] - `references` [EXTRACTED]
 - [[.score_reversibility()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

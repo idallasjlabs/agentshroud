@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "_make_tm()"
+community: "test_agent_cve_registry.py"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_tm
+  - community/test_agent_cve_registrypy
 ---
 
 # Create a trust manager with temp DB.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[manager()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_tm
+#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy

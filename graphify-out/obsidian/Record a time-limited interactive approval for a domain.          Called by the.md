@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "SSHProxy"
+community: "The 8D Investigation Process"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/The_8D_Investigation_Process
 ---
 
 # Record a time-limited interactive approval for a domain.          Called by the
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.grant_timed_approval()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SSHProxy
+#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process

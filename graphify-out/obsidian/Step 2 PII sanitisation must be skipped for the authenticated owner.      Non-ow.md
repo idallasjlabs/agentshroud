@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_pipeline_unit.py"
 type: "rationale"
-community: "AgentShroud Security Architecture"
+community: "test_trust_manager.py"
 location: "L725"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Architecture
+  - community/test_trust_managerpy
 ---
 
 # Step 2 PII sanitisation must be skipped for the authenticated owner.      Non-ow
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestInboundPIIOwnerExemption]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

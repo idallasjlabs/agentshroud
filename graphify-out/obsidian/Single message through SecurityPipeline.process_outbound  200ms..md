@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "test_trust_manager.py"
 location: "L303"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/test_trust_managerpy
 ---
 
 # Single message through SecurityPipeline.process_outbound < 200ms.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_single_outbound_under_200ms()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

@@ -26,5 +26,6 @@ tags:
 - [[TestSensitivePathBlocking]] - `uses` [INFERRED]
 - [[TestStagingPatternDetection]] - `uses` [INFERRED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
+- [[test_file_sandbox.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/IntelReportStore

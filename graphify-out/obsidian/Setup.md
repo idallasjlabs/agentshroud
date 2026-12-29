@@ -1,17 +1,21 @@
 ---
-source_file: "firmware/voice-terminal/SETUP.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "wazuh_client.py"
-location: "L1"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
-# SETUP.md
+# Setup
 
 ## Connections
-- [[ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]] - `contains` [EXTRACTED]
+- [[1. Install Dependencies]] - `contains` [EXTRACTED]
+- [[2. Configure]] - `contains` [EXTRACTED]
+- [[3. Run]] - `contains` [EXTRACTED]
+- [[4. Test]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

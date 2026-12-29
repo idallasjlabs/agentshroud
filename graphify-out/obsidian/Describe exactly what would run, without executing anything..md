@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "Credential Management - 1Password Integration"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/Credential_Management_-_1Password_Integration
 ---
 
 # Describe exactly what would run, without executing anything.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_dry_run_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration

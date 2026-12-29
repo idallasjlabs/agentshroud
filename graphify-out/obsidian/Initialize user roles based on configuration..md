@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "_make_cve()"
+community: "ResourceGuard"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/ResourceGuard
 ---
 
 # Initialize user roles based on configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__post_init__()_8]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_cve
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

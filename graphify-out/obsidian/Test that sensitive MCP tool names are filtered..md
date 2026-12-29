@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "TestMinimalConfig"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/TestMinimalConfig
 ---
 
 # Test that sensitive MCP tool names are filtered.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_mcp_tool_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/TestMinimalConfig

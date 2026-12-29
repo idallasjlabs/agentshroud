@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TrustManager"
+community: "AgentRegistry"
 location: "L667"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/AgentRegistry
 ---
 
 # TestEventFanOut
@@ -23,4 +23,4 @@ tags:
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/AgentRegistry

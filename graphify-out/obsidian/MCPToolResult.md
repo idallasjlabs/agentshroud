@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 1256"
+community: "AgentShroud Gateway (holds 1Password service acc"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1256
+  - community/AgentShroud_Gateway_holds_1Password_service_acc
 ---
 
 # MCPToolResult
@@ -83,8 +83,13 @@ tags:
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
+- [[__init__.py_8]] - `imports` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
 - [[mcp_result_endpoint()]] - `calls` [EXTRACTED]
+- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[test_mcp_proxy_allows_policy_permitted_call()]] - `calls` [EXTRACTED]
+- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1256
+#graphify/code #graphify/INFERRED #community/AgentShroud_Gateway_holds_1Password_service_acc

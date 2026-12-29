@@ -59,5 +59,8 @@ tags:
 - [[_resolve_caller()]] - `references` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
 - [[get_caller()]] - `references` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ingest_api/mainpy

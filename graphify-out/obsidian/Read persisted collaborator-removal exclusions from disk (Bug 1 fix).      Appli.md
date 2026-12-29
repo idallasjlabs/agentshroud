@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "_make_cve()"
+community: "ResourceGuard"
 location: "L405"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_cve
+  - community/ResourceGuard
 ---
 
 # Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[load_removed_collaborator_ids()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_cve
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

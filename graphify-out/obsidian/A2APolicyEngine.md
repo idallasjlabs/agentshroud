@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "ContainerEngine"
+community: "AgentShroud™ README"
 location: "L148"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ContainerEngine
+  - community/AgentShroud_README
 ---
 
 # A2APolicyEngine
@@ -17,4 +17,4 @@ tags:
 - [[A2APolicyEngine_1]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ContainerEngine
+#graphify/code #graphify/INFERRED #community/AgentShroud_README

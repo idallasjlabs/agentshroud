@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "rationale"
-community: "Step-by-Step Installation"
+community: "TestLogSanitizer"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Step-by-Step_Installation
+  - community/TestLogSanitizer
 ---
 
 # Generate a summary dict suitable for the health report.      Args:         repor
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[generate_summary()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Step-by-Step_Installation
+#graphify/rationale #graphify/EXTRACTED #community/TestLogSanitizer

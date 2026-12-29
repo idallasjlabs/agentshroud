@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "test_scorecard_integrity.py"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Production_Safety_Checklist_SKILL
+  - community/test_scorecard_integritypy
 ---
 
 # RouterConfig
@@ -17,4 +17,4 @@ tags:
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/INFERRED #community/test_scorecard_integritypy

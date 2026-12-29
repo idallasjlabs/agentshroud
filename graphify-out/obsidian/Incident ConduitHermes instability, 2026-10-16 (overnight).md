@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT_2026-10-16_conduit-outage.md"
 type: "document"
-community: "OpenClaw Setup Guide - agentshroud.ai Bot"
+community: "triage-cve-mitigations.py"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
+  - community/triage-cve-mitigationspy
 ---
 
 # Incident: Conduit/Hermes instability, 2026-10-16 (overnight)
@@ -27,4 +27,4 @@ tags:
 - [[What prod should document separately]] - `contains` [EXTRACTED]
 - [[Why a blanket revert to Oct 10 was not done (for the record)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
+#graphify/document #graphify/EXTRACTED #community/triage-cve-mitigationspy

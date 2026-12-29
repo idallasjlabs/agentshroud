@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "rationale"
-community: "test_llm_proxy.py"
+community: "TestBuildCollaboratorSafeInfoResponse"
 location: "L150"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/TestBuildCollaboratorSafeInfoResponse
 ---
 
 # One unit of work in a deploy plan (canonical entry -> per-bot path).      ``acti
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PlannedAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/rationale #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse

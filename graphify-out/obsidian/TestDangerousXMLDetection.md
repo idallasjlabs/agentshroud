@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "code"
-community: "EgressAction"
+community: "test_anthropic_openai_translator.py"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # TestDangerousXMLDetection
@@ -27,4 +27,4 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[test_xml_dtd_control.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressAction
+#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

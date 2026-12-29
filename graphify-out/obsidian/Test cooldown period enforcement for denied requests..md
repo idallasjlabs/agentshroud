@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "MCPServerConfig"
 location: "L223"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/MCPServerConfig
 ---
 
 # Test cooldown period enforcement for denied requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_cooldown_period_enforcement()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

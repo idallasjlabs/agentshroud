@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "._process_connect()"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L508"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_process_connect
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Project Goals
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[For Open-Source Contributors]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/_process_connect
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

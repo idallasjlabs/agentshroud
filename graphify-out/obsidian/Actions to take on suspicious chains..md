@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "rationale"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "_w()"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/_w
 ---
 
 # Actions to take on suspicious chains.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ChainAction]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/rationale #graphify/EXTRACTED #community/_w

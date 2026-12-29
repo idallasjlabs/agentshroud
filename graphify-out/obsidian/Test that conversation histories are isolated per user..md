@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "AlertTelegramRelay"
 location: "L81"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/AlertTelegramRelay
 ---
 
 # Test that conversation histories are isolated per user.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_conversation_history_isolation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay

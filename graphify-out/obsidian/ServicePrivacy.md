@@ -5,7 +5,7 @@ community: "EgressFilterConfig"
 location: "L39"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/EgressFilterConfig
 ---
 
@@ -23,5 +23,6 @@ tags:
 - [[TestServiceAccessControl]] - `uses` [INFERRED]
 - [[privacy_policy.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EgressFilterConfig
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "auto_remediate_cves.py"
+community: "OpenClaw Setup Guide - agentshroud.ai Bot"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/auto_remediate_cvespy
+  - community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 ---
 
 # EgressApprovalQueue
@@ -41,5 +41,7 @@ tags:
 - [[Thread-safe asyncio queue for managing egress approval requests.      Features]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/auto_remediate_cvespy
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot

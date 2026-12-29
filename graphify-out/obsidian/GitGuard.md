@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "api.py"
+community: "xurl — Agent Skill Reference"
 location: "L49"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # GitGuard
@@ -83,8 +83,15 @@ tags:
 - [[TestTimingAttacks]] - `uses` [INFERRED]
 - [[TestWebSecurity]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[scan_repository()]] - `references` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_git_guard.py]] - `imports` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/xurl__Agent_Skill_Reference

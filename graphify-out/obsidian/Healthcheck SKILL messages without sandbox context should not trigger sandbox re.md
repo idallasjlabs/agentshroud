@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "SlackAPIProxy"
+community: "GroupRoleResolver"
 location: "L1567"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SlackAPIProxy
+  - community/GroupRoleResolver
 ---
 
 # Healthcheck SKILL messages without sandbox context should not trigger sandbox re
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SlackAPIProxy
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

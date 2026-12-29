@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/path_isolation.py"
 type: "code"
-community: "Canvas Skill"
+community: "soc.js"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/socjs
 ---
 
 # PathRewriteResult
@@ -20,5 +20,6 @@ tags:
 - [[TestPathIsolationManager]] - `uses` [INFERRED]
 - [[TestPathRewriteResult]] - `uses` [INFERRED]
 - [[path_isolation.py]] - `contains` [EXTRACTED]
+- [[test_path_isolation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/socjs

@@ -34,5 +34,6 @@ tags:
 - [[group_router.py]] - `contains` [EXTRACTED]
 - [[router()]] - `calls` [EXTRACTED]
 - [[router_with_sent()]] - `calls` [EXTRACTED]
+- [[test_group_approval_routing.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/authpy

@@ -28,5 +28,6 @@ tags:
 - [[TestToolResultPIIReport]] - `uses` [INFERRED]
 - [[_FakeRecognizerResult]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
+- [[test_differential_pii_detector.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/TestCollaboratorPromptClassifiers

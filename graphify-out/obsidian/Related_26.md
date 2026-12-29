@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md"
 type: "document"
-community: "TestInternalBannerMatcher"
-location: "L66"
+community: "Skill: Test-Driven Development (TDD)"
+location: "L78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestInternalBannerMatcher
+  - community/Skill_Test-Driven_Development_TDD
 ---
 
 # Related
 
 ## Connections
-- [[telegram_proxy.py_2]] - `contains` [EXTRACTED]
+- [[url_analyzer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestInternalBannerMatcher
+#graphify/document #graphify/EXTRACTED #community/Skill_Test-Driven_Development_TDD

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "alert_dispatcher.py"
+community: "TestKillSwitchScript"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/alert_dispatcherpy
+  - community/TestKillSwitchScript
 ---
 
 # TCP connect to port 22 to check if host is reachable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_check_host()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/alert_dispatcherpy
+#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchScript

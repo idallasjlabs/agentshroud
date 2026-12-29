@@ -1,12 +1,12 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "TrustLevel"
+community: "Security Module Inventory"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Security_Module_Inventory
 ---
 
 # AgentShroud™ Brand Guidelines
@@ -18,9 +18,9 @@ tags:
 - [[Communication Templates]] - `contains` [EXTRACTED]
 - [[Key Messaging]] - `contains` [EXTRACTED]
 - [[License]] - `contains` [EXTRACTED]
-- [[Logo Usage_1]] - `contains` [EXTRACTED]
+- [[Logo Usage]] - `contains` [EXTRACTED]
 - [[Social Handles]] - `contains` [EXTRACTED]
 - [[Trademark]] - `contains` [EXTRACTED]
 - [[Voice & Tone]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TrustLevel
+#graphify/document #graphify/EXTRACTED #community/Security_Module_Inventory

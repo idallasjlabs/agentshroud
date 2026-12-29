@@ -35,5 +35,6 @@ tags:
 - [[TestSyncScriptPreflight]] - `uses` [INFERRED]
 - [[ValueError]] - `inherits` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
+- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

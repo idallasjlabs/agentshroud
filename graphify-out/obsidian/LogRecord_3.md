@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "postmortem.md"
+community: "TestKillSwitchScript"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/postmortemmd
+  - community/TestKillSwitchScript
 ---
 
 # LogRecord
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.emit()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/postmortemmd
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

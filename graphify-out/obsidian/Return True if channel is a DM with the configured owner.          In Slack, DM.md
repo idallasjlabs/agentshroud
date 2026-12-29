@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "rationale"
-community: "10. Troubleshooting"
+community: "EncryptedStore"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/10_Troubleshooting
+  - community/EncryptedStore
 ---
 
 # Return True if channel is a DM with the configured owner.          In Slack, DM
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_owner_channel()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/10_Troubleshooting
+#graphify/rationale #graphify/EXTRACTED #community/EncryptedStore

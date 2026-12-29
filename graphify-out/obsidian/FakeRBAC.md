@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # FakeRBAC
@@ -21,4 +21,4 @@ tags:
 - [[_make_proxy()_1]] - `calls` [EXTRACTED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/mcpjson
+#graphify/code #graphify/INFERRED #community/TeamsConfig

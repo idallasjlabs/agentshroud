@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "Canvas Skill"
+community: "soc.js"
 location: "L147"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/socjs
 ---
 
 # TestModuleInstantiationInEnforceMode
@@ -44,4 +44,4 @@ tags:
 - [[Verify modules can instantiate and operate in enforce mode.]] - `rationale_for` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/socjs

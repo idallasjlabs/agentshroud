@@ -5,7 +5,7 @@ community: "AgentShroud Docker Configuration"
 location: "L83"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/AgentShroud_Docker_Configuration
 ---
 
@@ -40,5 +40,9 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[heuristic_classifier.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
+- [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
+- [[test_heuristic_classifier.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Docker_Configuration
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

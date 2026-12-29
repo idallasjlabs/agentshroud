@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "chatbot/main.py"
+community: "api.py"
 location: "L20"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/chatbot/mainpy
+  - community/apipy
 ---
 
 # IsolationStatus
@@ -44,5 +44,8 @@ tags:
 - [[TestVolumeIsolation]] - `uses` [INFERRED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/chatbot/mainpy
+#graphify/code #graphify/INFERRED #community/apipy

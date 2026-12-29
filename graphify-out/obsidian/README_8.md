@@ -1,17 +1,17 @@
 ---
-source_file: "docs/api/README.md"
+source_file: "docs/data/README.md"
 type: "document"
-community: "Obsidian Vault Export (opt-in --obsidian)"
+community: "Community 1606"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Obsidian_Vault_Export_opt-in_--obsidian
+  - community/Community_1606
 ---
 
 # README.md
 
 ## Connections
-- [[API Documentation]] - `contains` [EXTRACTED]
+- [[Data Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian
+#graphify/document #graphify/EXTRACTED #community/Community_1606

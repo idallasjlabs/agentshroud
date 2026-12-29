@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "A2AMethod"
+community: "app_main.c"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2AMethod
+  - community/app_mainc
 ---
 
 # ContentThreatType
@@ -20,5 +20,6 @@ tags:
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[Types of content threats detected in memory files.]] - `rationale_for` [EXTRACTED]
 - [[memory_lifecycle.py]] - `contains` [EXTRACTED]
+- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/A2AMethod
+#graphify/code #graphify/INFERRED #community/app_mainc

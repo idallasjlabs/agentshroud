@@ -12,7 +12,7 @@ tags:
 # Security Implementation Verification
 
 ## Connections
-- [[Related_2]] - `contains` [EXTRACTED]
+- [[Related_3]] - `contains` [EXTRACTED]
 - [[SECURITY-IMPLEMENTATION-VERIFICATION]] - `contains` [EXTRACTED]
 - [[✅ Verification Tests]] - `contains` [EXTRACTED]
 - [[🎓 Key Principles]] - `contains` [EXTRACTED]

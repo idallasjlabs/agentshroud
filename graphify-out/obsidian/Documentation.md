@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "system-requirements.md"
+community: "mcp_oauth_preflight.py"
 location: "L430"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/system-requirementsmd
+  - community/mcp_oauth_preflightpy
 ---
 
 # Documentation
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Development Resources]] - `contains` [EXTRACTED]
 - [[Quick Start]] - `contains` [EXTRACTED]
-- [[README_2]] - `contains` [EXTRACTED]
+- [[README]] - `contains` [EXTRACTED]
 - [[Technical Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/system-requirementsmd
+#graphify/document #graphify/EXTRACTED #community/mcp_oauth_preflightpy

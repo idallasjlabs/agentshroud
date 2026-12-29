@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "TrustManager"
+community: "AgentRegistry"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/AgentRegistry
 ---
 
 # SOCWebSocketHandler
@@ -56,7 +56,10 @@ tags:
 - [[WSEventType]] - `uses` [INFERRED]
 - [[_FakeBus]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
+- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `contains` [EXTRACTED]
 - [[ws_soc_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/AgentRegistry

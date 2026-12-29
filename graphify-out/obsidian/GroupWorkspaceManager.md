@@ -48,5 +48,7 @@ tags:
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[group_workspace.py]] - `contains` [EXTRACTED]
 - [[manager()_1]] - `calls` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Enum

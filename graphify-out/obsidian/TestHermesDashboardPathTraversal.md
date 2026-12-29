@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Gateway Management/Control-Plane API (v1.3.0)"
+community: "TrustLevel"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Gateway_Management/Control-Plane_API_v130
+  - community/TrustLevel
 ---
 
 # TestHermesDashboardPathTraversal
@@ -27,4 +27,4 @@ tags:
 - [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Gateway_Management/Control-Plane_API_v130
+#graphify/code #graphify/EXTRACTED #community/TrustLevel

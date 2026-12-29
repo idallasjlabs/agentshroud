@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Agent Modification Cons]] - `contains` [EXTRACTED]
 - [[Agent Modification Pros]] - `contains` [EXTRACTED]
-- [[Context_2]] - `contains` [EXTRACTED]
+- [[Context_1]] - `contains` [EXTRACTED]
 - [[Transparent Proxy Cons]] - `contains` [EXTRACTED]
 - [[Transparent Proxy Pros]] - `contains` [EXTRACTED]
 

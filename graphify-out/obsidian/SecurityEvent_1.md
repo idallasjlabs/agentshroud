@@ -21,11 +21,15 @@ tags:
 - [[BaseModel]] - `inherits` [EXTRACTED]
 - [[SecurityEvent]] - `uses` [INFERRED]
 - [[Severity_1]] - `uses` [INFERRED]
+- [[event_adapter.py]] - `imports` [EXTRACTED]
 - [[from_anomaly_alert()]] - `calls` [EXTRACTED]
 - [[from_audit_chain_entry()]] - `calls` [EXTRACTED]
 - [[from_dict()]] - `calls` [EXTRACTED]
 - [[from_egress_attempt()]] - `calls` [EXTRACTED]
 - [[from_pipeline_result()]] - `calls` [EXTRACTED]
 - [[models.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "Production Safety Checklist (SKILL)"
 location: "L198"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # Log PII redaction for audit trail without logging actual PII
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._log_redaction_audit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

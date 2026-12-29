@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_config.py"
 type: "code"
-community: "A2AMethod"
+community: "MCPAuditTrail"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2AMethod
+  - community/MCPAuditTrail
 ---
 
 # MemoryIntegrityConfig
@@ -26,6 +26,9 @@ tags:
 - [[TestMemoryLifecycleManager]] - `uses` [INFERRED]
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_config.py]] - `contains` [EXTRACTED]
+- [[memory_integrity.py]] - `imports` [EXTRACTED]
+- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/A2AMethod
+#graphify/code #graphify/INFERRED #community/MCPAuditTrail

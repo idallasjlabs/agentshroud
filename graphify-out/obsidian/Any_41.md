@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "TestOutboundClassifierHelpers"
+community: "Canvas Skill"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Canvas_Skill
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[.get_digest()]] - `references` [EXTRACTED]
 - [[.get_stats()_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

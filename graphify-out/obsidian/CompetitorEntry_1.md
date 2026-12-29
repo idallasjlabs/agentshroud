@@ -31,6 +31,8 @@ tags:
 - [[TestCompetitiveIntelReportSchema]] - `uses` [INFERRED]
 - [[TestIntelReportHashIntegrity]] - `uses` [INFERRED]
 - [[TestIntelReportStore]] - `uses` [INFERRED]
+- [[citation_verifier.py]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
+- [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_playback_statec

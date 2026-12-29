@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "wakeword.c"
 location: "L134"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - graphify/EXTRACTED
+  - community/wakewordc
 ---
 
 # A2APolicyAction
@@ -23,5 +23,7 @@ tags:
 - [[_StubApprovalQueue]] - `uses` [INFERRED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_a2a_policy.py]] - `imports` [EXTRACTED]
+- [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/wakewordc

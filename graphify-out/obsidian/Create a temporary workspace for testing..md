@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "AlertTelegramRelay"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/AlertTelegramRelay
 ---
 
 # Create a temporary workspace for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.temp_workspace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/AlertTelegramRelay

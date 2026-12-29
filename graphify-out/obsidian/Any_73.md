@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Credential Management - 1Password Integration"
+community: "AgentTarget"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Credential_Management_-_1Password_Integration
+  - community/AgentTarget
 ---
 
 # Any
@@ -29,4 +29,4 @@ tags:
 - [[_unhooked_hosted_rows()]] - `references` [EXTRACTED]
 - [[auth_ws_token()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

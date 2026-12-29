@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "TestFullAccessMiddlewareBypass"
+community: "ToolResultSanitizer"
 location: "L410"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestFullAccessMiddlewareBypass
+  - community/ToolResultSanitizer
 ---
 
 # SCRUM-800: the daily sync writes a new advisory as under_review with no     defe
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_fresh_sync_entry_passes_the_registry_layer_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

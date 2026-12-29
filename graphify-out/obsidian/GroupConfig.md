@@ -5,7 +5,7 @@ community: "TestPathIsolationManager"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/TestPathIsolationManager
 ---
 
@@ -37,8 +37,12 @@ tags:
 - [[TestTeamsConfigParsing]] - `uses` [INFERRED]
 - [[TestUserCollabModeOverride]] - `uses` [INFERRED]
 - [[_apply_persisted_overrides()]] - `calls` [EXTRACTED]
+- [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[create_group()]] - `calls` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[teams()]] - `calls` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
+- [[test_group_config.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestPathIsolationManager
+#graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

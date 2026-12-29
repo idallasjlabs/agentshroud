@@ -20,5 +20,6 @@ tags:
 - [[TestEventRecording]] - `uses` [INFERRED]
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
+- [[test_egress_monitor.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ReportStore

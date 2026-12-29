@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/subagent_monitor.py"
 type: "code"
-community: "api.py"
+community: "_make_token()"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/_make_token
 ---
 
 # SubagentEvent
@@ -28,5 +28,6 @@ tags:
 - [[TestResourceProtection]] - `uses` [INFERRED]
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/_make_token

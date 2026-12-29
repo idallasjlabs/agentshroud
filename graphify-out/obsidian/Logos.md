@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 - [[Available Formats]] - `contains` [EXTRACTED]
-- [[Logo Usage]] - `contains` [EXTRACTED]
+- [[Logo Usage_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

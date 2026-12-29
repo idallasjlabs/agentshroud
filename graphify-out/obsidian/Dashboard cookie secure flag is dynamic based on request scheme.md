@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "HTTPConnectProxy"
+community: "KillSwitchMonitor"
 location: "L300"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/HTTPConnectProxy
+  - community/KillSwitchMonitor
 ---
 
 # Dashboard cookie secure flag is dynamic based on request scheme
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestDashboardSecureCookie]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

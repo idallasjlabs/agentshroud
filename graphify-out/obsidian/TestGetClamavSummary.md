@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: ".agents/skills/i-incident-response/SKILL.md"
+community: "Mac App Discovery Skill"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agents/skills/i-incident-response/SKILLmd
+  - community/Mac_App_Discovery_Skill
 ---
 
 # TestGetClamavSummary
@@ -17,4 +17,4 @@ tags:
 - [[.test_not_run_when_no_report()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agents/skills/i-incident-response/SKILLmd
+#graphify/code #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

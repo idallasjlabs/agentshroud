@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "code"
-community: "api.py"
+community: "ReportStore"
 location: "L235"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/ReportStore
 ---
 
 # TestAlertGeneration
@@ -22,4 +22,4 @@ tags:
 - [[EgressMonitorConfig]] - `uses` [INFERRED]
 - [[test_egress_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/ReportStore

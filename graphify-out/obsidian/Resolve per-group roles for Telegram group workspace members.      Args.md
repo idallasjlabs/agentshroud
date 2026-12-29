@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "rationale"
-community: "setup-https-proxy.js"
+community: "SOCWebSocketHandler"
 location: "L79"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/setup-https-proxyjs
+  - community/SOCWebSocketHandler
 ---
 
 # Resolve per-group roles for Telegram group workspace members.      Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GroupRoleResolver]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

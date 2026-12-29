@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "UserSession"
+community: "PermissionLevel"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/UserSession
+  - community/PermissionLevel
 ---
 
 # ABC
@@ -14,4 +14,4 @@ tags:
 - [[ContainerEngine_2]] - `inherits` [EXTRACTED]
 - [[engine.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/UserSession
+#graphify/code #graphify/EXTRACTED #community/PermissionLevel

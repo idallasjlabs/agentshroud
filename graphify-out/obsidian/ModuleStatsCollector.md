@@ -23,6 +23,7 @@ tags:
 - [[module_stats.py]] - `contains` [EXTRACTED]
 - [[test_block_rate_computed()]] - `calls` [EXTRACTED]
 - [[test_empty_module_zero_rate_not_division_error()]] - `calls` [EXTRACTED]
+- [[test_module_stats.py]] - `imports` [EXTRACTED]
 - [[test_record_and_snapshot()]] - `calls` [EXTRACTED]
 - [[test_record_ignores_invalid_decision_safely()]] - `calls` [EXTRACTED]
 - [[test_reset()]] - `calls` [EXTRACTED]

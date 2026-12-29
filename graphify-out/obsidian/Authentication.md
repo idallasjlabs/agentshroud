@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "docs/api/api-reference.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
-location: "L59"
+community: "What is the symptom?"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/What_is_the_symptom
 ---
 
 # Authentication
 
 ## Connections
-- [[Features]] - `contains` [EXTRACTED]
+- [[API Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/What_is_the_symptom

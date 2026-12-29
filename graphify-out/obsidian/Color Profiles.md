@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "AgentShroud Typography Guidelines"
+community: "Atlas — Curriculum Architect (SKILL)"
 location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Typography_Guidelines
+  - community/Atlas__Curriculum_Architect_SKILL
 ---
 
 # Color Profiles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[File Formats & Deliverables]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Typography_Guidelines
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect_SKILL

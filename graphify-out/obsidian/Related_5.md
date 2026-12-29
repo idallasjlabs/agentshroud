@@ -1,17 +1,17 @@
 ---
-source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "get_engine()"
-location: "L97"
+community: "Skill: Audit Branch (AB) — Merge Regression Dete"
+location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/get_engine
+  - community/Skill_Audit_Branch_AB__Merge_Regression_Dete
 ---
 
 # Related
 
 ## Connections
-- [[ADR-009 Enforce-by-Default Security Philosophy]] - `contains` [EXTRACTED]
+- [[auth.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/get_engine
+#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Dete

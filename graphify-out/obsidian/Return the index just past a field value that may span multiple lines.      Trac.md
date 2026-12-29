@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "MCPServerConfig"
+community: "ConsentFramework"
 location: "L1056"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/ConsentFramework
 ---
 
 # Return the index just past a field value that may span multiple lines.      Trac
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_consume_field()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/rationale #graphify/EXTRACTED #community/ConsentFramework

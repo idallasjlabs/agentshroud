@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "KeyVault"
+community: "test_trust_manager.py"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/KeyVault
+  - community/test_trust_managerpy
 ---
 
 # CollaboratorActivityTracker
@@ -53,13 +53,17 @@ tags:
 - [[_FakeResp_1]] - `uses` [INFERRED]
 - [[collaborator_tracker.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_collaborator_tracker.py]] - `imports` [EXTRACTED]
 - [[test_fixture_uid_writes_blocked()]] - `calls` [EXTRACTED]
+- [[test_lifespan_prune.py]] - `imports` [EXTRACTED]
 - [[test_owner_display_name_overrides_pipe()]] - `calls` [EXTRACTED]
 - [[test_prune_keeps_real_uid_markdown()]] - `calls` [EXTRACTED]
 - [[test_prune_walks_all_contributor_dirs()]] - `calls` [EXTRACTED]
 - [[test_real_uid_writes_unblocked()]] - `calls` [EXTRACTED]
+- [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
 - [[test_test_user_prefix_blocked()]] - `calls` [EXTRACTED]
 - [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - `calls` [EXTRACTED]
 - [[tracker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/KeyVault
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

@@ -27,5 +27,7 @@ tags:
 - [[settings_from_env()]] - `references` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_consent_route_error_paths()]] - `calls` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

@@ -25,5 +25,7 @@ tags:
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
+- [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/_wrap_response

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "code"
-community: "CronStateMonitor"
+community: "test_forward_stream.py"
 location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/test_forward_streampy
 ---
 
 # TestHermesEgressAllowlist
@@ -24,4 +24,4 @@ tags:
 - [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - `rationale_for` [EXTRACTED]
 - [[test_security_regressions_v1_2.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

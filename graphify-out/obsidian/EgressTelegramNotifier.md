@@ -28,10 +28,13 @@ tags:
 - [[Sends Telegram inline keyboard notifications for egress approval.      Supports]] - `rationale_for` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[telegram_egress_notify.py]] - `contains` [EXTRACTED]
 - [[test_answer_callback_real_error_still_logs_error()]] - `calls` [EXTRACTED]
 - [[test_answer_callback_stale_logs_debug_not_error()]] - `calls` [EXTRACTED]
 - [[test_edit_decision_message_real_error_still_logs_error()]] - `calls` [EXTRACTED]
 - [[test_edit_decision_message_stale_logs_debug_not_error()]] - `calls` [EXTRACTED]
+- [[test_egress_callback_stale.py]] - `imports` [EXTRACTED]
+- [[test_egress_telegram_notify.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_system_C4_context

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/key_vault.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/log_sanitizer.py.md"
 type: "document"
-community: "pick_latest_hermes_tag()"
-location: "L93"
+community: "_is_op_reference_allowed()"
+location: "L84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/pick_latest_hermes_tag
+  - community/_is_op_reference_allowed
 ---
 
 # Related
 
 ## Connections
-- [[key_vault.py_2]] - `contains` [EXTRACTED]
+- [[log_sanitizer.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/pick_latest_hermes_tag
+#graphify/document #graphify/EXTRACTED #community/_is_op_reference_allowed

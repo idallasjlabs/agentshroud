@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "SecurityConfig"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/SecurityConfig
 ---
 
 # Auth dependency that uses the app state config.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[auth_dep()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

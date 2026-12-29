@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # MultiAgentRouter
@@ -44,11 +44,18 @@ tags:
 - [[client()_17]] - `calls` [EXTRACTED]
 - [[client()_18]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[router()_2]] - `calls` [EXTRACTED]
 - [[router()_1]] - `calls` [EXTRACTED]
 - [[router()_3]] - `calls` [EXTRACTED]
 - [[router.py]] - `contains` [EXTRACTED]
+- [[state.py]] - `imports` [EXTRACTED]
 - [[test_hermes_and_openclaw_coexist()]] - `calls` [EXTRACTED]
 - [[test_resolves_hermes_target()]] - `calls` [EXTRACTED]
+- [[test_router.py]] - `imports` [EXTRACTED]
+- [[test_router_openai_translation.py]] - `imports` [EXTRACTED]
+- [[test_router_streaming.py]] - `imports` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

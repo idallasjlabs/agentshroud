@@ -33,5 +33,6 @@ tags:
 - [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
 - [[TestURLParsing]] - `uses` [INFERRED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
+- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

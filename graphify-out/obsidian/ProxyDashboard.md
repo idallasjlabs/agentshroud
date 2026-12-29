@@ -35,5 +35,6 @@ tags:
 - [[test_dashboard_set_proxy_mode()]] - `calls` [EXTRACTED]
 - [[test_dashboard_set_sidecar_mode()]] - `calls` [EXTRACTED]
 - [[test_dashboard_uptime()]] - `calls` [EXTRACTED]
+- [[test_proxy_dashboard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/sync-cve-registrypy

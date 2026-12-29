@@ -1,14 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: ".test_chat_console_script_uses_repo_relative_exe"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_chat_console_script_uses_repo_relative_exe
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Architecture Diagram
 
-#graphify/document #graphify/EXTRACTED #community/test_chat_console_script_uses_repo_relative_exe
+## Connections
+- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

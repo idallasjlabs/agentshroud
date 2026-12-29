@@ -16,7 +16,7 @@ tags:
 - [[Consequences_8]] - `contains` [EXTRACTED]
 - [[Context_9]] - `contains` [EXTRACTED]
 - [[Decision_10]] - `contains` [EXTRACTED]
-- [[Related_5]] - `contains` [EXTRACTED]
+- [[Related_2]] - `contains` [EXTRACTED]
 - [[Status_8]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/get_engine

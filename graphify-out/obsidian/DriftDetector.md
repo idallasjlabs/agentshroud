@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "api.py"
+community: "test_daily_cve_report.py"
 location: "L59"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/test_daily_cve_reportpy
 ---
 
 # DriftDetector
@@ -72,6 +72,11 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/test_daily_cve_reportpy

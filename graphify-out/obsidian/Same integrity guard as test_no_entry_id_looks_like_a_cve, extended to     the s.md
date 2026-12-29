@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "TestTelegramWebhook"
+community: "ToolResultSanitizer"
 location: "L554"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestTelegramWebhook
+  - community/ToolResultSanitizer
 ---
 
 # Same integrity guard as test_no_entry_id_looks_like_a_cve, extended to     the s
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_no_security_tool_entry_id_looks_like_a_cve()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestTelegramWebhook
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

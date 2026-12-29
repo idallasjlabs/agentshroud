@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "code"
-community: "migrate-cve-registry-ghsa.py"
+community: "MCPInspector"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/MCPInspector
 ---
 
 # PromptProtection
@@ -25,9 +25,12 @@ tags:
 - [[.test_protected_content_loading()]] - `calls` [EXTRACTED]
 - [[Main system prompt protection engine.      Maintains fingerprints of sensitive c]] - `rationale_for` [EXTRACTED]
 - [[TestPromptProtection]] - `uses` [INFERRED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[prompt_protection()]] - `calls` [EXTRACTED]
 - [[prompt_protection.py]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[test_prompt_protection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

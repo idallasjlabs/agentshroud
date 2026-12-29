@@ -24,6 +24,8 @@ tags:
 - [[_FakeSmtp]] - `uses` [INFERRED]
 - [[_service()]] - `calls` [EXTRACTED]
 - [[email_service.py]] - `contains` [EXTRACTED]
+- [[forward.py]] - `imports` [EXTRACTED]
+- [[test_gateway_email_service.py]] - `imports` [EXTRACTED]
 - [[test_sender_property()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_skill_guardpy

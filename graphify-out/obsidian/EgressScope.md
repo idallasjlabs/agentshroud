@@ -21,5 +21,6 @@ tags:
 - [[Defines who an egress rule applies to.      kind values       all   — applies]] - `rationale_for` [EXTRACTED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[override_egress_rule()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/auto_remediate_cvespy

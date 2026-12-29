@@ -34,6 +34,7 @@ tags:
 - [[TestStats_1]] - `uses` [INFERRED]
 - [[TestWebProxyConfig]] - `uses` [INFERRED]
 - [[TestZeroWidthAttacks]] - `uses` [INFERRED]
+- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_config.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/EgressPolicy

@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[Components (to be implemented in Week 2)]] - `contains` [EXTRACTED]
-- [[Features_2]] - `contains` [EXTRACTED]
-- [[Implementation Status_2]] - `contains` [EXTRACTED]
-- [[README_4]] - `contains` [EXTRACTED]
-- [[Tech Stack_1]] - `contains` [EXTRACTED]
+- [[Features_1]] - `contains` [EXTRACTED]
+- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[README_3]] - `contains` [EXTRACTED]
+- [[Tech Stack]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

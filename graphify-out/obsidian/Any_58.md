@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "EgressApprovalQueue"
+community: "AgentShroud Security Architecture"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/AgentShroud_Security_Architecture
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[._compile_patterns()_1]] - `references` [EXTRACTED]
 - [[.get_stats()_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

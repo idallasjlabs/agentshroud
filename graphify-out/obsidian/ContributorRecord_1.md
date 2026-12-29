@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "🟢 INFO (nice to have)"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/_INFO_nice_to_have
 ---
 
 # ContributorRecord
@@ -17,6 +17,8 @@ tags:
 - [[ContributorManager]] - `uses` [INFERRED]
 - [[ContributorRecord]] - `uses` [INFERRED]
 - [[UserRole]] - `uses` [INFERRED]
+- [[contributors.py]] - `imports` [EXTRACTED]
 - [[models.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_models.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/_INFO_nice_to_have

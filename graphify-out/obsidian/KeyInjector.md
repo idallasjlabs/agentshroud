@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_vault.py"
 type: "code"
-community: "lifespan.py"
+community: "AgentShroud Security Architecture"
 location: "L147"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/lifespanpy
+  - graphify/EXTRACTED
+  - community/AgentShroud_Security_Architecture
 ---
 
 # KeyInjector
@@ -25,5 +25,6 @@ tags:
 - [[TestKeyStorage]] - `uses` [INFERRED]
 - [[TestKeyVaultConfig]] - `uses` [INFERRED]
 - [[key_vault.py]] - `contains` [EXTRACTED]
+- [[test_key_vault.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/lifespanpy
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture
