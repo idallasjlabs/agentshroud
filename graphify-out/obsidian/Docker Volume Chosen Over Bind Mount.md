@@ -1,16 +1,13 @@
 ---
 source_file: "docs/architecture/WORKSPACE_DECISION.md"
 type: "rationale"
-community: "Community 169"
+community: "LVGL Kawaii Face Component CMakeLists"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/LVGL_Kawaii_Face_Component_CMakeLists
 ---
 
 # Docker Volume Chosen Over Bind Mount
 
-## Connections
-- [[WORKSPACE_DECISION]] - `conceptually_related_to` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_169
+#graphify/rationale #graphify/EXTRACTED #community/LVGL_Kawaii_Face_Component_CMakeLists

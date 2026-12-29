@@ -1,11 +1,11 @@
 ---
 source_file: "examples/mcp-config.yml"
 type: "document"
-community: "Community 1736"
+community: "AgentShroud Logo on Dark Background"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1736
+  - community/AgentShroud_Logo_on_Dark_Background
 ---
 
 # AgentShroud MCP Proxy Configuration
@@ -14,4 +14,4 @@ tags:
 - [[Default-Allow Web Proxy Design Rationale]] - `rationale_for` [EXTRACTED]
 - [[MCP Proxy Default-Allow Philosophy]] - `rationale_for` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1736
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Logo_on_Dark_Background

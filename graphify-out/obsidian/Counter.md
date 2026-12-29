@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "Community 292"
+community: "KeyRotationConfig"
 location: "L196"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_292
+  - community/KeyRotationConfig
 ---
 
 # Counter
@@ -17,4 +17,4 @@ tags:
 - [[build_id_plan()]] - `calls` [EXTRACTED]
 - [[match_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_292
+#graphify/code #graphify/INFERRED #community/KeyRotationConfig

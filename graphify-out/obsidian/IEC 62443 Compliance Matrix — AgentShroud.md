@@ -1,12 +1,12 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "document"
-community: "Community 258"
+community: "REQUIRED NOTES — PRODUCE EVERY ONE OF THESE"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
 ---
 
 # IEC 62443 Compliance Matrix — AgentShroud
@@ -21,8 +21,8 @@ tags:
 - [[FR 6 Timely Response to Events (TRE)]] - `contains` [EXTRACTED]
 - [[FR 7 Resource Availability (RA)]] - `contains` [EXTRACTED]
 - [[FR4 Data Confidentiality]] - `contains` [EXTRACTED]
-- [[Overview_13]] - `contains` [EXTRACTED]
-- [[Summary_26]] - `contains` [EXTRACTED]
+- [[Overview_4]] - `contains` [EXTRACTED]
+- [[Summary_3]] - `contains` [EXTRACTED]
 - [[iec-62443-matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_258
+#graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

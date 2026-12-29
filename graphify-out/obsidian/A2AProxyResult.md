@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "Community 1608"
+community: "ContainerEngine"
 location: "L83"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1608
+  - community/ContainerEngine
 ---
 
 # A2AProxyResult
@@ -25,7 +25,6 @@ tags:
 - [[_StubAuditStore]] - `uses` [INFERRED]
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[test_proxy_result_defaults_are_safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1608
+#graphify/code #graphify/INFERRED #community/ContainerEngine

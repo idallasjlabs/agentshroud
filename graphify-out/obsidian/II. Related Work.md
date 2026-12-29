@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 222"
+community: "AgentShroud v0.9.0"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/AgentShroud_v090
 ---
 
 # II. Related Work
@@ -17,4 +17,4 @@ tags:
 - [[II-B. STPA-Sec]] - `contains` [EXTRACTED]
 - [[II-C. Transparent Proxy Architectures]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v090

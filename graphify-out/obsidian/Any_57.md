@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Community 57"
+community: "1.4 Implementation Plan"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/14_Implementation_Plan
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[._validate_network_definitions()]] - `references` [EXTRACTED]
 - [[.get_security_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/14_Implementation_Plan

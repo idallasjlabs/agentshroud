@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # CronStateMonitor
 
 ## Connections
-- [[.__init__()_83]] - `method` [EXTRACTED]
+- [[.__init__()_80]] - `method` [EXTRACTED]
 - [[._append_history()]] - `method` [EXTRACTED]
 - [[._dispatch_aggregate()]] - `method` [EXTRACTED]
 - [[._episode_id()]] - `method` [EXTRACTED]
@@ -56,8 +56,6 @@ tags:
 - [[_DispatchSpy]] - `uses` [INFERRED]
 - [[cron_state_monitor.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_cron_state_monitor.py]] - `imports` [EXTRACTED]
 - [[test_poll_loop_runs_and_stops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

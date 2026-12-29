@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 26"
+community: "TrustManager"
 location: "L418"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/TrustManager
 ---
 
 # Exception
@@ -29,4 +29,4 @@ tags:
 - [[SSHWriteFileResponse]] - `uses` [INFERRED]
 - [[global_exception_handler()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/TrustManager

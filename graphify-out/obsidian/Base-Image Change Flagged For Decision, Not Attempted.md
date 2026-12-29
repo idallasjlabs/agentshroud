@@ -1,17 +1,16 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "rationale"
-community: "Community 616"
+community: "_get_gmail_app_password()"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_616
+  - community/_get_gmail_app_password
 ---
 
 # Base-Image Change Flagged For Decision, Not Attempted
 
 ## Connections
 - [[Currently Unmitigable Residual Class]] - `rationale_for` [EXTRACTED]
-- [[OpenClaw BLOCKED — nodesqlite NUL Truncation]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_616
+#graphify/rationale #graphify/EXTRACTED #community/_get_gmail_app_password

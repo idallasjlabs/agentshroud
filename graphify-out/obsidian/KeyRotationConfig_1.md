@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "Community 182"
+community: "CollaboratorGreeter"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/CollaboratorGreeter
 ---
 
 # KeyRotationConfig
@@ -49,12 +49,8 @@ tags:
 - [[credentials_health()]] - `calls` [EXTRACTED]
 - [[credentials_status()]] - `calls` [EXTRACTED]
 - [[datetime_5]] - `uses` [INFERRED]
-- [[key_rotation.py]] - `imports` [EXTRACTED]
 - [[key_rotation_config.py]] - `contains` [EXTRACTED]
-- [[management.py]] - `imports` [EXTRACTED]
 - [[manager()_2]] - `calls` [EXTRACTED]
 - [[rotate_credential()]] - `calls` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/CollaboratorGreeter

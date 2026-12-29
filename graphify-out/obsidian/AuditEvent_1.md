@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "Community 436"
+community: "SessionManager"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/SessionManager
 ---
 
 # AuditEvent
 
 ## Connections
-- [[.__init__()_73]] - `method` [EXTRACTED]
+- [[.__init__()_70]] - `method` [EXTRACTED]
 - [[._generate_event_id()]] - `method` [EXTRACTED]
 - [[.compute_content_hash()]] - `method` [EXTRACTED]
 - [[.compute_entry_hash()]] - `method` [EXTRACTED]
@@ -35,8 +35,6 @@ tags:
 - [[TestAuditStoreBotId]] - `uses` [INFERRED]
 - [[TestAuditStoreConcurrentAppend]] - `uses` [INFERRED]
 - [[TextIO]] - `uses` [INFERRED]
-- [[audit_export.py]] - `imports` [EXTRACTED]
 - [[audit_store.py]] - `contains` [EXTRACTED]
-- [[test_audit_export.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/SessionManager

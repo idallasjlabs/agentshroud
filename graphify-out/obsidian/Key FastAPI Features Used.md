@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/fastapi.md"
 type: "document"
-community: "Community 1343"
+community: "Pull Request Generator (PR)"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1343
+  - community/Pull_Request_Generator_PR
 ---
 
 # Key FastAPI Features Used
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[FastAPI_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1343
+#graphify/document #graphify/EXTRACTED #community/Pull_Request_Generator_PR

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_archive.py"
 type: "rationale"
-community: "Community 146"
+community: "TestConfigValidation"
 location: "L159"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/TestConfigValidation
 ---
 
 # Archive+delete ALL rows matching (event_type, severity), regardless of age.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[purge_low_value_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_146
+#graphify/rationale #graphify/EXTRACTED #community/TestConfigValidation

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/requirements/system-requirements.md"
 type: "document"
-community: "Community 501"
+community: "AgentShroud Development Team — Agile Structure"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_501
+  - community/AgentShroud_Development_Team__Agile_Structure
 ---
 
 # AgentShroud v0.9.0
@@ -20,4 +20,4 @@ tags:
 - [[6. Risk Assessment]] - `contains` [EXTRACTED]
 - [[System Requirements Specification (SRS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_501
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Development_Team__Agile_Structure

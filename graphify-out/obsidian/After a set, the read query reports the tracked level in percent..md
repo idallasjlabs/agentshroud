@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
+community: "ModeRequest"
 location: "L2697"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # After a set, the read query reports the tracked level in percent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_answer_volume_query_returns_tracked_level()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

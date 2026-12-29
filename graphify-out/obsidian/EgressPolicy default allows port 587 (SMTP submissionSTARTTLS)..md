@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 5"
+community: "test_llm_proxy_failover.py"
 location: "L593"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/test_llm_proxy_failoverpy
 ---
 
 # EgressPolicy default allows port 587 (SMTP submission/STARTTLS).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_default_policy_allows_smtp_submission()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

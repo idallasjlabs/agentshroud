@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "code"
-community: "Community 1663"
+community: "A2AMethod"
 location: "L379"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1663
+  - community/A2AMethod
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.get_lifecycle_status()]] - `references` [EXTRACTED]
 - [[MemoryLifecycleConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1663
+#graphify/code #graphify/INFERRED #community/A2AMethod

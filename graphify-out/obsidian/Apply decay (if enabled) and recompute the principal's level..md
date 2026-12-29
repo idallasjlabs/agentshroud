@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "rationale"
-community: "Community 427"
+community: ".mcp.json"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_427
+  - community/mcpjson
 ---
 
 # Apply decay (if enabled) and recompute the principal's level.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._refresh()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_427
+#graphify/rationale #graphify/EXTRACTED #community/mcpjson

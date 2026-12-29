@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 176"
+community: "test_security_audit.py"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/test_security_auditpy
 ---
 
 # Create EgressApprovalQueue instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.approval_queue()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_176
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

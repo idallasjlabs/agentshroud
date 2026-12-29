@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "Community 802"
+community: "test_forward_stream.py"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/test_forward_streampy
 ---
 
 # ContextSegment
@@ -24,8 +24,5 @@ tags:
 - [[TestSourceTagging]] - `uses` [INFERRED]
 - [[_make_segment()]] - `calls` [EXTRACTED]
 - [[context_guard.py]] - `contains` [EXTRACTED]
-- [[context_integrity.py]] - `imports` [EXTRACTED]
-- [[test_context_guard.py]] - `imports` [EXTRACTED]
-- [[test_context_integrity.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/test_forward_streampy

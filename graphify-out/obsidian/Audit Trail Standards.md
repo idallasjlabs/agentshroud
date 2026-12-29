@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/securebrowser/references/security-policies.md"
 type: "document"
-community: "Community 285"
+community: "WS-E Security Audit — AgentShroud v1.2 (Gateway "
 location: "L188"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_285
+  - community/WS-E_Security_Audit__AgentShroud_v12_Gateway_
 ---
 
 # Audit Trail Standards
@@ -17,4 +17,4 @@ tags:
 - [[SecureBrowser Security Policies]] - `contains` [EXTRACTED]
 - [[What Gets Logged]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_285
+#graphify/document #graphify/EXTRACTED #community/WS-E_Security_Audit__AgentShroud_v12_Gateway_

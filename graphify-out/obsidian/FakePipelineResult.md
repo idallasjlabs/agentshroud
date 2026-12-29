@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 301"
+community: ".mcp.json"
 location: "L47"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_301
+  - community/mcpjson
 ---
 
 # FakePipelineResult
@@ -19,4 +19,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_301
+#graphify/code #graphify/INFERRED #community/mcpjson

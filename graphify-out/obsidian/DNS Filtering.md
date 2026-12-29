@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 171"
+community: "Community 1394"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_1394
 ---
 
 # DNS Filtering
 
-## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_171
+#graphify/concept #graphify/EXTRACTED #community/Community_1394

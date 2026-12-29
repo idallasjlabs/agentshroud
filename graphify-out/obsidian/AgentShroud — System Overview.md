@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/00 - START HERE/System Overview.md"
 type: "document"
-community: "Community 730"
+community: "gateway.proxy.llm_proxy"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_730
+  - community/gatewayproxyllm_proxy
 ---
 
 # AgentShroud — System Overview
@@ -21,4 +21,4 @@ tags:
 - [[Who Depends On It]] - `contains` [EXTRACTED]
 - [[Why It Exists]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_730
+#graphify/document #graphify/EXTRACTED #community/gatewayproxyllm_proxy

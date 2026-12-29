@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 4"
+community: "TelegramAPIProxy"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TelegramAPIProxy
 ---
 
 # FakeRBAC
 
 ## Connections
-- [[.__init__()_223]] - `method` [EXTRACTED]
+- [[.__init__()_220]] - `method` [EXTRACTED]
 - [[._make_proxy()_2]] - `calls` [EXTRACTED]
 - [[._make_proxy()_1]] - `calls` [EXTRACTED]
 - [[._make_proxy()_4]] - `calls` [EXTRACTED]
@@ -236,4 +236,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

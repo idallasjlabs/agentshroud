@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_latency_guard.py"
 type: "rationale"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # DEFAULT OFF: /forward/stream body carries NO metadata key — byte-for-byte legacy
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_call_agent_default_body_has_no_metadata()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser_Skill

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/forwarder.py"
 type: "code"
-community: "Community 17"
+community: "CollaboratorActivityTracker"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/CollaboratorActivityTracker
 ---
 
 # HTTPForwarder
 
 ## Connections
-- [[.__init__()_40]] - `method` [EXTRACTED]
+- [[.__init__()_37]] - `method` [EXTRACTED]
 - [[.forward()_1]] - `method` [EXTRACTED]
 - [[.get_stats()_2]] - `method` [EXTRACTED]
 - [[.health_check()_1]] - `method` [EXTRACTED]
@@ -23,9 +23,7 @@ tags:
 - [[forwarder()_1]] - `calls` [EXTRACTED]
 - [[forwarder.py]] - `contains` [EXTRACTED]
 - [[healthy_forwarder()]] - `calls` [EXTRACTED]
-- [[test_canary.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
 - [[test_forwarder_error_handling()]] - `calls` [EXTRACTED]
 - [[unhealthy_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

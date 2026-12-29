@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/metadata_guard.py"
 type: "code"
-community: "Community 137"
+community: "InjectionSeverity"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/InjectionSeverity
 ---
 
 # DocumentTag
@@ -18,6 +18,5 @@ tags:
 - [[TestDocumentTagging]] - `uses` [INFERRED]
 - [[TestMetadataGuard]] - `uses` [INFERRED]
 - [[metadata_guard.py]] - `contains` [EXTRACTED]
-- [[test_metadata_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/InjectionSeverity

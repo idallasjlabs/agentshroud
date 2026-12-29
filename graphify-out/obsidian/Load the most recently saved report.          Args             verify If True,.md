@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "rationale"
-community: "Community 269"
+community: "test_playback_state.c"
 location: "L242"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/test_playback_statec
 ---
 
 # Load the most recently saved report.          Args:             verify: If True,
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.load_latest()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_269
+#graphify/rationale #graphify/EXTRACTED #community/test_playback_statec

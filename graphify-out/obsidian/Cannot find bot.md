@@ -1,17 +1,17 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 720"
+community: "System Audit & Documentation"
 location: "L136"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/System_Audit__Documentation
 ---
 
 # Cannot find bot
 
 ## Connections
-- [[Troubleshooting_53]] - `contains` [EXTRACTED]
+- [[Troubleshooting_20]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

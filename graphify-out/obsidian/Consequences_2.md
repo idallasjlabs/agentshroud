@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-003-two-network-container-isolation.md"
 type: "document"
-community: "Community 1038"
+community: "Hermes Dev Workflow (HDEV) Skill"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1038
+  - community/Hermes_Dev_Workflow_HDEV_Skill
 ---
 
 # Consequences
@@ -17,4 +17,4 @@ tags:
 - [[Negative Consequences_2]] - `contains` [EXTRACTED]
 - [[Positive Consequences_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1038
+#graphify/document #graphify/EXTRACTED #community/Hermes_Dev_Workflow_HDEV_Skill

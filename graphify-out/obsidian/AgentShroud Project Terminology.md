@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "document"
-community: "Community 441"
+community: "TestAlertDispatcher"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_441
+  - community/TestAlertDispatcher
 ---
 
 # AgentShroud Project Terminology
@@ -34,4 +34,4 @@ tags:
 - [[W]] - `contains` [EXTRACTED]
 - [[Z]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_441
+#graphify/document #graphify/EXTRACTED #community/TestAlertDispatcher

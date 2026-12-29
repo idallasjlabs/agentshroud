@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "background.js"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/backgroundjs
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[.tail()]] - `references` [EXTRACTED]
 - [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

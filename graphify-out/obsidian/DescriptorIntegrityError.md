@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 88"
+community: "PrivacyPolicyEnforcer"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/PrivacyPolicyEnforcer
 ---
 
 # DescriptorIntegrityError
@@ -19,4 +19,4 @@ tags:
 - [[verify_descriptors()]] - `calls` [EXTRACTED]
 - [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

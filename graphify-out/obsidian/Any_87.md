@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
+community: "StdioConnection"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # Any
@@ -21,4 +21,4 @@ tags:
 - [[fetch_ghsa_advisories()]] - `references` [EXTRACTED]
 - [[process_ghsa_advisories()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

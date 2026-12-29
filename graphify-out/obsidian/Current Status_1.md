@@ -1,12 +1,12 @@
 ---
 source_file: "docs/api/README.md"
 type: "document"
-community: "Community 1810"
+community: "Obsidian Vault Export (opt-in --obsidian)"
 location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1810
+  - community/Obsidian_Vault_Export_opt-in_--obsidian
 ---
 
 # Current Status
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[API Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1810
+#graphify/document #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian

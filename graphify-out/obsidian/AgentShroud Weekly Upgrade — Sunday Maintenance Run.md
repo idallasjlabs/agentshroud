@@ -1,12 +1,12 @@
 ---
 source_file: "prompts/sunday-upgrade.md"
 type: "document"
-community: "Community 1134"
+community: "Bot Container (agent decides: reply + tool call)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1134
+  - community/Bot_Container_agent_decides_reply__tool_call
 ---
 
 # AgentShroud Weekly Upgrade — Sunday Maintenance Run
@@ -20,4 +20,4 @@ tags:
 - [[USE THE DETERMINISTIC SCRIPT — do not improvise these steps]] - `contains` [EXTRACTED]
 - [[sunday-upgrade]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1134
+#graphify/document #graphify/EXTRACTED #community/Bot_Container_agent_decides_reply__tool_call

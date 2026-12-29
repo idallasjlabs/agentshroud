@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "rationale"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # Check system-wide resource usage for anomalies (synchronous).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._check_system_resources()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard

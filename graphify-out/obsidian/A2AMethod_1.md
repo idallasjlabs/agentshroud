@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_policy.py"
 type: "code"
-community: "Community 45"
+community: "test_voice_gateway.py"
 location: "L106"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_45
+  - community/test_voice_gatewaypy
 ---
 
 # A2AMethod
@@ -21,4 +21,4 @@ tags:
 - [[test_low_risk_methods_are_allowed()]] - `references` [EXTRACTED]
 - [[test_medium_risk_methods_are_allowed()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_45
+#graphify/code #graphify/INFERRED #community/test_voice_gatewaypy

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/compliance/iec-62443-matrix.md"
 type: "concept"
-community: "Community 258"
+community: "Post-Incident Activities"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_258
+  - community/Post-Incident_Activities
 ---
 
 # FR2: Use Control
@@ -13,6 +13,5 @@ tags:
 ## Connections
 - [[Kill Switch (freeze  shutdown  disconnect)]] - `conceptually_related_to` [INFERRED]
 - [[State Machine — Approval Queue Item Lifecycle]] - `conceptually_related_to` [INFERRED]
-- [[iec-62443-matrix]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_258
+#graphify/concept #graphify/INFERRED #community/Post-Incident_Activities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 38"
+community: "Production Safety Checklist (SKILL)"
 location: "L351"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # Accept a WebSocket connection and add to connected set          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.connect()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

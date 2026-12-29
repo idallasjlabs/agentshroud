@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 2"
+community: "TrustManager"
 location: "L542"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/TrustManager
 ---
 
 # HTTP CONNECT proxy traffic statistics.      Shows allowed/blocked counts and rec
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[proxy_status()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

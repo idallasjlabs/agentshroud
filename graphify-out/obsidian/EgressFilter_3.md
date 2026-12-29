@@ -1,17 +1,13 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 482"
+community: "Architecture Overview"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/Architecture_Overview
 ---
 
 # EgressFilter
 
-## Connections
-- [[HERMES_SETUP]] - `references` [EXTRACTED]
-- [[SOUL_2]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_482
+#graphify/concept #graphify/EXTRACTED #community/Architecture_Overview

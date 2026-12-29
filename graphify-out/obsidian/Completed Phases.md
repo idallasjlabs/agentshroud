@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "document"
-community: "Community 371"
+community: "pick_latest_stable()"
 location: "L1196"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_371
+  - community/pick_latest_stable
 ---
 
 # Completed Phases
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[12. Roadmap]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_371
+#graphify/document #graphify/EXTRACTED #community/pick_latest_stable

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "Community 33"
+community: "TestProductionCompose"
 location: "L130"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_33
+  - community/TestProductionCompose
 ---
 
 # MCPInspector
 
 ## Connections
-- [[.__init__()_44]] - `method` [EXTRACTED]
+- [[.__init__()_41]] - `method` [EXTRACTED]
 - [[._redact_pii()]] - `method` [EXTRACTED]
 - [[._scan_text()]] - `method` [EXTRACTED]
 - [[._scan_value()]] - `method` [EXTRACTED]
@@ -77,14 +77,10 @@ tags:
 - [[TestStdioConnection]] - `uses` [INFERRED]
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
-- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[inspector()]] - `calls` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy()_1]] - `calls` [EXTRACTED]
 - [[strict_inspector()]] - `calls` [EXTRACTED]
-- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_33
+#graphify/code #graphify/INFERRED #community/TestProductionCompose

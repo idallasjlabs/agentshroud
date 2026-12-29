@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/agents/hermes-soul.md"
 type: "document"
-community: "Community 1377"
+community: "SecureBrowser security-policies.md — threat mode"
 location: "L2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1377
+  - community/SecureBrowser_security-policiesmd__threat_mode
 ---
 
 # AgentShroud Hermes — System Identity
@@ -20,4 +20,4 @@ tags:
 - [[Your Role_2]] - `contains` [EXTRACTED]
 - [[hermes-soul_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1377
+#graphify/document #graphify/EXTRACTED #community/SecureBrowser_security-policiesmd__threat_mode

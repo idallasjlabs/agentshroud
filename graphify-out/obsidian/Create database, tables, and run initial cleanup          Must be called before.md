@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "rationale"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # Create database, tables, and run initial cleanup          Must be called before
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.initialize()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/KillSwitchMonitor

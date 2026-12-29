@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 991"
+community: "Claude Code (claude-sonnet-4-6) — Lead Engineer "
 location: "L220"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_991
+  - community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_
 ---
 
 # Credential Isolation — Gateway op-proxy (ACTIVE)
@@ -20,4 +20,4 @@ tags:
 - [[Known working credentials]] - `contains` [EXTRACTED]
 - [[What NEVER to do_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_991
+#graphify/document #graphify/EXTRACTED #community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_

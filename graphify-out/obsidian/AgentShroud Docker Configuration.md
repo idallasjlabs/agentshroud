@@ -1,12 +1,12 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 654"
+community: "Mode A — Single task"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/Mode_A__Single_task
 ---
 
 # AgentShroud Docker Configuration
@@ -24,12 +24,12 @@ tags:
 - [[Next Steps (Phase 4+)]] - `contains` [EXTRACTED]
 - [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - `contains` [EXTRACTED]
 - [[Quick Start_1]] - `contains` [EXTRACTED]
-- [[README_41]] - `contains` [EXTRACTED]
+- [[README_5]] - `contains` [EXTRACTED]
 - [[Reference]] - `contains` [EXTRACTED]
 - [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - `contains` [EXTRACTED]
 - [[Security Features (Deferred to Phase 5+)]] - `contains` [EXTRACTED]
 - [[Startup Warnings Reference]] - `contains` [EXTRACTED]
-- [[Troubleshooting_26]] - `contains` [EXTRACTED]
-- [[Usage_56]] - `contains` [EXTRACTED]
+- [[Troubleshooting_1]] - `contains` [EXTRACTED]
+- [[Usage]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

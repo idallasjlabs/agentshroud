@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "Community 149"
+community: "_make_tm()"
 location: "L424"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/_make_tm
 ---
 
 # Get trust history for an agent.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_history()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/_make_tm

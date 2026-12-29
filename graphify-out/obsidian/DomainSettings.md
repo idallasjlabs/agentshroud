@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # DomainSettings
@@ -34,7 +34,6 @@ tags:
 - [[TestStats_1]] - `uses` [INFERRED]
 - [[TestWebProxyConfig]] - `uses` [INFERRED]
 - [[TestZeroWidthAttacks]] - `uses` [INFERRED]
-- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/EgressPolicy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/event_bus.py.md"
 type: "document"
-community: "Community 808"
+community: "_DummyTargetWriter"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_808
+  - community/_DummyTargetWriter
 ---
 
 # EventBus.emit(event)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_808
+#graphify/document #graphify/EXTRACTED #community/_DummyTargetWriter

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/access-control-matrix.md"
 type: "document"
-community: "Community 136"
+community: "rbac_config.py"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/rbac_configpy
 ---
 
 # Agent Trust Levels
@@ -19,4 +19,4 @@ tags:
 - [[Trust Level 3 (agent_l3)]] - `contains` [EXTRACTED]
 - [[Trust Level 4 (agent_l4)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_136
+#graphify/document #graphify/EXTRACTED #community/rbac_configpy

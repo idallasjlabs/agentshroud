@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "Community 716"
+community: "System Audit & Documentation"
 location: "L44"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_716
+  - community/System_Audit__Documentation
 ---
 
 # Function Details
@@ -18,4 +18,4 @@ tags:
 - [[IsolationVerifier.verify_volume_isolation()]] - `contains` [EXTRACTED]
 - [[agent_isolation.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_716
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

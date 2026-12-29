@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-07-data-flow.svg"
 type: "concept"
-community: "Community 560"
+community: ".analyze_message()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_560
+  - community/analyze_message
 ---
 
 # Audit Ledger (SHA-256 hash only)
@@ -19,4 +19,4 @@ tags:
 - [[TrustManager_5]] - `calls` [EXTRACTED]
 - [[ledger.db (90-day retention)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_560
+#graphify/concept #graphify/EXTRACTED #community/analyze_message

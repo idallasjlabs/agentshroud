@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 2161"
+community: "TestEgressTelegramNotify"
 location: "L418"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2161
+  - community/TestEgressTelegramNotify
 ---
 
 # Hermes startup notifications must use X-AgentShroud-System: 1 (bypasses content
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hermes_startup_telegram_calls_use_system_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2161
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

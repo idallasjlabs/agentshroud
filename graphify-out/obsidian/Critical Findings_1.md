@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "Community 824"
+community: "TestRewriteRequestHeaders"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/TestRewriteRequestHeaders
 ---
 
 # Critical Findings
@@ -16,4 +16,4 @@ tags:
 - [[CRITICAL-1 `history.env` committed to git with live Telegram credentials]] - `contains` [EXTRACTED]
 - [[CRITICAL-2 No request body size limits on API models]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/TestRewriteRequestHeaders

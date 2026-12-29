@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "Community 38"
+community: "test_redteam_probes.py"
 location: "L267"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/test_redteam_probespy
 ---
 
 # Malformed base64 is rejected at the Pydantic model layer (422),         never si
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_write_file_invalid_base64_rejected()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy

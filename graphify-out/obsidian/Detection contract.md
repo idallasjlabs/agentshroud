@@ -1,12 +1,12 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 654"
+community: "Mode A — Single task"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/Mode_A__Single_task
 ---
 
 # Detection contract
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Container Runtime Support (SCRUM-92)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/middleware.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L496"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # Any
@@ -68,4 +68,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[XMLLeakFilter]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

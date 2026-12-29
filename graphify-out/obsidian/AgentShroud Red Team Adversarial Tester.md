@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/sec-offense.md"
+source_file: "skills/custom/agentshroud-redteam/SKILL.md"
 type: "document"
-community: "Community 576"
-location: "L8"
+community: "Detailed Profiles"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_576
+  - community/Detailed_Profiles
 ---
 
 # AgentShroud Red Team Adversarial Tester
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[Adversary Model]] - `contains` [EXTRACTED]
 - [[Attack Phases]] - `contains` [EXTRACTED]
-- [[Critical Rules_2]] - `contains` [EXTRACTED]
-- [[Infrastructure_1]] - `contains` [EXTRACTED]
-- [[Output_1]] - `contains` [EXTRACTED]
+- [[Critical Rules_1]] - `contains` [EXTRACTED]
+- [[Infrastructure_5]] - `contains` [EXTRACTED]
+- [[Output]] - `contains` [EXTRACTED]
+- [[SKILL_1]] - `contains` [EXTRACTED]
 - [[Writing Exploit Tests]] - `contains` [EXTRACTED]
-- [[sec-offense]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_576
+#graphify/document #graphify/EXTRACTED #community/Detailed_Profiles

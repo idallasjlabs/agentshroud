@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "Community 809"
+community: "TestGroupMemoryWriteACL"
 location: "L36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_809
+  - community/TestGroupMemoryWriteACL
 ---
 
 # Function Details
@@ -17,4 +17,4 @@ tags:
 - [[resolve_target(request)]] - `contains` [EXTRACTED]
 - [[router.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_809
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryWriteACL

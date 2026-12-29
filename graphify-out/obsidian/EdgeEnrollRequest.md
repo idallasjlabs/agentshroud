@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 489"
+community: "ingest_api/main.py"
 location: "L2306"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/ingest_api/mainpy
 ---
 
 # EdgeEnrollRequest
@@ -23,4 +23,4 @@ tags:
 - [[edge_enroll()_1]] - `references` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

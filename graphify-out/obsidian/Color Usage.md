@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1731"
+community: "Atlas — Curriculum Architect (SKILL)"
 location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1731
+  - community/Atlas__Curriculum_Architect_SKILL
 ---
 
 # Color Usage
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud Brand Guidelines_1]] - `contains` [EXTRACTED]
 - [[Primary Color Application]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1731
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect_SKILL

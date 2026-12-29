@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 489"
+community: "ingest_api/main.py"
 location: "L199"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/ingest_api/mainpy
 ---
 
 # AuditLogEntry
@@ -46,6 +46,5 @@ tags:
 - [[WebSocket_5]] - `uses` [INFERRED]
 - [[_log_audit()]] - `calls` [EXTRACTED]
 - [[models.py_1]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

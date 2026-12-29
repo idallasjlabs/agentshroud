@@ -1,12 +1,12 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "Community 782"
+community: "Docker Desktop Network Settings — Cisco AnyConne"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_782
+  - community/Docker_Desktop_Network_Settings__Cisco_AnyConne
 ---
 
 # AgentShroud Brand Quick Reference
@@ -21,6 +21,6 @@ tags:
 - [[Primary Brand Color]] - `contains` [EXTRACTED]
 - [[QUICK-REFERENCE]] - `contains` [EXTRACTED]
 - [[Quick Color Palette]] - `contains` [EXTRACTED]
-- [[Typography]] - `contains` [EXTRACTED]
+- [[Typography_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_782
+#graphify/document #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConne

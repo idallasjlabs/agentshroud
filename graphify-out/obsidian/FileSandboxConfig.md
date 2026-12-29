@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/file_sandbox.py"
 type: "code"
-community: "Community 0"
+community: "api.py"
 location: "L93"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/apipy
 ---
 
 # FileSandboxConfig
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_97]] - `references` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_94]] - `references` [EXTRACTED]
 - [[.monitor_sandbox()]] - `calls` [EXTRACTED]
 - [[.sandbox()]] - `calls` [EXTRACTED]
 - [[.test_default_mode_is_enforce()_5]] - `calls` [EXTRACTED]
@@ -82,16 +82,8 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[default_config()_3]] - `calls` [EXTRACTED]
 - [[enforce_config()]] - `calls` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[file_sandbox.py]] - `contains` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[strict_config()_1]] - `calls` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_file_sandbox.py]] - `imports` [EXTRACTED]
-- [[test_privilege_separation.py]] - `imports` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/apipy

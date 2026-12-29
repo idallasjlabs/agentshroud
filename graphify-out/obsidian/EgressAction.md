@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # EgressAction
@@ -48,14 +48,6 @@ tags:
 - [[_DummyTargetWriter]] - `uses` [INFERRED]
 - [[_MockWriter]] - `uses` [INFERRED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_egress_enforce.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

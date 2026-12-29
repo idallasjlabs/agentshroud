@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "Community 253"
+community: "Common Queries"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Common_Queries
 ---
 
 # ADR-006: Multi-Runtime Container Support
@@ -30,4 +30,4 @@ tags:
 - [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - `conceptually_related_to` [EXTRACTED]
 - [[trillian (100.94.68.61, development node)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_253
+#graphify/document #graphify/EXTRACTED #community/Common_Queries

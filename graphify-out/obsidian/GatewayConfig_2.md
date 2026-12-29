@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # GatewayConfig
@@ -24,4 +24,4 @@ tags:
 - [[test_config()]] - `references` [EXTRACTED]
 - [[test_ledger()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

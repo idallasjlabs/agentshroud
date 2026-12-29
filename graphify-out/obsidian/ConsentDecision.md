@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/consent_framework.py"
 type: "code"
-community: "Community 278"
+community: "api.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/apipy
 ---
 
 # ConsentDecision
@@ -44,6 +44,5 @@ tags:
 - [[TestWebSecurity]] - `uses` [INFERRED]
 - [[TestWhitelistBlacklist]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/apipy

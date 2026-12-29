@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "rationale"
-community: "Community 67"
+community: "server.py"
 location: "L276"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/serverpy
 ---
 
 # Edge calls must not inherit the pipeline's owner exemption.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_principal_is_never_the_owner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/serverpy

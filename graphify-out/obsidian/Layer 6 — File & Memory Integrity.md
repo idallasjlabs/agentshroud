@@ -1,17 +1,17 @@
 ---
 source_file: "SECURITY.md"
 type: "document"
-community: "Community 1511"
+community: "CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 location: "L37"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1511
+  - community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd
 ---
 
 # Layer 6 — File & Memory Integrity
 
 ## Connections
-- [[Security Architecture_6]] - `contains` [EXTRACTED]
+- [[Security Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1511
+#graphify/document #graphify/EXTRACTED #community/CREDENTIAL-PROTECTION-IMPLEMENTEDmd

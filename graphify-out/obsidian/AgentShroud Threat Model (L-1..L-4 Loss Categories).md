@@ -1,17 +1,16 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "Actions"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_507
+  - graphify/INFERRED
+  - community/Actions
 ---
 
 # AgentShroud Threat Model (L-1..L-4 Loss Categories)
 
 ## Connections
 - [[Agents Rule of Two]] - `conceptually_related_to` [INFERRED]
-- [[agentshroud-ieee-paper]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/INFERRED #community/Actions

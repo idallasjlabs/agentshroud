@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L103"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # ApprovalQueueConfig
@@ -88,36 +88,21 @@ tags:
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[approval_queue()_1]] - `calls` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[enhanced_mfa_queue()]] - `calls` [EXTRACTED]
 - [[enhanced_queue()]] - `calls` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports` [EXTRACTED]
 - [[env()]] - `calls` [EXTRACTED]
 - [[full_pipeline_config()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[queue()]] - `calls` [EXTRACTED]
-- [[queue.py]] - `imports` [EXTRACTED]
 - [[queue_config()]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_approval_queue.py]] - `imports` [EXTRACTED]
-- [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `calls` [EXTRACTED]
 - [[test_config()]] - `calls` [EXTRACTED]
 - [[test_config()_1]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()]] - `calls` [EXTRACTED]
 - [[test_config_with_ssh()_1]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `calls` [EXTRACTED]
 - [[test_websocket_notifications()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

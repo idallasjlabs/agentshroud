@@ -1,21 +1,17 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 276"
+community: "Google Services Setup - Calendar, Contacts, Keep"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # CLAUDE.md
 
 ## Connections
-- [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
-- [[CLAUDE_2]] - `contains` [EXTRACTED]
-- [[Guidance for Claude Code (claude.aicode) when working in this repository._1]] - `contains` [EXTRACTED]
-- [[Keep actions deterministic, minimal, and aligned with how this repo is actually run._1]] - `contains` [EXTRACTED]
-- [[These instructions are authoritative. Follow them strictly._1]] - `contains` [EXTRACTED]
+- [[CLAUDE]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_276
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

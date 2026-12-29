@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 171"
+community: "SSH Capability Architecture Document"
 location: "L343"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/SSH_Capability_Architecture_Document
 ---
 
 # Authentication and Authorization Framework
@@ -17,4 +17,4 @@ tags:
 - [[Approval Queue Workflow]] - `contains` [EXTRACTED]
 - [[Trust Level Progression]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/SSH_Capability_Architecture_Document

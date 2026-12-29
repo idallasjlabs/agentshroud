@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 38"
+community: "TestNormalizeForSpeech"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/TestNormalizeForSpeech
 ---
 
 # AgentTarget
@@ -39,13 +39,9 @@ tags:
 - [[_make_stream_app_state()]] - `calls` [EXTRACTED]
 - [[_make_trust_app_state()]] - `calls` [EXTRACTED]
 - [[_target()]] - `calls` [EXTRACTED]
-- [[forward.py]] - `imports` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
-- [[router.py]] - `imports` [EXTRACTED]
 - [[test_agent_target_custom_paths()]] - `calls` [EXTRACTED]
 - [[test_agent_target_default_paths()]] - `calls` [EXTRACTED]
-- [[test_forward_routing.py]] - `imports` [EXTRACTED]
-- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 - [[test_forward_stream_rejects_non_openai_compat_target()]] - `calls` [EXTRACTED]
 - [[test_forward_to_agent_http_error()]] - `calls` [EXTRACTED]
 - [[test_forward_to_agent_offline()]] - `calls` [EXTRACTED]
@@ -60,11 +56,7 @@ tags:
 - [[test_openai_payload_includes_model()]] - `calls` [EXTRACTED]
 - [[test_openai_target_returns_content_string()]] - `calls` [EXTRACTED]
 - [[test_openai_target_sends_messages_body()]] - `calls` [EXTRACTED]
-- [[test_openclaw_chat_api.py]] - `imports` [EXTRACTED]
 - [[test_payload_uses_target_chat_model()]] - `calls` [EXTRACTED]
-- [[test_router.py]] - `imports` [EXTRACTED]
-- [[test_router_openai_translation.py]] - `imports` [EXTRACTED]
-- [[test_router_streaming.py]] - `imports` [EXTRACTED]
 - [[test_stream_ignores_lines_without_data_prefix()]] - `calls` [EXTRACTED]
 - [[test_stream_payload_sets_stream_true()]] - `calls` [EXTRACTED]
 - [[test_stream_raises_forward_error_on_connect_failure()]] - `calls` [EXTRACTED]
@@ -74,4 +66,4 @@ tags:
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `calls` [EXTRACTED]
 - [[test_stream_yields_content_deltas_in_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

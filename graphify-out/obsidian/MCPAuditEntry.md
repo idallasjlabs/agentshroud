@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "Community 228"
+community: "CredentialValidator"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/CredentialValidator
 ---
 
 # MCPAuditEntry
@@ -21,7 +21,6 @@ tags:
 - [[.log_tool_call()]] - `references` [EXTRACTED]
 - [[.log_tool_result()]] - `references` [EXTRACTED]
 - [[A single MCP tool call audit entry.]] - `rationale_for` [EXTRACTED]
-- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[mcp_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/CredentialValidator

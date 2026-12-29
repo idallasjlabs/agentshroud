@@ -1,17 +1,17 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 1932"
+community: "AgentShroud™ — Trademark Prior Use Record"
 location: "L459"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1932
+  - community/AgentShroud__Trademark_Prior_Use_Record
 ---
 
 # Key Changes (2026-03-04 12:16 UTC)
 
 ## Connections
-- [[Summary_28]] - `contains` [EXTRACTED]
+- [[Summary_5]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1932
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

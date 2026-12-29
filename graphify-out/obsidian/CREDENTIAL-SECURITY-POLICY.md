@@ -1,23 +1,17 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 421"
+community: "Hermes Agent — Connection Setup"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Hermes_Agent__Connection_Setup
 ---
 
 # CREDENTIAL-SECURITY-POLICY.md
 
 ## Connections
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - `cites` [EXTRACTED]
 - [[Credential Security Policy]] - `contains` [EXTRACTED]
-- [[Option 1 Gateway-Level Filtering]] - `references` [EXTRACTED]
-- [[Option 2 Approval Queue for Credential Ops]] - `references` [EXTRACTED]
-- [[Option 3 Disable Credential Commands via Telegram]] - `references` [EXTRACTED]
-- [[Option 4 Role-Based Access Control]] - `references` [EXTRACTED]
-- [[SECURITY-POLICY-FINAL]] - `cites` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

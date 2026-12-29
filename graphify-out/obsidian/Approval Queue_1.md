@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
 type: "document"
-community: "Community 504"
-location: "L53"
+community: "input_normalizer.py"
+location: "L169"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_504
+  - community/input_normalizerpy
 ---
 
 # Approval Queue
 
 ## Connections
-- [[Features_4]] - `contains` [EXTRACTED]
+- [[Data Integrity After Crash]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_504
+#graphify/document #graphify/EXTRACTED #community/input_normalizerpy

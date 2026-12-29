@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "test_llm_proxy_failover.py"
 location: "L47"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/test_llm_proxy_failoverpy
 ---
 
 # EgressPolicy
 
 ## Connections
-- [[.__init__()_91]] - `references` [EXTRACTED]
+- [[.__init__()_88]] - `references` [EXTRACTED]
 - [[.get_policy()]] - `references` [EXTRACTED]
 - [[.matches_domain()]] - `method` [EXTRACTED]
 - [[.matches_ip()]] - `method` [EXTRACTED]
@@ -100,16 +100,8 @@ tags:
 - [[egress_filter()_1]] - `calls` [EXTRACTED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 - [[test_egress_filter_flush_without_notifier()]] - `calls` [EXTRACTED]
 - [[test_egress_filter_no_notification_on_allow()]] - `calls` [EXTRACTED]
 - [[test_egress_filter_notifies_on_deny()]] - `calls` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/test_llm_proxy_failoverpy

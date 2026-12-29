@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 125"
-location: "L146"
+community: "SlackSocketClient"
+location: "L138"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # Check if domain matches pattern (supports wildcards)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._domain_matches()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_125
+#graphify/rationale #graphify/EXTRACTED #community/SlackSocketClient

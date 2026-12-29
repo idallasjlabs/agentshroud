@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # ApprovalResult
@@ -32,7 +32,5 @@ tags:
 - [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
 - [[TestURLParsing]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
-- [[test_egress_approval.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

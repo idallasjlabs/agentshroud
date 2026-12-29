@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "Community 478"
+community: "start.sh"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_478
+  - community/startsh
 ---
 
 # AgentShroud Phase Review — 2026-02-24-b
@@ -16,7 +16,7 @@ tags:
 - [[2. Security Value Audit — Genuine Protection vs. Security Theater]] - `contains` [EXTRACTED]
 - [[3. Remaining Work — Prioritized by Value_1]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps_1]] - `contains` [EXTRACTED]
-- [[Summary_31]] - `contains` [EXTRACTED]
+- [[Summary_8]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-24-b]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_478
+#graphify/document #graphify/EXTRACTED #community/startsh

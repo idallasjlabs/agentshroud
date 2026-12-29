@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.9/v0.9.0-release-plan.md"
 type: "document"
-community: "Community 482"
+community: "get_trivy_summary()"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/get_trivy_summary
 ---
 
 # AgentShroud v0.9.0 Multi-Runtime & Multi-Platform Release Plan
@@ -18,4 +18,4 @@ tags:
 - [[Raspberry Pi (host, arm64, low-resource)]] - `references` [EXTRACTED]
 - [[Trillian (host, x86_64)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_482
+#graphify/document #graphify/EXTRACTED #community/get_trivy_summary

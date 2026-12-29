@@ -1,17 +1,16 @@
 ---
 source_file: "docs/diagrams/04-security.md"
 type: "concept"
-community: "Community 258"
+community: "REQUIRED NOTES — PRODUCE EVERY ONE OF THESE"
 tags:
   - graphify/concept
-  - graphify/EXTRACTED
-  - community/Community_258
+  - graphify/INFERRED
+  - community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
 ---
 
 # Credential Flow Diagram (op-proxy)
 
 ## Connections
-- [[04-security]] - `conceptually_related_to` [EXTRACTED]
 - [[FR4 Data Confidentiality]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_258
+#graphify/concept #graphify/INFERRED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

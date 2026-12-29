@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "Community 824"
+community: "TestRewriteRequestHeaders"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_824
+  - community/TestRewriteRequestHeaders
 ---
 
 # CRITICAL-2: No request body size limits on API models
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Critical Findings_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_824
+#graphify/document #graphify/EXTRACTED #community/TestRewriteRequestHeaders

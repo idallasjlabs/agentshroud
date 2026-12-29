@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "Community 1239"
+community: "cli/main.py"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/cli/mainpy
 ---
 
 # MFAGuard
 
 ## Connections
-- [[.__init__()_114]] - `method` [EXTRACTED]
+- [[.__init__()_111]] - `method` [EXTRACTED]
 - [[._decode_secret()]] - `method` [EXTRACTED]
 - [[._prune_used()]] - `method` [EXTRACTED]
 - [[._totp_for_counter()]] - `method` [EXTRACTED]
@@ -56,18 +56,13 @@ tags:
 - [[_queue()]] - `calls` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[enhanced_mfa_queue()]] - `calls` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports` [EXTRACTED]
 - [[env()]] - `calls` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
-- [[queue.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
 - [[test_counter_below_zero_skipped()]] - `calls` [EXTRACTED]
 - [[test_custom_high_risk_action_types()]] - `calls` [EXTRACTED]
 - [[test_disabled_allows_even_high_risk_with_no_code()]] - `calls` [EXTRACTED]
 - [[test_disabled_by_default_allows_without_factor()]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_empty_code_denies()]] - `calls` [EXTRACTED]
 - [[test_enabled_without_secret_denies_fail_closed()]] - `calls` [EXTRACTED]
 - [[test_expired_window_code_denies()]] - `calls` [EXTRACTED]
@@ -75,7 +70,6 @@ tags:
 - [[test_invalid_code_denies()]] - `calls` [EXTRACTED]
 - [[test_is_required_tool_call_disabled_never_required()]] - `calls` [EXTRACTED]
 - [[test_is_required_tool_call_tier_parsing()]] - `calls` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 - [[test_missing_code_denies_high_risk()]] - `calls` [EXTRACTED]
 - [[test_non_high_risk_action_not_required()]] - `calls` [EXTRACTED]
 - [[test_prune_used_drops_stale_entries()]] - `calls` [EXTRACTED]
@@ -86,4 +80,4 @@ tags:
 - [[test_valid_totp_prev_window_allowed()]] - `calls` [EXTRACTED]
 - [[test_wrong_length_code_denies()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

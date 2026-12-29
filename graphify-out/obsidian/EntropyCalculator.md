@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Community 278"
+community: "api.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/apipy
 ---
 
 # EntropyCalculator
@@ -44,7 +44,5 @@ tags:
 - [[TestTimingAttacks]] - `uses` [INFERRED]
 - [[TestWebSecurity]] - `uses` [INFERRED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
-- [[test_dns_filter.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/apipy

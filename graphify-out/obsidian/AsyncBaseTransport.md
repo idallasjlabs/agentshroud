@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # AsyncBaseTransport
 
 ## Connections
-- [[.__init__()_14]] - `references` [EXTRACTED]
+- [[.__init__()_11]] - `references` [EXTRACTED]
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[create_app()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

@@ -1,16 +1,13 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "concept"
-community: "Community 985"
+community: "test_subagent_governance.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_985
+  - community/test_subagent_governancepy
 ---
 
 # Inter Typeface (Primary)
 
-## Connections
-- [[typography]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_985
+#graphify/concept #graphify/EXTRACTED #community/test_subagent_governancepy

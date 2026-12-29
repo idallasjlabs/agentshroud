@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md"
 type: "document"
-community: "Community 1512"
+community: "Test handling 1-hour time-limited approval callb"
 location: "L1544"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1512
+  - community/Test_handling_1-hour_time-limited_approval_callb
 ---
 
 # Docker Test
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Phase 10 Validation Checklist_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1512
+#graphify/document #graphify/EXTRACTED #community/Test_handling_1-hour_time-limited_approval_callb

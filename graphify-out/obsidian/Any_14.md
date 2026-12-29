@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/store.py"
 type: "code"
-community: "Community 2909"
+community: "Any"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2909
+  - community/Any
 ---
 
 # Any
@@ -27,4 +27,4 @@ tags:
 - [[.take_code()]] - `references` [EXTRACTED]
 - [[.take_pending()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2909
+#graphify/code #graphify/EXTRACTED #community/Any

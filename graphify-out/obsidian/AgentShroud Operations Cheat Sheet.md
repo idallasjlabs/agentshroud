@@ -1,36 +1,32 @@
 ---
 source_file: "CHEATSHEET.md"
 type: "document"
-community: "Community 606"
+community: "REQUIRED NOTES — PRODUCE EVERY ONE OF THESE"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_606
+  - community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE
 ---
 
 # AgentShroud Operations Cheat Sheet
 
 ## Connections
 - [[CHEATSHEET]] - `contains` [EXTRACTED]
-- [[Colima VM]] - `references` [EXTRACTED]
+- [[Colima VM]] - `contains` [EXTRACTED]
 - [[Container Basics]] - `contains` [EXTRACTED]
 - [[Hermes Agent Management]] - `contains` [EXTRACTED]
-- [[Hermes Control Interface (HCI)]] - `references` [EXTRACTED]
 - [[Host IPs (extra_hosts)]] - `contains` [EXTRACTED]
 - [[Key Paths]] - `contains` [EXTRACTED]
 - [[Kill Switch (Emergency)]] - `contains` [EXTRACTED]
-- [[Kill Switch Operations]] - `references` [EXTRACTED]
 - [[Network Diagnostics]] - `contains` [EXTRACTED]
 - [[OpenClaw (Bot) Management]] - `contains` [EXTRACTED]
-- [[SOC API]] - `references` [EXTRACTED]
 - [[SOC API — Common Queries]] - `contains` [EXTRACTED]
 - [[Secrets]] - `contains` [EXTRACTED]
-- [[Security Scanners]] - `references` [EXTRACTED]
+- [[Security Scanners]] - `contains` [EXTRACTED]
 - [[Telegram Bot Commands (Owner)]] - `contains` [EXTRACTED]
-- [[Tests_5]] - `contains` [EXTRACTED]
+- [[Tests]] - `contains` [EXTRACTED]
 - [[Upgrades & Rollbacks]] - `contains` [EXTRACTED]
 - [[Web Management UI]] - `contains` [EXTRACTED]
-- [[asb Wrapper Script]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_606
+#graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

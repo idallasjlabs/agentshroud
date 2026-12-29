@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Community 1248"
+community: "Implement gateway-level outbound information fil"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1248
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # HostStatus
@@ -29,6 +29,5 @@ tags:
 - [[classify()]] - `references` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1248
+#graphify/code #graphify/INFERRED #community/Implement_gateway-level_outbound_information_fil

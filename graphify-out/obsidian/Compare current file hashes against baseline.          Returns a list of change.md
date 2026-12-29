@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/config_integrity.py"
 type: "rationale"
-community: "Community 187"
+community: "AgentShroud Access Control Matrix"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/AgentShroud_Access_Control_Matrix
 ---
 
 # Compare current file hashes against baseline.          Returns a list of change
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.check()_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_187
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Access_Control_Matrix

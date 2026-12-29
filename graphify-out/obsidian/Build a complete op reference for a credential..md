@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "rationale"
-community: "Community 182"
+community: "CollaboratorGreeter"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/CollaboratorGreeter
 ---
 
 # Build a complete op:// reference for a credential.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_op_reference()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_182
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorGreeter

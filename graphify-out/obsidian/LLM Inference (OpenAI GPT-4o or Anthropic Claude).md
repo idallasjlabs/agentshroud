@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-14-logic-flow.svg"
 type: "concept"
-community: "Community 1218"
+community: "ToolChainAnalyzer.analyze_tool_call"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1218
+  - community/ToolChainAnalyzeranalyze_tool_call
 ---
 
 # LLM inference (OpenAI GPT-4o or Anthropic Claude)
@@ -14,4 +14,4 @@ tags:
 - [[MCP Inspector (injection scan, PII scan, sensitive op scan)]] - `calls` [EXTRACTED]
 - [[Main agent (agentshroud_bot)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1218
+#graphify/concept #graphify/EXTRACTED #community/ToolChainAnalyzeranalyze_tool_call

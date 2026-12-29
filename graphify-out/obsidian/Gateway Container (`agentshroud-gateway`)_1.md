@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/All Environment Variables.md"
 type: "document"
-community: "Community 777"
+community: "Technical Specification"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_777
+  - community/Technical_Specification
 ---
 
 # Gateway Container (`agentshroud-gateway`)
@@ -18,4 +18,4 @@ tags:
 - [[Optional  Runtime]] - `contains` [EXTRACTED]
 - [[Required]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_777
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

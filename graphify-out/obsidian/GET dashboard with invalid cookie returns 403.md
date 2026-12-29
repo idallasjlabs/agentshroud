@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "rationale"
-community: "Community 38"
+community: "HTTPConnectProxy"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/HTTPConnectProxy
 ---
 
 # GET /dashboard with invalid cookie returns 403
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dashboard_bad_cookie_returns_403()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/HTTPConnectProxy

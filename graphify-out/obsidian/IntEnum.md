@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 82"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # IntEnum
@@ -19,4 +19,4 @@ tags:
 - [[ThreatLevel_1]] - `inherits` [EXTRACTED]
 - [[TrustLevel_1]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

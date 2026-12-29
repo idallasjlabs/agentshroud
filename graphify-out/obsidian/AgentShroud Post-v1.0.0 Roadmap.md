@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.0/ROADMAP-POST-v1.0.md"
 type: "document"
-community: "Community 1341"
+community: "MCP Tools Usage (MCPM)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1341
+  - community/MCP_Tools_Usage_MCPM
 ---
 
 # AgentShroud Post-v1.0.0 Roadmap
@@ -15,4 +15,4 @@ tags:
 - [[Apple Platform Integration]] - `contains` [EXTRACTED]
 - [[ROADMAP-POST-v1.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1341
+#graphify/document #graphify/EXTRACTED #community/MCP_Tools_Usage_MCPM

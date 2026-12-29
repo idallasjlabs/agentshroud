@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md"
 type: "document"
-community: "Community 2051"
+community: "Deploying AgentShroud on Raspberry Pi (aarch64)"
 location: "L295"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2051
+  - community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64
 ---
 
 # DELIVERABLE 4 — v1.0 Roadmap
@@ -17,4 +17,4 @@ tags:
 - [[Phase 2 Detection Enhancement (v0.9.3–v0.9.5, Weeks 5-10)]] - `contains` [EXTRACTED]
 - [[Phase 3 Operational Maturity (v0.9.6–v1.0.0, Weeks 11-16)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2051
+#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64

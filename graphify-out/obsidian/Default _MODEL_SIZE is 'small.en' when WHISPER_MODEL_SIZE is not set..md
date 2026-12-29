@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
+community: "ModeRequest"
 location: "L828"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # Default _MODEL_SIZE is 'small.en' when WHISPER_MODEL_SIZE is not set.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_stt_default_model_size_is_small_en()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

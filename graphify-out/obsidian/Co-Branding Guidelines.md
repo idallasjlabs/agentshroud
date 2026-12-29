@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1367"
+community: "MCP OAuth preflight checker (mcp_oauth_preflight"
 location: "L217"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1367
+  - community/MCP_OAuth_preflight_checker_mcp_oauth_preflight
 ---
 
 # Co-Branding Guidelines
@@ -19,4 +19,4 @@ tags:
 - [[Principles]] - `contains` [EXTRACTED]
 - [[Prohibited Uses_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1367
+#graphify/document #graphify/EXTRACTED #community/MCP_OAuth_preflight_checker_mcp_oauth_preflight

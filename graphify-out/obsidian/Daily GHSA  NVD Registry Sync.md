@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "concept"
-community: "Community 217"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Daily GHSA / NVD Registry Sync
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Agent CVE Registry (source of truth)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_217
+#graphify/concept #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

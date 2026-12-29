@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/03 - Configuration/seccomp-profiles.md"
 type: "document"
-community: "Community 1035"
+community: "Skill: Branding Specialist (BS)"
 location: "L33"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1035
+  - community/Skill_Branding_Specialist_BS
 ---
 
 # Architecture Support
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Seccomp Profiles]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1035
+#graphify/document #graphify/EXTRACTED #community/Skill_Branding_Specialist_BS

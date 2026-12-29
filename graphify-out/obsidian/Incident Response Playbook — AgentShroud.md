@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/incident-response.md"
 type: "document"
-community: "Community 511"
+community: "RuntimeConfig"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_511
+  - community/RuntimeConfig
 ---
 
 # Incident Response Playbook — AgentShroud
@@ -22,4 +22,4 @@ tags:
 - [[8. Contacts and Escalation]] - `contains` [EXTRACTED]
 - [[incident-response_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_511
+#graphify/document #graphify/EXTRACTED #community/RuntimeConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard_wiring.py"
 type: "code"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[ResourceGuard]] - `uses` [INFERRED]
 - [[ResourceLimits]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_147
+#graphify/code #graphify/INFERRED #community/ProxyDashboard

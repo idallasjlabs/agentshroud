@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "Community 367"
+community: "api.py"
 location: "L58"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_367
+  - community/apipy
 ---
 
 # EncryptedStore
 
 ## Connections
-- [[.__init__()_94]] - `method` [EXTRACTED]
+- [[.__init__()_91]] - `method` [EXTRACTED]
 - [[._derive_key()]] - `method` [EXTRACTED]
 - [[._resolve_secret()]] - `method` [EXTRACTED]
 - [[.decrypt()]] - `method` [EXTRACTED]
@@ -73,9 +73,5 @@ tags:
 - [[encrypted_store()]] - `calls` [EXTRACTED]
 - [[encrypted_store.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_367
+#graphify/code #graphify/INFERRED #community/apipy

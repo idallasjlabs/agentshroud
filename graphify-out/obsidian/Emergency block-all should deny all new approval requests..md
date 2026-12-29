@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 14"
+community: "test_security_audit.py"
 location: "L325"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/test_security_auditpy
 ---
 
 # Emergency block-all should deny all new approval requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_emergency_block_all_denies_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_14
+#graphify/rationale #graphify/EXTRACTED #community/test_security_auditpy

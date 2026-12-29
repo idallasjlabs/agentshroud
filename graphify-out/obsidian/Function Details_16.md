@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_config.py.md"
 type: "document"
-community: "Community 968"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_968
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # Function Details
@@ -17,4 +17,4 @@ tags:
 - [[WebProxyConfig.is_domain_denied(domain)]] - `contains` [EXTRACTED]
 - [[web_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_968
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

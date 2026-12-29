@@ -1,17 +1,16 @@
 ---
 source_file: "examples/docker-compose.production.yml"
 type: "document"
-community: "Community 871"
+community: "approval.py"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/Community_871
+  - community/approvalpy
 ---
 
 # AgentShroud Production Docker Compose
 
 ## Connections
 - [[AgentShroud Minimal Docker Compose]] - `conceptually_related_to` [INFERRED]
-- [[docker-commands]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/Community_871
+#graphify/document #graphify/INFERRED #community/approvalpy

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "Community 58"
+community: "TestCollaboratorPromptClassifiers"
 location: "L259"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # DifferentialPIIConfig
 
 ## Connections
-- [[.__init__()_87]] - `references` [EXTRACTED]
+- [[.__init__()_84]] - `references` [EXTRACTED]
 - [[.__post_init__()_4]] - `method` [EXTRACTED]
 - [[A2APolicyEngine_3]] - `uses` [INFERRED]
 - [[A2AProxy_1]] - `uses` [INFERRED]
@@ -33,9 +33,7 @@ tags:
 - [[_StubAuditStore]] - `uses` [INFERRED]
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[test_differential_pii_detector.py]] - `imports` [EXTRACTED]
 - [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `calls` [EXTRACTED]
 - [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/TestCollaboratorPromptClassifiers

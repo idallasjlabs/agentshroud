@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mfa_guard.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # MFAResult
@@ -17,6 +17,5 @@ tags:
 - [[EnhancedApprovalQueue_3]] - `uses` [INFERRED]
 - [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - `rationale_for` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

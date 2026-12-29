@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "session-prompt-setup.sh"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/session-prompt-setupsh
 ---
 
 # ContextIntegrityScorer
 
 ## Connections
-- [[.__init__()_82]] - `method` [EXTRACTED]
+- [[.__init__()_79]] - `method` [EXTRACTED]
 - [[.score_context()]] - `method` [EXTRACTED]
 - [[ContextSegment]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
@@ -21,8 +21,6 @@ tags:
 - [[TestContextIntegrityScorer]] - `uses` [INFERRED]
 - [[context_integrity.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[scorer()]] - `calls` [EXTRACTED]
-- [[test_context_integrity.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

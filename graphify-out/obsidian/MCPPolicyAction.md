@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L51"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # MCPPolicyAction
@@ -25,7 +25,5 @@ tags:
 - [[_FakeApprovalQueue]] - `uses` [INFERRED]
 - [[mcp_policy.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_28
+#graphify/code #graphify/INFERRED #community/_wrap_response

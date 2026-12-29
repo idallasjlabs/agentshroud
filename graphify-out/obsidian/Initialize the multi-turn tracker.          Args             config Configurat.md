@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 1092"
+community: "TestLeakDetection"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1092
+  - community/TestLeakDetection
 ---
 
 # Initialize the multi-turn tracker.          Args:             config: Configurat
 
 ## Connections
-- [[.__init__()_116]] - `rationale_for` [EXTRACTED]
+- [[.__init__()_113]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1092
+#graphify/rationale #graphify/EXTRACTED #community/TestLeakDetection

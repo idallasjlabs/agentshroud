@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "Community 37"
+community: "ToolResultSanitizer"
 location: "L477"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # Hermes has no NATIVE GHSA advisory feed (nousresearch/hermes-agent publishes
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_hermes_verified_ids_are_never_fabricated()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_37
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

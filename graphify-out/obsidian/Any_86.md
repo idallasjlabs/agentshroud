@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "code"
-community: "Community 1288"
+community: "translate_openai_sse_to_anthropic()"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/translate_openai_sse_to_anthropic
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[_is_benign_skip()]] - `references` [EXTRACTED]
 - [[classify()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1288
+#graphify/code #graphify/EXTRACTED #community/translate_openai_sse_to_anthropic

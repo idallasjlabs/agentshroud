@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Kill Switch Procedure.md"
 type: "document"
-community: "Community 797"
+community: "Use Cases"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_797
+  - community/Use_Cases
 ---
 
 # Kill Switch Procedure
@@ -23,4 +23,4 @@ tags:
 - [[Related Notes_68]] - `contains` [EXTRACTED]
 - [[When to Use]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_797
+#graphify/document #graphify/EXTRACTED #community/Use_Cases

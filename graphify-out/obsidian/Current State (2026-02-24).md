@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Community 528"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L342"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Current State (2026-02-24)
@@ -18,4 +18,4 @@ tags:
 - [[Module Status Summary]] - `contains` [EXTRACTED]
 - [[PII Detection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

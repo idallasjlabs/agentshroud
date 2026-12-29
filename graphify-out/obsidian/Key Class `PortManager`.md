@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Other/port_manager.py.md"
 type: "document"
-community: "Community 1224"
+community: "8. Common Troubleshooting Scenarios"
 location: "L29"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1224
+  - community/8_Common_Troubleshooting_Scenarios
 ---
 
 # Key Class: `PortManager`
@@ -15,4 +15,4 @@ tags:
 - [[`resolve_ports(desired dictstr, int) → dictstr, int`]] - `contains` [EXTRACTED]
 - [[port_manager.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1224
+#graphify/document #graphify/EXTRACTED #community/8_Common_Troubleshooting_Scenarios

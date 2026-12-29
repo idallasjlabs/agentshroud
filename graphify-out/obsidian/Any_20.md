@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/version_routes.py"
 type: "code"
-community: "Community 753"
+community: "trivy_report.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/trivy_reportpy
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[rollback_version()]] - `references` [EXTRACTED]
 - [[upgrade_version()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

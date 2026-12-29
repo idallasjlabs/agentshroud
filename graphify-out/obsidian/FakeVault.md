@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_obsidian_vault.py"
 type: "code"
-community: "Community 74"
+community: "test_mfa_guard.py"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/test_mfa_guardpy
 ---
 
 # FakeVault
 
 ## Connections
 - [[.__call__()_9]] - `method` [EXTRACTED]
-- [[.__init__()_175]] - `method` [EXTRACTED]
+- [[.__init__()_172]] - `method` [EXTRACTED]
 - [[._listing()]] - `method` [EXTRACTED]
 - [[._path()_1]] - `method` [EXTRACTED]
 - [[EnvelopeSigner_1]] - `uses` [INFERRED]
@@ -47,4 +47,4 @@ tags:
 - [[test_upstream_error_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_write_guard_blocks_a_buggy_builder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/test_mfa_guardpy

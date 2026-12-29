@@ -1,18 +1,17 @@
 ---
 source_file: "docker/README.md"
 type: "concept"
-community: "Community 654"
+community: "Mode A — Single task"
 location: "docker/README.md:234"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/Mode_A__Single_task
 ---
 
 # MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)
 
 ## Connections
 - [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
-- [[README_41]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_654
+#graphify/concept #graphify/EXTRACTED #community/Mode_A__Single_task

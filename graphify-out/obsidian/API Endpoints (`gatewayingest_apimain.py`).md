@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ssh-capability.md"
 type: "document"
-community: "Community 858"
+community: "Core Principles"
 location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_858
+  - community/Core_Principles
 ---
 
 # API Endpoints (`gateway/ingest_api/main.py`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Components_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_858
+#graphify/document #graphify/EXTRACTED #community/Core_Principles

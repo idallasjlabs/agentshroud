@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-whitepaper.md"
 type: "document"
-community: "Community 371"
+community: "pick_latest_stable()"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_371
+  - community/pick_latest_stable
 ---
 
 # AgentShroud: Enterprise Governance for Autonomous AI Agents
@@ -27,7 +27,7 @@ tags:
 - [[8. Performance & Testing]] - `contains` [EXTRACTED]
 - [[9. Deep Security Hardening (v0.9.0)]] - `contains` [EXTRACTED]
 - [[Architecture Overview]] - `contains` [EXTRACTED]
-- [[Executive Summary]] - `contains` [EXTRACTED]
+- [[Executive Summary_1]] - `contains` [EXTRACTED]
 - [[agentshroud-whitepaper]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_371
+#graphify/document #graphify/EXTRACTED #community/pick_latest_stable

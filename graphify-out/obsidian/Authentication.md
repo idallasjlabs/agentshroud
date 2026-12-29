@@ -1,19 +1,17 @@
 ---
-source_file: ".github/COPILOT_CLI_SETUP.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 2026"
-location: "L35"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2026
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # Authentication
 
 ## Connections
-- [[GitHub Copilot CLI Setup Guide]] - `contains` [EXTRACTED]
-- [[Option 1 GitHub Login]] - `contains` [EXTRACTED]
-- [[Option 2 Personal Access Token]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2026
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

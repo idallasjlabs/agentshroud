@@ -1,18 +1,17 @@
 ---
 source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "document"
-community: "Community 1064"
+community: "docker/scripts/security-scan.sh"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1064
+  - community/docker/scripts/security-scansh
 ---
 
 # IMESSAGE_STATUS.md
 
 ## Connections
-- [[BlueBubbles (native macOS iMessage relay)]] - `references` [EXTRACTED]
 - [[iMessage Integration Status]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1064
+#graphify/document #graphify/EXTRACTED #community/docker/scripts/security-scansh

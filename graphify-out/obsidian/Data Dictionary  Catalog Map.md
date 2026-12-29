@@ -1,16 +1,13 @@
 ---
 source_file: "docs/diagrams/03-data.md"
 type: "concept"
-community: "Community 535"
+community: "ssh_proxy.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_535
+  - community/ssh_proxypy
 ---
 
 # Data Dictionary / Catalog Map
 
-## Connections
-- [[03-data]] - `conceptually_related_to` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_535
+#graphify/concept #graphify/EXTRACTED #community/ssh_proxypy

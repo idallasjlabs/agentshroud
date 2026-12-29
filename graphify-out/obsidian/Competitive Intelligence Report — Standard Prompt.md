@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/workspace/competitive-analysis.md"
 type: "document"
-community: "Community 1214"
+community: "iot_button_register_cb()"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1214
+  - community/iot_button_register_cb
 ---
 
 # Competitive Intelligence Report — Standard Prompt
@@ -18,4 +18,4 @@ tags:
 - [[REPORT STRUCTURE_1]] - `contains` [EXTRACTED]
 - [[competitive-analysis_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1214
+#graphify/document #graphify/EXTRACTED #community/iot_button_register_cb

@@ -1,11 +1,11 @@
 ---
 source_file: "branding/icons/app/icon-64x64.png"
 type: "image"
-community: "Community 561"
+community: "models.py"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/Community_561
+  - community/modelspy
 ---
 
 # AgentShroud App Icon (64x64)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/Community_561
+#graphify/image #graphify/INFERRED #community/modelspy

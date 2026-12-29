@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 38"
+community: "Production Safety Checklist (SKILL)"
 location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # ForwardRequest
@@ -17,4 +17,4 @@ tags:
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

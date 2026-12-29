@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "DifferentialPIIDetector"
 location: "L782"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/DifferentialPIIDetector
 ---
 
 # Activate per-chat cascade window to prevent streaming-fragment leak-through.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._set_outbound_block_cascade()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/dns_blocklist.py"
 type: "code"
-community: "Community 116"
+community: "AgentShroud Phase Review — 2026-02-23"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/AgentShroud_Phase_Review__2026-02-23
 ---
 
 # DNSBlocklist
 
 ## Connections
-- [[.__init__()_38]] - `method` [EXTRACTED]
+- [[.__init__()_35]] - `method` [EXTRACTED]
 - [[._periodic_update_loop()]] - `method` [EXTRACTED]
 - [[.download_blocklist()]] - `method` [EXTRACTED]
 - [[.is_blocked()]] - `method` [EXTRACTED]
@@ -66,10 +66,6 @@ tags:
 - [[_FakeUpstreamWS]] - `uses` [INFERRED]
 - [[_FakeWSConnect]] - `uses` [INFERRED]
 - [[dns_blocklist.py]] - `contains` [EXTRACTED]
-- [[dns_forwarder.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_dns_blocklist.py]] - `imports` [EXTRACTED]
-- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_Review__2026-02-23

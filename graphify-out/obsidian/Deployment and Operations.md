@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "document"
-community: "Community 184"
+community: "apply-patches.js"
 location: "L181"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/apply-patchesjs
 ---
 
 # Deployment and Operations
@@ -16,4 +16,4 @@ tags:
 - [[📊 Monitoring and Observability]] - `contains` [EXTRACTED]
 - [[🚀 Enhanced Deployment Options]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_184
+#graphify/document #graphify/EXTRACTED #community/apply-patchesjs

@@ -1,22 +1,22 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "Community 436"
+community: "SessionManager"
 location: "L123"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_436
+  - graphify/INFERRED
+  - community/SessionManager
 ---
 
 # AuditStore
 
 ## Connections
-- [[.__init__()_74]] - `method` [EXTRACTED]
+- [[.__init__()_71]] - `method` [EXTRACTED]
 - [[._get_latest_hash()]] - `method` [EXTRACTED]
 - [[.audit_store()_1]] - `calls` [EXTRACTED]
 - [[.audit_store()]] - `calls` [EXTRACTED]
-- [[.close()_11]] - `method` [EXTRACTED]
+- [[.close()_8]] - `method` [EXTRACTED]
 - [[.get_recent_entries()]] - `method` [EXTRACTED]
 - [[.get_stats()_14]] - `method` [EXTRACTED]
 - [[.initialize()_3]] - `method` [EXTRACTED]
@@ -57,18 +57,11 @@ tags:
 - [[TestT9Abuse]] - `uses` [INFERRED]
 - [[TestToolListing]] - `uses` [INFERRED]
 - [[TextIO]] - `uses` [INFERRED]
-- [[audit_export.py]] - `imports` [EXTRACTED]
 - [[audit_store.py]] - `contains` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_approval_store.py]] - `imports` [EXTRACTED]
-- [[test_audit_export.py]] - `imports` [EXTRACTED]
 - [[test_audit_store_initialize_is_idempotent()]] - `calls` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/INFERRED #community/SessionManager

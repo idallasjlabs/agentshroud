@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # AuthorizationCode
@@ -17,4 +17,4 @@ tags:
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[test_token_errors_and_foreign_resource()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # FakeFacade
 
 ## Connections
-- [[.__init__()_176]] - `method` [EXTRACTED]
+- [[.__init__()_173]] - `method` [EXTRACTED]
 - [[.run()_12]] - `method` [EXTRACTED]
 - [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
 - [[ApprovalStore_1]] - `uses` [INFERRED]
@@ -36,4 +36,4 @@ tags:
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

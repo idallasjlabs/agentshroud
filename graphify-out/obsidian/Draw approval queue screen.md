@@ -1,12 +1,12 @@
 ---
 source_file: "src/interfaces/text_control_center.py"
 type: "rationale"
-community: "Community 337"
+community: "AgentShroud Setup Guide"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/AgentShroud_Setup_Guide
 ---
 
 # Draw approval queue screen
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.draw_approvals()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_337
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Setup_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_config.py"
 type: "rationale"
-community: "Community 423"
+community: "URLAnalyzer"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/URLAnalyzer
 ---
 
 # Configuration for kill switch monitoring and verification.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[KillSwitchConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_423
+#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer

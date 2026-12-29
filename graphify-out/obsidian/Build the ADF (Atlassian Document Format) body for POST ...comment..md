@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "rationale"
-community: "Community 170"
+community: "OpenClaw Workspace Usage Guide"
 location: "L151"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/OpenClaw_Workspace_Usage_Guide
 ---
 
 # Build the ADF (Atlassian Document Format) body for POST .../comment.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_comment_payload()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_170
+#graphify/rationale #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide

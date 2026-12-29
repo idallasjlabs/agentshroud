@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/colima-docker-guide.md"
 type: "document"
-community: "Community 194"
+community: "AgentShroud Audit Specification"
 location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/AgentShroud_Audit_Specification
 ---
 
 # Exec into a container
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[5. Container Management]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_194
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Audit_Specification

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L277"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # FakeAuditStore
 
 ## Connections
-- [[.__init__()_179]] - `method` [EXTRACTED]
+- [[.__init__()_176]] - `method` [EXTRACTED]
 - [[.log_event()_2]] - `method` [EXTRACTED]
 - [[.test_allow_is_not_persisted_to_audit_store()]] - `calls` [EXTRACTED]
 - [[.test_deny_is_persisted_to_audit_store()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[EgressPolicy]] - `uses` [INFERRED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 243"
+community: "Canvas Skill"
 location: "L315"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Canvas_Skill
 ---
 
 # Check for patterns indicating repeat request attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._check_repeat_request_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_243
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

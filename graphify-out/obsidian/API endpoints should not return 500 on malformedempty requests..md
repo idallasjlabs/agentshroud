@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "Community 689"
+community: "falco_monitor.py"
 location: "L91"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_689
+  - community/falco_monitorpy
 ---
 
 # API endpoints should not return 500 on malformed/empty requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_no_500_on_empty_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_689
+#graphify/rationale #graphify/EXTRACTED #community/falco_monitorpy

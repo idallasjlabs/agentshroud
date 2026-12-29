@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Community 107"
+community: "GitHub Copilot CLI Setup Guide"
 location: "L46"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/GitHub_Copilot_CLI_Setup_Guide
 ---
 
 # FetchOutcome
@@ -31,7 +31,5 @@ tags:
 - [[_FakeStreamResponse]] - `uses` [INFERRED]
 - [[_StreamResp]] - `uses` [INFERRED]
 - [[citation_verifier.py]] - `contains` [EXTRACTED]
-- [[test_citation_verifier.py]] - `imports` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/GitHub_Copilot_CLI_Setup_Guide

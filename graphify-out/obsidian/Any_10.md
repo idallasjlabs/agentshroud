@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 102"
+community: "test_a2a_policy.py"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/test_a2a_policypy
 ---
 
 # Any
@@ -41,4 +41,4 @@ tags:
 - [[assert_vault_readable()]] - `references` [EXTRACTED]
 - [[assert_vault_writable()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

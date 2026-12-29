@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/approval_queue/group_router.py"
 type: "code"
-community: "Community 348"
+community: "auth.py"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/authpy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_4]] - `references` [EXTRACTED]
+- [[.__init__()_1]] - `references` [EXTRACTED]
 - [[._default_send()]] - `references` [EXTRACTED]
 - [[ApprovalRequest_3]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/authpy

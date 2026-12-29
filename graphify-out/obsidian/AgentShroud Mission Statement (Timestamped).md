@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/legal/PRIOR-USE.md"
 type: "rationale"
-community: "Community 428"
+community: "Oracle — Feedback Analyst"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_428
+  - community/Oracle__Feedback_Analyst
 ---
 
 # AgentShroud Mission Statement (Timestamped)
 
-## Connections
-- [[PRIOR-USE]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_428
+#graphify/rationale #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

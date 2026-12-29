@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_coverage.py"
 type: "code"
-community: "Community 21"
+community: "TeamsConfig"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/TeamsConfig
 ---
 
 # FakeConn
 
 ## Connections
-- [[.__init__()_202]] - `method` [EXTRACTED]
+- [[.__init__()_199]] - `method` [EXTRACTED]
 - [[.send_request()_2]] - `method` [EXTRACTED]
 - [[.stop()_12]] - `method` [EXTRACTED]
 - [[.test_execution_redacts_admin_private_content()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[StdioConnection]] - `uses` [INFERRED]
 - [[test_mcp_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

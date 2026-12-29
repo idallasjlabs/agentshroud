@@ -1,16 +1,13 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "concept"
-community: "Community 507"
+community: "api.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/apipy
 ---
 
 # Log-To-Leak MCP Exfiltration Attack
 
-## Connections
-- [[agentshroud-ieee-paper]] - `cites` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_507
+#graphify/concept #graphify/EXTRACTED #community/apipy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "rationale"
-community: "Community 585"
+community: "Production Safety Checklist (SKILL)"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # Config with all security modules enabled.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[full_pipeline_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_585
+#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

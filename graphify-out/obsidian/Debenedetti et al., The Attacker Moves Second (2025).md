@@ -1,16 +1,13 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 507"
+community: "AgentShroud Security Overview v0.8.0"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_507
+  - community/AgentShroud_Security_Overview_v080
 ---
 
 # Debenedetti et al., The Attacker Moves Second (2025)
 
-## Connections
-- [[agentshroud-ieee-paper]] - `cites` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Community_507
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Overview_v080

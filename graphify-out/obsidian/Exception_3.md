@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cli_coverage.py"
 type: "code"
-community: "Community 270"
+community: "A2AMessage"
 location: "L49"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_270
+  - community/A2AMessage
 ---
 
 # Exception
@@ -15,4 +15,4 @@ tags:
 - [[SCLClient]] - `uses` [INFERRED]
 - [[_patch_urlopen()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_270
+#graphify/code #graphify/INFERRED #community/A2AMessage

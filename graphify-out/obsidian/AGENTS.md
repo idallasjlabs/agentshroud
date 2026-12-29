@@ -1,19 +1,17 @@
 ---
-source_file: "AGENTS.md"
+source_file: "docker/config/openclaw/AGENTS.md"
 type: "document"
-community: "Community 1357"
+community: "NetworkSecurityFinding"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1357
+  - community/NetworkSecurityFinding
 ---
 
 # AGENTS.md
 
 ## Connections
-- [[AGENTS_1]] - `contains` [EXTRACTED]
-- [[Goal Codex is a secondarytertiary agent used for test augmentation, validation, and safe refactors AFTER tests pass.]] - `contains` [EXTRACTED]
-- [[Guidance for ChatGPT Codex CLI when working in this repository.]] - `contains` [EXTRACTED]
+- [[AgentShroud™ — OpenClaw Local-Model Tool-Use Instructions]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1357
+#graphify/document #graphify/EXTRACTED #community/NetworkSecurityFinding

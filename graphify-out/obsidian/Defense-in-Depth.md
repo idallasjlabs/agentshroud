@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/glossary.md"
 type: "concept"
-community: "Community 171"
+community: "ConsistencyScore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/ConsistencyScore
 ---
 
 # Defense-in-Depth
 
-## Connections
-- [[AgentShroud Security Architecture]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_171
+#graphify/concept #graphify/EXTRACTED #community/ConsistencyScore

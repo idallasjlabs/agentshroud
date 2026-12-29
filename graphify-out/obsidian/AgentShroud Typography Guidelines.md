@@ -1,12 +1,12 @@
 ---
 source_file: "branding/typography/typography.md"
 type: "document"
-community: "Community 985"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_985
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # AgentShroud Typography Guidelines
@@ -21,4 +21,4 @@ tags:
 - [[Usage Guidelines_2]] - `contains` [EXTRACTED]
 - [[typography]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_985
+#graphify/document #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

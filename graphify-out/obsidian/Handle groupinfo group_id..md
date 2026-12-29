@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 54"
+community: "ResourceGuard"
 location: "L7973"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/ResourceGuard
 ---
 
 # Handle /groupinfo <group_id>.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._handle_groupinfo_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_54
+#graphify/rationale #graphify/EXTRACTED #community/ResourceGuard

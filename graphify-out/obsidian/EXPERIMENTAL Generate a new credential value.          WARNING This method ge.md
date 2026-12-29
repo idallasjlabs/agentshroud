@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 457"
+community: "Pre-Deployment Checklist"
 location: "L267"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/Pre-Deployment_Checklist
 ---
 
 # [EXPERIMENTAL] Generate a new credential value.          WARNING: This method ge
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._generate_new_credential()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_457
+#graphify/rationale #graphify/EXTRACTED #community/Pre-Deployment_Checklist

@@ -1,18 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: "canary.py"
 location: "L424"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/canarypy
 ---
 
 # Deployment Security
 
 ## Connections
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 - [[Recommended Production Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/canarypy

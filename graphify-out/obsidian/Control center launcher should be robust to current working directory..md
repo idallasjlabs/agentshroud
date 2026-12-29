@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 2168"
+community: "TestEgressTelegramNotify"
 location: "L547"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2168
+  - community/TestEgressTelegramNotify
 ---
 
 # Control center launcher should be robust to current working directory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_start_control_center_script_uses_repo_relative_exec()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2168
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

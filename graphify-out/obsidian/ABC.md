@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 106"
+community: "UserSession"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/UserSession
 ---
 
 # ABC
@@ -14,4 +14,4 @@ tags:
 - [[ContainerEngine_2]] - `inherits` [EXTRACTED]
 - [[engine.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/UserSession

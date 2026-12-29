@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 179"
+community: "A2AGovernanceProxy"
 location: "L91"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/A2AGovernanceProxy
 ---
 
 # Initial Configuration
@@ -19,4 +19,4 @@ tags:
 - [[Step 4 Set Up Channels (Optional)]] - `contains` [EXTRACTED]
 - [[Step 5 Configure SSH Access (For Bot to Work on Remote Systems)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_179
+#graphify/document #graphify/EXTRACTED #community/A2AGovernanceProxy

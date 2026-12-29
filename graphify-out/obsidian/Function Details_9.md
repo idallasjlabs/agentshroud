@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md"
 type: "document"
-community: "Community 900"
+community: "test_integration.py"
 location: "L32"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_900
+  - community/test_integrationpy
 ---
 
 # Function Details
@@ -16,4 +16,4 @@ tags:
 - [[PermissionLevel comparison operators]] - `contains` [EXTRACTED]
 - [[mcp_config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_900
+#graphify/document #graphify/EXTRACTED #community/test_integrationpy

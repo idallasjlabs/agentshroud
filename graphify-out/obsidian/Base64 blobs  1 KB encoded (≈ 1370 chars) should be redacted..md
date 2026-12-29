@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "rationale"
-community: "Community 255"
+community: "ModuleStatsCollector"
 location: "L47"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/ModuleStatsCollector
 ---
 
 # Base64 blobs > 1 KB encoded (≈ 1370 chars) should be redacted.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_large_base64_stripped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_255
+#graphify/rationale #graphify/EXTRACTED #community/ModuleStatsCollector

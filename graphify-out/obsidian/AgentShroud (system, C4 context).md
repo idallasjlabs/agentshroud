@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-01-c4-context.svg"
 type: "image"
-community: "Community 982"
+community: "Required: ≥ 4.5 for text, ≥ 3.0 for UI elements"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_982
+  - community/Required__45_for_text__30_for_UI_elements
 ---
 
 # AgentShroud (system, C4 context)
@@ -21,4 +21,4 @@ tags:
 - [[Tailscale (encrypted overlay network)]] - `shares_data_with` [EXTRACTED]
 - [[Telegram (external system)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_982
+#graphify/image #graphify/EXTRACTED #community/Required__45_for_text__30_for_UI_elements

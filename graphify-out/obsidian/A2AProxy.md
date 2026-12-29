@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/a2a_proxy.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # A2AProxy
 
 ## Connections
-- [[.__init__()_35]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `method` [EXTRACTED]
 - [[._audit()]] - `method` [EXTRACTED]
 - [[._record_trust_violation()]] - `method` [EXTRACTED]
 - [[.extract_text_for_pii_scan()]] - `method` [EXTRACTED]
@@ -35,9 +35,6 @@ tags:
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[_StubForwarder_1]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `calls` [EXTRACTED]
@@ -48,4 +45,4 @@ tags:
 - [[test_ssrf_callback_rejection_triggers_severe_demotion()]] - `calls` [EXTRACTED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

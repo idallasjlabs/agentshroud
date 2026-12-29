@@ -1,16 +1,13 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "rationale"
-community: "Community 925"
+community: "Security Hardening Plan Reset — Real Agent Conta"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_925
+  - community/Security_Hardening_Plan_Reset__Real_Agent_Conta
 ---
 
 # Colima/Docker Stability Issue (Marvin)
 
-## Connections
-- [[TELEGRAM_ISSUES]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_925
+#graphify/rationale #graphify/EXTRACTED #community/Security_Hardening_Plan_Reset__Real_Agent_Conta

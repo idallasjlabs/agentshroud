@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "TestOpProxyEndpoint"
 location: "L2083"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/TestOpProxyEndpoint
 ---
 
 # Apply mandatory gate overrides to domain scores.      Returns updated scores dic
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_evaluate_mandatory_gates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/TestOpProxyEndpoint

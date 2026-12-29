@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/xml_leak_filter.py"
 type: "code"
-community: "Community 356"
+community: "What You Must Do When Invoked"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # FilterResult
@@ -17,7 +17,6 @@ tags:
 - [[Result from XML leak filtering.]] - `rationale_for` [EXTRACTED]
 - [[TestCommandInjectionScan]] - `uses` [INFERRED]
 - [[TestXMLLeakFilter]] - `uses` [INFERRED]
-- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_356
+#graphify/code #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

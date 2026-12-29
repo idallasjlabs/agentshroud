@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 222"
+community: "AgentShroud v0.7.0 Enforcement Audit Results"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/AgentShroud_v070_Enforcement_Audit_Results
 ---
 
 # AgentShroud: A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents
@@ -18,7 +18,7 @@ tags:
 - [[III. Threat Model]] - `contains` [EXTRACTED]
 - [[IV. System Architecture]] - `contains` [EXTRACTED]
 - [[IX. Discussion]] - `contains` [EXTRACTED]
-- [[References_3]] - `contains` [EXTRACTED]
+- [[References_2]] - `contains` [EXTRACTED]
 - [[V. Security Modules]] - `contains` [EXTRACTED]
 - [[VI. STPA-Sec Analysis]] - `contains` [EXTRACTED]
 - [[VII. v0.8.0 Remediation]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[X. Conclusion and Future Work]] - `contains` [EXTRACTED]
 - [[agentshroud-ieee-paper]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v070_Enforcement_Audit_Results

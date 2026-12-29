@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-11-trust-boundary.svg"
 type: "image"
-community: "Community 1302"
+community: "TestStoreIn1Password"
 tags:
   - graphify/image
   - graphify/INFERRED
-  - community/Community_1302
+  - community/TestStoreIn1Password
 ---
 
 # Diagram 11: Trust Boundary
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Trust Manager (Level 1 security component)]] - `semantically_similar_to` [INFERRED]
 
-#graphify/image #graphify/INFERRED #community/Community_1302
+#graphify/image #graphify/INFERRED #community/TestStoreIn1Password

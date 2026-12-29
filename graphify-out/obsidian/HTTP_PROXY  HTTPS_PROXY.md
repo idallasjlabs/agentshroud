@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/04 - Environment Variables/HTTP_PROXY.md"
 type: "document"
-community: "Community 1163"
+community: "scripts/security-scan.sh"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1163
+  - community/scripts/security-scansh
 ---
 
 # HTTP_PROXY / HTTPS_PROXY
@@ -20,4 +20,4 @@ tags:
 - [[Value_3]] - `contains` [EXTRACTED]
 - [[When Enabled]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1163
+#graphify/document #graphify/EXTRACTED #community/scripts/security-scansh

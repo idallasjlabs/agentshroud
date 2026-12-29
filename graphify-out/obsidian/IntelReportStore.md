@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Community 269"
+community: "test_playback_state.c"
 location: "L194"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_269
+  - community/test_playback_statec
 ---
 
 # IntelReportStore
 
 ## Connections
-- [[.__init__()_103]] - `method` [EXTRACTED]
+- [[.__init__()_100]] - `method` [EXTRACTED]
 - [[._load_latest_file()]] - `method` [EXTRACTED]
 - [[.load_all()_1]] - `method` [EXTRACTED]
 - [[.load_latest()]] - `method` [EXTRACTED]
@@ -45,9 +45,6 @@ tags:
 - [[_FakeFetcher]] - `uses` [INFERRED]
 - [[_FakeStreamResponse]] - `uses` [INFERRED]
 - [[_intel_store()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
-- [[test_citation_verifier.py]] - `imports` [EXTRACTED]
-- [[test_intel_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_269
+#graphify/code #graphify/INFERRED #community/test_playback_statec

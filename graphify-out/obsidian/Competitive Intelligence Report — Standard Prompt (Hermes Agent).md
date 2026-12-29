@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/competitive-analysis.md"
 type: "document"
-community: "Community 1209"
+community: "agentshroud-gateway container (starts first)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1209
+  - community/agentshroud-gateway_container_starts_first
 ---
 
 # Competitive Intelligence Report — Standard Prompt (Hermes Agent)
@@ -18,4 +18,4 @@ tags:
 - [[REPORT STRUCTURE]] - `contains` [EXTRACTED]
 - [[competitive-analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1209
+#graphify/document #graphify/EXTRACTED #community/agentshroud-gateway_container_starts_first

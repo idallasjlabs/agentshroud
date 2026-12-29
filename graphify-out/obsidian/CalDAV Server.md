@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/APPLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 357"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_357
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # CalDAV Server
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[📅 Calendar (CalDAV)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_357
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

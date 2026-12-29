@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "Community 423"
+community: "test_security_integration.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_423
+  - community/test_security_integrationpy
 ---
 
 # KillSwitchMonitor
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_108]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_105]] - `method` [EXTRACTED]
 - [[._check_request_rate()]] - `method` [EXTRACTED]
 - [[._check_system_resources()]] - `method` [EXTRACTED]
 - [[._check_token_usage()]] - `method` [EXTRACTED]
@@ -87,10 +87,5 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[killswitch_monitor.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
-- [[test_killswitch_monitor.py]] - `imports` [EXTRACTED]
-- [[test_killswitch_monitor_behavior.py]] - `imports` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_423
+#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
