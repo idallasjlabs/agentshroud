@@ -116,3 +116,7 @@ This file will be:
 ✅ **DOCUMENTATION CLEAR**: Users know to create their own API key file.
 
 **Status**: Safe to proceed with Phase 3 testing.
+
+## Related
+
+- [SECURITY-IMPLEMENTATION-VERIFICATION.md](SECURITY-IMPLEMENTATION-VERIFICATION.md): the 2026-02-16 check of the security controls themselves. This file covers committed secrets only.

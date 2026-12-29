@@ -2,6 +2,8 @@
 set -euo pipefail
 
 REPO="$(git rev-parse --show-toplevel)"
+# Writes the code-architecture Obsidian vault at .obsidian-vaults/code-architecture/
+# (gitignored, local only): modules/, git-log/ and adr/ notes.
 VAULT="$REPO/.obsidian-vaults/code-architecture"
 SRC="$REPO/src"
 DATE=$(date +%Y-%m-%d)
