@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 44"
+community: "Gateway Management/Control-Plane API (v1.3.0)"
 location: "L4965"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Gateway_Management/Control-Plane_API_v130
 ---
 
 # hermes_dashboard_ws_proxy()
@@ -23,4 +23,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Gateway_Management/Control-Plane_API_v130

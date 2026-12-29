@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Community 1090"
+community: "Implement gateway-level outbound information fil"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1090
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # multi_host_test.py
@@ -21,10 +21,10 @@ tags:
 - [[build_parser()]] - `contains` [EXTRACTED]
 - [[build_ssh_argv()]] - `contains` [EXTRACTED]
 - [[classify()]] - `contains` [EXTRACTED]
-- [[main()_16]] - `contains` [EXTRACTED]
+- [[main()_13]] - `contains` [EXTRACTED]
 - [[parse_hosts()]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `contains` [EXTRACTED]
 - [[ssh_runner()]] - `contains` [EXTRACTED]
 - [[tail()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1090
+#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil

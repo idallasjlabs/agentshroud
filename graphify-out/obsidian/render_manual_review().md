@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "Community 292"
+community: "KeyRotationConfig"
 location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/KeyRotationConfig
 ---
 
 # render_manual_review()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Any_85]] - `references` [EXTRACTED]
 - [[Render the manual-review markdown listing every unmatched entry.]] - `rationale_for` [EXTRACTED]
-- [[main()_27]] - `calls` [EXTRACTED]
+- [[main()_24]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

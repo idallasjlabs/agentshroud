@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 68"
+community: "EgressFilter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/EgressFilter
 ---
 
 # test_http_proxy.py
 
 ## Connections
-- [[EgressAction]] - `imports` [EXTRACTED]
-- [[HTTPConnectProxy]] - `imports` [EXTRACTED]
-- [[WebProxy_1]] - `imports` [EXTRACTED]
-- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[_DummyTargetWriter]] - `contains` [EXTRACTED]
 - [[_MockWriter]] - `contains` [EXTRACTED]
 - [[_make_stream()]] - `contains` [EXTRACTED]
@@ -48,4 +44,4 @@ tags:
 - [[test_telegram_api_blocked_in_connect_proxy()]] - `contains` [EXTRACTED]
 - [[test_telegram_is_force_blocked_not_bypass()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

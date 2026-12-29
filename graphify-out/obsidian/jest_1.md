@@ -1,19 +1,19 @@
 ---
 source_file: "browser-extension/package.json"
 type: "code"
-community: "Community 837"
+community: "Docker Commands Reference"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_837
+  - community/Docker_Commands_Reference
 ---
 
 # jest
 
 ## Connections
 - [[collectCoverageFrom]] - `contains` [EXTRACTED]
-- [[package.json_1]] - `contains` [EXTRACTED]
+- [[package.json]] - `contains` [EXTRACTED]
 - [[testEnvironment]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_837
+#graphify/code #graphify/EXTRACTED #community/Docker_Commands_Reference

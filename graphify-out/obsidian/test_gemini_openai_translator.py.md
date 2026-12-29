@@ -1,22 +1,17 @@
 ---
 source_file: "gateway/tests/test_gemini_openai_translator.py"
 type: "code"
-community: "Community 105"
+community: "_call_agent_stream()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/_call_agent_stream
 ---
 
 # test_gemini_openai_translator.py
 
 ## Connections
-- [[gemini_failover_unsupported_reason()]] - `imports` [EXTRACTED]
-- [[gemini_to_openai_request()]] - `imports` [EXTRACTED]
-- [[gemini_to_openai_response()]] - `imports` [EXTRACTED]
-- [[openai_to_gemini_request()]] - `imports` [EXTRACTED]
-- [[openai_to_gemini_response()]] - `imports` [EXTRACTED]
 - [[test_gemini_basic_text_request()]] - `contains` [EXTRACTED]
 - [[test_gemini_generation_config_top_p_and_stop_sequences()]] - `contains` [EXTRACTED]
 - [[test_gemini_missing_role_defaults_to_user()]] - `contains` [EXTRACTED]
@@ -43,4 +38,4 @@ tags:
 - [[test_unsupported_reason_streaming_path()]] - `contains` [EXTRACTED]
 - [[test_unsupported_reason_tools_in_body()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/_call_agent_stream

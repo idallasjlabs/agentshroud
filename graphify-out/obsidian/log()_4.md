@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-scan.sh"
 type: "code"
-community: "Community 1195"
+community: "i-eightd SKILL — 8D Root Cause Analysis"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1195
+  - community/i-eightd_SKILL__8D_Root_Cause_Analysis
 ---
 
 # log()
@@ -20,4 +20,4 @@ tags:
 - [[security-scan.sh]] - `defines` [EXTRACTED]
 - [[security-scan.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1195
+#graphify/code #graphify/EXTRACTED #community/i-eightd_SKILL__8D_Root_Cause_Analysis

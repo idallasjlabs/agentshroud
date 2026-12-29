@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 0"
+community: "TrustManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/TrustManager
 ---
 
 # main.py
@@ -66,21 +66,14 @@ tags:
 - [[_resolve_effective_agent_id()]] - `contains` [EXTRACTED]
 - [[_scanner_summary()]] - `contains` [EXTRACTED]
 - [[add_blocked_domain()]] - `contains` [EXTRACTED]
-- [[api.py]] - `imports_from` [EXTRACTED]
-- [[approval.py]] - `imports_from` [EXTRACTED]
-- [[auth.py]] - `imports_from` [EXTRACTED]
 - [[auth_dep()]] - `contains` [EXTRACTED]
 - [[body_was_decoded()]] - `imports` [EXTRACTED]
 - [[build_correlation_summary()]] - `imports` [EXTRACTED]
 - [[canvas_proxy.py]] - `imports_from` [EXTRACTED]
-- [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
-- [[collaborator_greeter.py]] - `imports_from` [EXTRACTED]
 - [[container_security_profile()]] - `contains` [EXTRACTED]
 - [[cors_middleware()]] - `contains` [EXTRACTED]
 - [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[create_report()]] - `contains` [EXTRACTED]
-- [[dashboard.py]] - `imports_from` [EXTRACTED]
-- [[dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
 - [[deep_security_test()]] - `contains` [EXTRACTED]
 - [[delete_ledger_entry()]] - `contains` [EXTRACTED]
 - [[discard_blocked_message()]] - `contains` [EXTRACTED]
@@ -94,10 +87,7 @@ tags:
 - [[egress_remove_rule()]] - `contains` [EXTRACTED]
 - [[egress_risk_preview()]] - `contains` [EXTRACTED]
 - [[egress_rules()]] - `contains` [EXTRACTED]
-- [[event_bus.py]] - `imports_from` [EXTRACTED]
 - [[falco_alerts()]] - `contains` [EXTRACTED]
-- [[falco_monitor.py]] - `imports_from` [EXTRACTED]
-- [[forward.py]] - `imports_from` [EXTRACTED]
 - [[full_security_report()]] - `contains` [EXTRACTED]
 - [[get_dns_stats()]] - `contains` [EXTRACTED]
 - [[get_ledger_entry()]] - `contains` [EXTRACTED]
@@ -107,7 +97,6 @@ tags:
 - [[get_user_permissions()]] - `contains` [EXTRACTED]
 - [[global_exception_handler()]] - `contains` [EXTRACTED]
 - [[google_api_proxy()]] - `contains` [EXTRACTED]
-- [[health.py]] - `imports_from` [EXTRACTED]
 - [[hermes_dashboard_proxy()]] - `contains` [EXTRACTED]
 - [[hermes_dashboard_root()]] - `contains` [EXTRACTED]
 - [[hermes_dashboard_ws_proxy()]] - `contains` [EXTRACTED]
@@ -128,30 +117,22 @@ tags:
 - [[llm_proxy_stats()]] - `contains` [EXTRACTED]
 - [[log_requests()]] - `contains` [EXTRACTED]
 - [[make_event()]] - `imports` [EXTRACTED]
-- [[management.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy_endpoint()]] - `contains` [EXTRACTED]
 - [[mcp_result_endpoint()]] - `contains` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
 - [[models.py]] - `imports_from` [EXTRACTED]
 - [[ollama_api_proxy()]] - `contains` [EXTRACTED]
 - [[op_proxy()]] - `contains` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[preferred_scan_binary()]] - `imports` [EXTRACTED]
 - [[privacy_audit()]] - `contains` [EXTRACTED]
 - [[privacy_policy_status()]] - `contains` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[proxy.py]] - `imports_from` [EXTRACTED]
 - [[proxy_status()]] - `contains` [EXTRACTED]
 - [[quarantine_summary()]] - `contains` [EXTRACTED]
 - [[query_ledger()]] - `contains` [EXTRACTED]
-- [[rbac_config.py]] - `imports_from` [EXTRACTED]
 - [[receive_security_alert()]] - `contains` [EXTRACTED]
 - [[refresh_dns_blocklist()]] - `contains` [EXTRACTED]
 - [[release_blocked_message()]] - `contains` [EXTRACTED]
 - [[release_blocked_outbound()]] - `contains` [EXTRACTED]
 - [[remove_blocked_domain()]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports_from` [EXTRACTED]
 - [[run_all_scanners()]] - `contains` [EXTRACTED]
 - [[run_canary_checks()]] - `contains` [EXTRACTED]
 - [[run_cis_benchmark()]] - `contains` [EXTRACTED]
@@ -163,7 +144,6 @@ tags:
 - [[security_health_report()]] - `contains` [EXTRACTED]
 - [[set_user_role()]] - `contains` [EXTRACTED]
 - [[slack_api_proxy()]] - `contains` [EXTRACTED]
-- [[slack_proxy.py]] - `imports_from` [EXTRACTED]
 - [[slack_ws_relay()]] - `contains` [EXTRACTED]
 - [[soc_correlation()]] - `contains` [EXTRACTED]
 - [[soc_events()]] - `contains` [EXTRACTED]
@@ -174,21 +154,11 @@ tags:
 - [[ssh_history()]] - `contains` [EXTRACTED]
 - [[ssh_hosts()]] - `contains` [EXTRACTED]
 - [[ssh_write_file()]] - `contains` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
 - [[system_control()]] - `contains` [EXTRACTED]
 - [[telegram_api_proxy()]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports_from` [EXTRACTED]
-- [[telegram_replay.py]] - `imports_from` [EXTRACTED]
-- [[test_alert_telegram_relay.py]] - `imports_from` [EXTRACTED]
-- [[test_docs_accuracy.py]] - `imports_from` [EXTRACTED]
 - [[test_main_endpoints.py]] - `imports_from` [EXTRACTED]
-- [[test_progressive_lockdown.py]] - `imports_from` [EXTRACTED]
-- [[test_report_store.py]] - `imports_from` [EXTRACTED]
 - [[test_v1_models_synthetic.py]] - `imports_from` [EXTRACTED]
-- [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[verify_killswitch()]] - `contains` [EXTRACTED]
-- [[version_routes.py]] - `imports_from` [EXTRACTED]
 - [[wazuh_alerts()]] - `contains` [EXTRACTED]
-- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/TrustManager

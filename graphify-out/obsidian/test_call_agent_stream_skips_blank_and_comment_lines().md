@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L1239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # test_call_agent_stream_skips_blank_and_comment_lines()
@@ -17,4 +17,4 @@ tags:
 - [[_sse_body()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser_Skill

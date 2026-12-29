@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 403"
+community: "TelegramAPIProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/TelegramAPIProxy
 ---
 
 # git_guard.py
@@ -18,4 +18,4 @@ tags:
 - [[ThreatLevel_2]] - `contains` [EXTRACTED]
 - [[scan_repository()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

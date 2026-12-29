@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/playback_logic.h"
 type: "code"
-community: "Community 320"
+community: "OpenClaw Management Scripts"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_320
+  - community/OpenClaw_Management_Scripts
 ---
 
 # playback_gate_should_open()
@@ -20,4 +20,4 @@ tags:
 - [[test_gate_stays_closed_before_any_cap()]] - `calls` [INFERRED]
 - [[tts_task()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_320
+#graphify/code #graphify/INFERRED #community/OpenClaw_Management_Scripts

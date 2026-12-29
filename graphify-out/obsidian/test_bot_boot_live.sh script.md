@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_bot_boot_live.sh"
 type: "code"
-community: "Community 1748"
+community: "v0.9.0 \"Sentinel\" — SOC team collaboration"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1748
+  - community/v090_Sentinel__SOC_team_collaboration
 ---
 
 # test_bot_boot_live.sh script
@@ -15,4 +15,4 @@ tags:
 - [[check()_9]] - `calls` [EXTRACTED]
 - [[test_bot_boot_live.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1748
+#graphify/code #graphify/EXTRACTED #community/v090_Sentinel__SOC_team_collaboration

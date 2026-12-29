@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "rationale"
-community: "Community 117"
+community: "falco_monitor.py"
 location: "L259"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/falco_monitorpy
 ---
 
 # local-coder switch writes matching HERMES_MAIN_MODEL.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_local_coder_switch_both_bots()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_117
+#graphify/rationale #graphify/EXTRACTED #community/falco_monitorpy

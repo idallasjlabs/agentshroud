@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
+community: "BaseModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # sunday-upgrade-apply.sh script
@@ -33,4 +33,4 @@ tags:
 - [[warn()_5]] - `calls` [EXTRACTED]
 - [[write_handoff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "Community 509"
+community: "test_image_verifier.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_509
+  - community/test_image_verifierpy
 ---
 
 # start-agentshroud.sh script
@@ -25,4 +25,4 @@ tags:
 - [[_telegram_send_photo()_1]] - `calls` [EXTRACTED]
 - [[start-agentshroud.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_509
+#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy

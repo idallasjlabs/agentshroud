@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "Community 1012"
+community: "test_egress_callback_stale.py"
 location: "L279"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1012
+  - community/test_egress_callback_stalepy
 ---
 
 # start_dns_forwarder()
@@ -19,7 +19,6 @@ tags:
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[main()_14]] - `calls` [EXTRACTED]
-- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
+- [[main()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1012
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy

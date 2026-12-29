@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 1996"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1996
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # require_auth()
@@ -18,16 +18,7 @@ tags:
 - [[HTTPException]] - `calls` [INFERRED]
 - [[Require valid Bearer token for all management endpoints.]] - `rationale_for` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
-- [[dashboard_endpoints.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[management.py]] - `imports` [EXTRACTED]
-- [[test_intel_endpoint.py]] - `imports` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
-- [[test_skill_guard.py]] - `imports` [EXTRACTED]
-- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
-- [[test_web_api_coverage.py]] - `imports` [EXTRACTED]
 - [[verify_token()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1996
+#graphify/code #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090

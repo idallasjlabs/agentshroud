@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "code"
-community: "Community 403"
+community: "xurl — Agent Skill Reference"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # scan_repository()
@@ -16,6 +16,5 @@ tags:
 - [[Convenience function to scan a repository.]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `references` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_403
+#graphify/code #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

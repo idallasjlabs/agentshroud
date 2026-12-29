@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "background.js"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/backgroundjs
 ---
 
 # logs_recent()
@@ -17,4 +17,4 @@ tags:
 - [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - `rationale_for` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/backgroundjs

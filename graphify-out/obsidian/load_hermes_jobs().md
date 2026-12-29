@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-job-schedule.py"
 type: "code"
-community: "Community 1263"
+community: "Browser — Secure Browser Automation"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1263
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # load_hermes_jobs()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[docker_exec()]] - `calls` [EXTRACTED]
 - [[generate-job-schedule.py]] - `contains` [EXTRACTED]
-- [[main()_24]] - `calls` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1263
+#graphify/code #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

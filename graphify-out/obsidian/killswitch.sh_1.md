@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_SCRIPTS_REFERENCE.md"
 type: "document"
-community: "Community 448"
+community: "Container Security Policy — AgentShroud"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_448
+  - community/Container_Security_Policy__AgentShroud
 ---
 
 # killswitch.sh
@@ -17,4 +17,4 @@ tags:
 - [[Mode 2 shutdown]] - `contains` [EXTRACTED]
 - [[Mode 3 disconnect (⚠️ DANGEROUS)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_448
+#graphify/document #graphify/EXTRACTED #community/Container_Security_Policy__AgentShroud

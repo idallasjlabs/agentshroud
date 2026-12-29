@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "Community 1310"
+community: "The 8D Investigation Process"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/The_8D_Investigation_Process
 ---
 
 # test_auth_dependency_missing_header()
@@ -16,4 +16,4 @@ tags:
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
 - [[test_auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1310
+#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process

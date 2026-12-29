@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/manifest.json"
 type: "code"
-community: "Community 1619"
+community: "activate-lockdown.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1619
+  - community/activate-lockdownsh
 ---
 
 # manifest.json
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[entries]] - `contains` [EXTRACTED]
 - [[generated_at]] - `contains` [EXTRACTED]
-- [[version_3]] - `contains` [EXTRACTED]
+- [[version_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1619
+#graphify/code #graphify/EXTRACTED #community/activate-lockdownsh

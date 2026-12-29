@@ -1,18 +1,18 @@
 ---
-source_file: "gateway/cli/main.py"
+source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "Community 915"
-location: "L519"
+community: "test_egress_callback_stale.py"
+location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/test_egress_callback_stalepy
 ---
 
 # main()
 
 ## Connections
-- [[cli()]] - `calls` [EXTRACTED]
-- [[main.py_1]] - `contains` [EXTRACTED]
+- [[dns_forwarder.py]] - `contains` [EXTRACTED]
+- [[start_dns_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_915
+#graphify/code #graphify/EXTRACTED #community/test_egress_callback_stalepy

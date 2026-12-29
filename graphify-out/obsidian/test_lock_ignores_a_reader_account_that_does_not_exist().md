@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 1550"
+community: "hermes/skills/i-architecture-review/SKILL.md"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1550
+  - community/hermes/skills/i-architecture-review/SKILLmd
 ---
 
 # test_lock_ignores_a_reader_account_that_does_not_exist()
@@ -17,4 +17,4 @@ tags:
 - [[_seed()]] - `calls` [EXTRACTED]
 - [[test_asb_ephemeral_perms.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1550
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-architecture-review/SKILLmd

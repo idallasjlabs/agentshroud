@@ -1,25 +1,17 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # test_edge_service_routes.py
 
 ## Connections
-- [[EdgeGuard]] - `imports` [EXTRACTED]
-- [[EdgeSettings]] - `imports` [EXTRACTED]
-- [[GatewayBackedProvider]] - `imports` [EXTRACTED]
-- [[GatewayClient_1]] - `imports` [EXTRACTED]
-- [[GatewayError]] - `imports` [EXTRACTED]
-- [[OAuthFailure]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[ProgressiveLockdown]] - `imports` [EXTRACTED]
 - [[Raises]] - `contains` [EXTRACTED]
 - [[_app_state()_1]] - `contains` [EXTRACTED]
 - [[_edge_facades()]] - `contains` [EXTRACTED]
@@ -27,14 +19,8 @@ tags:
 - [[_post()_1]] - `contains` [EXTRACTED]
 - [[_provider()]] - `contains` [EXTRACTED]
 - [[_rpc_app()]] - `contains` [EXTRACTED]
-- [[create_app()]] - `imports` [EXTRACTED]
-- [[descriptors.py]] - `imports_from` [EXTRACTED]
-- [[generate_signing_key_pem()]] - `imports` [EXTRACTED]
 - [[secrets_dir()_1]] - `contains` [EXTRACTED]
-- [[service.py]] - `imports_from` [EXTRACTED]
-- [[settings_from_env()]] - `imports` [EXTRACTED]
 - [[signed_descriptors()]] - `contains` [EXTRACTED]
-- [[start_edge_forwarder()]] - `imports` [EXTRACTED]
 - [[test_builds_with_everything_enabled()]] - `contains` [EXTRACTED]
 - [[test_cli_verify_ok_and_bad_stdin()]] - `contains` [EXTRACTED]
 - [[test_consent_route_error_paths()]] - `contains` [EXTRACTED]
@@ -63,4 +49,4 @@ tags:
 - [[test_vault_tools_hidden_unless_url_and_key()]] - `contains` [EXTRACTED]
 - [[test_vault_tools_offered_with_secret_key()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 436"
+community: "test_ptt_state.c"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/test_ptt_statec
 ---
 
 # test_audit_export.py
 
 ## Connections
-- [[AuditEvent_1]] - `imports` [EXTRACTED]
-- [[AuditExportConfig_1]] - `imports` [EXTRACTED]
-- [[AuditExporter]] - `imports` [EXTRACTED]
-- [[AuditStore_1]] - `imports` [EXTRACTED]
 - [[TestAuditEvent]] - `contains` [EXTRACTED]
 - [[TestAuditExporter]] - `contains` [EXTRACTED]
 - [[TestAuditStore]] - `contains` [EXTRACTED]
@@ -25,4 +21,4 @@ tags:
 - [[_assert_linear_chain()]] - `contains` [EXTRACTED]
 - [[_chain_rows()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/test_ptt_statec

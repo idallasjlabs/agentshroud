@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate_branding_assets.py"
 type: "code"
-community: "Community 573"
+community: "package_skill()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_573
+  - community/package_skill
 ---
 
 # generate_branding_assets.py
@@ -23,7 +23,7 @@ tags:
 - [[generate_variants()]] - `contains` [EXTRACTED]
 - [[get_font()]] - `contains` [EXTRACTED]
 - [[icon_on_canvas()]] - `contains` [EXTRACTED]
-- [[main()_25]] - `contains` [EXTRACTED]
+- [[main()_22]] - `contains` [EXTRACTED]
 - [[save()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_573
+#graphify/code #graphify/EXTRACTED #community/package_skill

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-sunday-upgrade-scan.sh"
 type: "code"
-community: "Community 119"
+community: "test_dashboard_endpoints.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/test_dashboard_endpointspy
 ---
 
 # test-sunday-upgrade-scan.sh
@@ -30,6 +30,7 @@ tags:
 - [[make_fake_repo()]] - `defines` [EXTRACTED]
 - [[mark38()]] - `defines` [EXTRACTED]
 - [[need45()]] - `defines` [EXTRACTED]
+- [[need45b()]] - `defines` [EXTRACTED]
 - [[notify()_2]] - `defines` [EXTRACTED]
 - [[outcome30()]] - `defines` [EXTRACTED]
 - [[past38()]] - `defines` [EXTRACTED]
@@ -55,4 +56,4 @@ tags:
 - [[write_dev_result()]] - `defines` [EXTRACTED]
 - [[write_fake()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/test_dashboard_endpointspy

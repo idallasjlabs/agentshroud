@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-entrypoint.sh"
 type: "code"
-community: "Community 1677"
+community: "Observability Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1677
+  - community/Observability_Skill
 ---
 
 # security-entrypoint.sh script
@@ -16,4 +16,4 @@ tags:
 - [[log()_1]] - `calls` [EXTRACTED]
 - [[security-entrypoint.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1677
+#graphify/code #graphify/EXTRACTED #community/Observability_Skill

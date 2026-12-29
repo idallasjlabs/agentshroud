@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "TestEgressTargetExtraction"
 location: "L552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/TestEgressTargetExtraction
 ---
 
 # print_output()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[OutputFormat_1]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[render_output_lines()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction

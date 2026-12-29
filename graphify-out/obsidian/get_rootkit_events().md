@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 272"
+community: "ControlCenter"
 location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/ControlCenter
 ---
 
 # get_rootkit_events()
@@ -16,7 +16,6 @@ tags:
 - [[Any_71]] - `references` [EXTRACTED]
 - [[Filter alerts to rootkit detection events only.      Args         alerts List]] - `rationale_for` [EXTRACTED]
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/impact-map.sh"
 type: "code"
-community: "Community 1707"
+community: "EnhancedApprovalQueue._notify_telegram"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1707
+  - community/EnhancedApprovalQueue_notify_telegram
 ---
 
 # list()
@@ -15,4 +15,4 @@ tags:
 - [[impact-map.sh]] - `defines` [EXTRACTED]
 - [[impact-map.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1707
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueue_notify_telegram

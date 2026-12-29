@@ -1,12 +1,12 @@
 ---
 source_file: "docs/testing/test-plan.md"
 type: "document"
-community: "Community 160"
+community: "SkillGuard"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/SkillGuard
 ---
 
 # test-plan.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Test Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_160
+#graphify/document #graphify/EXTRACTED #community/SkillGuard

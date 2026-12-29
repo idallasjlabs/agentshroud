@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 57"
+community: "MiddlewareManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/MiddlewareManager
 ---
 
 # lifespan.py
@@ -90,60 +90,30 @@ tags:
 - [[_build_per_bot_telegram_tokens()]] - `contains` [EXTRACTED]
 - [[_install_uvicorn_warning_filter()]] - `contains` [EXTRACTED]
 - [[_is_fixture_uid()]] - `imports` [EXTRACTED]
-- [[agent_isolation.py]] - `imports_from` [EXTRACTED]
 - [[build_correlation_summary()]] - `imports` [EXTRACTED]
 - [[build_edge_service()]] - `imports` [EXTRACTED]
 - [[canvas_proxy_app()]] - `imports` [EXTRACTED]
 - [[check_monitor_mode_warnings()]] - `imports` [EXTRACTED]
-- [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
-- [[config.py]] - `imports_from` [EXTRACTED]
 - [[config_watcher()]] - `imports` [EXTRACTED]
 - [[cve_report_scheduler()]] - `imports` [EXTRACTED]
-- [[dashboard_endpoints.py]] - `imports_from` [EXTRACTED]
-- [[dns_blocklist.py]] - `imports_from` [EXTRACTED]
-- [[dns_forwarder.py]] - `imports_from` [EXTRACTED]
-- [[egress_config.py]] - `imports_from` [EXTRACTED]
-- [[egress_filter.py]] - `imports_from` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports_from` [EXTRACTED]
-- [[event_bus.py]] - `imports_from` [EXTRACTED]
-- [[falco_monitor.py]] - `imports_from` [EXTRACTED]
 - [[get_module_mode()]] - `imports` [EXTRACTED]
 - [[get_trivy_summary()]] - `imports` [EXTRACTED]
 - [[get_wazuh_summary()]] - `imports` [EXTRACTED]
 - [[ghsa_ingest_scheduler()]] - `imports` [EXTRACTED]
-- [[health_report.py]] - `imports_from` [EXTRACTED]
-- [[http_proxy.py]] - `imports_from` [EXTRACTED]
 - [[install_log_handler()]] - `imports` [EXTRACTED]
-- [[killswitch_monitor.py]] - `imports_from` [EXTRACTED]
-- [[ledger.py]] - `imports_from` [EXTRACTED]
 - [[lifespan()_1]] - `contains` [EXTRACTED]
 - [[load_config()]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports_from` [EXTRACTED]
-- [[mcp_config.py]] - `imports_from` [EXTRACTED]
-- [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
-- [[middleware.py]] - `imports_from` [EXTRACTED]
-- [[outbound_filter.py]] - `imports_from` [EXTRACTED]
-- [[pipeline.py]] - `imports_from` [EXTRACTED]
 - [[preferred_scan_binary()]] - `imports` [EXTRACTED]
-- [[prompt_guard.py]] - `imports_from` [EXTRACTED]
-- [[proxy.py]] - `imports_from` [EXTRACTED]
 - [[resolve_config_path()]] - `imports` [EXTRACTED]
 - [[resolve_enforcement_mode()]] - `imports` [EXTRACTED]
 - [[router.py]] - `imports_from` [EXTRACTED]
 - [[run_canary()]] - `imports` [EXTRACTED]
-- [[sanitizer.py]] - `imports_from` [EXTRACTED]
 - [[scan_bytes()]] - `imports` [EXTRACTED]
 - [[setup_resource_guard()]] - `imports` [EXTRACTED]
 - [[start_dns_forwarder()]] - `imports` [EXTRACTED]
 - [[start_edge_forwarder()]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
-- [[test_telegram_executor.py]] - `imports_from` [EXTRACTED]
-- [[trivy_report.py]] - `imports_from` [EXTRACTED]
-- [[trust_manager.py]] - `imports_from` [EXTRACTED]
 - [[upstream_cve_check_scheduler()]] - `imports` [EXTRACTED]
 - [[verify_images()]] - `imports` [EXTRACTED]
-- [[wazuh_client.py]] - `imports_from` [EXTRACTED]
-- [[web_config.py]] - `imports_from` [EXTRACTED]
-- [[web_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

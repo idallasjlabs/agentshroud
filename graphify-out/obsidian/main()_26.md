@@ -1,17 +1,20 @@
 ---
-source_file: "scripts/list_registry_ghsa_ids.py"
+source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 1940"
-location: "L32"
+community: "StdioConnection"
+location: "L756"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1940
+  - community/StdioConnection
 ---
 
 # main()
 
 ## Connections
-- [[list_registry_ghsa_ids.py]] - `contains` [EXTRACTED]
+- [[Path_61]] - `calls` [EXTRACTED]
+- [[_run_nvd_sync()]] - `calls` [EXTRACTED]
+- [[run_ghsa_sync()]] - `calls` [EXTRACTED]
+- [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1940
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

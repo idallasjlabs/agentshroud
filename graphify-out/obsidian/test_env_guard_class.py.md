@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_env_guard_class.py"
 type: "code"
-community: "Community 181"
+community: "SkillGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_181
+  - community/SkillGuard
 ---
 
 # test_env_guard_class.py
 
 ## Connections
-- [[EnvironmentGuard]] - `imports` [EXTRACTED]
 - [[TestCheckCommandExecution]] - `contains` [EXTRACTED]
 - [[TestCheckFileAccess]] - `contains` [EXTRACTED]
 - [[TestLooksLikeCredential]] - `contains` [EXTRACTED]
@@ -21,4 +20,4 @@ tags:
 - [[TestSummaryAndExport]] - `contains` [EXTRACTED]
 - [[guard()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_181
+#graphify/code #graphify/EXTRACTED #community/SkillGuard

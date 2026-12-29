@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "code"
-community: "Community 145"
+community: "SecureBrowser"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/SecureBrowser
 ---
 
 # test_env_guard.py
@@ -14,7 +14,5 @@ tags:
 ## Connections
 - [[TestCheckCommand]] - `contains` [EXTRACTED]
 - [[TestScrubOutput]] - `contains` [EXTRACTED]
-- [[check_command()]] - `imports` [EXTRACTED]
-- [[scrub_output()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

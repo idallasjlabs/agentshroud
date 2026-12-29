@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "Community 37"
+community: "ToolResultSanitizer"
 location: "L476"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # test_hermes_verified_ids_are_never_fabricated()
@@ -15,4 +15,4 @@ tags:
 - [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes]] - `rationale_for` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

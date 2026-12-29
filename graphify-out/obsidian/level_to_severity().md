@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/wazuh_client.py"
 type: "code"
-community: "Community 272"
+community: "ControlCenter"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/ControlCenter
 ---
 
 # level_to_severity()
@@ -15,7 +15,6 @@ tags:
 - [[.test_level_to_severity()]] - `calls` [EXTRACTED]
 - [[Map Wazuh alert level to severity string.      Args         level Wazuh alert]] - `rationale_for` [EXTRACTED]
 - [[parse_alert()_1]] - `calls` [EXTRACTED]
-- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[wazuh_client.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

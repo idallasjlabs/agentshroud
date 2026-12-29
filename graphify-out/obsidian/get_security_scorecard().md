@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 29"
+community: "AgentTarget"
 location: "L2697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/AgentTarget
 ---
 
 # get_security_scorecard()
@@ -20,6 +20,5 @@ tags:
 - [[compute_bot_scorecard()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
-- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

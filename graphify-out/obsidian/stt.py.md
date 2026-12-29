@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/stt.py"
 type: "code"
-community: "Community 142"
+community: "SecureBrowser"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/SecureBrowser
 ---
 
 # stt.py
@@ -17,9 +17,6 @@ tags:
 - [[record_transcription_latency()]] - `contains` [EXTRACTED]
 - [[reset_model()]] - `contains` [EXTRACTED]
 - [[select_model_size()]] - `contains` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
-- [[test_voice_gateway.py]] - `imports_from` [EXTRACTED]
-- [[test_voice_stt_model_ab.py]] - `imports` [EXTRACTED]
 - [[transcribe()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

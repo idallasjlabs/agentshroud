@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 39"
+community: "asyncio"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/asyncio
 ---
 
 # fetch_dockerhub_tags()
@@ -15,6 +15,5 @@ tags:
 - [[Any_84]] - `references` [EXTRACTED]
 - [[Tag records for a Docker Hub repository, newest first (via curl).      curl, not]] - `rationale_for` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
-- [[upgrade-2026-09-21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/asyncio

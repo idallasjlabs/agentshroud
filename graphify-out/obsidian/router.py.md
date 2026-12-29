@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 38"
+community: "TestNormalizeForSpeech"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/TestNormalizeForSpeech
 ---
 
 # router.py
@@ -18,11 +18,8 @@ tags:
 - [[MultiAgentRouter]] - `contains` [EXTRACTED]
 - [[RouterConfig]] - `imports` [EXTRACTED]
 - [[RouterError]] - `contains` [EXTRACTED]
-- [[config.py]] - `imports_from` [EXTRACTED]
-- [[forward.py]] - `imports_from` [EXTRACTED]
 - [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[models.py]] - `imports_from` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
 - [[test_openclaw_chat_api.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 272"
+community: "ControlCenter"
 location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/ControlCenter
 ---
 
 # get_falco_summary()
@@ -24,6 +24,5 @@ tags:
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[read_alerts()_1]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/ControlCenter

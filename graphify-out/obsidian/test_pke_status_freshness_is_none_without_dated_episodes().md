@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Community 102"
+community: "._run_and_read()"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/_run_and_read
 ---
 
 # test_pke_status_freshness_is_none_without_dated_episodes()
@@ -15,4 +15,4 @@ tags:
 - [[PkeStatus]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

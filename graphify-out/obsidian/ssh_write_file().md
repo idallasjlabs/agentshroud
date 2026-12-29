@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 26"
+community: "TrustManager"
 location: "L1125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/TrustManager
 ---
 
 # ssh_write_file()
@@ -20,4 +20,4 @@ tags:
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/TrustManager

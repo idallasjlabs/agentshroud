@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_openclaw_chat_api.py"
 type: "code"
-community: "Community 585"
+community: "TestOpenAPIContract"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/TestOpenAPIContract
 ---
 
 # test_example_config_routes_openclaw_to_chat_completions()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_openclaw_chat_api.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/TestOpenAPIContract

@@ -1,29 +1,17 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "code"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # test_mcp_policy.py
 
 ## Connections
-- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
-- [[ApprovalStore_1]] - `imports` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `imports` [EXTRACTED]
-- [[MCPPolicyAction]] - `imports` [EXTRACTED]
-- [[MCPPolicyConfig]] - `imports` [EXTRACTED]
-- [[MCPPolicyDecision]] - `imports` [EXTRACTED]
-- [[MCPPolicyEngine]] - `imports` [EXTRACTED]
-- [[MCPProxy]] - `imports` [EXTRACTED]
-- [[MCPToolCall]] - `imports` [EXTRACTED]
-- [[MCPToolResult]] - `imports` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[ToolRiskConfig_1]] - `imports` [EXTRACTED]
 - [[_FakeApprovalQueue]] - `contains` [EXTRACTED]
 - [[_base_config()_1]] - `contains` [EXTRACTED]
 - [[_real_queue()]] - `contains` [EXTRACTED]
@@ -57,4 +45,4 @@ tags:
 - [[test_server_and_tool_matching_is_case_insensitive()]] - `contains` [EXTRACTED]
 - [[test_unknown_server_is_denied_by_default()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/_wrap_response

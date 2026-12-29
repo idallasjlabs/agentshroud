@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/init-openclaw-config.sh"
 type: "code"
-community: "Community 1675"
+community: "Daedalus — Concept Illustrator Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1675
+  - community/Daedalus__Concept_Illustrator_Skill
 ---
 
 # init-openclaw-config.sh script
@@ -15,4 +15,4 @@ tags:
 - [[_oc_config_set()]] - `calls` [EXTRACTED]
 - [[init-openclaw-config.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1675
+#graphify/code #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator_Skill

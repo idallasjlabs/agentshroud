@@ -12,6 +12,6 @@ tags:
 # list_registry_ghsa_ids.py
 
 ## Connections
-- [[main()_26]] - `contains` [EXTRACTED]
+- [[main()_23]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1940

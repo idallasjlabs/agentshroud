@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_canvas_proxy.py"
 type: "code"
-community: "Community 1549"
+community: "ElevenLabs Text-to-Dialogue API"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1549
+  - community/ElevenLabs_Text-to-Dialogue_API
 ---
 
 # test_canvas_proxy.py
@@ -25,4 +25,4 @@ tags:
 - [[test_plain_upstream_keeps_exact_content_length()]] - `contains` [EXTRACTED]
 - [[test_undecoded_upstream_encoding_is_relayed_with_its_header()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1549
+#graphify/code #graphify/EXTRACTED #community/ElevenLabs_Text-to-Dialogue_API

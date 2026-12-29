@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 17"
+community: "auto_remediate_cves.py"
 location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/auto_remediate_cvespy
 ---
 
 # test_forwarder_error_handling()
@@ -18,4 +18,4 @@ tags:
 - [[Verify forwarder handles errors gracefully.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/auto_remediate_cvespy

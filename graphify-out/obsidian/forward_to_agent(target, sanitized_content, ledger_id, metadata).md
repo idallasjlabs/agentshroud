@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "Community 809"
+community: "TestGroupMemoryWriteACL"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_809
+  - community/TestGroupMemoryWriteACL
 ---
 
 # forward_to_agent(target, sanitized_content, ledger_id, metadata)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_809
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryWriteACL

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-container-runtime.sh"
 type: "code"
-community: "Community 1522"
+community: ".agents/skills/i-chaos-engineering/SKILL.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1522
+  - community/agents/skills/i-chaos-engineering/SKILLmd
 ---
 
 # test-container-runtime.sh script
@@ -16,4 +16,4 @@ tags:
 - [[make_fake_bin()]] - `calls` [EXTRACTED]
 - [[test-container-runtime.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1522
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-chaos-engineering/SKILLmd

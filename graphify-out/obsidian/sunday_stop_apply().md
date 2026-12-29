@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 664"
-location: "L1048"
+community: "Mode A — Single task"
+location: "L1066"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_664
+  - community/Mode_A__Single_task
 ---
 
 # sunday_stop_apply()
@@ -15,4 +15,4 @@ tags:
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[warn()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_664
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

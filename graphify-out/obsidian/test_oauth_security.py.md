@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_oauth_security.py"
 type: "code"
-community: "Community 42"
+community: "TestNewPatternsV080"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/TestNewPatternsV080
 ---
 
 # test_oauth_security.py
@@ -17,7 +17,6 @@ tags:
 - [[TestPKCE]] - `contains` [EXTRACTED]
 - [[TestRedirectURI]] - `contains` [EXTRACTED]
 - [[TestStateValidation]] - `contains` [EXTRACTED]
-- [[oauth_security.py]] - `imports_from` [EXTRACTED]
 - [[validator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/TestNewPatternsV080

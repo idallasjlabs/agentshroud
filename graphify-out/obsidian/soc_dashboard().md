@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 2058"
+community: "GSDE&G Skills Reference Guide"
 location: "L3248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2058
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # soc_dashboard()
@@ -17,4 +17,4 @@ tags:
 - [[_minimal_dashboard_html()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2058
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

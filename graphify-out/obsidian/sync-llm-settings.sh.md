@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-llm-settings.sh"
 type: "code"
-community: "Community 1779"
+community: "Prune old nodes for changed files before AST re-"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1779
+  - community/Prune_old_nodes_for_changed_files_before_AST_re-
 ---
 
 # sync-llm-settings.sh
@@ -17,4 +17,4 @@ tags:
 - [[_write_manifest()]] - `defines` [EXTRACTED]
 - [[sync-llm-settings.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1779
+#graphify/code #graphify/EXTRACTED #community/Prune_old_nodes_for_changed_files_before_AST_re-

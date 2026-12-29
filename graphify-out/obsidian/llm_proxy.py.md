@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 105"
+community: "PHASE 4: CLEANUP & v0.4.0 RELEASE"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/PHASE_4_CLEANUP__v040_RELEASE
 ---
 
 # llm_proxy.py
@@ -31,7 +31,6 @@ tags:
 - [[openai_to_gemini_request()]] - `imports` [EXTRACTED]
 - [[openai_to_gemini_response()]] - `imports` [EXTRACTED]
 - [[test_llm_proxy.py]] - `imports_from` [EXTRACTED]
-- [[test_llm_proxy_local_parity.py]] - `imports_from` [EXTRACTED]
 - [[translate_openai_sse_to_anthropic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/PHASE_4_CLEANUP__v040_RELEASE

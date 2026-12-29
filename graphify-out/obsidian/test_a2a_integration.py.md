@@ -13,12 +13,6 @@ tags:
 
 ## Connections
 - [[A2APeerTestDouble]] - `contains` [EXTRACTED]
-- [[A2APolicyConfig]] - `imports` [EXTRACTED]
-- [[A2APolicyEngine_1]] - `imports` [EXTRACTED]
-- [[A2AProxy]] - `imports` [EXTRACTED]
-- [[HermesA2AForwarder]] - `imports` [EXTRACTED]
-- [[ProgressiveTrustConfig]] - `imports` [EXTRACTED]
-- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[_jsonrpc()]] - `contains` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `contains` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `contains` [EXTRACTED]

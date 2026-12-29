@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # gap_report_path()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Path_62]] - `references` [EXTRACTED]
 - [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - `rationale_for` [EXTRACTED]
-- [[main()_30]] - `calls` [EXTRACTED]
+- [[main()_27]] - `calls` [EXTRACTED]
 - [[triage-cve-mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

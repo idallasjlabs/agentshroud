@@ -19,6 +19,5 @@ tags:
 - [[ModeRequest]] - `references` [EXTRACTED]
 - [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - `rationale_for` [EXTRACTED]
 - [[api.py]] - `contains` [EXTRACTED]
-- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1406

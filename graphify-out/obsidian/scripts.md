@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/browser/package.json"
+source_file: "browser-extension/package.json"
 type: "code"
-community: "Community 1046"
-location: "L6"
+community: "Docker Commands Reference"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1046
+  - community/Docker_Commands_Reference
 ---
 
 # scripts
@@ -14,5 +14,6 @@ tags:
 ## Connections
 - [[package.json]] - `contains` [EXTRACTED]
 - [[test]] - `contains` [EXTRACTED]
+- [[testcoverage]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1046
+#graphify/code #graphify/EXTRACTED #community/Docker_Commands_Reference

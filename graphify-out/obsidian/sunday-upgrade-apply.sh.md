@@ -1,24 +1,19 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
+community: "BaseModel"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # sunday-upgrade-apply.sh
 
 ## Connections
 - [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - `defines` [EXTRACTED]
-- [[Exclusive mkdir run lock + HEAD-pinned build guard (PR 475)]] - `rationale_for` [EXTRACTED]
-- [[Exit 50 build failed and rollback failed (stack may be degraded)]] - `references` [EXTRACTED]
-- [[PATH_10]] - `defines` [EXTRACTED]
-- [[Refuse to build with uncommitted changes in build context]] - `rationale_for` [EXTRACTED]
-- [[Sunday Upgrade Report 2026-09-06 (prod, disk-exhaustion incident)]] - `references` [EXTRACTED]
-- [[Sunday Upgrade Report 2026-09-14 (dev account)]] - `references` [EXTRACTED]
+- [[PATH_4]] - `defines` [EXTRACTED]
 - [[_agent_selfcheck()]] - `defines` [EXTRACTED]
 - [[_assert_agent_version()]] - `defines` [EXTRACTED]
 - [[_assert_head_unchanged()]] - `defines` [EXTRACTED]
@@ -31,6 +26,7 @@ tags:
 - [[_container_is_up()]] - `defines` [EXTRACTED]
 - [[_dirty_build_files()]] - `defines` [EXTRACTED]
 - [[_docker_free_gb()]] - `defines` [EXTRACTED]
+- [[_empty_build_cache()]] - `defines` [EXTRACTED]
 - [[_ensure_build_space()]] - `defines` [EXTRACTED]
 - [[_guard_docker_connections()]] - `defines` [EXTRACTED]
 - [[_hermes_container()]] - `defines` [EXTRACTED]
@@ -49,10 +45,8 @@ tags:
 - [[_ts()_1]] - `defines` [EXTRACTED]
 - [[_wait_for_docker()]] - `defines` [EXTRACTED]
 - [[apply_remediation()]] - `references` [EXTRACTED]
-- [[auto_remediate_cves.py]] - `conceptually_related_to` [EXTRACTED]
 - [[check_noop_gate()]] - `defines` [EXTRACTED]
 - [[check_openclaw()]] - `conceptually_related_to` [INFERRED]
-- [[dev-result-date.json dev-prod handoff contract]] - `shares_data_with` [EXTRACTED]
 - [[die()_2]] - `defines` [EXTRACTED]
 - [[err()_1]] - `defines` [EXTRACTED]
 - [[log()_9]] - `defines` [EXTRACTED]
@@ -63,10 +57,8 @@ tags:
 - [[phase_scan()]] - `defines` [EXTRACTED]
 - [[phase_verify()]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `contains` [EXTRACTED]
-- [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
-- [[upgrade-2026-10-18]] - `references` [EXTRACTED]
 - [[versions.env]] - `imports_from` [INFERRED]
 - [[warn()_5]] - `defines` [EXTRACTED]
 - [[write_handoff()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

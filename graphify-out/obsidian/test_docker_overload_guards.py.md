@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: ".send()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/send
 ---
 
 # test_docker_overload_guards.py
@@ -88,4 +88,4 @@ tags:
 - [[test_without_a_baseline_every_critical_blocks()]] - `contains` [EXTRACTED]
 - [[viewer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/send

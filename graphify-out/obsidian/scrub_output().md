@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "code"
-community: "Community 145"
+community: "SecureBrowser"
 location: "L460"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/SecureBrowser
 ---
 
 # scrub_output()
@@ -19,6 +19,5 @@ tags:
 - [[.test_scrubs_openai_key()]] - `calls` [EXTRACTED]
 - [[Scrub API keys and sensitive patterns from text output.      Args         text]] - `rationale_for` [EXTRACTED]
 - [[env_guard.py]] - `contains` [EXTRACTED]
-- [[test_env_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

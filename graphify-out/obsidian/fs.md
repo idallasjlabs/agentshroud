@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/browse.js"
+source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "Community 1358"
-location: "L7"
+community: "test_observatory_mode.py"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/test_observatory_modepy
 ---
 
 # fs
 
 ## Connections
-- [[browse.js]] - `contains` [EXTRACTED]
+- [[apply-patches.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1358
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

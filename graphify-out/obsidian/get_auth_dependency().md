@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "Community 585"
+community: "Any"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Any
 ---
 
 # get_auth_dependency()
@@ -16,4 +16,4 @@ tags:
 - [[GatewayConfig]] - `references` [EXTRACTED]
 - [[auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/Any

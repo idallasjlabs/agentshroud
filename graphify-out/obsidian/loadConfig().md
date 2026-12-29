@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/background.js"
 type: "code"
-community: "Community 605"
+community: "_handle()"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_605
+  - community/_handle
 ---
 
 # loadConfig()
@@ -17,4 +17,4 @@ tags:
 - [[forwardUrl()]] - `calls` [EXTRACTED]
 - [[save()]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_605
+#graphify/code #graphify/EXTRACTED #community/_handle

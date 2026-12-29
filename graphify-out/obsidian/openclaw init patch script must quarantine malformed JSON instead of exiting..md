@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 2117"
+community: "TestEgressTelegramNotify"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2117
+  - community/TestEgressTelegramNotify
 ---
 
 # openclaw init patch script must quarantine malformed JSON instead of exiting.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_openclaw_patch_script_recovers_corrupt_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2117
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

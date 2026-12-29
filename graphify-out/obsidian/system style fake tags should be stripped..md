@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_guard.py"
 type: "rationale"
-community: "Community 367"
+community: "SecurityConfig"
 location: "L219"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/SecurityConfig
 ---
 
 # </system> style fake tags should be stripped.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_strips_fake_system_tags()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_367
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

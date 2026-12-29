@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Community 1027"
+community: "Implement gateway-level outbound information fil"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1027
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # run_multi_host()
@@ -23,9 +23,8 @@ tags:
 - [[MultiHostResult]] - `references` [EXTRACTED]
 - [[Run ``command`` on each host via ``runner`` and aggregate the results.      A ru]] - `rationale_for` [EXTRACTED]
 - [[classify()]] - `calls` [EXTRACTED]
-- [[main()_16]] - `calls` [EXTRACTED]
+- [[main()_13]] - `calls` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[tail()_1]] - `calls` [EXTRACTED]
-- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1027
+#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil

@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/graphify.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "Community 458"
-location: "L1"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L590"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_458
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
-# graphify.md
+# graphify
 
 ## Connections
-- [[graphify_1]] - `contains` [EXTRACTED]
+- [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_458
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

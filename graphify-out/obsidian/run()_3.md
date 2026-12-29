@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "code"
-community: "Community 926"
+community: "REPORT STRUCTURE"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/REPORT_STRUCTURE
 ---
 
 # run()
@@ -22,4 +22,4 @@ tags:
 - [[test_total_outage_changes_nothing_and_says_so()]] - `calls` [EXTRACTED]
 - [[test_vm_without_col0_keeps_its_route()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_926
+#graphify/code #graphify/EXTRACTED #community/REPORT_STRUCTURE

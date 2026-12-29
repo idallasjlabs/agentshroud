@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/run-tests-batched.sh"
 type: "code"
-community: "Community 2336"
+community: "Common Operations"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2336
+  - community/Common_Operations
 ---
 
 # run-tests-batched.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run-tests-batched.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2336
+#graphify/code #graphify/EXTRACTED #community/Common_Operations

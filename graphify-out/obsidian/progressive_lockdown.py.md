@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/progressive_lockdown.py"
 type: "code"
-community: "Community 427"
+community: ".mcp.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_427
+  - community/mcpjson
 ---
 
 # progressive_lockdown.py
@@ -20,4 +20,4 @@ tags:
 - [[_level_for_count()]] - `contains` [EXTRACTED]
 - [[_max_level()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_427
+#graphify/code #graphify/EXTRACTED #community/mcpjson

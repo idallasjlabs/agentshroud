@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "Community 279"
+community: "TestBuildCollaboratorSafeInfoResponse"
 location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/TestBuildCollaboratorSafeInfoResponse
 ---
 
 # get_runtimes()
@@ -17,4 +17,4 @@ tags:
 - [[get_security_comparison()]] - `calls` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse

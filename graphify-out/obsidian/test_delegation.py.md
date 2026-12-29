@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # test_delegation.py
 
 ## Connections
-- [[Delegation]] - `imports` [EXTRACTED]
-- [[DelegationError]] - `imports` [EXTRACTED]
-- [[DelegationManager]] - `imports` [EXTRACTED]
-- [[DelegationPrivilege]] - `imports` [EXTRACTED]
 - [[TestAccessControl]] - `contains` [EXTRACTED]
 - [[TestDelegateBasic]] - `contains` [EXTRACTED]
 - [[TestIsDelegated]] - `contains` [EXTRACTED]
@@ -25,4 +21,4 @@ tags:
 - [[TestSerialization]] - `contains` [EXTRACTED]
 - [[mgr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

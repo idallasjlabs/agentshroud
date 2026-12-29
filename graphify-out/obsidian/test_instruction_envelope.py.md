@@ -1,20 +1,18 @@
 ---
 source_file: "gateway/tests/test_instruction_envelope.py"
 type: "code"
-community: "Community 102"
+community: "._run_and_read()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/_run_and_read
 ---
 
 # test_instruction_envelope.py
 
 ## Connections
-- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
-- [[InstructionEnvelope]] - `imports` [EXTRACTED]
 - [[TestEnvelopeSigner]] - `contains` [EXTRACTED]
 - [[signer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/_run_and_read

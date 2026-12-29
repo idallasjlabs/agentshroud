@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_quota_detector.py"
 type: "code"
-community: "Community 355"
+community: "AgentShroud v0.8.0 \"Watchtower\" — Execution Summ"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/AgentShroud_v080_Watchtower__Execution_Summ
 ---
 
 # is_overloaded()
@@ -38,6 +38,5 @@ tags:
 - [[Return (True, provider_overloaded) for a provider capacity-error     envelop]] - `rationale_for` [EXTRACTED]
 - [[llm_proxy.py]] - `imports` [EXTRACTED]
 - [[llm_quota_detector.py]] - `contains` [EXTRACTED]
-- [[test_llm_quota_detector.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Execution_Summ

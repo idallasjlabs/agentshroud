@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.svg"
 type: "image"
-community: "Community 1271"
+community: "Athena — Knowledge Distiller"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_1271
+  - community/Athena__Knowledge_Distiller
 ---
 
 # sanitizer.py (PII redaction, Presidio/regex)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PII Sanitizer (Presidio + Regex)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_1271
+#graphify/image #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

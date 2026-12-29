@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_quota_detector.py"
 type: "code"
-community: "Community 477"
+community: "detect_runtime()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_477
+  - community/detect_runtime
 ---
 
 # llm_quota_detector.py
@@ -19,4 +19,4 @@ tags:
 - [[is_quota_exhausted()]] - `contains` [EXTRACTED]
 - [[is_rate_limited_post_retry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_477
+#graphify/code #graphify/EXTRACTED #community/detect_runtime

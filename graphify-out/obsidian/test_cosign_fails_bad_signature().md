@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "code"
-community: "Community 596"
+community: "AgentShroud Falco Detection Rules"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_596
+  - community/AgentShroud_Falco_Detection_Rules
 ---
 
 # test_cosign_fails_bad_signature()
@@ -16,4 +16,4 @@ tags:
 - [[test_image_verifier.py]] - `contains` [EXTRACTED]
 - [[verify_image()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_596
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Falco_Detection_Rules

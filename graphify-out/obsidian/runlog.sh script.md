@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/runlog.sh"
 type: "code"
-community: "Community 1687"
+community: "Graphify query-first-then-keep-current workflow"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1687
+  - community/Graphify_query-first-then-keep-current_workflow
 ---
 
 # runlog.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[runlog.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1687
+#graphify/code #graphify/EXTRACTED #community/Graphify_query-first-then-keep-current_workflow

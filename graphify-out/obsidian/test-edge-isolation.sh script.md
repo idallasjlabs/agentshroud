@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-edge-isolation.sh"
 type: "code"
-community: "Community 1229"
+community: "1. Accomplishments This Phase — Delivered Securi"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1229
+  - community/1_Accomplishments_This_Phase__Delivered_Securi
 ---
 
 # test-edge-isolation.sh script
@@ -16,4 +16,4 @@ tags:
 - [[check()_4]] - `calls` [EXTRACTED]
 - [[test-edge-isolation.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1229
+#graphify/code #graphify/EXTRACTED #community/1_Accomplishments_This_Phase__Delivered_Securi

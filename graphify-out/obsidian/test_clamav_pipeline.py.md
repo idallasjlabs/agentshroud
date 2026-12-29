@@ -1,27 +1,23 @@
 ---
 source_file: "gateway/tests/test_clamav_pipeline.py"
 type: "code"
-community: "Community 336"
+community: "iCloud Services Setup - Complete Guide"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/iCloud_Services_Setup_-_Complete_Guide
 ---
 
 # test_clamav_pipeline.py
 
 ## Connections
-- [[PipelineAction]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[_b64_payload()]] - `contains` [EXTRACTED]
 - [[_instant_wait_for()]] - `contains` [EXTRACTED]
 - [[_make_pipeline()]] - `contains` [EXTRACTED]
 - [[_run_capture()]] - `contains` [EXTRACTED]
 - [[_timeout_wait_for()]] - `contains` [EXTRACTED]
-- [[clamav_scanner.py]] - `imports_from` [EXTRACTED]
 - [[clamd_sock_path()]] - `contains` [EXTRACTED]
-- [[scan_bytes()]] - `imports` [EXTRACTED]
 - [[test_apt_repo_signatures_are_verified()]] - `contains` [EXTRACTED]
 - [[test_clamav_comes_from_forky_and_nothing_else_does()]] - `contains` [EXTRACTED]
 - [[test_clamd_available_false_for_stale_socket_left_by_killed_daemon()]] - `contains` [EXTRACTED]
@@ -44,4 +40,4 @@ tags:
 - [[test_scan_bytes_infected()]] - `contains` [EXTRACTED]
 - [[test_scan_bytes_timeout()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services_Setup_-_Complete_Guide

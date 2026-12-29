@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # prompt_guard.py
@@ -18,10 +18,6 @@ tags:
 - [[ScanResult_1]] - `contains` [EXTRACTED]
 - [[SystemPromptFingerprint]] - `contains` [EXTRACTED]
 - [[ThreatAction]] - `contains` [EXTRACTED]
-- [[detect_base64_payloads()]] - `imports` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
-- [[normalize_input()]] - `imports` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

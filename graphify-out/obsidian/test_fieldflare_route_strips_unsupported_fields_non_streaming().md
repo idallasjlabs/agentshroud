@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Community 18"
+community: "Slack Channel Setup"
 location: "L1358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Slack_Channel_Setup
 ---
 
 # test_fieldflare_route_strips_unsupported_fields_non_streaming()
@@ -16,4 +16,4 @@ tags:
 - [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - `rationale_for` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Slack_Channel_Setup

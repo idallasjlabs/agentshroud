@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sql-fixtures.sh"
 type: "code"
-community: "Community 2002"
+community: "hermes/skills/i-browser/package.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2002
+  - community/hermes/skills/i-browser/packagejson
 ---
 
 # sql-fixtures.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sql-fixtures.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2002
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-browser/packagejson

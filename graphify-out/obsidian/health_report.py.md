@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/health_report.py"
 type: "code"
-community: "Community 178"
+community: "test_config_hot_reload.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/test_config_hot_reloadpy
 ---
 
 # health_report.py
@@ -18,9 +18,7 @@ tags:
 - [[generate_report()]] - `contains` [EXTRACTED]
 - [[get_trend()]] - `contains` [EXTRACTED]
 - [[init_db()]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[save_to_history()]] - `contains` [EXTRACTED]
 - [[score_to_grade()]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

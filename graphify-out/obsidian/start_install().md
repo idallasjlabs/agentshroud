@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "Community 279"
+community: "TestBuildCollaboratorSafeInfoResponse"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/TestBuildCollaboratorSafeInfoResponse
 ---
 
 # start_install()
@@ -16,4 +16,4 @@ tags:
 - [[Start the installation process.      This endpoint kicks off the install and ret]] - `rationale_for` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse

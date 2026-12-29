@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "Community 1310"
+community: "The 8D Investigation Process"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/The_8D_Investigation_Process
 ---
 
 # test_auth.py
 
 ## Connections
-- [[RateLimiter]] - `imports` [EXTRACTED]
-- [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[test_auth_dependency_invalid_scheme()]] - `contains` [EXTRACTED]
 - [[test_auth_dependency_invalid_token()]] - `contains` [EXTRACTED]
 - [[test_auth_dependency_missing_header()]] - `contains` [EXTRACTED]
@@ -25,6 +23,5 @@ tags:
 - [[test_verify_token_constant_time()]] - `contains` [EXTRACTED]
 - [[test_verify_token_invalid()]] - `contains` [EXTRACTED]
 - [[test_verify_token_valid()]] - `contains` [EXTRACTED]
-- [[verify_token()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1310
+#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process

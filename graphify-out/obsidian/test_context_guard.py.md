@@ -1,21 +1,18 @@
 ---
 source_file: "gateway/tests/test_context_guard.py"
 type: "code"
-community: "Community 802"
+community: "test_llm_proxy_failover.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/test_llm_proxy_failoverpy
 ---
 
 # test_context_guard.py
 
 ## Connections
-- [[ContextGuard]] - `imports` [EXTRACTED]
-- [[ContextSegment]] - `imports` [EXTRACTED]
 - [[TestCheckMessage]] - `contains` [EXTRACTED]
 - [[TestSourceTagging]] - `contains` [EXTRACTED]
-- [[check_message()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

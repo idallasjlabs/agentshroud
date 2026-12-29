@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1635"
+community: "verify-greeter-state.sh"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1635
+  - community/verify-greeter-statesh
 ---
 
 # per_vendor_per_minute
@@ -17,4 +17,4 @@ tags:
 - [[properties_2]] - `contains` [EXTRACTED]
 - [[type_16]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1635
+#graphify/code #graphify/EXTRACTED #community/verify-greeter-statesh

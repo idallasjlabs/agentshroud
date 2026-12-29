@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md"
 type: "document"
-community: "Community 823"
+community: "Credential Isolation — Gateway op-proxy (ACTIVE)"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_823
+  - community/Credential_Isolation__Gateway_op-proxy_ACTIVE
 ---
 
 # mcp-proxy-wrapper.js
@@ -18,9 +18,9 @@ tags:
 - [[How It Works_1]] - `contains` [EXTRACTED]
 - [[Key Behavior]] - `contains` [EXTRACTED]
 - [[Process Architecture]] - `contains` [EXTRACTED]
-- [[Purpose_122]] - `contains` [EXTRACTED]
+- [[Purpose_11]] - `contains` [EXTRACTED]
 - [[Related Notes_8]] - `contains` [EXTRACTED]
-- [[Usage_139]] - `contains` [EXTRACTED]
+- [[Usage_3]] - `contains` [EXTRACTED]
 - [[mcp-proxy-wrapper.js_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_823
+#graphify/document #graphify/EXTRACTED #community/Credential_Isolation__Gateway_op-proxy_ACTIVE

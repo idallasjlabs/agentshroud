@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 37"
-location: "L19332"
+community: "ToolResultSanitizer"
+location: "L19347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # get_agent_cve_summary()
@@ -16,9 +16,7 @@ tags:
 - [[Return a summary of the advisory registry for the specified agent.      Counts a]] - `rationale_for` [EXTRACTED]
 - [[_resolve_registries()]] - `calls` [EXTRACTED]
 - [[agent_cve_registry.py]] - `contains` [EXTRACTED]
-- [[generate-cve-page.py]] - `imports` [EXTRACTED]
 - [[get_agent_cves()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `imports` [EXTRACTED]
 - [[test_default_summary_equals_openclaw_summary()]] - `calls` [EXTRACTED]
 - [[test_default_summary_wrapped_agent_openclaw()]] - `calls` [EXTRACTED]
@@ -39,4 +37,4 @@ tags:
 - [[test_openclaw_summary_keys()]] - `calls` [EXTRACTED]
 - [[test_unknown_bot_id_raises_key_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

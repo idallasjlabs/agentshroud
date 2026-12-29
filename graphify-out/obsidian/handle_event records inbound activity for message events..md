@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_proxy.py"
 type: "rationale"
-community: "Community 745"
+community: "Morning Checklist (5 minutes)"
 location: "L480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_745
+  - community/Morning_Checklist_5_minutes
 ---
 
 # handle_event records inbound activity for message events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_message_event_records_activity()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_745
+#graphify/rationale #graphify/EXTRACTED #community/Morning_Checklist_5_minutes

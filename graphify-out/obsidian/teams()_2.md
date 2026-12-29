@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "code"
-community: "Community 856"
+community: "PipelineAction"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_856
+  - community/PipelineAction
 ---
 
 # teams()
@@ -15,4 +15,4 @@ tags:
 - [[TeamsConfig]] - `calls` [EXTRACTED]
 - [[test_group_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_856
+#graphify/code #graphify/EXTRACTED #community/PipelineAction
