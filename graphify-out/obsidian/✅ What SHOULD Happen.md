@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-SECURITY-POLICY.md"
 type: "document"
-community: "Community 421"
+community: "Hermes Agent — Connection Setup"
 location: "L164"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_421
+  - community/Hermes_Agent__Connection_Setup
 ---
 
 # ✅ What SHOULD Happen
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Behavior Examples]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_421
+#graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

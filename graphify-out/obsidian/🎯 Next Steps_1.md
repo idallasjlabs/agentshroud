@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 197"
+community: "TestMultilingualInjection"
 location: "L400"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/TestMultilingualInjection
 ---
 
 # 🎯 Next Steps
@@ -17,4 +17,4 @@ tags:
 - [[Option B Full OAuth Setup]] - `contains` [EXTRACTED]
 - [[Option C Alternative Notes Solution]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_197
+#graphify/document #graphify/EXTRACTED #community/TestMultilingualInjection

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/SYSTEM-INSTRUCTIONS-SECURITY.md"
 type: "document"
-community: "Community 426"
+community: "GSDE&G Development Master Checklist Skill"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_426
+  - community/GSDEG_Development_Master_Checklist_Skill
 ---
 
 # 📊 Security Rules
@@ -17,4 +17,4 @@ tags:
 - [[Rule 3 Always Use Internally]] - `contains` [EXTRACTED]
 - [[System Instructions Credential Security (Ultra-Conservative)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_426
+#graphify/document #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist_Skill
