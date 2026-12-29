@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 1244"
+community: "AgentShroud Schema Documentation"
 location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1244
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # 🎯 High-Value Features (Justify the Effort)
@@ -18,4 +18,4 @@ tags:
 - [[4. Persona System (Gateway)]] - `contains` [EXTRACTED]
 - [[Where's The REAL Value]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1244
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

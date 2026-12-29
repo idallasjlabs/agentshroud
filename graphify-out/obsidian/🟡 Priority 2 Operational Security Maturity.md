@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "Community 478"
+community: "start.sh"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_478
+  - community/startsh
 ---
 
 # **🟡 Priority 2: Operational Security Maturity**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Remaining Work — Prioritized by Value_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_478
+#graphify/document #graphify/EXTRACTED #community/startsh

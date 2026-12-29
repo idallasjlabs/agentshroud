@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "document"
-community: "Community 960"
+community: "TestDashboardCookieAuth"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_960
+  - community/TestDashboardCookieAuth
 ---
 
 # 🟡 MEDIUM: Infrastructure & Deployment
@@ -17,4 +17,4 @@ tags:
 - [[9. Glibc TLS Incompatibility (Trillian)]] - `contains` [EXTRACTED]
 - [[AgentShroud™ Telegram-Reported Issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_960
+#graphify/document #graphify/EXTRACTED #community/TestDashboardCookieAuth

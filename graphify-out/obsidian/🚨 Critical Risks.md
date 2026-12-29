@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-b.md"
 type: "document"
-community: "Community 478"
+community: "start.sh"
 location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_478
+  - community/startsh
 ---
 
 # **🚨 Critical Risks**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[4. Risks & Gaps_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_478
+#graphify/document #graphify/EXTRACTED #community/startsh

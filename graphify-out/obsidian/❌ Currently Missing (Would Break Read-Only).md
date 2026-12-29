@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md"
 type: "document"
-community: "Community 223"
+community: "AgentShroud Incident Response Plan"
 location: "L254"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/AgentShroud_Incident_Response_Plan
 ---
 
 # ❌ Currently Missing (Would Break Read-Only)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Current Docker Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_223
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Incident_Response_Plan
