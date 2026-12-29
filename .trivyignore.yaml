@@ -115,3 +115,26 @@ vulnerabilities:
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 3.6.6-0.1~deb13u1 still vulnerable, and forky/sid 3.6.7-3 too (no Debian fix anywhere).
       Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
     expiredAt: 2027-01-21
+
+# Dockerfile misconfigurations (trivy config). Same four fields, same rules.
+misconfigurations:
+  - id: AVD-DS-0002
+    paths:
+      - "docker/wazuh-agent/Dockerfile"
+    statement: >-
+      No non-root USER in the wazuh-agent image. wazuh-agentd 4.14.12 drops
+      privileges itself (setgroups/setgid/setuid; fatal errors 1130/1131 if it
+      cannot), and setgroups() needs CAP_SETGID as an effective capability even
+      for an identical group list. Every non-root route failed on this host on
+      2026-09-06 (docker/wazuh-agent/Dockerfile:4-17): compose cap_add reaches
+      only the bounding set, Docker gives non-root users no ambient
+      capabilities, a matching primary GID does not help setgroups, and setcap
+      file capabilities are blocked by Colima even under --privileged. The
+      agent cannot be removed (CLAUDE.md 7.6). arm 2: the container is confined
+      in docker/docker-compose.yml: cap_drop ALL plus only SETUID, SETGID,
+      CHOWN and DAC_OVERRIDE, no-new-privileges, read_only rootfs, pids_limit
+      64, mem_limit 256m, FIM mounts read-only, and agentd renounces root within
+      seconds of start. Owner accepted 2026-12-29 with a one-month expiry
+      (SCRUM-846, PM order agentshroud-7); re-check whether a newer Wazuh agent
+      runs non-root before renewing.
+    expiredAt: 2027-01-29
