@@ -542,12 +542,22 @@ phase_preflight() {
   local docker_gb
   docker_gb="$(_docker_free_gb 2>/dev/null || true)"
   if printf '%s' "$docker_gb" | grep -Eq '^[0-9]+$'; then
+    # Build cache is not rollback material (see _prune_build_cache): empty it
+    # before refusing. 2026-12-29 06:00 refused at 24GiB with 14GiB of cache
+    # that a manual prune then freed (SCRUM-842).
+    if [ "$docker_gb" -lt 25 ] && _mutating; then
+      warn "preflight: only ${docker_gb}GiB free — emptying the build cache before deciding"
+      _empty_build_cache
+      local _after_gb
+      _after_gb="$(_docker_free_gb 2>/dev/null || true)"
+      [[ "$_after_gb" =~ ^[0-9]+$ ]] && docker_gb="$_after_gb"
+    fi
     if [ "$docker_gb" -lt 25 ]; then
       err "preflight: Docker storage has only ${docker_gb}GiB free — image builds need >=25GiB."
-      err "preflight: reclaim space, then re-run. Suggested (review before running):"
-      err "    docker builder prune -f            # build cache"
-      err "    docker image prune -f              # dangling images"
-      err "    docker image prune -a --filter 'until=168h'   # keep the last week, incl. agentshroud-rollback/* tags"
+      err "preflight: reclaim space, then re-run. The build cache is already empty."
+      err "    docker image prune -f              # dangling (untagged) images only"
+      err "    Never 'docker image prune -a': it deletes every image no container uses,"
+      err "    the agentshroud-rollback/* anchors included. Remove superseded images by ID."
       die 10 "insufficient Docker storage (${docker_gb}GiB free) — refusing to start an upgrade that cannot finish"
     fi
     log "preflight: docker storage OK (${docker_gb}GiB free)"
@@ -569,6 +579,14 @@ phase_preflight() {
       # shellcheck disable=SC2086  # one "svc=image" word per buildable service
       need_gb="$(sunday_build_space_needed_gb "${SUNDAY_BUILD_MARGIN_GB:-10}" "${SUNDAY_BUILD_DEFAULT_GB:-8}" $svc_imgs)"
       log "preflight: build headroom estimate ${need_gb}GiB for: $(printf '%s ' $svc_imgs)(free ${docker_gb}GiB)"
+      if [ "$docker_gb" -lt "$need_gb" ] && _mutating; then
+        warn "preflight: ${docker_gb}GiB free < estimated ${need_gb}GiB — emptying the build cache and measuring again"
+        _empty_build_cache
+        local _after_need
+        _after_need="$(_docker_free_gb 2>/dev/null || true)"
+        [[ "$_after_need" =~ ^[0-9]+$ ]] && docker_gb="$_after_need"
+        log "preflight: ${docker_gb}GiB free after emptying the build cache"
+      fi
       if [ "$docker_gb" -lt "$need_gb" ]; then
         if _mutating; then
           err "preflight: reclaim space (see the suggestions above), or set SUNDAY_BUILD_ESTIMATE_GB_<SVC> if an estimate is wrong."
@@ -1088,6 +1106,30 @@ _prune_build_cache() {
   return 0
 }
 
+# Empty the build cache: the step after bounding it. Bounding to
+# SUNDAY_BUILD_CACHE_MAX_GB frees nothing while the cache is already under that
+# bound, which is how 2026-12-29 refused the hermes build twice (23 -> 23GiB,
+# 24 -> 24GiB) with reclaimable cache still on the disk (SCRUM-842). The cache
+# is not rollback material, so this cannot touch a rollback anchor; the next
+# build only runs slower. Images are never removed here.
+_empty_build_cache() {
+  if ! _mutating; then
+    log "cleanup: [dry-run] would empty the build cache"
+    return 0
+  fi
+  local -a empty_cmd
+  if command -v colima >/dev/null 2>&1 && colima status >/dev/null 2>&1; then
+    empty_cmd=(colima ssh -- docker builder prune -af)
+  else
+    empty_cmd=(docker builder prune -af)
+  fi
+  log "cleanup: emptying the build cache (the caller measures free space before and after)"
+  if ! timeout "${SUNDAY_PRUNE_TIMEOUT:-1800}" "${empty_cmd[@]}" >/dev/null 2>&1; then
+    warn "cleanup: emptying the build cache did not complete (timeout or socket drop)"
+  fi
+  return 0
+}
+
 # Refuse to start a build that cannot finish. The preflight disk gate only runs
 # once, at the start; today's exhaustion happened DURING the run, between
 # services, which is why openclaw died on ENOSPC after gateway and hermes had
@@ -1100,8 +1142,13 @@ _ensure_build_space() {
   warn "apply: only ${free}GiB free before building '$svc' (want >=${SUNDAY_BUILD_MIN_GB}GiB) — bounding build cache first"
   _prune_build_cache
   free="$(_docker_free_gb 2>/dev/null || true)"
+  if [[ "$free" =~ ^[0-9]+$ ]] && [ "$free" -lt "$SUNDAY_BUILD_MIN_GB" ]; then
+    warn "apply: still only ${free}GiB free after bounding the build cache — emptying it before '$svc'"
+    _empty_build_cache
+    free="$(_docker_free_gb 2>/dev/null || true)"
+  fi
   if printf '%s' "$free" | grep -Eq '^[0-9]+$' && [ "$free" -lt "$SUNDAY_BUILD_MIN_GB" ]; then
-    err "apply: still only ${free}GiB free after bounding the build cache — refusing to start '$svc'"
+    err "apply: still only ${free}GiB free after emptying the build cache — refusing to start '$svc'"
     err "apply: a build that runs out of disk does not fail cleanly; it corrupts the run (2026-09-23: ENOSPC mid-build, sqlite 'disk I/O error', two containers crash-looping)"
     return 1
   fi

@@ -78,6 +78,14 @@ if [ -f "$GUARD" ]; then
   env PATH="/usr/bin:/bin" LMS_BIN="$T/none/lms" bash "$GUARD" >/dev/null 2>&1; rc=$?
   tail -1 "$GL" | grep -q 'result=skipped reason="lms CLI not found (looked on PATH' && ok "no lms CLI → skipped" || bad "missing CLI not logged: $(tail -1 "$GL")"
   [ "$rc" = 0 ] && ok "guard exits 0 so launchd keeps its schedule" || bad "guard exit $rc"
+  # Owner decision 2026-12-29: also look where LM Studio installs its CLI.
+  mkdir -p "$HOME/.cache/lm-studio/bin"
+  cp "$STUB/lms" "$HOME/.cache/lm-studio/bin/lms"
+  env -u LMS_BIN PATH="/usr/bin:/bin" STUB_PS="deepseek-r1-0528-qwen3-8b loaded" bash "$GUARD" >/dev/null 2>&1
+  tail -1 "$GL" | grep -q 'result=ok reason="evicted deepseek-r1-0528-qwen3-8b"' && ok "CLI in ~/.cache/lm-studio/bin found under launchd PATH → evicted" || bad "~/.cache/lm-studio/bin/lms not used: $(tail -1 "$GL")"
+  rm -f "$HOME/.cache/lm-studio/bin/lms"
+  env -u LMS_BIN PATH="/usr/bin:/bin" bash "$GUARD" >/dev/null 2>&1
+  tail -1 "$GL" | grep -q 'lm-studio/bin' && ok "not-found reason names ~/.cache/lm-studio/bin" || bad "not-found reason omits the cache dir: $(tail -1 "$GL")"
 else
   bad "scripts/lmstudio-guard.sh missing"
 fi

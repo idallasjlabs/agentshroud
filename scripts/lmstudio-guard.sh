@@ -19,16 +19,15 @@ runlog_start lmstudio-guard
 
 LMS="${LMS_BIN:-}"
 if [ -z "$LMS" ]; then
-  # Same lookup as the pre-SCRUM-860 inline command (`lms` on PATH, then
-  # /opt/homebrew/bin/lms). Under launchd's PATH neither exists on marvin
-  # (the CLI is in ~/.cache/lm-studio/bin), so today every run logs
-  # "skipped". Adding that path changes what the job does: owner's call.
-  for c in "$(command -v lms 2>/dev/null)" /opt/homebrew/bin/lms; do
+  # `lms` on PATH, then /opt/homebrew/bin/lms, then LM Studio's own install
+  # dir. Under launchd's PATH only the last exists on marvin; without it the
+  # guard never evicted anything (owner decision 2026-12-29, SCRUM-860).
+  for c in "$(command -v lms 2>/dev/null)" /opt/homebrew/bin/lms "$HOME/.cache/lm-studio/bin/lms"; do
     [ -n "$c" ] && [ -x "$c" ] && { LMS="$c"; break; }
   done
 fi
 if [ -z "$LMS" ] || [ ! -x "$LMS" ]; then
-  runlog_result skipped "lms CLI not found (looked on PATH and in /opt/homebrew/bin)"
+  runlog_result skipped "lms CLI not found (looked on PATH, in /opt/homebrew/bin and ~/.cache/lm-studio/bin)"
   exit 0
 fi
 

@@ -625,6 +625,17 @@ sunday_record_gate_passed() {
 #   GiB the builds need: per service, SUNDAY_BUILD_ESTIMATE_GB_<SVC> when set
 #   (upper-cased, '-' as '_'), else the current size of its image, else
 #   <default_gb>; summed, rounded up, plus <margin_gb>.
+# _sunday_human_bytes <size> — bytes for docker's human size ("2.78GB",
+#   "268MB", "4.1kB", "12B"; decimal units, as docker prints them), or nothing.
+_sunday_human_bytes() {
+  printf '%s' "${1:-}" | awk '
+    match($0, /^[0-9]+(\.[0-9]+)?/) {
+      n = substr($0, 1, RLENGTH); u = substr($0, RLENGTH + 1)
+      m = (u == "B") ? 1 : (u == "kB") ? 1e3 : (u == "MB") ? 1e6 : (u == "GB") ? 1e9 : (u == "TB") ? 1e12 : 0
+      if (m) printf "%.0f", n * m
+    }'
+}
+
 sunday_build_space_needed_gb() {
   local margin="$1" dflt="$2" pair svc img var est bytes total=0 gib=1073741824
   shift 2
@@ -635,7 +646,14 @@ sunday_build_space_needed_gb() {
     if [[ "$est" =~ ^[0-9]+$ ]]; then
       total=$((total + est * gib)); continue
     fi
-    bytes="$(docker image inspect --format '{{.Size}}' "$img" 2>/dev/null | head -1 || true)"
+    # Size on disk, as `docker image ls` / `docker system df` report it. With
+    # the containerd image store `image inspect .Size` is the COMPRESSED size
+    # (gateway 0.69GB vs 2.78GB on disk), which made the 2026-12-29 estimate
+    # 15GiB for builds that needed far more (SCRUM-842). inspect stays as the
+    # fallback when ls gives no parsable size.
+    bytes="$(_sunday_human_bytes "$(docker image ls --format '{{.Size}}' "$img" 2>/dev/null | head -1 || true)")"
+    [[ "$bytes" =~ ^[0-9]+$ ]] \
+      || bytes="$(docker image inspect --format '{{.Size}}' "$img" 2>/dev/null | head -1 || true)"
     if [[ "$bytes" =~ ^[0-9]+$ ]]; then
       total=$((total + bytes))
     else

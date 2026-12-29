@@ -1567,6 +1567,43 @@ check "T45: preflight refuses on the estimate (exit 10) before edge-ensure mutat
 check "T45: the per-build guard is still there" \
     "$(grep -q '_ensure_build_space "\$svc"' "$APPLY_SH" && echo true || echo false)"
 
+# ── T45b: the estimate reads the size on disk, not the compressed size ──────
+# 2026-12-29: with the containerd image store `docker image inspect .Size` is
+# the compressed content size (gateway 0.69GB, 2.78GB on disk). Six images
+# summed to ~5GiB, the estimate said 15GiB with 37-42GiB free, and the run
+# then refused the hermes build 20 minutes in (SCRUM-842).
+BIN45b="$TMPROOT/t45b/bin"
+# shellcheck disable=SC2016
+write_fake "$BIN45b" docker '
+if [ "$1 $2" = "image ls" ]; then
+  case "${*: -1}" in
+    agentshroud-gateway:*) echo 2.78GB ;;
+    agentshroud/hermes:*) echo 5.68GB ;;
+    agentshroud-mcp-edge:*) echo 268MB ;;
+    *) exit 0 ;;
+  esac
+  exit 0
+fi
+case "${*: -1}" in
+  agentshroud-gateway:*) echo 687659029 ;;
+  agentshroud/hermes:*) echo 1423368530 ;;
+  agentshroud-mcp-edge:*) echo 58331082 ;;
+  agentshroud-openclaw:*) echo 1168820760 ;;
+  *) exit 1 ;;
+esac
+'
+# shellcheck disable=SC2016
+need45b() { env -i PATH="$BIN45b:/usr/bin:/bin" "$BASH_BIN" -c '. "$1"; shift; sunday_build_space_needed_gb "$@"' _ "$LIB" "$@" 2>/dev/null; }
+check "T45b: on-disk sizes 2.78GB + 5.68GB + 268MB (=9GiB) plus margin 10 -> 19, not the compressed 13" \
+    "$([ "$(need45b 10 8 gateway=agentshroud-gateway:1.7.0 hermes=agentshroud/hermes:1.7.0 agentshroud-mcp-edge=agentshroud-mcp-edge:1.7.0)" = 19 ] && echo true || echo false)" \
+    "got=$(need45b 10 8 gateway=agentshroud-gateway:1.7.0 hermes=agentshroud/hermes:1.7.0 agentshroud-mcp-edge=agentshroud-mcp-edge:1.7.0)"
+check "T45b: an image ls gives no size for -> falls back to inspect (1168820760 B = 2GiB rounded up with margin)" \
+    "$([ "$(need45b 10 8 openclaw=agentshroud-openclaw:1.7.0)" = 12 ] && echo true || echo false)" \
+    "got=$(need45b 10 8 openclaw=agentshroud-openclaw:1.7.0)"
+_pp45b="$(sed -n '/^phase_preflight() {/,/^}/p' "$APPLY_SH")"
+check "T45b: preflight empties the build cache and re-measures before refusing on the estimate" \
+    "$(awk '/_empty_build_cache/{c=NR} /die 10 .*build headroom/{d=NR} END{exit !(c && d && c<d)}' <<<"$_pp45b" && echo true || echo false)"
+
 # ── T46: the restore waits for Docker before rolling back ───────────────────
 # Attempt 4's rollback hit `docker.sock/_ping: EOF` and declared DEGRADED at once.
 BIN46="$TMPROOT/t46/bin"; C46="$TMPROOT/t46/count"; echo 0 > "$C46"

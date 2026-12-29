@@ -1415,6 +1415,7 @@ _SPACE() {
     /usr/bin/env bash -c '
         eval "$(/usr/bin/sed -n "/^_ensure_build_space()/,/^}/p" "$1")"
         eval "$(/usr/bin/sed -n "/^_prune_build_cache()/,/^}/p" "$1")"
+        eval "$(/usr/bin/sed -n "/^_empty_build_cache()/,/^}/p" "$1")"
         log() { :; }; warn() { :; }; err() { :; }; _mutating() { return 0; }
         CNT="$(mktemp)"; echo 0 > "$CNT"
         _FREE_SEQ="$2"
@@ -1445,7 +1446,15 @@ else
     echo "  FAIL: space recovered by pruning did not unblock the build" >&2
     fail=1
 fi
-if [ "$(_SPACE '5,5,6,6')" = "STOP" ]; then
+# 2026-12-29 (SCRUM-842): bounding a cache that is already under its bound
+# frees nothing (23 -> 23 GiB), so the guard must go on to empty the cache.
+if [ "$(_SPACE '23,23,23,23,38')" = "GO" ]; then
+    echo "  OK : when bounding the cache frees nothing, emptying it is tried before refusing"
+else
+    echo "  FAIL: a build was refused while the build cache still held reclaimable space (12-29)" >&2
+    fail=1
+fi
+if [ "$(_SPACE '5,5,6,6,6')" = "STOP" ]; then
     echo "  OK : space that pruning cannot recover stops the build BEFORE ENOSPC"
 else
     echo "  FAIL: a build would start with no disk — the exact 2026-09-23 failure" >&2
