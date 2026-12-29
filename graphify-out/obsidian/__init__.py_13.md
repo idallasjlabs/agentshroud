@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/ssh_proxy/__init__.py"
 type: "code"
-community: "Community 38"
+community: "DelegationManager"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/DelegationManager
 ---
 
 # __init__.py
 
 ## Connections
-- [[SSHProxy]] - `imports` [EXTRACTED]
-- [[SSHResult]] - `imports` [EXTRACTED]
-- [[proxy.py]] - `re_exports` [EXTRACTED]
+- [[proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/DelegationManager

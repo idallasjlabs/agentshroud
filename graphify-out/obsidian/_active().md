@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_colima_firewall_route.py"
 type: "code"
-community: "Community 926"
+community: "REPORT STRUCTURE"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_926
+  - community/REPORT_STRUCTURE
 ---
 
 # _active()
@@ -19,4 +19,4 @@ tags:
 - [[test_recovers_from_stray_col0_route()]] - `calls` [EXTRACTED]
 - [[test_switches_to_col0_when_only_col0_works()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_926
+#graphify/code #graphify/EXTRACTED #community/REPORT_STRUCTURE

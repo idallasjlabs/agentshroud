@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L1008"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # _flux_transport()
@@ -21,4 +21,4 @@ tags:
 - [[test_proxy_image_generation_gives_up_after_max_attempts_with_503()]] - `calls` [EXTRACTED]
 - [[test_proxy_image_generation_retries_503_then_succeeds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

@@ -1,84 +1,83 @@
 ---
 type: community
-members: 71
+members: 70
 ---
 
 # chatbot/main.py
 
-**Members:** 71 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-test_chat_allows_valid_token()]] - code - chatbot/test_main.py
-- [[dot-test_chat_allows_when_no_token_configured()]] - code - chatbot/test_main.py
-- [[dot-test_chat_requires_auth_when_token_set()]] - code - chatbot/test_main.py
-- [[dot-test_chat_success_returns_parsed_response()]] - code - chatbot/test_main.py
-- [[dot-test_get_auth_token_falls_back_to_env_when_no_secret_file()]] - code - chatbot/test_main.py
-- [[dot-test_get_auth_token_reads_secret_file_over_env()]] - code - chatbot/test_main.py
-- [[dot-test_health_degraded_without_client()]] - code - chatbot/test_main.py
-- [[dot-test_health_healthy_with_client()]] - code - chatbot/test_main.py
-- [[dot-test_internal_error_not_leaked()]] - code - chatbot/test_main.py
-- [[dot-test_lifespan_logs_when_auth_token_configured()]] - code - chatbot/test_main.py
-- [[dot-test_lifespan_reads_api_key_from_secret_file()]] - code - chatbot/test_main.py
-- [[dot-test_lifespan_with_api_key_initializes_async_client()]] - code - chatbot/test_main.py
-- [[dot-test_lifespan_without_api_key_leaves_client_none()]] - code - chatbot/test_main.py
-- [[dot-test_openai_auth_error_returns_503()]] - code - chatbot/test_main.py
-- [[dot-test_openai_rate_limit_error_returns_429()]] - code - chatbot/test_main.py
-- [[dot-test_rate_limit_enforced()_2]] - code - chatbot/test_main.py
-- [[dot-test_uses_async_openai_client()]] - code - chatbot/test_main.py
-- [[A successful OpenAI completion returns 200 with the parsed fields via the…]] - rationale - chatbot/test_main.py
-- [[BaseModel_11]] - code
-- [[ChatRequest]] - code - chatbot/main.py
-- [[ChatResponse]] - code - chatbot/main.py
-- [[Exceeding the rate limit returns 429.]] - rationale - chatbot/test_main.py
-- [[FastAPI_5]] - code
-- [[FastAPI lifespan - initialize OpenAI client and persona once.]] - rationale - chatbot/main.py
-- [[HTTPAuthorizationCredentials_1]] - code
-- [[Health check endpoint for Docker. Reports degraded status when the OpenAI…]] - rationale - chatbot/main.py
-- [[Health endpoint reports degraded when OpenAI client is not available.]] - rationale - chatbot/test_main.py
-- [[Health endpoint reports healthy when OpenAI client is available.]] - rationale - chatbot/test_main.py
-- [[Import chatbot.main with a fresh module state (no real OpenAI).]] - rationale - chatbot/test_main.py
-- [[Isaiah Chat Service - Phase 3 MVP Minimal chat service with Isaiah's…]] - rationale - chatbot/main.py
-- [[Load Isaiah's persona from IDENTITY, SOUL, and USER files.]] - rationale - chatbot/main.py
-- [[OpenAI AuthenticationError returns 503 without leaking the key.]] - rationale - chatbot/test_main.py
-- [[OpenAI exceptions should not leak internal details to the client.]] - rationale - chatbot/test_main.py
-- [[OpenAI's own RateLimitError is translated to a 429 for the caller.]] - rationale - chatbot/test_main.py
-- [[Process chat message with Isaiah's personality.]] - rationale - chatbot/main.py
-- [[Raise 429 if the client has exceeded the rate limit.]] - rationale - chatbot/main.py
-- [[Read the expected auth token from env or secrets.]] - rationale - chatbot/main.py
-- [[Request_10]] - code
-- [[Require valid Bearer token for chat endpoints. When CHATBOT_AUTH_TOKEN is not…]] - rationale - chatbot/main.py
-- [[TestAsyncClient]] - code - chatbot/test_main.py
-- [[TestAuth_1]] - code - chatbot/test_main.py
-- [[TestAuthTokenSource]] - code - chatbot/test_main.py
-- [[TestErrorSanitization]] - code - chatbot/test_main.py
-- [[TestHealthCheck]] - code - chatbot/test_main.py
-- [[TestLifespan]] - code - chatbot/test_main.py
-- [[TestRateLimit]] - code - chatbot/test_main.py
-- [[Tests for chatbotmain.py. Covers the four SCRUM-109 fixes 1. Auth enforcement…]] - rationale - chatbot/test_main.py
-- [[Verify the module uses AsyncOpenAI, not sync OpenAI.]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is not set, chat is open (backward compat).]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is set and correct token given, request proceeds.]] - rationale - chatbot/test_main.py
-- [[When CHATBOT_AUTH_TOKEN is set, chat without a token returns 401.]] - rationale - chatbot/test_main.py
-- [[When the Docker secret file exists, it wins over the env var.]] - rationale - chatbot/test_main.py
-- [[When the Docker secret file for the OpenAI key exists, it wins over the env var…]] - rationale - chatbot/test_main.py
-- [[_check_rate_limit()]] - code - chatbot/main.py
-- [[_get_auth_token()]] - code - chatbot/main.py
-- [[app()_1]] - code - chatbot/test_main.py
-- [[chat()]] - code - chatbot/main.py
-- [[chatbotmain.py]] - code - chatbot/main.py
-- [[client()_16]] - code - chatbot/test_main.py
-- [[fake_exists()]] - code - chatbot/test_main.py
-- [[fake_exists()_1]] - code - chatbot/test_main.py
-- [[fake_read_text()]] - code - chatbot/test_main.py
-- [[fake_read_text()_1]] - code - chatbot/test_main.py
-- [[fixture_116]] - code
-- [[get_8]] - code
-- [[health_check()_1]] - code - chatbot/main.py
-- [[lifespan()_1]] - code - chatbot/main.py
-- [[load_persona_files()]] - code - chatbot/main.py
-- [[post_7]] - code
-- [[require_auth()_1]] - code - chatbot/main.py
-- [[test_main.py]] - code - chatbot/test_main.py
+- [[.__init__()_64]] - code - gateway/security/agent_isolation.py
+- [[.__init__()_65]] - code - gateway/security/agent_isolation.py
+- [[.from_dict()_3]] - code - gateway/security/agent_isolation.py
+- [[.register()]] - code - gateway/security/agent_isolation.py
+- [[.setup_method()_31]] - code - gateway/tests/test_security_hardening.py
+- [[.test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
+- [[.test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_serialization()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_unregister()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
+- [[.test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
+- [[.to_dict()_3]] - code - gateway/security/agent_isolation.py
+- [[.unregister()]] - code - gateway/security/agent_isolation.py
+- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[AgentRegistry]] - code - gateway/security/agent_isolation.py
+- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
+- [[ContainerConfig]] - code - gateway/security/agent_isolation.py
+- [[ContainerConfig_1]] - code - gateway/tests/test_agent_isolation.py
+- [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
+- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
+- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
+- [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
+- [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
+- [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
+- [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
+- [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
+- [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
+- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
+- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
+- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
+- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
+- [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
+- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
+- [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
+- [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
+- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -88,12 +87,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 32 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 9 edges to [[_COMMUNITY_Canvas Skill]]
+- 8 edges to [[_COMMUNITY_test_forward_stream.py]]
+- 6 edges to [[_COMMUNITY_MiddlewareManager]]
+- 5 edges to [[_COMMUNITY_PipelineAction]]
+- 5 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 5 edges to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 4 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 4 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_AsyncMock]]
+- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 1 edge to [[_COMMUNITY_CronStateMonitor]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[chatbotmain.py]] - degree 12, connects to 1 community
-- [[dot-test_chat_success_returns_parsed_response()]] - degree 3, connects to 1 community
-- [[dot-test_openai_rate_limit_error_returns_429()]] - degree 3, connects to 1 community
-- [[dot-test_internal_error_not_leaked()]] - degree 3, connects to 1 community
-- [[dot-test_openai_auth_error_returns_503()]] - degree 3, connects to 1 community
+- [[AgentRegistry]] - degree 67, connects to 10 communities
+- [[ContainerConfig]] - degree 37, connects to 8 communities
+- [[IsolationVerifier]] - degree 47, connects to 7 communities
+- [[TestAgentIsolation]] - degree 31, connects to 7 communities
+- [[TestAgentRegistryGroupIdentity]] - degree 12, connects to 5 communities

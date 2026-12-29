@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # gitleaks.toml
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Integration_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Purpose_29]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Related Notes_43]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[Usage_5]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[What It Checks_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml_1]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
-- [[gitleaks.toml]] - document - docs/vault/03 - Configuration/gitleaks.toml.md
+- [[Excessive False Positives]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[PII Engine Not Initialized]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[PII Not Being Detected]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[PII Pipeline Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[PII Pipeline Errors_1]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[Redaction Breaking JSONStructured Data]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[Related Notes_60]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[Tool Result PII Not Scanned]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
+- [[spaCy Model Issues]] - document - docs/vault/07 - Errors & Troubleshooting/PII Pipeline Errors.md
 
 ## Live Query (requires Dataview plugin)
 

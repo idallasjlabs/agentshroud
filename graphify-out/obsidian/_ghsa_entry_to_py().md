@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
-location: "L523"
+community: "StdioConnection"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # _ghsa_entry_to_py()
@@ -16,4 +16,4 @@ tags:
 - [[Serialize an under_review entry to Python source matching the file schema.]] - `rationale_for` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

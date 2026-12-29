@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/canvas_proxy.py"
 type: "code"
-community: "Community 540"
+community: "encrypted_store.py"
 location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_540
+  - community/encrypted_storepy
 ---
 
 # _handle_websocket()
@@ -20,4 +20,4 @@ tags:
 - [[canvas_proxy.py]] - `contains` [EXTRACTED]
 - [[canvas_proxy_app()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_540
+#graphify/code #graphify/EXTRACTED #community/encrypted_storepy

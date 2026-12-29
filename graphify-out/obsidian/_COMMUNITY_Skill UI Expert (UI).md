@@ -1,40 +1,25 @@
 ---
 type: community
-members: 27
+members: 12
 ---
 
 # Skill: UI Expert (UI)
 
-**Members:** 27 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-agentsagentsi-ui]] - document - .agents/agents/i-ui.md
-- [[Accessibility Requirements]] - document - .agents/agents/i-ui.md
-- [[Anti-Patterns to Flag_16]] - document - .agents/agents/i-ui.md
-- [[BEM (Block Element Modifier)]] - document - .agents/agents/i-ui.md
-- [[Breakpoints (mobile-first)]] - document - .agents/agents/i-ui.md
-- [[Button]] - document - .agents/agents/i-ui.md
-- [[CSS Architecture Recommendations]] - document - .agents/agents/i-ui.md
-- [[CSS Modules (React  Next.js)]] - document - .agents/agents/i-ui.md
-- [[Component Patterns]] - document - .agents/agents/i-ui.md
-- [[Component contract rules]] - document - .agents/agents/i-ui.md
-- [[Component file structure]] - document - .agents/agents/i-ui.md
-- [[Container Query Pattern (preferred over breakpoints for components)]] - document - .agents/agents/i-ui.md
-- [[Core Discipline Structure → Component → Layout → Validate]] - document - .agents/agents/i-ui.md
-- [[Dark  Light Theme Implementation]] - document - .agents/agents/i-ui.md
-- [[Dashboard Grid]] - document - .agents/agents/i-ui.md
-- [[Data Table]] - document - .agents/agents/i-ui.md
-- [[Dependencies_11]] - document - .agents/agents/i-ui.md
-- [[Form Field]] - document - .agents/agents/i-ui.md
-- [[Modal  Dialog]] - document - .agents/agents/i-ui.md
-- [[Navigation]] - document - .agents/agents/i-ui.md
-- [[React  Next.js Component Architecture]] - document - .agents/agents/i-ui.md
-- [[Responsive Layout System]] - document - .agents/agents/i-ui.md
-- [[Role_134]] - document - .agents/agents/i-ui.md
-- [[Rules_17]] - document - .agents/agents/i-ui.md
-- [[Skill UI Expert (UI)]] - document - .agents/agents/i-ui.md
-- [[UI Validation Checklist]] - document - .agents/agents/i-ui.md
-- [[Utility-First (Tailwind  custom utilities)]] - document - .agents/agents/i-ui.md
+- [[Mandatory Daily Delivery (never SILENT)]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Prompt Daily Component Health Digest]] - document - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Prompt Hermes Competitive Landscape Update (AMPM)]] - document - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Prompt OMLX MoE Streaming Health Check]] - document - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[Script-Output-Only Constraint (no tools, no recomputation)]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Silence-Over-Hallucination Principle]] - rationale - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[Stale Trivy Scan Disclosure Requirement]] - rationale - docker/config/hermes/cron/prompts/daily-component-health-digest.txt
+- [[Streaming Probe Metrics (time-to-first-token, stall detection, total latency)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[Zero-Hallucination Primary-Source Rule (30-day recency)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[competitive-analysis.md 4-Section Research Spec]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
+- [[oMLX Chat Completions Endpoint (host.docker.internal8000v1)]] - concept - docker/config/hermes/cron/prompts/omlx-moe-streaming-health-check.txt
+- [[trend-log.md Rolling One-Line Summary Log]] - concept - docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +27,16 @@ members: 27
 TABLE source_file, type FROM #community/Skill_UI_Expert_UI
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 5 edges to [[_COMMUNITY_Local-Model Job Quality Matrix]]
+- 1 edge to [[_COMMUNITY__get_gmail_app_password()]]
+- 1 edge to [[_COMMUNITY_TestSpawnAuthorization]]
+- 1 edge to [[_COMMUNITY_sunday-upgrade]]
+
+## Top bridge nodes
+- [[Prompt Daily Component Health Digest]] - degree 7, connects to 3 communities
+- [[Prompt OMLX MoE Streaming Health Check]] - degree 4, connects to 1 community
+- [[Prompt Hermes Competitive Landscape Update (AMPM)]] - degree 4, connects to 1 community
+- [[trend-log.md Rolling One-Line Summary Log]] - degree 2, connects to 1 community
+- [[Streaming Probe Metrics (time-to-first-token, stall detection, total latency)]] - degree 2, connects to 1 community

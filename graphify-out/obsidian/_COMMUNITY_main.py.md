@@ -1,36 +1,40 @@
 ---
 type: community
-members: 23
+members: 27
 ---
 
 # main.py
 
-**Members:** 23 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Approval Router — `gatewayingest_apiroutesapproval.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Core  Root — main.py]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard API Router — `gatewaywebdashboard_endpoints.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Dashboard Router — `gatewayingest_apiroutesdashboard.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Environment Variables Used_3]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Forward Router — `gatewayingest_apiroutesforward.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Health Router — `gatewayingest_apirouteshealth.py` (no prefix)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Key Dependencies — Modules Wired at Init]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Known Issues  Notes_2]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Lifespan  Startup]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management API Router — `gatewaywebapi.py` (prefix `api`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Management Dashboard Router — `gatewaywebmanagement.py` (prefix `manage`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Overview_37]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Related_12]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Security Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Version Router — `gatewayingest_apiversion_routes.py` (prefix `apiv1versions`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[WebSocket Endpoints]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[main.py_1]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[1. Find the Bot]] - document - docs/user-guide.md
+- [[2. Verify You're Authorized]] - document - docs/user-guide.md
+- [[3. Start Chatting]] - document - docs/user-guide.md
+- [[AgentShroud User Guide]] - document - docs/user-guide.md
+- [[Commands_2]] - document - docs/user-guide.md
+- [[Dashboard Overview]] - document - docs/user-guide.md
+- [[FAQ_1]] - document - docs/user-guide.md
+- [[Getting Started]] - document - docs/user-guide.md
+- [[Interacting via Telegram]] - document - docs/user-guide.md
+- [[Need Help_1]] - document - docs/user-guide.md
+- [[Q Can I request the AI to do something on the server]] - document - docs/user-guide.md
+- [[Q Can I use the bot in group chats]] - document - docs/user-guide.md
+- [[Q Can the AI see my personal information]] - document - docs/user-guide.md
+- [[Q How do I know my data is being protected]] - document - docs/user-guide.md
+- [[Q The bot isn't responding. What do I do]] - document - docs/user-guide.md
+- [[Q What happens if I accidentally send a password]] - document - docs/user-guide.md
+- [[Q What's the kill switch]] - document - docs/user-guide.md
+- [[Reading the Audit Trail]] - document - docs/user-guide.md
+- [[Regular Messages]] - document - docs/user-guide.md
+- [[SSH Access]] - document - docs/user-guide.md
+- [[Tips]] - document - docs/user-guide.md
+- [[Understanding Approval Requests]] - document - docs/user-guide.md
+- [[What Requires Approval]] - document - docs/user-guide.md
+- [[What You'll See]] - document - docs/user-guide.md
+- [[What is AgentShroud_3]] - document - docs/user-guide.md
+- [[Why Approvals Exist]] - document - docs/user-guide.md
+- [[user-guide]] - document - docs/user-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,9 +42,3 @@ members: 23
 TABLE source_file, type FROM #community/mainpy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[main.py_1]] - degree 13, connects to 1 community

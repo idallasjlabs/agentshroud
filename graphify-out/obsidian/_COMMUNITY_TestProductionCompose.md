@@ -1,55 +1,38 @@
 ---
 type: community
-members: 42
+members: 25
 ---
 
 # TestProductionCompose
 
-**Members:** 42 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[608 follow-up the vault key reaches the gateway only as a Docker secret.]] - rationale - gateway/tests/test_docker_compose.py
-- [[dot-compose()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-compose()_1]] - code - gateway/tests/test_docker_compose.py
-- [[dot-compose()_2]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_asb_seeds_and_overrides_the_secret()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_file_exists_and_parses()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_healthcheck()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_logging_config()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_pids_limit()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_ports()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_resource_limits()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_has_tmpfs()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_mounts_the_secret_and_has_no_key_env()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_no_new_privileges()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_ports_bound_to_localhost()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_gateway_read_only()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_at_least_one_service()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_gateway_service()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_gateway_service()_1]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_services_key()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_volume_definitions()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_has_volumes()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_healthcheck_has_interval()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_setup_secrets_defines_the_secret()]] - code - gateway/tests/test_docker_compose.py
-- [[dot-test_valid_yaml()]] - code - gateway/tests/test_docker_compose.py
-- [[All compose files should be valid YAML.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Docker Compose Validation Tests — parse and validate compose files.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Load a docker-compose YAML file.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Load raw text of a compose file.]] - rationale - gateway/tests/test_docker_compose.py
-- [[TestAllComposeFilesValid]] - code - gateway/tests/test_docker_compose.py
-- [[TestDockerComposeMain]] - code - gateway/tests/test_docker_compose.py
-- [[TestMinimalCompose]] - code - gateway/tests/test_docker_compose.py
-- [[TestObsidianKeySecret]] - code - gateway/tests/test_docker_compose.py
-- [[TestProductionCompose]] - code - gateway/tests/test_docker_compose.py
-- [[Validate dockerdocker-compose.yml (main compose).]] - rationale - gateway/tests/test_docker_compose.py
-- [[Validate examplesdocker-compose.minimal.yml.]] - rationale - gateway/tests/test_docker_compose.py
-- [[Validate examplesdocker-compose.production.yml.]] - rationale - gateway/tests/test_docker_compose.py
-- [[_load_compose()]] - code - gateway/tests/test_docker_compose.py
-- [[_load_compose_raw()]] - code - gateway/tests/test_docker_compose.py
-- [[fixture_48]] - code
-- [[parametrize_14]] - code
-- [[test_docker_compose.py]] - code - gateway/tests/test_docker_compose.py
+- [[.__init__()_41]] - code - gateway/proxy/mcp_inspector.py
+- [[._redact_pii()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_text()]] - code - gateway/proxy/mcp_inspector.py
+- [[._scan_value()]] - code - gateway/proxy/mcp_inspector.py
+- [[._should_block()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_call()]] - code - gateway/proxy/mcp_inspector.py
+- [[.inspect_tool_result()]] - code - gateway/proxy/mcp_inspector.py
+- [[.test_network_request_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_sensitive_blocked_strict_with_injection()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_sensitive_not_blocked_default()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_shell_command_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[A single finding from inspection.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Any_27]] - code - gateway/proxy/mcp_inspector.py
+- [[Decide whether to block based on findings and mode.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[In strict mode, sensitive ops with injection ARE blocked.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Inspect a tool result for PII and encoding issues.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Inspect an outgoing tool call for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[InspectionFinding]] - code - gateway/proxy/mcp_inspector.py
+- [[Inspects MCP tool calls and responses for security threats.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[MCPInspector]] - code - gateway/proxy/mcp_inspector.py
+- [[Recursively redact HIGH-severity PII from a value.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Recursively scan a value, appending findings in-place.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Scan a single string for all threat types.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Sensitive ops are flagged but not blocked in default mode.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[TestSensitiveOps]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,3 +40,23 @@ members: 42
 TABLE source_file, type FROM #community/TestProductionCompose
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 32 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 27 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 6 edges to [[_COMMUNITY_TeamsConfig]]
+- 3 edges to [[_COMMUNITY_Community 1256]]
+- 2 edges to [[_COMMUNITY_CredentialValidator]]
+- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 1 edge to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 1 edge to [[_COMMUNITY_test_runtime_engines.py]]
+- 1 edge to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
+- 1 edge to [[_COMMUNITY_devices.sh]]
+
+## Top bridge nodes
+- [[MCPInspector]] - degree 70, connects to 10 communities
+- [[TestSensitiveOps]] - degree 18, connects to 5 communities
+- [[.inspect_tool_call()]] - degree 7, connects to 1 community
+- [[.inspect_tool_result()]] - degree 6, connects to 1 community
+- [[InspectionFinding]] - degree 5, connects to 1 community

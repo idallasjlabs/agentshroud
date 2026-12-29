@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # TestFluentBitSummary
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-test_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_with_fresh_log()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_without_logs()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestFluentBitSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[._fake_run()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_curl_failure_raises_instead_of_returning_no_tags()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_fetches_through_curl_with_a_bounded_time()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_ipv4_retry_attempts_pass_dash_4_to_curl()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[2026-10-23 on marvin every Python HTTPS read to hub.docker.com hung     (Homebr]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[TestFetchDockerhubTagsUsesCurl]] - code - gateway/tests/test_discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
-- 1 edge to [[_COMMUNITY__w]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
 
 ## Top bridge nodes
-- [[TestFluentBitSummary]] - degree 4, connects to 1 community
-- [[dot-test_running_with_fresh_log()]] - degree 2, connects to 1 community
+- [[TestFetchDockerhubTagsUsesCurl]] - degree 6, connects to 1 community

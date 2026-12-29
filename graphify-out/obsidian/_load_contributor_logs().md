@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 298"
+community: "test_e2e.py"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/test_e2epy
 ---
 
 # _load_contributor_logs()
@@ -18,7 +18,6 @@ tags:
 - [[get_collaborators()]] - `calls` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_report()]] - `calls` [EXTRACTED]
-- [[test_dashboard.py]] - `imports` [EXTRACTED]
 - [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

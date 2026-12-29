@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # _new_uuid()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[models.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

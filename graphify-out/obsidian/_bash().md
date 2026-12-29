@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_deployment_mode.py"
 type: "code"
-community: "Community 491"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # _bash()
@@ -22,4 +22,4 @@ tags:
 - [[test_unknown_mode_fails_closed()]] - `calls` [EXTRACTED]
 - [[test_what_each_mode_runs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_491
+#graphify/code #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

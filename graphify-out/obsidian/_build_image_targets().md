@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 1158"
+community: "1. Accomplishments This Phase"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/1_Accomplishments_This_Phase
 ---
 
 # _build_image_targets()
@@ -24,6 +24,5 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
-- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1158
+#graphify/code #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

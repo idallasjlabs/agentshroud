@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh"
 type: "code"
-community: "Community 687"
-location: "L1788"
+community: "egress_config.py"
+location: "L1797"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_687
+  - community/egress_configpy
 ---
 
 # _RETRY_TEST()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_colima_and_sdk_patch_fallback_resolution.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_687
+#graphify/code #graphify/EXTRACTED #community/egress_configpy

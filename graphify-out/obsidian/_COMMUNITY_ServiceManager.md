@@ -1,160 +1,108 @@
 ---
 type: community
-members: 147
+members: 95
 ---
 
 # ServiceManager
 
-**Members:** 147 nodes
+**Members:** 95 nodes
 
 ## Members
-- [[dot-__init__()_55]] - code - gateway/soc/services.py
-- [[dot-__init__()_56]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-__init__()_57]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-_describe_service()]] - code - gateway/soc/services.py
-- [[dot-_get_engine()]] - code - gateway/soc/services.py
-- [[dot-_logs_via_socket()]] - code - gateway/soc/services.py
-- [[dot-close()_9]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-connect()_1]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-get_logs()]] - code - gateway/soc/services.py
-- [[dot-get_service()]] - code - gateway/soc/services.py
-- [[dot-list_services()]] - code - gateway/soc/services.py
-- [[dot-mgr_with_engine()]] - code - gateway/tests/test_soc_services.py
-- [[dot-read()_2]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-restart_service()]] - code - gateway/soc/services.py
-- [[dot-settimeout()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-start_service()]] - code - gateway/soc/services.py
-- [[dot-stop_service()]] - code - gateway/soc/services.py
-- [[dot-test_200_returns_parsed_json()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_404_returns_empty_dict()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_500_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_all_actions_false_without_engine()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_bytes_payload_is_decoded()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_defaults()_1]] - code - gateway/tests/test_soc_models.py
-- [[dot-test_empty_info_means_container_not_found()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_engine_error_falls_back_to_socket()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_engine_failure_falls_back_to_socket_data()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_engine_failure_falls_back_to_socket_then_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_engine_health_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_engine_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_exception_returns_empty()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_exception_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_falls_back_to_openclaw_only_on_config_load_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_full_running_descriptor()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_get_logs_module_filter_case_insensitive()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_get_logs_module_filter_empty_returns_all()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_get_logs_module_filter_excludes_non_matching()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_get_logs_module_filter_keeps_matching_lines()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_get_logs_no_engine_returns_empty()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_import()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_injected_engine_returned()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_instantiate_without_engine()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_internal_probe_failure_keeps_container_descriptors()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_internal_services_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_malformed_sections_fall_back_to_defaults()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_no_engine_no_socket()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_non_200_returns_empty()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_not_installed()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_not_installed()_1]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_parse_exception_returns_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_parses_multiplexed_frames()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_resolution_failure_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_resolved_from_runtime_module()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_restart_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_running_service()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_running_when_content_present()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_socket_fallback_empty_lines()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_standby_service()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_start_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_stop_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_stopped_service()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_stopped_when_content_missing()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_tail_limit_applied()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_unhealthy_service()]] - code - gateway/tests/test_soc_services.py
-- [[dot-test_unparseable_started_at_yields_no_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_update_engine_without_pull_support()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_update_pull_failure_still_restarts()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_update_pull_then_restart()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_update_restart_failure_returns_false()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_uses_resolved_container_name_from_real_config()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-test_with_resource_usage()]] - code - gateway/tests/test_soc_models.py
-- [[dot-test_zero_started_at_skips_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[dot-update_service()]] - code - gateway/soc/services.py
-- [[Any_17]] - code
-- [[Build one Docker multiplexed-log frame (stdout).]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[Container name → health, or its status when not running. Empty when the…]] - rationale - gateway/soc/router.py
-- [[Coverage tests for gatewaysocservices.py — ServiceManager, socket fallbacks,…]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[HealthStatus]] - code - gateway/soc/models.py
-- [[Pull the latest image then restart the container.]] - rationale - gateway/soc/services.py
-- [[Query Docker daemon directly via Unix socket — no CLI needed.]] - rationale - gateway/soc/services.py
-- [[Read container logs via Docker Unix socket — fallback when engine unavailable.…]] - rationale - gateway/soc/services.py
-- [[Replace http.client.HTTPConnection so the in-function _UnixHTTP subclass…]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[Return 'running', 'stopped', or 'not_installed' for clamd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for fluent-bit (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for openscap (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return 'running', 'stopped', or 'not_installed' for wazuh-agentd (CC-01).]] - rationale - gateway/soc/services.py
-- [[Return ServiceDescriptor for each known container plus internal gateway…]] - rationale - gateway/soc/services.py
-- [[Return the container engine from app_state if not injected.]] - rationale - gateway/soc/services.py
-- [[Return the gateway's own container plus each configured bot's real container…]] - rationale - gateway/soc/services.py
-- [[SOC Service Manager — wraps container runtime engine to produce…]] - rationale - gateway/soc/services.py
-- [[STANDBY = binary installed but cannot run in this environment; should be…]] - rationale - gateway/tests/test_soc_services.py
-- [[ServiceDescriptor]] - code - gateway/soc/models.py
-- [[ServiceManager]] - code - gateway/soc/services.py
-- [[ServiceStatus]] - code - gateway/soc/models.py
-- [[Stand-in for socket.socket — records calls, never opens a real fd.]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[TestCheckOpenscap]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestDescribeService]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestGetEngine_1]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestGetLogs]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestInspectViaSocket]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestKnownServices]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestLifecycleActions]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestListServices]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestLogsViaSocket]] - code - gateway/tests/test_soc_services_coverage.py
-- [[TestServiceDescriptor]] - code - gateway/tests/test_soc_models.py
-- [[TestServiceDescriptorDefaults]] - code - gateway/tests/test_soc_services.py
-- [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
-- [[TestServiceManagerImport]] - code - gateway/tests/test_soc_services.py
-- [[TestStatusMappings]] - code - gateway/tests/test_soc_services_coverage.py
-- [[Tests for gatewaysocservices.py — ServiceManager unit tests.]] - rationale - gateway/tests/test_soc_services.py
-- [[Thin wrapper around the container engine that produces ServiceDescriptors.]] - rationale - gateway/soc/services.py
-- [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
-- [[Validate ServiceDescriptor model defaults — no real container calls.]] - rationale - gateway/tests/test_soc_services.py
-- [[Verify ServiceManager can be imported without a running container engine.]] - rationale - gateway/tests/test_soc_services.py
-- [[_FakeResponse]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_FakeUnixSocket]] - code - gateway/tests/test_soc_services_coverage.py
-- [[__init__()_3]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_boom()_3]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_boom()_4]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_boom()_5]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_check_clamd()]] - code - gateway/soc/services.py
-- [[_check_fluent_bit()]] - code - gateway/soc/services.py
-- [[_check_openscap()]] - code - gateway/soc/services.py
-- [[_check_wazuh_agent()]] - code - gateway/soc/services.py
-- [[_engine_health_to_health()]] - code - gateway/soc/services.py
-- [[_engine_status_to_service_status()]] - code - gateway/soc/services.py
-- [[_exists()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_fake_socket_logs()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_frame()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_full_inspect_info()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_inspect_via_socket()]] - code - gateway/soc/services.py
-- [[_known_services()]] - code - gateway/soc/services.py
-- [[_known_services() must resolve each bot's real container name — not a hardcoded…]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[_local_agent_health()]] - code - gateway/soc/router.py
-- [[_patch_exists()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[_patch_http_connection()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[asyncio_20]] - code
-- [[connect()]] - code - gateway/soc/services.py
-- [[connect()_1]] - code - gateway/soc/services.py
-- [[fixture_27]] - code
-- [[getresponse()]] - code - gateway/tests/test_soc_services_coverage.py
-- [[os.path.exists override for specific paths only.]] - rationale - gateway/tests/test_soc_services_coverage.py
-- [[parametrize_7]] - code
-- [[request()_1]] - code - gateway/tests/test_soc_services_coverage.py
-- [[services.py]] - code - gateway/soc/services.py
-- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
-- [[test_soc_services_coverage.py]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.__init__()_228]] - code - gateway/web/api.py
+- [[.__init__()_229]] - code - gateway/web/api.py
+- [[A draft competitive-intel report submitted for citation verification.]] - rationale - gateway/web/api.py
+- [[A kill switch action did not fully take effect.      ``status_code`` is 503 when]] - rationale - gateway/web/api.py
+- [[Aggregate security report.]] - rationale - gateway/web/api.py
+- [[Build a CitationVerifier wired to the production (httpx) fetcher.      Isolated]] - rationale - gateway/web/api.py
+- [[Check for AgentShroud updates from GitHub.]] - rationale - gateway/web/api.py
+- [[Check for OpenClaw updates (backward-compat alias for updatesbotopenclaw).]] - rationale - gateway/web/api.py
+- [[Check for updates for the named bot container.]] - rationale - gateway/web/api.py
+- [[Compute valid service names from config + sidecars at call-time. Uses     each b]] - rationale - gateway/web/api.py
+- [[ConfigUpdate]] - code - gateway/web/api.py
+- [[Create a short-lived WebSocket-only token for management endpoints.]] - rationale - gateway/web/api.py
+- [[Emergency kill switch freeze, shutdown, or disconnect.]] - rationale - gateway/web/api.py
+- [[Export current configuration.]] - rationale - gateway/web/api.py
+- [[Full system status including all services and runtime info.]] - rationale - gateway/web/api.py
+- [[Get current configuration.]] - rationale - gateway/web/api.py
+- [[Get the active container engine.]] - rationale - gateway/web/api.py
+- [[Import configuration from uploaded data.]] - rationale - gateway/web/api.py
+- [[IntelDraftRequest]] - code - gateway/web/api.py
+- [[KillSwitchError]] - code - gateway/web/api.py
+- [[Path_52]] - code - gateway/web/api.py
+- [[Perform a kill switch action against the container engine.      Shared by ``POST]] - rationale - gateway/web/api.py
+- [[Pull latest AgentShroud, test, rebuild, restart. Auto-rollback on failure.]] - rationale - gateway/web/api.py
+- [[Raised when SkillGuard blocks a dangerous skill tree before deploy.]] - rationale - gateway/web/api.py
+- [[Re-read ``~.llm_settings`` and sync skillsagentsMCP into both bot configs.]] - rationale - gateway/web/api.py
+- [[Re-read ``~.llm_settings``, scan for supply-chain risk, deploy to both bots.]] - rationale - gateway/web/api.py
+- [[Rebuild containers with latest images.]] - rationale - gateway/web/api.py
+- [[Resolve the Dockerfile for the default bot from gateway config.]] - rationale - gateway/web/api.py
+- [[Resolve the source (``~.llm_settings``) and bot-config destinations.      Extr]] - rationale - gateway/web/api.py
+- [[Restart a specific service container.]] - rationale - gateway/web/api.py
+- [[Retrieve container logs with optional filtering.]] - rationale - gateway/web/api.py
+- [[Return an IntelReportStore pointed at the configured data directory.]] - rationale - gateway/web/api.py
+- [[Return real container names for all configured bots (e.g.     'agentshroud-open]] - rationale - gateway/web/api.py
+- [[Return recent competitive-intelligence reports in reverse-chronological order.]] - rationale - gateway/web/api.py
+- [[Return the current AGENTSHROUD_MODE.]] - rationale - gateway/web/api.py
+- [[Return the latest validated competitive-intelligence report.      Auth-gated (ow]] - rationale - gateway/web/api.py
+- [[Return update history from audit log.]] - rationale - gateway/web/api.py
+- [[Revert to previous git commit and rebuild.]] - rationale - gateway/web/api.py
+- [[Rollback OpenClaw (backward-compat alias for updatesbotopenclawrollback).]] - rationale - gateway/web/api.py
+- [[Rollback a named bot container to the previous image tag.]] - rationale - gateway/web/api.py
+- [[RuntimeError]] - code
+- [[SkillGuardBlocked]] - code - gateway/web/api.py
+- [[Start a specific service container.]] - rationale - gateway/web/api.py
+- [[Stop a specific service container.]] - rationale - gateway/web/api.py
+- [[Update configuration (writes YAML and optionally restarts).]] - rationale - gateway/web/api.py
+- [[Upgrade OpenClaw (backward-compat alias for updatesbotopenclawupgrade).]] - rationale - gateway/web/api.py
+- [[Upgrade a named bot container.]] - rationale - gateway/web/api.py
+- [[Validate a management WebSocket token (single-use, time-limited).]] - rationale - gateway/web/api.py
+- [[Validate service name against allowlist to prevent injection.]] - rationale - gateway/web/api.py
+- [[Verify and persist a draft competitive-intel report (SCRUM-75).      Each draft]] - rationale - gateway/web/api.py
+- [[WebSocket_7]] - code - gateway/web/api.py
+- [[WebSocket endpoint for real-time log streaming. Requires scoped WS token.]] - rationale - gateway/web/api.py
+- [[WebSocket for real-time update progress. Requires scoped WS token.]] - rationale - gateway/web/api.py
+- [[_bot_service_names()]] - code - gateway/web/api.py
+- [[_create_mgmt_ws_token()]] - code - gateway/web/api.py
+- [[_get_default_bot_dockerfile()]] - code - gateway/web/api.py
+- [[_get_engine()]] - code - gateway/web/api.py
+- [[_intel_store()]] - code - gateway/web/api.py
+- [[_intel_verifier()]] - code - gateway/web/api.py
+- [[_skills_reload_impl()]] - code - gateway/web/api.py
+- [[_skills_reload_paths()]] - code - gateway/web/api.py
+- [[_valid_services()]] - code - gateway/web/api.py
+- [[_validate_mgmt_ws_token()]] - code - gateway/web/api.py
+- [[_validate_service_name()]] - code - gateway/web/api.py
+- [[api.py]] - code - gateway/web/api.py
+- [[check_agentshroud_updates()]] - code - gateway/web/api.py
+- [[check_bot_updates()]] - code - gateway/web/api.py
+- [[check_openclaw_updates()]] - code - gateway/web/api.py
+- [[execute_killswitch()]] - code - gateway/web/api.py
+- [[export_config()]] - code - gateway/web/api.py
+- [[get_competitive_intel()]] - code - gateway/web/api.py
+- [[get_competitive_intel_history()]] - code - gateway/web/api.py
+- [[get_config()_1]] - code - gateway/web/api.py
+- [[get_logs()_1]] - code - gateway/web/api.py
+- [[get_mode()]] - code - gateway/web/api.py
+- [[get_status()]] - code - gateway/web/api.py
+- [[import_config()]] - code - gateway/web/api.py
+- [[killswitch()]] - code - gateway/web/api.py
+- [[rebuild()]] - code - gateway/web/api.py
+- [[restart_service()_2]] - code - gateway/web/api.py
+- [[rollback_agentshroud()]] - code - gateway/web/api.py
+- [[rollback_bot()]] - code - gateway/web/api.py
+- [[rollback_openclaw()]] - code - gateway/web/api.py
+- [[security_report()]] - code - gateway/web/api.py
+- [[skills_reload()]] - code - gateway/web/api.py
+- [[start_service()_1]] - code - gateway/web/api.py
+- [[stop_service()_2]] - code - gateway/web/api.py
+- [[submit_competitive_intel()]] - code - gateway/web/api.py
+- [[update_config()]] - code - gateway/web/api.py
+- [[update_history()]] - code - gateway/web/api.py
+- [[upgrade_agentshroud()]] - code - gateway/web/api.py
+- [[upgrade_bot()_1]] - code - gateway/web/api.py
+- [[upgrade_openclaw()]] - code - gateway/web/api.py
+- [[ws_logs()]] - code - gateway/web/api.py
+- [[ws_updates()]] - code - gateway/web/api.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -164,17 +112,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_socmodels.py]]
-- 11 edges to [[_COMMUNITY_socrouter.py]]
-- 7 edges to [[_COMMUNITY__patch_open]]
-- 6 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 2 edges to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY__wrap_response]]
-- 1 edge to [[_COMMUNITY_patch]]
+- 23 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 11 edges to [[_COMMUNITY_TrustManager]]
+- 7 edges to [[_COMMUNITY_Community 1996]]
+- 5 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 5 edges to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
+- 3 edges to [[_COMMUNITY_WebProxy]]
+- 3 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
+- 1 edge to [[_COMMUNITY_StdioConnection]]
+- 1 edge to [[_COMMUNITY_Any]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 1 edge to [[_COMMUNITY__sync()]]
+- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 1 edge to [[_COMMUNITY_GatewayEmailService]]
+- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_hermesSOUL]]
 
 ## Top bridge nodes
-- [[test_soc_services_coverage.py]] - degree 26, connects to 2 communities
-- [[ServiceDescriptor]] - degree 21, connects to 2 communities
-- [[ServiceStatus]] - degree 16, connects to 2 communities
-- [[services.py]] - degree 16, connects to 2 communities
-- [[ServiceManager]] - degree 68, connects to 1 community
+- [[api.py]] - degree 58, connects to 10 communities
+- [[get_status()]] - degree 7, connects to 3 communities
+- [[RuntimeError]] - degree 6, connects to 3 communities
+- [[SkillGuardBlocked]] - degree 8, connects to 2 communities
+- [[Path_52]] - degree 8, connects to 2 communities

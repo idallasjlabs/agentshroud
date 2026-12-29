@@ -1,41 +1,48 @@
 ---
 type: community
-members: 28
+members: 35
 ---
 
 # ControlCenter
 
-**Members:** 28 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[dot-__init__()_141]] - code - src/interfaces/text_control_center.py
-- [[dot-clear_screen()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_approvals()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_dashboard()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_kill_switch()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_log()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_modules()]] - code - src/interfaces/text_control_center.py
-- [[dot-draw_ssh_hosts()]] - code - src/interfaces/text_control_center.py
-- [[dot-get_auth()]] - code - src/interfaces/text_control_center.py
-- [[dot-get_key()_1]] - code - src/interfaces/text_control_center.py
-- [[dot-make_api_request()]] - code - src/interfaces/text_control_center.py
-- [[dot-run()_5]] - code - src/interfaces/text_control_center.py
-- [[ANSI]] - code - src/interfaces/text_control_center.py
-- [[AgentShroud Text Control Center - Full Terminal TUI Dashboard Usage python3…]] - rationale - src/interfaces/text_control_center.py
-- [[Clear screen and position cursor at home]] - rationale - src/interfaces/text_control_center.py
-- [[ControlCenter]] - code - src/interfaces/text_control_center.py
-- [[Draw SSH hosts status screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw approval queue screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw audit log screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw kill switch screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw main dashboard screen]] - rationale - src/interfaces/text_control_center.py
-- [[Draw modules list screen]] - rationale - src/interfaces/text_control_center.py
-- [[Get a single keypress (non-blocking)]] - rationale - src/interfaces/text_control_center.py
-- [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
-- [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
-- [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
-- [[main()_25]] - code - src/interfaces/text_control_center.py
-- [[text_control_center.py_1]] - code - src/interfaces/text_control_center.py
+- [[.test_clean_when_installed_not_running()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_clean_when_installed_not_running()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_get_fim_events()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_rootkit_events()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_level_to_severity()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_not_run_when_no_alert_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_not_run_when_no_alert_dir()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_parse_empty()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_fim_event()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_parse_rootkit_event()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_returns_summary_for_empty_dir()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_returns_summary_for_empty_dir()_1]] - code - gateway/tests/test_scanner_integration.py
+- [[Any_71]] - code - gateway/security/wazuh_client.py
+- [[Filter alerts to file integrity monitoring events only.      Args         alert]] - rationale - gateway/security/wazuh_client.py
+- [[Filter alerts to rootkit detection events only.      Args         alerts List]] - rationale - gateway/security/wazuh_client.py
+- [[Generate a summary dict suitable for the health report.      Args         alert_1]] - rationale - gateway/security/wazuh_client.py
+- [[Map Wazuh alert level to severity string.      Args         level Wazuh alert]] - rationale - gateway/security/wazuh_client.py
+- [[Parse a single Wazuh alert.      Args         raw Raw Wazuh alert JSON.      R]] - rationale - gateway/security/wazuh_client.py
+- [[Path_23]] - code - gateway/security/wazuh_client.py
+- [[Read Wazuh alerts from the alert directory.      Args         alert_dir Direct]] - rationale - gateway/security/wazuh_client.py
+- [[Return latest Falco alert summary from the local alert directory.      CC-20 If]] - rationale - gateway/security/scanner_integration.py
+- [[Return latest Wazuh alert summary from the shared alert volume.      wazuh-agent]] - rationale - gateway/security/scanner_integration.py
+- [[TestGetFalcoSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestGetWazuhSummary]] - code - gateway/tests/test_scanner_integration.py
+- [[TestWazuhParser]] - code - gateway/tests/test_security_toolchain.py
+- [[datetime_6]] - code - gateway/security/wazuh_client.py
+- [[generate_summary()_3]] - code - gateway/security/wazuh_client.py
+- [[get_falco_summary()]] - code - gateway/security/scanner_integration.py
+- [[get_fim_events()]] - code - gateway/security/wazuh_client.py
+- [[get_rootkit_events()]] - code - gateway/security/wazuh_client.py
+- [[get_wazuh_summary()]] - code - gateway/security/scanner_integration.py
+- [[level_to_severity()]] - code - gateway/security/wazuh_client.py
+- [[parse_alert()_1]] - code - gateway/security/wazuh_client.py
+- [[read_alerts()_1]] - code - gateway/security/wazuh_client.py
+- [[wazuh_client.py]] - code - gateway/security/wazuh_client.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,3 +50,22 @@ members: 28
 TABLE source_file, type FROM #community/ControlCenter
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 4 edges to [[_COMMUNITY_app_main.c]]
+- 3 edges to [[_COMMUNITY_Mac App Discovery Skill]]
+- 2 edges to [[_COMMUNITY_Community 2069]]
+- 2 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_.scan()]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
+- 1 edge to [[_COMMUNITY_Step-by-Step Installation]]
+
+## Top bridge nodes
+- [[get_wazuh_summary()]] - degree 13, connects to 4 communities
+- [[get_falco_summary()]] - degree 12, connects to 3 communities
+- [[generate_summary()_3]] - degree 10, connects to 3 communities
+- [[TestWazuhParser]] - degree 8, connects to 2 communities
+- [[TestGetFalcoSummary]] - degree 4, connects to 1 community

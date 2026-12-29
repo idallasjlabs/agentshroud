@@ -1,42 +1,41 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Security Module Inventory
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[1. Ingress Controller]] - document - docs/security/security-architecture.md
-- [[10. AppArmorSELinux Policies]] - document - docs/security/security-architecture.md
-- [[11. Linux Capability Dropping]] - document - docs/security/security-architecture.md
-- [[12. User Namespace Isolation]] - document - docs/security/security-architecture.md
-- [[13. Container Runtime Security]] - document - docs/security/security-architecture.md
-- [[14. Process Monitor]] - document - docs/security/security-architecture.md
-- [[15. File System Guard]] - document - docs/security/security-architecture.md
-- [[16. Resource Guard]] - document - docs/security/security-architecture.md
-- [[17. API Key Manager]] - document - docs/security/security-architecture.md
-- [[18. Certificate Authority]] - document - docs/security/security-architecture.md
-- [[19. Session Manager]] - document - docs/security/security-architecture.md
-- [[2. DDoS Protection]] - document - docs/security/security-architecture.md
-- [[20. Role-Based Access Control (RBAC)]] - document - docs/security/security-architecture.md
-- [[21. Encryption Manager]] - document - docs/security/security-architecture.md
-- [[22. Data Loss Prevention (DLP)]] - document - docs/security/security-architecture.md
-- [[23. Backup Integrity]] - document - docs/security/security-architecture.md
-- [[24. Audit Trail Manager]] - document - docs/security/security-architecture.md
-- [[25. Prompt Guard System]] - document - docs/security/security-architecture.md
-- [[26. MCP Inspector]] - document - docs/security/security-architecture.md
-- [[3. Web Application Firewall (WAF)]] - document - docs/security/security-architecture.md
-- [[4. Geo-Blocking]] - document - docs/security/security-architecture.md
-- [[9. seccomp Profiles]] - document - docs/security/security-architecture.md
-- [[Layer 1 Perimeter Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 3 Operating System Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 4 Platform Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 5 Identity & Access Management (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 6 Data Security (4 Modules)]] - document - docs/security/security-architecture.md
-- [[Layer 7 Application Security (2 Modules)]] - document - docs/security/security-architecture.md
-- [[Security Module Inventory]] - document - docs/security/security-architecture.md
+- [[.test_apply_persisted_overrides_skips_user_overrides_key()]] - code - gateway/tests/test_group_config.py
+- [[.test_get_user_collab_mode_falls_back_to_group()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode()]] - code - gateway/tests/test_group_config.py
+- [[.test_persist_user_collab_mode_update()]] - code - gateway/tests/test_group_config.py
+- [[.test_user_override_takes_precedence_over_group()]] - code - gateway/tests/test_group_config.py
+- [[Calling persist_user_collab_mode twice updates the stored value.]] - rationale - gateway/tests/test_group_config.py
+- [[Per-user collab_mode override persists to group_overrides.json and takes     pr]] - rationale - gateway/tests/test_group_config.py
+- [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
+- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
+- [[TeamsConfig_1]] - code - gateway/tests/test_group_config.py
+- [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
+- [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
+- [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
+- [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,8 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_Security Controls]]
+- 10 edges to [[_COMMUNITY_ResourceGuard]]
+- 6 edges to [[_COMMUNITY_AgentTarget]]
+- 4 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_gen.py]]
 
 ## Top bridge nodes
-- [[Security Module Inventory]] - degree 8, connects to 2 communities
+- [[group_config.py]] - degree 15, connects to 4 communities
+- [[persist_group_member_add()]] - degree 6, connects to 2 communities
+- [[persist_group_member_remove()]] - degree 6, connects to 2 communities
+- [[persist_group_collab_mode()]] - degree 6, connects to 2 communities
+- [[TestUserCollabModeOverride]] - degree 9, connects to 1 community

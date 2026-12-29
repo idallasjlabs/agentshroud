@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 490"
+community: "Mac App Discovery Skill"
 location: "L1050"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/Mac_App_Discovery_Skill
 ---
 
 # _clean_trivy_report()
@@ -23,4 +23,4 @@ tags:
 - [[_critical_trivy_report()]] - `calls` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_490
+#graphify/code #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

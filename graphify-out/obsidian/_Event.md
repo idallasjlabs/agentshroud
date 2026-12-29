@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 58"
+community: "MCPToolCall"
 location: "L445"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_58
+  - community/MCPToolCall
 ---
 
 # _Event
 
 ## Connections
-- [[.__init__()_153]] - `method` [EXTRACTED]
+- [[.__init__()_150]] - `method` [EXTRACTED]
 - [[.log_event()_1]] - `calls` [EXTRACTED]
 - [[A2AMethod]] - `uses` [INFERRED]
 - [[A2APolicyConfig]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_58
+#graphify/code #graphify/INFERRED #community/MCPToolCall

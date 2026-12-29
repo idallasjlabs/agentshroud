@@ -1,33 +1,18 @@
 ---
 type: community
-members: 20
+members: 5
 ---
 
 # background.js
 
-**Members:** 20 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[background.js]] - code - browser-extension/background.js
-- [[clipPage()]] - code - browser-extension/background.js
-- [[extractPageContent()]] - code - browser-extension/background.js
-- [[forwardUrl()]] - code - browser-extension/background.js
-- [[getActiveTab()]] - code - browser-extension/background.js
-- [[icon48.png — solid blue (2b6cff) placeholder icon, no logotext]] - image - browser-extension/icons/icon48.png
-- [[loadConfig()]] - code - browser-extension/background.js
-- [[notify()_2]] - code - browser-extension/background.js
-- [[options.js]] - code - browser-extension/options.js
-- [[popup.html (toolbar popup UI)]] - code - browser-extension/popup.html
-- [[popup.js]] - code - browser-extension/popup.js
-- [[reportResult()]] - code - browser-extension/background.js
-- [[restore()]] - code - browser-extension/options.js
-- [[save()_1]] - code - browser-extension/options.js
-- [[savedEl]] - code - browser-extension/options.js
-- [[send()_3]] - code - browser-extension/popup.js
-- [[setStatus()]] - code - browser-extension/popup.js
-- [[statusEl]] - code - browser-extension/popup.js
-- [[tokenEl]] - code - browser-extension/options.js
-- [[urlEl]] - code - browser-extension/options.js
+- [[.recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[.tail()]] - code - gateway/web/dashboard_endpoints.py
+- [[Any_82]] - code - gateway/web/dashboard_endpoints.py
+- [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
+- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,8 +22,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_browser-extensionmanifest.json]]
-- 1 edge to [[_COMMUNITY_Browser Extension]]
+- 2 edges to [[_COMMUNITY_hermesSOUL]]
+- 1 edge to [[_COMMUNITY_alert_dispatcher.py]]
+- 1 edge to [[_COMMUNITY_gateway.security.agent_cve_registry]]
+- 1 edge to [[_COMMUNITY_postmortem]]
 
 ## Top bridge nodes
-- [[background.js]] - degree 11, connects to 2 communities
+- [[logs_recent()]] - degree 4, connects to 2 communities
+- [[Any_82]] - degree 3, connects to 1 community
+- [[.tail()]] - degree 3, connects to 1 community
+- [[.recent()]] - degree 2, connects to 1 community

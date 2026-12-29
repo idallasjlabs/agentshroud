@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 32"
+community: "TrustConfig"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/TrustConfig
 ---
 
 # _MockWriter
 
 ## Connections
-- [[.__init__()_185]] - `method` [EXTRACTED]
-- [[.close()_17]] - `method` [EXTRACTED]
+- [[.__init__()_182]] - `method` [EXTRACTED]
+- [[.close()_14]] - `method` [EXTRACTED]
 - [[.drain()_2]] - `method` [EXTRACTED]
 - [[.get_extra_info()_1]] - `method` [EXTRACTED]
 - [[.write()_2]] - `method` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `calls` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/TrustConfig

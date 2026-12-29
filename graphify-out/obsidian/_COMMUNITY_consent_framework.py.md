@@ -1,28 +1,15 @@
 ---
 type: community
-members: 15
+members: 2
 ---
 
 # consent_framework.py
 
-**Members:** 15 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ConsentFramework.add_to_blacklist(command)  remove_from_blacklist(command)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[ConsentFramework.add_to_whitelist(command)  remove_from_whitelist(command)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[ConsentFramework.get_whitelist()  get_blacklist()]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[ConsentFramework.validate_config(config)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[ConsentFramework.validate_configs(configs)]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Function Details_44]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Key Classes  Functions_47]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Purpose_180]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Related_51]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Responsibilities_51]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Secret Patterns in Environment Variables]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Shell Injection Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[Threat Model_26]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[consent_framework.py_2]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
-- [[consent_framework.py_1]] - document - docs/vault/02 - Modules/Security Modules/consent_framework.py.md
+- [[_is_local_oom handles raw non-JSON bodies from some backends.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_is_local_oom_handles_non_json_body()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +17,9 @@ members: 15
 TABLE source_file, type FROM #community/consent_frameworkpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+
+## Top bridge nodes
+- [[test_is_local_oom_handles_non_json_body()]] - degree 2, connects to 1 community

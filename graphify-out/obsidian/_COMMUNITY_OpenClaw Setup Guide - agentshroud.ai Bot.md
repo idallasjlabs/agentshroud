@@ -1,47 +1,38 @@
 ---
 type: community
-members: 34
+members: 25
 ---
 
 # OpenClaw Setup Guide - agentshroud.ai Bot
 
-**Members:** 34 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[1. Build and Start OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[2. Access OpenClaw Control UI]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Architecture Overview_1]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Communication Channels]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Control UI Not Accessible]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Current Security Posture]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Data Locations]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Gateway Can't Reach OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Initial Configuration]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Inside Container]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Next Steps_6]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[On Host (Docker Volumes)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Features Now Available]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[OpenClaw Won't Start]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Quick Start_8]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Recommendations]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[SSH Not Working]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Security Notes_1]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 1 Add Your OpenAI API Key]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 2 Configure Bot Identity]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 3 Load Persona (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 4 Set Up Channels (Optional)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Step 5 Configure SSH Access (For Bot to Work on Remote Systems)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Through AgentShroud Gateway (Port 8080)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Through Control UI (Port 18789)]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Troubleshooting_20]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Using OpenClaw]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[Via CLI]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[What Changed]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Agents]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ MCP Servers]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Multi-LLM Support]] - document - docs/setup/OPENCLAW_SETUP.md
-- [[✅ Skills]] - document - docs/setup/OPENCLAW_SETUP.md
+- [[2026-10-17 afternoon drift audit of both hosts, and the drift PR]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Afternoon (1200–1215 EDT) prod's evidence arrived, two more fixes committed]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Afternoon (1400–1430 EDT) two more gateway findings from prod, fixed on dev]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Changes committed for Sunday (this commit)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Complete commit list, 2026-10-10 through tonight (`main`, this repo)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev Hermes was polling prod's Hermes Telegram bot (found 0712 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev bring-up failures 0632-0657 EDT compose-version network hash + stale endpoints]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Dev-side changes made tonight (this repo, this session)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Evening branch cleanup finished, resource cut, full rebuild of both hosts]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[INCIDENT_2026-10-16_conduit-outage]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Incident ConduitHermes instability, 2026-10-16 (overnight)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Known open issues as of 0550 EDT, 2026-10-16]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Late afternoon cleanup directive, start.sh banner fix]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Morning verification + Sunday-upgrade prep (dev, 0915–1015 EDT, 2026-10-16)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Night of 2026-10-1617 prod Hermes unreachable behind the gateway (open)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Not verifiable from dev (asked prod twice, no reply received by 1015 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Prod secrets clobbered by a killed extract (prod 1425 EDT, fixed on dev)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Root cause of dev-side instability, found 0653 EDT lazydocker connection leak]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Root cause of the broken chat since Sunday Nemotron + the Qwen-only `no_think` suffix (prod, 0710 EDT)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Still open for Sunday (not changed today)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Trigger]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Verified working (dev side)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[What prod should document separately]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[Why a blanket revert to Oct 10 was not done (for the record)]] - document - INCIDENT_2026-10-16_conduit-outage.md
+- [[lazydocker leak recurred (0913–0946 EDT) — found during the first dry run]] - document - INCIDENT_2026-10-16_conduit-outage.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,9 +40,3 @@ members: 34
 TABLE source_file, type FROM #community/OpenClaw_Setup_Guide_-_agentshroudai_Bot
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_docsREADME]]
-
-## Top bridge nodes
-- [[OpenClaw Setup Guide - agentshroud.ai Bot]] - degree 12, connects to 1 community

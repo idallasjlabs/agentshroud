@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # skill.json
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
-- [[author_4]] - code - skills/custom/browser-fetch/skill.json
-- [[dependencies_50]] - code - skills/custom/browser-fetch/skill.json
-- [[description_16]] - code - skills/custom/browser-fetch/skill.json
-- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[keywords_4]] - code - skills/custom/browser-fetch/skill.json
-- [[name_6]] - code - skills/custom/browser-fetch/skill.json
-- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_2]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_3]] - concept - skills/custom/browser-fetch/skill.json
-- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
-- [[security_31]] - code - skills/custom/browser-fetch/skill.json
-- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
-- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
-- [[version_8]] - code - skills/custom/browser-fetch/skill.json
+- [[.test_both_bots_registered_distinct_ids()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_hermes_token_resolves_to_hermes()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_no_token_collision()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_openclaw_token_resolves_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_case_variant()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_empty_string()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_registry_rejects_partial_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_unknown_token_resolves_to_none()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Registry maps two distinct tokens to two distinct bot_ids.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistry]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Token matching must be exact — case-sensitive.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Tokens are the registry keys — no two bots share a token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Validate the token → bot_id registry logic extracted from the route handler.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +28,11 @@ members: 15
 TABLE source_file, type FROM #community/skilljson
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_10. Troubleshooting]]
+
+## Top bridge nodes
+- [[TestTelegramTokenRegistry]] - degree 12, connects to 3 communities

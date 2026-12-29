@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_asb_ephemeral_perms.py"
 type: "code"
-community: "Community 1550"
+community: "hermes/skills/i-architecture-review/SKILL.md"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1550
+  - community/hermes/skills/i-architecture-review/SKILLmd
 ---
 
 # _seed()
@@ -19,4 +19,4 @@ tags:
 - [[test_lock_makes_dir_owner_only_and_files_0600()]] - `calls` [EXTRACTED]
 - [[test_readers_file_takes_precedence_and_skips_bad_names()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1550
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-architecture-review/SKILLmd

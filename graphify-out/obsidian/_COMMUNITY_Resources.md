@@ -1,17 +1,27 @@
 ---
 type: community
-members: 4
+members: 14
 ---
 
 # Resources
 
-**Members:** 4 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Community]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Documentation_8]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Related AgentShroud Docs]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Resources]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[._agent_id_for_peer()]] - code - gateway/proxy/http_proxy.py
+- [[._clamav_scan_bytes()]] - code - gateway/proxy/http_proxy.py
+- [[._handle_client()]] - code - gateway/proxy/http_proxy.py
+- [[._process_connect()]] - code - gateway/proxy/http_proxy.py
+- [[._relay()]] - code - gateway/proxy/http_proxy.py
+- [[._relay_and_scan()]] - code - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer until EOF.          ``idle_timeout`` (default 1]] - rationale - gateway/proxy/http_proxy.py
+- [[Copy bytes from reader to writer, sampling the first scan_limit bytes         fo]] - rationale - gateway/proxy/http_proxy.py
+- [[Handle a single incoming client connection.]] - rationale - gateway/proxy/http_proxy.py
+- [[Parse CONNECT request, check allowlist, relay or block.]] - rationale - gateway/proxy/http_proxy.py
+- [[Resolve source IP to a bot_id; lazily extends registry via DNS.          The sta]] - rationale - gateway/proxy/http_proxy.py
+- [[StreamReader_2]] - code - gateway/proxy/http_proxy.py
+- [[StreamWriter_2]] - code - gateway/proxy/http_proxy.py
+- [[Write data to a temp file and scan with ClamAV.          Runs in a thread execut]] - rationale - gateway/proxy/http_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +31,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Distributed OpenClaw Node Architecture — Raspberry Pi 4]]
+- 6 edges to [[_COMMUNITY_TrustConfig]]
+- 4 edges to [[_COMMUNITY_EgressPolicy]]
+- 1 edge to [[_COMMUNITY_Function Details]]
 
 ## Top bridge nodes
-- [[Resources]] - degree 4, connects to 1 community
+- [[._clamav_scan_bytes()]] - degree 4, connects to 2 communities
+- [[._process_connect()]] - degree 8, connects to 1 community
+- [[._relay_and_scan()]] - degree 7, connects to 1 community
+- [[StreamReader_2]] - degree 6, connects to 1 community
+- [[StreamWriter_2]] - degree 6, connects to 1 community

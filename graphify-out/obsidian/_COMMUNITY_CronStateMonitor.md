@@ -1,73 +1,68 @@
 ---
 type: community
-members: 60
+members: 55
 ---
 
 # CronStateMonitor
 
-**Members:** 60 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[dot-__call__()_14]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__call__()_15]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_215]] - code - gateway/security/cron_state_monitor.py
-- [[dot-__init__()_216]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_217]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-_dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_episode_id()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_evaluate()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_run()_4]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-check()_5]] - code - gateway/security/cron_state_monitor.py
-- [[dot-parse_store()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-start()_2]] - code - gateway/security/cron_state_monitor.py
-- [[dot-stop()_12]] - code - gateway/security/cron_state_monitor.py
-- [[dot-test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_dispatch_failure_does_not_raise()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_first_sight_failing_alerts_once()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_flood_capped_with_aggregate_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_hermes_jobs_reach_critical_via_observed_runs()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_job_name_capped_in_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_malformed_consecutive_errors_does_not_blind_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_missing_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_multiple_stores_checked()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_ok_jobs_not_failing()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_ok_to_fail_dispatches_high_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_oversized_store_skipped()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_parses_hermes_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_parses_openclaw_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_recovery_refail_realerts_through_real_dedup()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_recovery_resets_alerting()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_repeated_failure_escalates_to_critical()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_start_is_idempotent()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Cron job failure monitor (SCRUM-61 part 2). Detection half of cronjob failure…]] - rationale - gateway/security/cron_state_monitor.py
-- [[CronStateMonitor]] - code - gateway/security/cron_state_monitor.py
-- [[Evaluate one job. Returns 1 if a NEW episode was alerted. Flood guard (review…]] - rationale - gateway/security/cron_state_monitor.py
-- [[JobState]] - code - gateway/security/cron_state_monitor.py
-- [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - rationale - gateway/tests/test_cron_state_monitor.py
-- [[Normalized view of one bot cron job.]] - rationale - gateway/security/cron_state_monitor.py
-- [[One poll pass over all stores. Never raises.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
-- [[Task]] - code
-- [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Tests for CronStateMonitor (SCRUM-61 part 2) — bot cron failures →…]] - rationale - gateway/tests/test_cron_state_monitor.py
-- [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_boom()_15]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[asyncio_85]] - code
-- [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
-- [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
-- [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.__init__()_130]] - code - gateway/security/shared_memory.py
+- [[._is_authorized_group_writer()]] - code - gateway/security/shared_memory.py
+- [[._strip_private_content()]] - code - gateway/security/shared_memory.py
+- [[.append_to_group_memory()]] - code - gateway/security/shared_memory.py
+- [[.append_to_user_memory()]] - code - gateway/security/shared_memory.py
+- [[.contains_private_content()]] - code - gateway/security/shared_memory.py
+- [[.get_group_memory()]] - code - gateway/security/shared_memory.py
+- [[.get_merged_memory_for_user()]] - code - gateway/security/shared_memory.py
+- [[.get_topic_scoped_memory()]] - code - gateway/security/shared_memory.py
+- [[.get_user_memory()]] - code - gateway/security/shared_memory.py
+- [[.test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[Append a timestamped entry to the group shared memory file.          Authorizati]] - rationale - gateway/security/shared_memory.py
+- [[Append content to user's private memory file.          Authorization (RT-5, WS-E]] - rationale - gateway/security/shared_memory.py
+- [[Build merged memory context for bot prompt injection.          Includes]] - rationale - gateway/security/shared_memory.py
+- [[High-level shared-memory API wrapping UserSessionManager storage.]] - rationale - gateway/security/shared_memory.py
+- [[Read raw group shared memory. Returns empty string if not yet created.]] - rationale - gateway/security/shared_memory.py
+- [[Read raw private memory for a user.          Args             user_id The user]] - rationale - gateway/security/shared_memory.py
+- [[Remove private-looking content from shared memory before serving         to non-]] - rationale - gateway/security/shared_memory.py
+- [[Return True if ``author_id`` may WRITE to ``group_id`` shared memory.          R]] - rationale - gateway/security/shared_memory.py
+- [[Return True if text contains patterns matching privatesensitive content.]] - rationale - gateway/security/shared_memory.py
+- [[Return memory from groups whose focus_topics match the query text.          For]] - rationale - gateway/security/shared_memory.py
+- [[SharedMemoryManager]] - code - gateway/security/shared_memory.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
+- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[rbac()_4]] - code - gateway/tests/test_shared_memory.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
+- [[shared_memory.py]] - code - gateway/security/shared_memory.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,10 +72,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_app_main.c]]
-- 1 edge to [[_COMMUNITY_wakeword.c]]
+- 10 edges to [[_COMMUNITY_Enum]]
+- 8 edges to [[_COMMUNITY_IntelReportStore]]
+- 7 edges to [[_COMMUNITY_lifespan.py]]
+- 7 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 6 edges to [[_COMMUNITY_ResourceGuard]]
+- 5 edges to [[_COMMUNITY_DifferentialPIIDetector]]
+- 3 edges to [[_COMMUNITY_PipelineAction]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_chatbotmain.py]]
+- 1 edge to [[_COMMUNITY_REQUIRED NOTES — PRODUCE EVERY ONE OF THESE]]
 
 ## Top bridge nodes
-- [[Task]] - degree 3, connects to 2 communities
-- [[CronStateMonitor]] - degree 33, connects to 1 community
+- [[SharedMemoryManager]] - degree 49, connects to 9 communities
+- [[TestPrivateContentDetection]] - degree 13, connects to 3 communities
+- [[TestMergedMemory]] - degree 11, connects to 3 communities
+- [[TestGroupMemoryReadWrite]] - degree 8, connects to 3 communities
+- [[TestUserPrivateMemory]] - degree 8, connects to 3 communities

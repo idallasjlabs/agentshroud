@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # Key Skills in Detail
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[4. Skill System]] - document - docs/architecture/agentic-os.md
-- [[59 Skills by Category]] - document - docs/architecture/agentic-os.md
-- [[Key Skills in Detail]] - document - docs/architecture/agentic-os.md
-- [[`cr` — Code Review]] - document - docs/architecture/agentic-os.md
-- [[`gg` — Git Workflow Guardian]] - document - docs/architecture/agentic-os.md
-- [[`sec-defense` — Blue Team STPA-Sec Auditor]] - document - docs/architecture/agentic-os.md
-- [[`sec-offense` — Red Team Adversarial Tester]] - document - docs/architecture/agentic-os.md
-- [[`tdd` — Test-Driven Development Coach]] - document - docs/architecture/agentic-os.md
+- [[v0.9.0 Sentinel — Data Isolation + SOC]] - concept - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +16,3 @@ members: 8
 TABLE source_file, type FROM #community/Key_Skills_in_Detail
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Agentic OS]]
-
-## Top bridge nodes
-- [[4. Skill System]] - degree 3, connects to 1 community

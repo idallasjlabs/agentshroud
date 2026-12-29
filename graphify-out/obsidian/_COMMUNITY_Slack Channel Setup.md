@@ -1,27 +1,15 @@
 ---
 type: community
-members: 14
+members: 2
 ---
 
 # Slack Channel Setup
 
-**Members:** 14 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Architecture_12]] - document - docs/setup-slack.md
-- [[Sending Messages to the Bot]] - document - docs/setup-slack.md
-- [[Slack Channel Setup]] - document - docs/setup-slack.md
-- [[Step 10 Verify]] - document - docs/setup-slack.md
-- [[Step 1 Create a Slack App]] - document - docs/setup-slack.md
-- [[Step 2 Enable Socket Mode]] - document - docs/setup-slack.md
-- [[Step 3 Add Bot Token Scopes]] - document - docs/setup-slack.md
-- [[Step 4 Enable Event Subscriptions]] - document - docs/setup-slack.md
-- [[Step 5 Enable App Home Messages Tab]] - document - docs/setup-slack.md
-- [[Step 6 Install the App]] - document - docs/setup-slack.md
-- [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
-- [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
-- [[Troubleshooting_64]] - document - docs/setup-slack.md
-- [[setup-slack]] - document - docs/setup-slack.md
+- [[proxy_messages applies the shim only on the Fieldflare route, before forwarding.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Telegram Channel Setup]]
-- 1 edge to [[_COMMUNITY_Collaborators]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_.proxy_messages()]]
 
 ## Top bridge nodes
-- [[Slack Channel Setup]] - degree 15, connects to 2 communities
+- [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - degree 3, connects to 2 communities

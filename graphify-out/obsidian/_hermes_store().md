@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # _hermes_store()
@@ -28,4 +28,4 @@ tags:
 - [[.test_unwritable_history_never_breaks_alerting()]] - `calls` [EXTRACTED]
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

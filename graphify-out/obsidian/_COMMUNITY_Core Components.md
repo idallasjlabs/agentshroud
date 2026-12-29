@@ -1,26 +1,31 @@
 ---
 type: community
-members: 13
+members: 18
 ---
 
 # Core Components
 
-**Members:** 13 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[1. Gateway (FastAPI)]] - document - docs/architecture/system-architecture.md
-- [[10. Dashboard (WebSocket)]] - document - docs/architecture/system-architecture.md
-- [[11. Trust Manager]] - document - docs/architecture/system-architecture.md
-- [[12. Egress Monitor]] - document - docs/architecture/system-architecture.md
-- [[2. PII Sanitizer (Presidio + Regex)]] - document - docs/architecture/system-architecture.md
-- [[3. Audit Ledger (SHA-256 Hash Chain)]] - document - docs/architecture/system-architecture.md
-- [[4. Approval Queue (SQLite)]] - document - docs/architecture/system-architecture.md
-- [[5. Kill Switch (3 Modes)]] - document - docs/architecture/system-architecture.md
-- [[6. SSH Proxy]] - document - docs/architecture/system-architecture.md
-- [[7. MCP Proxy (Model Context Protocol)]] - document - docs/architecture/system-architecture.md
-- [[8. Web Proxy]] - document - docs/architecture/system-architecture.md
-- [[9. DNS Filter]] - document - docs/architecture/system-architecture.md
-- [[Core Components]] - document - docs/architecture/system-architecture.md
+- [[ClamAV — Malware Detection]] - document - docs/security/security-supply-chain.md
+- [[Detailed Profiles]] - document - docs/security/security-supply-chain.md
+- [[Docker Engine]] - document - docs/security/security-supply-chain.md
+- [[Falco — Runtime Security Monitoring]] - document - docs/security/security-supply-chain.md
+- [[FastAPI  Starlette  Uvicorn — Web Framework]] - document - docs/security/security-supply-chain.md
+- [[OpenSCAP — Compliance Scanning]] - document - docs/security/security-supply-chain.md
+- [[Overview_10]] - document - docs/security/security-supply-chain.md
+- [[Podman]] - document - docs/security/security-supply-chain.md
+- [[Python 3.11 — Runtime]] - document - docs/security/security-supply-chain.md
+- [[Recommendations_1]] - document - docs/security/security-supply-chain.md
+- [[SQLite — Approval Queue  Audit Storage]] - document - docs/security/security-supply-chain.md
+- [[Security Supply Chain Analysis]] - document - docs/security/security-supply-chain.md
+- [[Trivy — Container Image Scanning]] - document - docs/security/security-supply-chain.md
+- [[Verdict Summary]] - document - docs/security/security-supply-chain.md
+- [[Wazuh — Host Integrity Monitoring ⚠️]] - document - docs/security/security-supply-chain.md
+- [[cryptography (Python) — Encryption Library]] - document - docs/security/security-supply-chain.md
+- [[security-supply-chain]] - document - docs/security/security-supply-chain.md
+- [[spaCy + Presidio — PII Detection]] - document - docs/security/security-supply-chain.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +33,3 @@ members: 13
 TABLE source_file, type FROM #community/Core_Components
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud System Architecture Document (SAD)]]
-
-## Top bridge nodes
-- [[Core Components]] - degree 13, connects to 1 community

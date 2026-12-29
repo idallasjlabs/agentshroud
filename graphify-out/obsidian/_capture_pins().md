@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
-location: "L858"
+community: "BaseModel"
+location: "L876"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # _capture_pins()
@@ -16,4 +16,4 @@ tags:
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

@@ -1,57 +1,56 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # TestMultiTurnTracker
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-test_agent_response_analysis()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_alert_callbacks()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_basic_message_tracking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_blocked_session_behavior()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_credential_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_cumulative_scoring()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_edge_cases()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_file_reference_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_global_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_infrastructure_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_initialization()_1]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_pii_fragment_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_repeated_query_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_sequential_extraction_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_session_blocking()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_session_cleanup()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_session_reset()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_session_stats()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_system_info_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_threshold_warnings()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[dot-test_tool_name_detection()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Test alert callback functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test analysis of agent responses for potential leaks.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test basic message tracking functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test behavior of blocked sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cases for MultiTurnTracker class.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test cleanup of old sessions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of PII fragment patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of credential-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of file reference patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of infrastructure-related queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of repeated queries with different phrasing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of sequential extraction patterns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of system information queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test detection of tool inventory queries.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test edge cases and error conditions.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting global statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test getting session statistics.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test proper initialization of MultiTurnTracker.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test session reset functionality.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that scores accumulate across turns.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test that sessions get blocked at high scores.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Test threshold-based warning system.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestMultiTurnTracker]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[_sunday_commit()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_count_severity()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_critical_ids()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_date_minus()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_human_bytes()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_json_field()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_pid_running()]] - code - scripts/lib/sunday-scan.sh
+- [[_sunday_split_criticals()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday-scan.sh]] - code - scripts/lib/sunday-scan.sh
+- [[sunday-scan.sh script]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_anchor_action()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_apply_phase_mark()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_archive_session()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_blocking_dialog()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_build_revision()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_build_space_needed_gb()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_catchup_pending()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_close_leaking_lazydocker()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_default_trivy_cache()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_dev_handoff_gate()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_finish_outcome()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_handoff_status()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_handoff_versions_match()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_hermes_container()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_hermes_telegram_flag()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_launcher_state()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_live_pins()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_live_revs()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_mark_promoted()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_move_aside_untracked_collisions()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_new_session_id()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_notify_direct()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_open_criticals_line()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_prod_outcome()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_publish_dev_merge_signal()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_record_gate_passed()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_report_path()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_rollback_keep_date()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_run_context()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_run_summary()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_telegram_post()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_wait_for_dev_signal()]] - code - scripts/lib/sunday-scan.sh
+- [[sunday_write_launcher_status()]] - code - scripts/lib/sunday-scan.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,8 +60,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_multi_turn_tracker.py]]
-- 2 edges to [[_COMMUNITY_MultiTurnTracker]]
+- 17 edges to [[_COMMUNITY_Mode A — Single task]]
+- 5 edges to [[_COMMUNITY_Incident Classification System]]
+- 5 edges to [[_COMMUNITY_3. Viewing Audit Logs]]
+- 2 edges to [[_COMMUNITY_03-data]]
 
 ## Top bridge nodes
-- [[TestMultiTurnTracker]] - degree 27, connects to 2 communities
+- [[sunday-scan.sh]] - degree 71, connects to 4 communities

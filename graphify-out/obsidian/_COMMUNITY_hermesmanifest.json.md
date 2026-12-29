@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # hermes/manifest.json
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[entries]] - code - docker/config/hermes/manifest.json
-- [[generated_at]] - code - docker/config/hermes/manifest.json
-- [[hermesmanifest.json]] - code - docker/config/hermes/manifest.json
-- [[version_4]] - code - docker/config/hermes/manifest.json
+- [[SSH Key Regeneration on Container Restart]] - rationale - docs/project/TELEGRAM_ISSUES.md
 
 ## Live Query (requires Dataview plugin)
 

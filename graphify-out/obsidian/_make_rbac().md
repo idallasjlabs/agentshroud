@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privacy_policy.py"
 type: "code"
-community: "Community 55"
+community: "EgressFilterConfig"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/EgressFilterConfig
 ---
 
 # _make_rbac()
@@ -21,4 +21,4 @@ tags:
 - [[rbac()_3]] - `calls` [EXTRACTED]
 - [[test_privacy_policy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/EgressFilterConfig

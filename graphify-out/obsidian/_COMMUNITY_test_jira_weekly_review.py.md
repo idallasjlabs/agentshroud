@@ -1,48 +1,42 @@
 ---
 type: community
-members: 35
+members: 29
 ---
 
 # test_jira_weekly_review.py
 
-**Members:** 35 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-__call__()_5]] - code - gateway/tests/test_jira_weekly_review.py
-- [[dot-__init__()_96]] - code - gateway/tests/test_jira_weekly_review.py
-- [[Records POSTs; returns op-proxy secrets then a 201 for the comment.]] - rationale - gateway/tests/test_jira_weekly_review.py
-- [[Tests for the SCRUM-81 Hermes weekly Jira review script. The script lives in…]] - rationale - gateway/tests/test_jira_weekly_review.py
-- [[_MockTransport_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[_get_fn_stub()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[_load_module()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[get_fn()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[get_fn()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[get_fn()_2]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_basic_auth_header_is_base64_email_colon_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_basic_auth_header_rejects_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_comment_payload_is_valid_adf_doc()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_comment_payload_never_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_comment_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_comment_url_targets_scrum_81_rest_v3()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_extract_scrum_items_from_commits()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_jira_weekly_review.py]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_op_proxy_request_has_bearer_and_system_header()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_op_refs_target_the_atlassian_item()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_resolve_cloud_id_parses_response()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_resolve_cloud_id_raises_on_non_200()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_resolve_cloud_id_raises_when_field_missing()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_run_aborts_without_gateway_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_run_posts_comment_with_basic_auth()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_run_returns_1_on_jira_rejection()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_run_returns_1_when_op_proxy_denies()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_summary_old_activity_flags_stale_even_with_commits()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_summary_with_commits_flags_active()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_summary_with_no_commits_flags_stale()]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_tenant_info_url_accepts_full_https_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_tenant_info_url_rejects_empty_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[test_tenant_info_url_targets_edge_endpoint()_1]] - code - gateway/tests/test_jira_weekly_review.py
-- [[transport()_6]] - code - gateway/tests/test_jira_weekly_review.py
-- [[transport()_7]] - code - gateway/tests/test_jira_weekly_review.py
+- [[Missing auth for a provider]] - document - docs/setup/SETUP_API_KEYS.md
+- [[API Keys Setup Guide]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Bot not responding on Telegram]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Change Default Model]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Check Telegram Channel Status]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Container won't start after adding Anthropic secret]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Create the Anthropic OAuth Token File]] - document - docs/setup/SETUP_API_KEYS.md
+- [[List Available Models]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option 1 Use Anthropic Claude (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option 2 Use OpenAI GPT-4]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option A Via Control UI (Recommended)]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Option B Via Command Line]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Overview_13]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Quick Reference_5]] - document - docs/setup/SETUP_API_KEYS.md
+- [[SETUP_API_KEYS]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Security Notes_3]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 1 Save API Keys to Secret Files]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 2 Restart OpenClaw Container]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 3 Configure API Keys in OpenClaw]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 4 Set Default Model]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 5 Verify Configuration]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 6 Add Telegram Bot]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Step 7 Test the Bot]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Summary Checklist]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Test via Control UI]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Test via Telegram]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Troubleshooting_19]] - document - docs/setup/SETUP_API_KEYS.md
+- [[Verify OpenAI Key Exists]] - document - docs/setup/SETUP_API_KEYS.md
+- [[View Configured Providers]] - document - docs/setup/SETUP_API_KEYS.md
 
 ## Live Query (requires Dataview plugin)
 

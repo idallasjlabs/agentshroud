@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 76"
+community: "patch"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/patch
 ---
 
 # _environment()
@@ -22,4 +22,4 @@ tags:
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 - [[test_gateway_receives_pke_feed_list()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/patch

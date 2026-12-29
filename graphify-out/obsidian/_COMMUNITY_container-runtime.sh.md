@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # container-runtime.sh
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[_cr_plugin_works()]] - code - scripts/lib/container-runtime.sh
-- [[container-runtime.sh]] - code - scripts/lib/container-runtime.sh
-- [[container-runtime.sh script]] - code - scripts/lib/container-runtime.sh
-- [[container_runtime_engine()]] - code - scripts/lib/container-runtime.sh
-- [[detect_container_runtime()]] - code - scripts/lib/container-runtime.sh
+- [[Contributing Factors]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Follow-Up Actions]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Incident Summary]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Remediation]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Root Cause]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Test Added to Prevent Recurrence (MANDATORY)]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[Timeline]] - document - .github/ISSUE_TEMPLATE/postmortem.md
+- [[postmortem]] - document - .github/ISSUE_TEMPLATE/postmortem.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,10 +23,3 @@ members: 5
 TABLE source_file, type FROM #community/container-runtimesh
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_sunday-upgrade-apply.sh]]
-
-## Top bridge nodes
-- [[container-runtime.sh]] - degree 5, connects to 1 community
-- [[detect_container_runtime()]] - degree 3, connects to 1 community

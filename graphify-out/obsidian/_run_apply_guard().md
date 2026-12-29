@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: ".send()"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/send
 ---
 
 # _run_apply_guard()
@@ -21,4 +21,4 @@ tags:
 - [[test_owner_is_alerted_once_when_connections_stay_high()]] - `calls` [EXTRACTED]
 - [[test_unknown_connection_count_is_not_reported_as_fine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/send

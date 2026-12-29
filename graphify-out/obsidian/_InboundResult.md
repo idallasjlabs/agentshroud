@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 373"
+community: "_make_proxy()"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/_make_proxy
 ---
 
 # _InboundResult
@@ -17,4 +17,4 @@ tags:
 - [[_process_inbound()]] - `references` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

@@ -1,36 +1,15 @@
 ---
 type: community
-members: 23
+members: 2
 ---
 
 # llm_proxy.py
 
-**Members:** 23 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Claude Opus intercept]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Configuration_22]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Constructor dependencies (dependency injection)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Environment variables_3]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover chain]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover controls]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Failover notifications]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Header pass-through policy]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[LLM Providers]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Model prefix routing (`LOCAL_MODEL_ROUTES`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Overview_38]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Provider prefix normalization]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Quota Failover]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Related_13]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Retry policy (`_forward_request`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Stats tracked]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[Streaming_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[True-streaming path (`proxy_messages_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[`think` tag stripping]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[llm_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
-- [[llm_proxy.py]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[.test_agentshroud_name_not_redacted()]] - code - gateway/tests/test_outbound_filter.py
+- [[AgentShroud brand name must pass through unredacted (Fix C).]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +17,9 @@ members: 23
 TABLE source_file, type FROM #community/llm_proxypy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+
+## Top bridge nodes
+- [[.test_agentshroud_name_not_redacted()]] - degree 2, connects to 1 community

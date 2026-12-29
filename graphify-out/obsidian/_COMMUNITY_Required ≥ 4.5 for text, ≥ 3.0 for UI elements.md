@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # Required: ≥ 4.5 for text, ≥ 3.0 for UI elements
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-agentsagentsi-bs]] - document - .agents/agents/i-bs.md
-- [[Anti-Patterns to Flag_46]] - document - .agents/agents/i-bs.md
-- [[Brand Audit Checklist]] - document - .agents/agents/i-bs.md
-- [[Brand System Components]] - document - .agents/agents/i-bs.md
-- [[Color Token Definition]] - document - .agents/agents/i-bs.md
-- [[Core Discipline Audit → Define → Apply → Enforce]] - document - .agents/agents/i-bs.md
-- [[Deck  Slide Master Rules]] - document - .agents/agents/i-bs.md
-- [[Dependencies_41]] - document - .agents/agents/i-bs.md
-- [[Diagram Theme Block (Mermaid)]] - document - .agents/agents/i-bs.md
-- [[File & Directory Conventions]] - document - .agents/agents/i-bs.md
-- [[HTML  CSS Brand Variables]] - document - .agents/agents/i-bs.md
-- [[Patterns by Output Type]] - document - .agents/agents/i-bs.md
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - document - .agents/agents/i-bs.md
-- [[Role_195]] - document - .agents/agents/i-bs.md
-- [[Rules_49]] - document - .agents/agents/i-bs.md
-- [[Skill Branding Specialist (BS)]] - document - .agents/agents/i-bs.md
-- [[Typography Scale]] - document - .agents/agents/i-bs.md
-- [[Validate contrast ratio]] - document - .agents/agents/i-bs.md
-- [[Voice & Tone Guide]] - document - .agents/agents/i-bs.md
+- [[1Password (credential vault)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[AgentShroud (system, C4 context)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[AgentShroud Bot Container (Node.js 22OpenClaw 18789)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[Anthropic API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Brave Search API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[External Collaborators]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Gateway Container (Python 3.11FastAPI 8080)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[GitHub (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Isaiah Jefferson (ArchitectOwner)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[OpenAI API (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Running Containers (gateway + bot, healthy)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
+- [[Telegram (external system)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +27,13 @@ members: 19
 TABLE source_file, type FROM #community/Required__45_for_text__30_for_UI_elements
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Athena — Knowledge Distiller]]
+- 1 edge to [[_COMMUNITY_Common Queries]]
+- 1 edge to [[_COMMUNITY_SessionContext]]
+- 1 edge to [[_COMMUNITY_Workflow Survey → Draft → Inject → Confirm]]
+
+## Top bridge nodes
+- [[Gateway Container (Python 3.11FastAPI 8080)]] - degree 9, connects to 3 communities
+- [[AgentShroud (system, C4 context)]] - degree 9, connects to 1 community

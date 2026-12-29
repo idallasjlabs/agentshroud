@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # 🆘 Troubleshooting
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Authentication required]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Permission denied]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Skill validation failed]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[clawhub command not found]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🆘 Troubleshooting]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[Container Integration]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Playwright]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Purpose_79]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Related Notes_45]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Security Controls_2]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[Volume]] - document - docs/vault/05 - Dependencies/playwright.md
+- [[playwright_1]] - document - docs/vault/05 - Dependencies/playwright.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/_Troubleshooting
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Publish SecureBrowser to ClawHub - Step-by-Step Guide]]
-
-## Top bridge nodes
-- [[🆘 Troubleshooting]] - degree 5, connects to 1 community

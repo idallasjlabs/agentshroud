@@ -1,27 +1,23 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Technical Specification
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-agentsagentsapollo]] - document - .agents/agents/apollo.md
-- [[API Call Structure]] - document - .agents/agents/apollo.md
-- [[Apollo — Audio Systems Producer_3]] - document - .agents/agents/apollo.md
-- [[Audio Quality Settings]] - document - .agents/agents/apollo.md
-- [[Error Handling_10]] - document - .agents/agents/apollo.md
-- [[Input Requirements_72]] - document - .agents/agents/apollo.md
-- [[Output_11]] - document - .agents/agents/apollo.md
-- [[Primary API Text-to-Dialogue]] - document - .agents/agents/apollo.md
-- [[Quality Checklist_64]] - document - .agents/agents/apollo.md
-- [[Quick Mode Create Podcast API]] - document - .agents/agents/apollo.md
-- [[Role_264]] - document - .agents/agents/apollo.md
-- [[Script Parsing]] - document - .agents/agents/apollo.md
-- [[Technical Specification]] - document - .agents/agents/apollo.md
-- [[Voice Configuration]] - document - .agents/agents/apollo.md
+- [[Alternate Compose Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Networks]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Related Notes_21]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Secrets Files]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Services]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[Volumes]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[agentshroud (agentshroud-bot)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[docker-compose.yml_1]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[docker-compose.yml]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
+- [[gateway (agentshroud-gateway)]] - document - docs/vault/03 - Configuration/docker-compose.yml.md
 
 ## Live Query (requires Dataview plugin)
 

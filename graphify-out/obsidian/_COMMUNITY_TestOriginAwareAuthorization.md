@@ -1,28 +1,37 @@
 ---
 type: community
-members: 15
+members: 24
 ---
 
 # TestOriginAwareAuthorization
 
-**Members:** 15 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-test_applies_to_any_agent_not_just_openclaw()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_denial_is_counted_for_soc_correlation()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_non_owner_over_unverified_origin_is_unchanged()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_claim_over_unverified_origin_is_refused_elevation()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_owner_over_verified_origin_keeps_full_authority()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_unknown_origin_defaults_to_unverified()]] - code - gateway/tests/test_tool_acl.py
-- [[dot-test_unverified_origin_still_allows_public_tools()]] - code - gateway/tests/test_tool_acl.py
-- [[A non-owner gains nothing and loses nothing from origin checking.]] - rationale - gateway/tests/test_tool_acl.py
-- [[AgentShroud-side mitigation for the 'channel skips the check' CVE class.…]] - rationale - gateway/tests/test_tool_acl.py
-- [[Fail closed an origin nobody vouched for is not trusted. A caller that forgets…]] - rationale - gateway/tests/test_tool_acl.py
-- [[Refusing ELEVATION is not the same as blanket denial — an unverified origin…]] - rationale - gateway/tests/test_tool_acl.py
-- [[TestOriginAwareAuthorization]] - code - gateway/tests/test_tool_acl.py
-- [[The control is agent-agnostic by construction it takes an origin and an…]] - rationale - gateway/tests/test_tool_acl.py
-- [[The core of the CVE class a side channel claiming to be the owner.…]] - rationale - gateway/tests/test_tool_acl.py
-- [[The legitimate path must not regress.]] - rationale - gateway/tests/test_tool_acl.py
+- [[._has_fabricated_match()]] - code - gateway/tests/test_outbound_filter.py
+- [[.setup_method()_18]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocked_unauthorized_command()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_blocking_suspicious_code_execution()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_case_insensitive()_1]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_continues_blocking()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_exact_past_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_flagging_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_legitimate_responses_not_matched()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_possessive_flagging()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_present_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_prevents_form()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_progressive_tense()]] - code - gateway/tests/test_outbound_filter.py
+- [[Normal helpful responses must NOT trigger the pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Original pattern exact past-tense form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Pattern is case-insensitive.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Possessive form AGENTSHROUD's behavioral analysis flagging.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Standalone 'blocked unauthorized command execution' without AGENTSHROUD prefix.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test cases for the widened fabricated_security_notice pattern.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestFabricatedSecurityNotice]] - code - gateway/tests/test_outbound_filter.py
+- [[blocking suspicious code execution' variant.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[blocking' continuous form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[continues blocking' — adverb + gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[flagging' gerund form.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_tool_acl.py]]
+- 4 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_test_hermes_cron_seed.py]]
+- 1 edge to [[_COMMUNITY_Currently Unmitigable Residual Class]]
 
 ## Top bridge nodes
-- [[TestOriginAwareAuthorization]] - degree 9, connects to 1 community
+- [[TestFabricatedSecurityNotice]] - degree 19, connects to 3 communities
+- [[.setup_method()_18]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 19"
+community: "KeyVault"
 location: "L5447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/KeyVault
 ---
 
 # _eof()
@@ -16,4 +16,4 @@ tags:
 - [[.test_ssl_eof_before_send_is_retried_once()]] - `calls` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/KeyVault

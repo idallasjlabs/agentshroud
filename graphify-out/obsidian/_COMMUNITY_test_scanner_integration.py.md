@@ -1,87 +1,56 @@
 ---
 type: community
-members: 74
+members: 43
 ---
 
 # test_scanner_integration.py
 
-**Members:** 74 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-_patch_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_capped_at_five()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_clean_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_critical_on_critical_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_defined_when_all_passing_no_report_on_disk()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_defined_when_oscap_binary_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_five_when_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_four_when_openscap_running_with_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_four_when_sbom_and_clean_trivy()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_initial_when_not_run()_2]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_managed_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_managed_when_has_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_not_run_when_no_report()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_one_when_no_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_one_when_no_wazuh_no_fluent()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_one_when_sbom_exists()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_optimizing_when_clean_zero_findings()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_overall_clean_when_all_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_overall_critical_when_any_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_overall_not_configured_when_all_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_overall_warning_when_high_only()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_scanners_dict_has_all_tools()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_three_when_both_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_timestamp_present()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_totals_sum_across_scanners()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_two_when_falco_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_two_when_wazuh_running()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_warning_on_failures()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_zero_when_no_sbom_no_trivy()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_zero_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[Aggregate results from all security scanners into a unified dict. Returns Dict…]] - rationale - gateway/security/scanner_integration.py
-- [[Any_30]] - code
-- [[Any_31]] - code
-- [[Return Fluent Bit log collector status. Fluent Bit is a log shipper, not a…]] - rationale - gateway/security/scanner_integration.py
-- [[Return latest OpenSCAP compliance summary from saved reports.]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 10 Compliance Auditing (0-5). 0=not run, 2=has failures, 3=zero…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 12 Incident Response (0-5). 1=SOC exists, 2=Falco running,…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 1 Image Integrity (0-5). 1=SBOM exists, 2=Trivy ran, 3=zero…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 4 Container Hardening (0-5). Baseline of 3 because docker-…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 5 Runtime Protection (0-5). 1=module exists, 2=running with…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 9 Logging & Monitoring (0-5). 1=SOC exists, 2=Wazuh running,…]] - rationale - gateway/security/scanner_integration.py
-- [[TestAggregateResults_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestGetOpenscapSummary]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreComplianceAuditing_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreContainerHardening_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreImageIntegrity]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreIncidentResponse_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreLoggingMonitoring_1]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreRuntimeProtection_1]] - code - gateway/tests/test_scanner_integration.py
-- [[Tests for gatewaysecurityscanner_integration.py — V9-T3 Scanner Aggregation.…]] - rationale - gateway/tests/test_scanner_integration.py
-- [[_clamav_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_clamav_infected()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[_falco_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_openscap_warn()]] - code - gateway/tests/test_scanner_integration.py
-- [[_score_compliance_auditing()]] - code - gateway/security/scanner_integration.py
-- [[_score_container_hardening()]] - code - gateway/security/scanner_integration.py
-- [[_score_image_integrity()]] - code - gateway/security/scanner_integration.py
-- [[_score_incident_response()]] - code - gateway/security/scanner_integration.py
-- [[_score_logging_monitoring()]] - code - gateway/security/scanner_integration.py
-- [[_score_runtime_protection()]] - code - gateway/security/scanner_integration.py
-- [[_trivy_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_trivy_critical()]] - code - gateway/tests/test_scanner_integration.py
-- [[_trivy_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[_wazuh_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[_wazuh_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[aggregate_results()]] - code - gateway/security/scanner_integration.py
-- [[get_fluent_bit_summary()]] - code - gateway/security/scanner_integration.py
-- [[get_openscap_summary()]] - code - gateway/security/scanner_integration.py
-- [[test_scanner_integration.py]] - code - gateway/tests/test_scanner_integration.py
+- [[.__init__()_54]] - code - gateway/proxy/telegram_replay.py
+- [[._conn_ok()]] - code - gateway/proxy/telegram_replay.py
+- [[._init_db()]] - code - gateway/proxy/telegram_replay.py
+- [[.cleanup_if_due()]] - code - gateway/proxy/telegram_replay.py
+- [[.close()_7]] - code - gateway/proxy/telegram_replay.py
+- [[.mark_delivered()]] - code - gateway/proxy/telegram_replay.py
+- [[.pull_undelivered()]] - code - gateway/proxy/telegram_replay.py
+- [[.record_inbound()]] - code - gateway/proxy/telegram_replay.py
+- [[Any_32]] - code - gateway/proxy/telegram_replay.py
+- [[Close the SQLite connection (idempotent).]] - rationale - gateway/proxy/telegram_replay.py
+- [[Exception during cleanup execute must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during execute in mark_delivered must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during execute in pull_undelivered must return empty list.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Exception during executemany (valid conn, SQL error) must be swallowed.]] - rationale - gateway/tests/test_telegram_replay.py
+- [[Mark all updates with update_id  offset as delivered (normal getUpdates ack).]] - rationale - gateway/proxy/telegram_replay.py
+- [[Periodically prune rows older than retention window.]] - rationale - gateway/proxy/telegram_replay.py
+- [[Persist inbound updates so they can be replayed after a crash.]] - rationale - gateway/proxy/telegram_replay.py
+- [[Return undelivered updates older than grace window (avoids replay storms).]] - rationale - gateway/proxy/telegram_replay.py
+- [[SQLite-backed Telegram update store, safe for concurrent asyncio callers.]] - rationale - gateway/proxy/telegram_replay.py
+- [[UpdateReplayBuffer]] - code - gateway/proxy/telegram_replay.py
+- [[_cleanup_call_count_for_next_cleanup()]] - code - gateway/tests/test_telegram_replay.py
+- [[_update()]] - code - gateway/tests/test_telegram_replay.py
+- [[buf()]] - code - gateway/tests/test_telegram_replay.py
+- [[telegram_replay.py]] - code - gateway/proxy/telegram_replay.py
+- [[test_cleanup_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_drops_old_rows()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_cleanup_interval_guard()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_duplicate_record_is_ignored()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_grace_window_excludes_recent()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_excludes_from_pull()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_mark_delivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_multibot_isolation()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_execute_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_pull_undelivered_handles_corrupt_payload()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_db_error_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_executemany_exception_swallowed()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_inbound_skips_updates_without_update_id()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_record_then_pull_returns_undelivered()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_sqlite_failure_does_not_raise()]] - code - gateway/tests/test_telegram_replay.py
+- [[test_telegram_replay.py]] - code - gateway/tests/test_telegram_replay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -91,19 +60,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_scanner_integration.py]]
-- 15 edges to [[_COMMUNITY_get_trivy_summary]]
-- 11 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
-- 9 edges to [[_COMMUNITY_get_trivy_image_summaries]]
-- 8 edges to [[_COMMUNITY_get_wazuh_summary]]
-- 4 edges to [[_COMMUNITY_get_clamav_summary]]
-- 2 edges to [[_COMMUNITY__score_secure_development]]
-- 2 edges to [[_COMMUNITY_socrouter.py]]
-- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[test_scanner_integration.py]] - degree 63, connects to 7 communities
-- [[Any_30]] - degree 22, connects to 7 communities
-- [[aggregate_results()]] - degree 19, connects to 5 communities
-- [[get_openscap_summary()]] - degree 11, connects to 2 communities
-- [[_score_compliance_auditing()]] - degree 10, connects to 2 communities
+- [[UpdateReplayBuffer]] - degree 13, connects to 1 community

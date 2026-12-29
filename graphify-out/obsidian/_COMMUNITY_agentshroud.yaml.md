@@ -1,26 +1,29 @@
 ---
 type: community
-members: 13
+members: 16
 ---
 
 # agentshroud.yaml
 
-**Members:** 13 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Config Search Order]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[Purpose_5]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[Related Notes]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[Top-Level Sections]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[agentshroud.yaml_1]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[agentshroud.yaml]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[channels section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[gateway section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[mcp_proxy section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[proxy section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[security section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[security_modules section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
-- [[ssh section]] - document - docs/vault/03 - Configuration/agentshroud.yaml.md
+- [[3. Security Controls]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.1 PII Sanitizer]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.10 Egress Filtering — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.11 Drift Detection — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.12 Container Hardening]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.13 MCP Proxy Layer — Phase 9]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.14 Web Traffic Proxy — Phase 10]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.15 Full Egress Control — Phase 11]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.2 Audit Ledger]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.3 Approval Queue]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.4 Kill Switch]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.5 SSH Proxy]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.6 Live Security Dashboard]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.7 Encrypted Memory (AES-256-GCM) — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.8 Prompt Injection Defense — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[3.9 Progressive Trust System — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +31,9 @@ members: 13
 TABLE source_file, type FROM #community/agentshroudyaml
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_pick_latest_stable()]]
+
+## Top bridge nodes
+- [[3. Security Controls]] - degree 16, connects to 1 community

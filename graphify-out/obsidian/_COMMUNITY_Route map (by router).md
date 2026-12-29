@@ -1,24 +1,15 @@
 ---
 type: community
-members: 11
+members: 2
 ---
 
 # Route map (by router)
 
-**Members:** 11 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Agent-facing proxy endpoints (not control-plane)]] - document - docs/api/api-reference.md
-- [[Audit  ledger]] - document - docs/api/api-reference.md
-- [[DNS]] - document - docs/api/api-reference.md
-- [[Egress control]] - document - docs/api/api-reference.md
-- [[Health & status]] - document - docs/api/api-reference.md
-- [[Quarantine]] - document - docs/api/api-reference.md
-- [[RBAC]] - document - docs/api/api-reference.md
-- [[Route map (by router)]] - document - docs/api/api-reference.md
-- [[SOC — Shared Command Layer (`socv1`, `gatewaysocrouter.py`)]] - document - docs/api/api-reference.md
-- [[Scanning]] - document - docs/api/api-reference.md
-- [[Web control center (`gatewaywebapi.py`)]] - document - docs/api/api-reference.md
+- [[deploy-gateway.sh]] - code - scripts/deploy-gateway.sh
+- [[deploy-gateway.sh script]] - code - scripts/deploy-gateway.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +17,3 @@ members: 11
 TABLE source_file, type FROM #community/Route_map_by_router
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Integration Guide]]
-
-## Top bridge nodes
-- [[Route map (by router)]] - degree 11, connects to 1 community

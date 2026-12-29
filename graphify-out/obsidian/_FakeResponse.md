@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 41"
+community: "Crash Recovery"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Crash_Recovery
 ---
 
 # _FakeResponse
 
 ## Connections
-- [[.__init__()_221]] - `method` [EXTRACTED]
+- [[.__init__()_218]] - `method` [EXTRACTED]
 - [[.read()_2]] - `method` [EXTRACTED]
 - [[.test_200_returns_parsed_json()]] - `calls` [EXTRACTED]
 - [[.test_404_returns_empty_dict()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Crash_Recovery

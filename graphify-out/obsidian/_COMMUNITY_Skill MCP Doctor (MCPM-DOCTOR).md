@@ -1,32 +1,36 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Skill: MCP Doctor (MCPM-DOCTOR)
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-agentsagentsi-mcpm-doctor]] - document - .agents/agents/i-mcpm-doctor.md
-- [[1. Check MCP Configuration]] - document - .agents/agents/i-mcpm-doctor.md
-- [[2. Test GitHub MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[3. Test Atlassian MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[4. Test AWS API MCP Server]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Common Issues & Fixes]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Capabilities]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Diagnostic Workflow]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue AWS credentials not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Atlassian OAuth token expired]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue Docker not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue GitHub MCP authentication failed]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue npx not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Issue uvx not found]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Output Format_82]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Related Skills_99]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Role_196]] - document - .agents/agents/i-mcpm-doctor.md
-- [[Skill MCP Doctor (MCPM-DOCTOR)]] - document - .agents/agents/i-mcpm-doctor.md
-- [[When to Invoke_15]] - document - .agents/agents/i-mcpm-doctor.md
+- [[AgentShroud Security Hardening Plan]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Architecture_6]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Current State (2026-02-24)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Current State (v0.7.0 → All Phases Complete)]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Endpoints]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Execution Order]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[FINAL Network Lockdown Activation ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[GitHub Workflow]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Injection vectors explicitly covered]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Key points the Cisco finding implies]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Module Status Summary]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P0 Fix Pre-Existing Test Failures ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P1 HTTP CONNECT Proxy + Domain Allowlist ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P2 Credential Isolation via op-proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P3 Channel Ownership — Telegram + Email ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P4 Wire MCP Proxy ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[P5 Wire SecurityPipeline to forward ✅ DONE]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[PII Detection]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Roadmap_1]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[SECURITY_PLAN]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Threat Coverage Matrix]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[What Security Experts Will See]] - document - docs/planning/v0.8/SECURITY_PLAN.md
+- [[Why This Matters]] - document - docs/planning/v0.8/SECURITY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 513"
+community: "TestLogSanitizer"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/TestLogSanitizer
 ---
 
 # _make_report()
@@ -28,4 +28,4 @@ tags:
 - [[Build a minimal parsed Trivy report.]] - `rationale_for` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_513
+#graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

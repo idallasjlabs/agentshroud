@@ -1,53 +1,93 @@
 ---
 type: community
-members: 40
+members: 80
 ---
 
 # Release Notes - AgentShroud v0.9.0
 
-**Members:** 40 nodes
+**Members:** 80 nodes
 
 ## Members
-- [[Deep Hardening Release]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Acknowledgments_1]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Breaking Changes and Migration]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Deployment and Operations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Executive Summary_5]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Installation and Upgrade Instructions]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Known Issues and Limitations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Latency Measurements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Performance Benchmarks]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Release Notes - AgentShroud v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Security Enhancements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Security Module Performance]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Support and Resources]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Testing and Quality Assurance]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[Throughput Improvements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[What's New in v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[release-notes-v0.9.0]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[⚠️ Breaking Changes]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[⚡ Performance Optimizations]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🏁 Quick Start]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🏗️ Repository and Code Organization]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🏢 Enterprise Partners]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🐛 Known Issues]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[👥 Contributors]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[📈 Future Enhancements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[📊 Monitoring and Observability]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[📋 System Requirements]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[📖 Documentation]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[📚 Comprehensive Documentation Suite]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔄 Migration Guide]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔍 Advanced Audit Capabilities]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔒 Deep Security Hardening]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔒 Security Research]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔒 Security Testing]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🔧 Troubleshooting]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🚀 Enhanced Deployment Options]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🛡️ Vulnerability Remediation]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🤖 AI-Powered Security]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🤝 Community and Support]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
-- [[🧪 Test Coverage Excellence]] - document - docs/planning/v0.9/release-notes-v0.9.0.md
+- [[.__call__()_3]] - code - gateway/tests/test_citation_verifier.py
+- [[.__init__()_74]] - code - gateway/security/citation_verifier.py
+- [[.__init__()_100]] - code - gateway/security/intel_report.py
+- [[.__init__()_153]] - code - gateway/tests/test_citation_verifier.py
+- [[._compute_content_hash()]] - code - gateway/security/intel_report.py
+- [[._load_latest_file()]] - code - gateway/security/intel_report.py
+- [[._verifier()]] - code - gateway/tests/test_citation_verifier.py
+- [[._verifier()_1]] - code - gateway/tests/test_citation_verifier.py
+- [[._verify_url()]] - code - gateway/security/citation_verifier.py
+- [[.load_all()_1]] - code - gateway/security/intel_report.py
+- [[.load_latest()]] - code - gateway/security/intel_report.py
+- [[.report_id_not_empty()]] - code - gateway/security/intel_report.py
+- [[.save()_1]] - code - gateway/security/intel_report.py
+- [[.source_not_empty()]] - code - gateway/security/intel_report.py
+- [[.test_allowlisted_live_source_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_dropped_count_is_tamper_evident()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_generated_at_is_preserved()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_host_confusion_urls_rejected_and_never_fetched()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_mixed_valid_and_invalid_keeps_only_valid()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_multiple_valid_citations_all_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_no_candidate_urls_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_not_ok_on_non_2xx()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_not_ok_without_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_off_allowlist_url_dropped_and_not_fetched()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_ok_requires_2xx_and_content()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_report_all_unverified_is_empty()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_report_keeps_verified_and_counts_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_self_asserted_verified_is_ignored()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_source_without_content_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_ssrf_unsafe_urls_rejected_before_fetch()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_unparseable_url_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_unreachable_source_dropped()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_verified_report_persists_with_intact_hashchain()]] - code - gateway/tests/test_citation_verifier.py
+- [[.test_wildcard_allowlist_match_kept()]] - code - gateway/tests/test_citation_verifier.py
+- [[.verify_chain()_2]] - code - gateway/security/intel_report.py
+- [[.verify_entry()]] - code - gateway/security/citation_verifier.py
+- [[.verify_integrity()]] - code - gateway/security/intel_report.py
+- [[.verify_report()]] - code - gateway/security/citation_verifier.py
+- [[A verified source backing a competitor claim.      A Citation is only created by]] - rationale - gateway/security/intel_report.py
+- [[An unverified competitor claim submitted for citation checking.]] - rationale - gateway/security/citation_verifier.py
+- [[Citation]] - code - gateway/security/citation_verifier.py
+- [[Citation_1]] - code - gateway/security/intel_report.py
+- [[CitationVerifier]] - code - gateway/security/citation_verifier.py
+- [[CompetitiveIntelReport]] - code - gateway/security/citation_verifier.py
+- [[CompetitiveIntelReport_1]] - code - gateway/security/intel_report.py
+- [[CompetitorEntry]] - code - gateway/security/citation_verifier.py
+- [[Compute SHA-256 over the canonical content fields of a report.      Fields inclu]] - rationale - gateway/security/intel_report.py
+- [[Derive content_hash from the canonical content fields.          Only computed wh]] - rationale - gateway/security/intel_report.py
+- [[Deterministic fetcher maps url - (status, sha_or_None). Records calls.]] - rationale - gateway/tests/test_citation_verifier.py
+- [[DraftEntry]] - code - gateway/security/citation_verifier.py
+- [[FetchOutcome_1]] - code - gateway/tests/test_citation_verifier.py
+- [[Fetcher]] - code - gateway/security/citation_verifier.py
+- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
+- [[IntelDraftEntry]] - code - gateway/web/api.py
+- [[IntelReportStore]] - code - gateway/security/intel_report.py
+- [[Load all reports in chronological order (oldest first).]] - rationale - gateway/security/intel_report.py
+- [[Load the most recently saved report.          Args             verify If True,]] - rationale - gateway/security/intel_report.py
+- [[One unverified competitor claim + its candidate source URLs.]] - rationale - gateway/web/api.py
+- [[Path_17]] - code - gateway/security/intel_report.py
+- [[Persist report to the store, linking it to the previous report.          Sets]] - rationale - gateway/security/intel_report.py
+- [[Persistent store for competitive intelligence reports.      Each report is saved]] - rationale - gateway/security/intel_report.py
+- [[Re-fetch url and return a Citation iff it is allowlisted + live.          SSRF]] - rationale - gateway/security/citation_verifier.py
+- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
+- [[Return True iff the stored content_hash matches recomputation.]] - rationale - gateway/security/intel_report.py
+- [[Return a CompetitorEntry with only its valid citations, or None.          None m]] - rationale - gateway/security/citation_verifier.py
+- [[Return the most recent JSON file in the store, or None.]] - rationale - gateway/security/intel_report.py
+- [[Schema for a Hermes-generated competitive intelligence report.      The ``conten]] - rationale - gateway/security/intel_report.py
+- [[TestFetchOutcome]] - code - gateway/tests/test_citation_verifier.py
+- [[TestVerifyEntry]] - code - gateway/tests/test_citation_verifier.py
+- [[TestVerifyReport]] - code - gateway/tests/test_citation_verifier.py
+- [[Verifies competitor claims against re-fetched, allowlisted sources.]] - rationale - gateway/security/citation_verifier.py
+- [[Verify every draft claim; return a report of only verified claims.          Clai]] - rationale - gateway/security/citation_verifier.py
+- [[Walk the entire report chain and verify hash linkage.          Returns]] - rationale - gateway/security/intel_report.py
+- [[_FakeFetcher]] - code - gateway/tests/test_citation_verifier.py
+- [[_compute_hash()]] - code - gateway/security/intel_report.py
+- [[citation_verifier.py]] - code - gateway/security/citation_verifier.py
+- [[intel_report.py]] - code - gateway/security/intel_report.py
+- [[require_auth()_1]] - code - gateway/web/api.py
+- [[test_citation_verifier.py]] - code - gateway/tests/test_citation_verifier.py
+- [[test_default_allowlist_uses_permanent_egress_domains()]] - code - gateway/tests/test_citation_verifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,3 +95,21 @@ members: 40
 TABLE source_file, type FROM #community/Release_Notes_-_AgentShroud_v090
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 26 edges to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 23 edges to [[_COMMUNITY_ServiceManager]]
+- 21 edges to [[_COMMUNITY_test_playback_state.c]]
+- 11 edges to [[_COMMUNITY_Community 1996]]
+- 3 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+
+## Top bridge nodes
+- [[require_auth()_1]] - degree 8, connects to 5 communities
+- [[DraftEntry]] - degree 43, connects to 4 communities
+- [[CitationVerifier]] - degree 39, connects to 4 communities
+- [[IntelReportStore]] - degree 34, connects to 4 communities
+- [[CompetitiveIntelReport_1]] - degree 31, connects to 3 communities

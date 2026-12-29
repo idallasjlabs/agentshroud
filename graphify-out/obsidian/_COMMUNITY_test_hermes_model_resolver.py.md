@@ -1,64 +1,56 @@
 ---
 type: community
-members: 51
+members: 43
 ---
 
 # test_hermes_model_resolver.py
 
-**Members:** 51 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[A HERMES_MAIN_MODEL naming the anchor model directly (not via the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[An unrecognized mode value is treated conservatively as cloud.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[CLI `resolve_model.py modelprovider`. Defaults to 'model'.]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Mode comparison tolerates case and surrounding whitespace from env files.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[No arg → emit the model (start.sh convenience).]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[Resolve (model, provider) for Hermes from the container environment.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Resolve the model + provider Hermes should use, honouring local-model parity.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Return the Hermes provider key for a bare model name. Local models…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Strip a known provider prefix from a model ref, leaving the bare model name.…]] - rationale - docker/bots/hermes/resolve_model.py
-- [[Tests for the Hermes model resolver (SCRUM-70 — WS-C local-model parity). The…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[_apply_stale_alias_correction()]] - code - docker/bots/hermes/resolve_model.py
-- [[_load_resolver()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[_resolve_from_env()]] - code - docker/bots/hermes/resolve_model.py
-- [[cloud mode with a Claude HERMES_MAIN_MODEL → that model + anthropic provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode with an OpenAI HERMES_MAIN_MODEL → openai provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode with everything unset → safe Anthropic default, never empty.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[cloud mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_CLOUD_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode must not use a stale cloud HERMES_MAIN_MODEL. Guards against the…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode requested but neither HERMES_MAIN_MODEL nor local ref is local. Must…]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode with HERMES_MAIN_MODEL set → bare local model + ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local mode, HERMES_MAIN_MODEL empty → use AGENTSHROUD_LOCAL_MODEL_REF.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[local-multi mode LM Studio dash-style anchor model → ollama provider.]] - rationale - gateway/tests/test_hermes_model_resolver.py
-- [[main()_1]] - code - docker/bots/hermes/resolve_model.py
-- [[parametrize_1]] - code
-- [[provider_for_model()]] - code - docker/bots/hermes/resolve_model.py
-- [[resolve_model()]] - code - docker/bots/hermes/resolve_model.py
-- [[resolve_model.py]] - code - docker/bots/hermes/resolve_model.py
-- [[strip_provider_prefix()]] - code - docker/bots/hermes/resolve_model.py
-- [[test_cli_default_key_is_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_emits_model_line()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_emits_provider_line()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cli_unknown_key_returns_nonzero()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_falls_back_to_cloud_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_no_refs_returns_safe_default()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_openai_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_cloud_mode_uses_hermes_main_model_when_claude()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_hermes_model_resolver.py]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_empty_local_ref_falls_back_to_default_local_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_falls_back_to_local_ref_when_main_unset()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_ignores_stale_cloud_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_recognizes_nemotron_as_local()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_mode_uses_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_local_multi_mode_uses_lmstudio_dash_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_mode_case_insensitive_and_whitespace_tolerant()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_provider_for_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_resolve_model_corrects_stale_alias_from_hermes_main_model()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_resolve_model_corrects_stale_alias_from_local_model_ref()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_stale_qwen3_rapid_alias_corrected_to_nemotron()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_strip_provider_prefix()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_unknown_mode_treated_as_cloud()]] - code - gateway/tests/test_hermes_model_resolver.py
-- [[test_unrelated_model_names_pass_through_uncorrected()]] - code - gateway/tests/test_hermes_model_resolver.py
+- [[Approval required but none granted]] - document - skills/custom/securebrowser/README.md
+- [[Browser timeout]] - document - skills/custom/securebrowser/README.md
+- [[CAPTCHA detected]] - document - skills/custom/securebrowser/README.md
+- [[Credential extraction blocked]] - document - skills/custom/securebrowser/README.md
+- [[URL not in allowlist]] - document - skills/custom/securebrowser/README.md
+- [[1. Verify Installation]] - document - skills/custom/securebrowser/README.md
+- [[2. Configure Allowlist]] - document - skills/custom/securebrowser/README.md
+- [[3. Test Navigation]] - document - skills/custom/securebrowser/README.md
+- [[Approval Workflow]] - document - skills/custom/securebrowser/README.md
+- [[Audit Trail]] - document - skills/custom/securebrowser/README.md
+- [[CLI Reference]] - document - skills/custom/securebrowser/README.md
+- [[Click]] - document - skills/custom/securebrowser/README.md
+- [[Configuration_17]] - document - skills/custom/securebrowser/README.md
+- [[Example 1 Simple Navigation]] - document - skills/custom/securebrowser/README.md
+- [[Example 2 Fill Form (Non-Sensitive)]] - document - skills/custom/securebrowser/README.md
+- [[Example 3 Fill Password (Sensitive)]] - document - skills/custom/securebrowser/README.md
+- [[Example 4 Handle CAPTCHA]] - document - skills/custom/securebrowser/README.md
+- [[Extract]] - document - skills/custom/securebrowser/README.md
+- [[Fill Field]] - document - skills/custom/securebrowser/README.md
+- [[Full Configuration Example]] - document - skills/custom/securebrowser/README.md
+- [[Integration_2]] - document - skills/custom/securebrowser/README.md
+- [[Key Features_2]] - document - skills/custom/securebrowser/README.md
+- [[License_2]] - document - skills/custom/securebrowser/README.md
+- [[Limitations]] - document - skills/custom/securebrowser/README.md
+- [[Navigate]] - document - skills/custom/securebrowser/README.md
+- [[Overview_21]] - document - skills/custom/securebrowser/README.md
+- [[Publishing to ClawHub]] - document - skills/custom/securebrowser/README.md
+- [[Quick Start_3]] - document - skills/custom/securebrowser/README.md
+- [[README_20]] - document - skills/custom/securebrowser/README.md
+- [[Risk Classification]] - document - skills/custom/securebrowser/README.md
+- [[Screenshot]] - document - skills/custom/securebrowser/README.md
+- [[SecureBrowser Skill]] - document - skills/custom/securebrowser/README.md
+- [[Security Guarantees_1]] - document - skills/custom/securebrowser/README.md
+- [[Security Model_1]] - document - skills/custom/securebrowser/README.md
+- [[Step 1 Package Skill]] - document - skills/custom/securebrowser/README.md
+- [[Step 2 Test Locally]] - document - skills/custom/securebrowser/README.md
+- [[Step 3 Publish]] - document - skills/custom/securebrowser/README.md
+- [[Support]] - document - skills/custom/securebrowser/README.md
+- [[Troubleshooting_24]] - document - skills/custom/securebrowser/README.md
+- [[URL Access Control]] - document - skills/custom/securebrowser/README.md
+- [[Usage Examples_2]] - document - skills/custom/securebrowser/README.md
+- [[With 1Password]] - document - skills/custom/securebrowser/README.md
+- [[With AgentShroud Gateway]] - document - skills/custom/securebrowser/README.md
 
 ## Live Query (requires Dataview plugin)
 

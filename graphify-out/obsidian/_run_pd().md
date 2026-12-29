@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_container_dns_check.py"
 type: "code"
-community: "Community 804"
+community: "🎯 High-Value Features (Justify the Effort)"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_804
+  - community/_High-Value_Features_Justify_the_Effort
 ---
 
 # _run_pd()
@@ -18,4 +18,4 @@ tags:
 - [[_run()_2]] - `calls` [EXTRACTED]
 - [[test_container_dns_check.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_804
+#graphify/code #graphify/EXTRACTED #community/_High-Value_Features_Justify_the_Effort

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "code"
-community: "Community 29"
+community: "load_config()"
 location: "L801"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/load_config
 ---
 
 # _make_m6_caller()
@@ -22,4 +22,4 @@ tags:
 - [[SCLCaller_2]] - `references` [EXTRACTED]
 - [[test_soc_bots.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/load_config

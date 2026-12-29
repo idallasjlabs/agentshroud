@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Per-Agent Container Isolation Architecture
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Architecture_13]] - document - docs/architecture/per-agent-isolation.md
-- [[Container Configuration]] - document - docs/architecture/per-agent-isolation.md
-- [[Design Principles]] - document - docs/architecture/per-agent-isolation.md
-- [[Docker Compose Template]] - document - docs/architecture/per-agent-isolation.md
-- [[Future Enhancements_2]] - document - docs/architecture/per-agent-isolation.md
-- [[IsolationVerifier Class]] - concept - docs/architecture/per-agent-isolation.md
-- [[Overview_49]] - document - docs/architecture/per-agent-isolation.md
-- [[Per-Agent Audit Trails]] - document - docs/architecture/per-agent-isolation.md
-- [[Per-Agent Container Isolation Architecture]] - document - docs/architecture/per-agent-isolation.md
-- [[Request Routing]] - document - docs/architecture/per-agent-isolation.md
-- [[Security Verification_1]] - document - docs/architecture/per-agent-isolation.md
-- [[Shared-Nothing Isolation Design Principle]] - rationale - docs/architecture/per-agent-isolation.md
-- [[per-agent-isolation]] - document - docs/architecture/per-agent-isolation.md
+- [[Configuration  Environment Variables_28]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Function Details_47]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Key Classes  Functions_50]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Purpose_57]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Related_59]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.cleanup_expired()]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.create_session(ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.destroy_session(session_id)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.register_event_source(session_id, source)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.rotate_session(old_session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.validate_event(session_id, source, event)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[SessionManager.validate_session(session_id, ip, user_agent)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Threat Model_23]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[session_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[session_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +32,3 @@ members: 13
 TABLE source_file, type FROM #community/Per-Agent_Container_Isolation_Architecture
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
-- 1 edge to [[_COMMUNITY_1Password op-proxy (POST credentialsop-proxy; validates GATEWAY_AUTH_TOKEN + allowed_op_paths; cascading retry 5s,10s,15s,30s,60s)]]
-
-## Top bridge nodes
-- [[Shared-Nothing Isolation Design Principle]] - degree 3, connects to 2 communities

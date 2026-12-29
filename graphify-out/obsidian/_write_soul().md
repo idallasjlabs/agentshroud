@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/init-config.sh"
 type: "code"
-community: "Community 1492"
+community: "kaizen Skill (stub)"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1492
+  - community/kaizen_Skill_stub
 ---
 
 # _write_soul()
@@ -15,4 +15,4 @@ tags:
 - [[init-config.sh]] - `defines` [EXTRACTED]
 - [[init-config.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1492
+#graphify/code #graphify/EXTRACTED #community/kaizen_Skill_stub

@@ -1,21 +1,24 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # docker/scripts/security-scan.sh
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
-- [[dockerscriptssecurity-scan.sh]] - code - docker/scripts/security-scan.sh
-- [[log()_1]] - code - docker/scripts/security-scan.sh
-- [[run_clamav()]] - code - docker/scripts/security-scan.sh
-- [[run_oscap()]] - code - docker/scripts/security-scan.sh
-- [[run_sbom()]] - code - docker/scripts/security-scan.sh
-- [[run_trivy()]] - code - docker/scripts/security-scan.sh
-- [[security-scan.sh script]] - code - docker/scripts/security-scan.sh
+- [[Current Configuration]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Current State Partially Working]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Current Status Summary]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[IMESSAGE_STATUS]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Next Steps_6]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Option 1 Grant Permissions (NOT RECOMMENDED - Won't Work from Container)]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Option 2 Use BlueBubbles (RECOMMENDED ✅)]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Solutions]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[The Error]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[What This Means_1]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[iMessage Integration Status]] - document - docs/setup/IMESSAGE_STATUS.md
 
 ## Live Query (requires Dataview plugin)
 

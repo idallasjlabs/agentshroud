@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Local-Model Job Quality Matrix
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[AgentShroud Job Schedule Dashboard]] - document - docs/job-schedule.html
-- [[Compose Overlay Discrepancy Flagged For Review]] - rationale - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Docker Storage Exhaustion (silent Hermes failure)]] - rationale - reports/upgrade-2026-09-06-prod.md
-- [[Env-split note (prod FYI, for init-config.sh work)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Exit-50 Rollback Failure Incident]] - rationale - reports/upgrade-2026-09-14.md
-- [[Failure Class Local Model Call Hangs]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure Class Memory-Pressure Garbling]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure Class Search Backend Unreachable]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Failure classes (prod investigation handover, 2026-08-31)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[First-Pass Abort on Dirty Tree  Branch Churn]] - rationale - reports/upgrade-2026-08-30.md
-- [[Five Previously-Unexercised Apply-Script Bugs]] - rationale - reports/upgrade-2026-09-14.md
-- [[Hard-Fail Rather Than Deliver an Empty Shell]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Healthcheck Blind Spot (no disk-write probe)]] - rationale - reports/upgrade-2026-09-06-prod.md
-- [[Hermes Is Not Compose-Managed (asb owns it)]] - rationale - reports/upgrade-2026-09-14.md
-- [[Hermes Standalone Lifecycle (outside compose)]] - rationale - reports/upgrade-2026-08-30.md
-- [[Job Quality Matrix — local-model reportnewsletter jobs (Mission 1)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[LibreChatsearxng Sibling-Repo Boundary]] - rationale - reports/upgrade-2026-08-30.md
-- [[Local-Model Job Quality Matrix]] - document - docs/dev-notes/job-quality-matrix.md
-- [[OWASP Agentic AI (ASI) Coverage Map]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Owner Policy — Fix Prompts, Never Switch to Cloud Models]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Per-Bot Status Badge Vocabulary]] - concept - docs/job-schedule.html
-- [[Per-job verdicts]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Phantom latest Scan Tag (false 0-CRITICAL pass)]] - rationale - reports/upgrade-2026-09-14.md
-- [[Prefers-Color-Scheme Token Palette]] - concept - docs/job-schedule.html
-- [[Prod BLOCKED Snapshot 20260906-0808]] - document - reports/upgrade-2026-09-06-20260906-0808.md
-- [[Prod-Side 2026-09-06 Upgrade Report]] - document - reports/upgrade-2026-09-06-prod.md
-- [[Related delivery-layer defects (separate from model quality)]] - document - docs/dev-notes/job-quality-matrix.md
-- [[Responsive Table-to-Card Collapse Pattern]] - concept - docs/job-schedule.html
-- [[Sidecar Gap Finding (declared vs running)]] - rationale - reports/upgrade-2026-08-30.md
-- [[ToolResultSanitizer Link Stripping (delivery defect)]] - rationale - docs/dev-notes/job-quality-matrix.md
-- [[Upgrade Report Snapshot 20260830-2009]] - document - reports/upgrade-2026-08-30-20260830-2009.md
-- [[Weekly Upgrade Report 2026-08-30]] - document - reports/upgrade-2026-08-30.md
-- [[job-quality-matrix]] - document - docs/dev-notes/job-quality-matrix.md
+- [[.finding-scratch.md Overwrite-Per-Query Protocol]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Apple Silicon Local-LLM Stack (oMLX, MLX-LM, MLX-VLM, vLLM-MLX, Ollama, Turbo Fieldfare)]] - concept - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
+- [[Autonomous Cron Agent Persona (no narration)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Cron Daily Competitive Landscape Update]] - document - docker/bots/openclaw/config/cron/jobs.json
+- [[Dated Job-Log Snapshot Copy (optdataworkspacejob-logs)]] - concept - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Distributed Mac Inference Topic (exo, MLX Thunderbolt, prima.cpp, llama.cpp RPC)]] - concept - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Hermes Cron Jobs — Reference & Recreation Guide]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[How to recreate a job]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[JOBS-REFERENCE]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Job index]] - document - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Minimal GitHub API Polling (2 calls, last 1-2 comments only)]] - rationale - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[MoE Expert SSD Offload  Streaming Technique]] - concept - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Pre-Written Dated Report Header (agent must not compute the date)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Prompt Newsletter — Chat Front-Ends & Search Infra]] - document - docker/config/hermes/cron/prompts/newsletter-chat-front-ends-search-infra.txt
+- [[Prompt Newsletter — Coding-Agent CLIs]] - document - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Prompt Newsletter — Local Inference Engines]] - document - docker/config/hermes/cron/prompts/newsletter-local-inference-engines.txt
+- [[Prompt Newsletter — Mac Clustering]] - document - docker/config/hermes/cron/prompts/newsletter-mac-clustering.txt
+- [[Prompt Newsletter — MoE Streaming & SSD Offload]] - document - docker/config/hermes/cron/prompts/newsletter-moe-streaming-ssd-offload.txt
+- [[Prompt Newsletter — Model Version Tracker]] - document - docker/config/hermes/cron/prompts/newsletter-model-version-tracker.txt
+- [[Prompt Newsletter — Personal AI Assistants]] - document - docker/config/hermes/cron/prompts/newsletter-personal-ai-assistants.txt
+- [[Prompt Today in AI (12-Query Sweep)]] - document - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Prompt Turbo Fieldfare Fix Watch]] - document - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[Provider-Must-Be-Custom Rule]] - rationale - docker/config/hermes/cron/JOBS-REFERENCE.md
+- [[Search-Snippets-Only Rule (web_extractfetchbrowse unconfigured)]] - rationale - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[Strict Sequential 4-Query Search Protocol]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[TL;DR Cross-Query Synthesis Step]] - concept - docker/config/hermes/cron/prompts/today-in-ai.txt
+- [[Tracked Open-Weight Model Families (Qwen, DeepSeek, Gemma, gpt-oss, GLM)]] - concept - docker/config/hermes/cron/prompts/newsletter-model-version-tracker.txt
+- [[Tracked Personal Agent Platforms (OpenClaw, IronClaw, Hermes, Grok Bot)]] - concept - docker/config/hermes/cron/prompts/newsletter-personal-ai-assistants.txt
+- [[Turbo Fieldfare Issue 84 (decoder_consume malformed tool-call bug)]] - concept - docker/config/hermes/cron/prompts/turbo-fieldfare-fix-watch.txt
+- [[append_finding.py Finding-Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
+- [[append_trend_log.py Trend-Log Append Script]] - concept - docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
-- 1 edge to [[_COMMUNITY_Currently Unmitigable Residual Class]]
+- 5 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
+- 3 edges to [[_COMMUNITY_TestSpawnAuthorization]]
+- 2 edges to [[_COMMUNITY_Phase Review P0 — Core Pipeline Wiring]]
+- 1 edge to [[_COMMUNITY__get_gmail_app_password()]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-browserpackage.json]]
+- 1 edge to [[_COMMUNITY_sunday-upgrade]]
 
 ## Top bridge nodes
-- [[Five Previously-Unexercised Apply-Script Bugs]] - degree 4, connects to 1 community
-- [[OWASP Agentic AI (ASI) Coverage Map]] - degree 2, connects to 1 community
+- [[Hermes Cron Jobs Reference & Recreation Guide]] - degree 20, connects to 6 communities
+- [[Strict Sequential 4-Query Search Protocol]] - degree 12, connects to 1 community
+- [[Hermes Cron Jobs — Reference & Recreation Guide]] - degree 4, connects to 1 community
+- [[append_trend_log.py Trend-Log Append Script]] - degree 2, connects to 1 community
+- [[MoE Expert SSD Offload  Streaming Technique]] - degree 2, connects to 1 community

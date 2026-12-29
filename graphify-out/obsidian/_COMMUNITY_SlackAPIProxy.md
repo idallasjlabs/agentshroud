@@ -1,39 +1,25 @@
 ---
 type: community
-members: 26
+members: 12
 ---
 
 # SlackAPIProxy
 
-**Members:** 26 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-__init__()_153]] - code - gateway/proxy/slack_proxy.py
-- [[dot-__init__()_154]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-_call_slack_api()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-_intercept_connections_open()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-_is_owner_channel()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-consume_relay_token()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-get_stats()_12]] - code - gateway/proxy/slack_proxy.py
-- [[dot-handle_event()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-info_filter_redaction_count()]] - code - gateway/tests/test_slack_proxy_coverage.py
-- [[dot-invite_channel_member()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-kick_channel_member()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-provision_group_channel()]] - code - gateway/proxy/slack_proxy.py
-- [[dot-proxy_outbound()]] - code - gateway/proxy/slack_proxy.py
-- [[Create a Slack channel for a group. Returns channel_id or None on failure.…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Handle an inbound Slack event payload received via Socket Mode. Called by…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Intercept apps.connections.open rewrite the returned WSS URL to route the…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Invite a Slack user to a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
-- [[POST to httpsslack.comapimethod with the bot token.]] - rationale - gateway/proxy/slack_proxy.py
-- [[Pipeline result whose redaction-count attribute raises on access.]] - rationale - gateway/tests/test_slack_proxy_coverage.py
-- [[Pop and return the real WSS URL for a relay token (one-time use). Returns None…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Proxies bot Slack Web API calls through SecurityPipeline. Outbound flow (bot-…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Proxy a bot Slack Web API call through the security pipeline. For message-…]] - rationale - gateway/proxy/slack_proxy.py
-- [[Remove a Slack user from a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
-- [[Return True if channel is a DM with the configured owner. In Slack, DM channels…]] - rationale - gateway/proxy/slack_proxy.py
-- [[SlackAPIProxy]] - code - gateway/proxy/slack_proxy.py
-- [[_RaisingRedactionResult]] - code - gateway/tests/test_slack_proxy_coverage.py
+- [[.test_raw_web_search_json_collaborator_safe_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_search_json_owner_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_log_called_with_correct_params()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_no_egress_filter()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_web_search_query_truncation()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator chat raw web_search JSON produces a safe notice.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Owner chat raw web_search JSON produces 'Switch to tool-capable model' message.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Queries longer than 200 chars are truncated in the SOC log reason.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestWebSearchLog]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Tests for _trigger_web_search_log and raw web_search JSON outbound handling.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_trigger_web_search_log calls log_external_decision with Brave domain and query.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_trigger_web_search_log returns silently when egress_filter is None.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY__make_proxy_1]]
-- 2 edges to [[_COMMUNITY_dot-test_events_api_envelope_dispatches_handle_event]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_dot-_filter_outbound]]
+- 10 edges to [[_COMMUNITY_GroupRoleResolver]]
+- 2 edges to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[SlackAPIProxy]] - degree 21, connects to 5 communities
-- [[_RaisingRedactionResult]] - degree 5, connects to 1 community
-- [[dot-info_filter_redaction_count()]] - degree 3, connects to 1 community
+- [[TestWebSearchLog]] - degree 11, connects to 4 communities
+- [[.test_web_search_log_called_with_correct_params()]] - degree 4, connects to 1 community
+- [[.test_web_search_no_egress_filter()]] - degree 4, connects to 1 community
+- [[.test_web_search_query_truncation()]] - degree 4, connects to 1 community
+- [[.test_raw_web_search_json_owner_message()]] - degree 4, connects to 1 community

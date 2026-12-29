@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[Purpose_59]] - document - .agents/skills/icloud/README.md
-- [[Related Skills_23]] - document - .agents/skills/icloud/README.md
-- [[Usage_29]] - document - .agents/skills/icloud/README.md
-- [[iCloud Data Manager (ICLOUD)]] - document - .agents/skills/icloud/README.md
-- [[icloudREADME]] - document - .agents/skills/icloud/README.md
+- [[AgentShroud Module Inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[Original 33 Modules (v0.6.0)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[Pipeline Integration Points]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[module-inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
+- [[v0.7.0 New Modules (Tier 2+3 + Hardening)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Create PR with Pre-Flight Audit (CRPR) Skill
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Create PR with Pre-Flight Audit (CRPR) Skill]] - document - .agents/skills/i-crpr/SKILL.md
+- [[check_fail()]] - code - docker/scripts/health-check.sh
+- [[check_pass()]] - code - docker/scripts/health-check.sh
+- [[health-check.sh]] - code - docker/scripts/health-check.sh
+- [[health-check.sh script]] - code - docker/scripts/health-check.sh
 
 ## Live Query (requires Dataview plugin)
 

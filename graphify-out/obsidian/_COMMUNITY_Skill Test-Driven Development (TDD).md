@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Skill: Test-Driven Development (TDD)
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Anti-Patterns to Flag_1]] - document - .github/agents/i-tdd.agent.md
-- [[Core Discipline Red → Green → Refactor]] - document - .github/agents/i-tdd.agent.md
-- [[Glue Job Logic  →  test transformations outside Spark]] - document - .github/agents/i-tdd.agent.md
-- [[PostgreSQL  →  `SAVEPOINT` + `ROLLBACK`]] - document - .github/agents/i-tdd.agent.md
-- [[Python  Boto3  AWS  →  `moto`]] - document - .github/agents/i-tdd.agent.md
-- [[Role_3]] - document - .github/agents/i-tdd.agent.md
-- [[Rules_1]] - document - .github/agents/i-tdd.agent.md
-- [[Skill Test-Driven Development (TDD)]] - document - .github/agents/i-tdd.agent.md
-- [[Stack-Specific Testing Patterns]] - document - .github/agents/i-tdd.agent.md
-- [[Step Function Input Validation]] - document - .github/agents/i-tdd.agent.md
-- [[Test Structure]] - document - .github/agents/i-tdd.agent.md
-- [[Zabbix API  →  `unittest.mock`]] - document - .github/agents/i-tdd.agent.md
-- [[i-tdd.agent]] - document - .github/agents/i-tdd.agent.md
+- [[Configuration  Environment Variables_9]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Function Details_15]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Key Classes  Functions_18]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Purpose_25]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Related_27]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Responsibilities_20]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[SSRF Detection Coverage]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[URLAnalyzer._check_base64(parsed, result)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[URLAnalyzer._is_private_ip(ip_str)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[URLAnalyzer._is_ssrf(hostname)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[URLAnalyzer.analyze(url)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[URLAnalyzer.analyze_and_pin(url)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[url_analyzer.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[url_analyzer.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 
 ## Live Query (requires Dataview plugin)
 

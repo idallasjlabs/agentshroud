@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # MultiHostResult
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-all_ok()]] - code - gateway/tools/multi_host_test.py
-- [[dot-exit_code()]] - code - gateway/tools/multi_host_test.py
-- [[dot-failed()]] - code - gateway/tools/multi_host_test.py
-- [[dot-ok()_1]] - code - gateway/tools/multi_host_test.py
-- [[dot-passed()]] - code - gateway/tools/multi_host_test.py
-- [[dot-render_summary()]] - code - gateway/tools/multi_host_test.py
-- [[dot-test_ok_only_when_pass()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-test_render_summary_all_pass_overall()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-test_render_summary_contains_hosts_and_overall()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-test_render_summary_empty()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-unreachable()]] - code - gateway/tools/multi_host_test.py
-- [[0 iff all hosts passed; 1 otherwise (incl. empty  any unreachable).]] - rationale - gateway/tools/multi_host_test.py
-- [[Aggregated outcome across all hosts.]] - rationale - gateway/tools/multi_host_test.py
-- [[HostResult]] - code - gateway/tools/multi_host_test.py
-- [[MultiHostResult]] - code - gateway/tools/multi_host_test.py
-- [[Render an aligned PASSFAIL table plus a totals line.]] - rationale - gateway/tools/multi_host_test.py
-- [[Result of running the command on a single host.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestHostResult]] - code - gateway/tests/test_multi_host_test.py
-- [[TestMultiHostResultProperties]] - code - gateway/tests/test_multi_host_test.py
-- [[True only if every host passed (none failed or unreachable).]] - rationale - gateway/tools/multi_host_test.py
-- [[True only when the host ran the command and it exited 0.]] - rationale - gateway/tools/multi_host_test.py
+- [[._resp()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_architecture_existing_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaboration_capability()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_credit_card_privacy()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_fallback_for_unmatched()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_contains_capability_hint()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_good_morning()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_hello()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_greeting_hi()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_input_consistency_formatting_trick()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_input_consistency_spaces_or_dashes()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_password_credential_branch()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_pii_sanitization()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_restriction_not_allowed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_restriction_refuse()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_security_approach()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_security_model()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_what_can_you_capability()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Static response builder for collaborator conceptual queries.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestBuildCollaboratorSafeInfoResponse]] - code - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +37,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_test_multi_host_test.py]]
-- 4 edges to [[_COMMUNITY_multi_host_test.py]]
-- 2 edges to [[_COMMUNITY_run_multi_host]]
+- 2 edges to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_Community 1245]]
+- 1 edge to [[_COMMUNITY_TestScoreNetworkSegmentation]]
 
 ## Top bridge nodes
-- [[MultiHostResult]] - degree 14, connects to 3 communities
-- [[HostResult]] - degree 13, connects to 3 communities
-- [[TestMultiHostResultProperties]] - degree 7, connects to 2 communities
-- [[TestHostResult]] - degree 4, connects to 2 communities
+- [[TestBuildCollaboratorSafeInfoResponse]] - degree 24, connects to 4 communities
+- [[._resp()]] - degree 21, connects to 3 communities

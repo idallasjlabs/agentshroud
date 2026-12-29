@@ -1,25 +1,33 @@
 ---
 type: community
-members: 12
+members: 20
 ---
 
 # Dockerfile — Gateway
 
-**Members:** 12 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Build Stages]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Dockerfile — Gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Dockerfile.gateway vault note]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Dockerfile.gateway]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Environment Variables Set]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Image Labels (OCI)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Pre-installed Tools]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Related Notes_5]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Runtime Command]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Security Hardening]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Stage 1 Builder (`python3.13-slim AS builder`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
-- [[Stage 2 Runtime (`python3.13-slim`)]] - document - docs/vault/03 - Configuration/Dockerfile.gateway.md
+- [[AgentShroud Blue — 1583f0]] - concept - branding/QUICK-REFERENCE.md
+- [[AgentShroud Brand Guidelines]] - document - branding/README.md
+- [[AgentShroud Email Banner (600x150)]] - image - branding/email/email-banner-600x150.png
+- [[AgentShroud Logo — Dark Background Variant]] - image - branding/agentshroud-logo-dark-bg.png
+- [[AgentShroud MerchandiseStationery Mockup]] - image - branding/agentshroud-mockup.png
+- [[AgentShroud Primary Logo]] - image - branding/logo.png
+- [[Available Formats]] - document - branding/README.md
+- [[Brand Colors]] - document - branding/README.md
+- [[Color Palette]] - document - branding/README.md
+- [[Directory Structure]] - document - branding/README.md
+- [[Do's]] - document - branding/README.md
+- [[Don'ts]] - document - branding/README.md
+- [[File Formats]] - document - branding/README.md
+- [[Logo Usage]] - document - branding/README.md
+- [[Logos]] - document - branding/README.md
+- [[Need Help]] - document - branding/README.md
+- [[Primary Color]] - document - branding/README.md
+- [[README]] - document - branding/README.md
+- [[Typography]] - document - branding/README.md
+- [[Usage Guidelines]] - document - branding/README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +35,3 @@ members: 12
 TABLE source_file, type FROM #community/Dockerfile__Gateway
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_All Environment Variables]]
-
-## Top bridge nodes
-- [[Dockerfile — Gateway]] - degree 9, connects to 1 community

@@ -1,45 +1,26 @@
 ---
 type: community
-members: 32
+members: 13
 ---
 
 # The 8D Investigation Process
 
-**Members:** 32 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[8D Root Cause Analysis — Data-Driven Control System Investigation]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Agent Interaction Protocol]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Architecture Context]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Confidence Scoring_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Critical Rules]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D0 — Planning & Scoping]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D1 — Team & Expertise Identification]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D2 — Problem Description (Data Collection & Characterization)]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D3 — Interim Containment Assessment]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D4 — Root Cause Analysis (Correlated Event Detection)]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D5 — Permanent Corrective Action Definition]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D6 — Implementation Verification]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D7 — Systemic Prevention]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[D8 — Documentation & Recognition]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Device Hierarchy_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[How to Collaborate with the AWS Agent]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[How to Interact with the Human Investigator]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Input Requirements_48]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Knowledge Base Schema_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Learning System (Continuous Improvement)_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Overview_23]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Pattern Matching for New Incidents_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Step 1 Collect the Error Event Data]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Step 2 Collect ALL Data in the Time Window]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Step 3 Collect Alarms and Events]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Step 4 Build the IS  IS NOT Matrix]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Step 5 Establish Baseline]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[The 8D Investigation Process]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[What to Extract_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[Why This Matters_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[XML Configuration File Parsing_1]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[hermesskillsi-eightdSKILL]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[Test auth dependency with invalid auth scheme]] - rationale - gateway/tests/test_auth.py
+- [[Test auth dependency with missing Authorization header]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter allows requests under limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter blocks requests over limit]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter cleans up old requests]] - rationale - gateway/tests/test_auth.py
+- [[Test rate limiter tracks clients separately]] - rationale - gateway/tests/test_auth.py
+- [[test_auth.py]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_invalid_scheme()]] - code - gateway/tests/test_auth.py
+- [[test_auth_dependency_missing_header()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_allows_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_blocks_excess_requests()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_separate_clients()]] - code - gateway/tests/test_auth.py
+- [[test_rate_limiter_window_cleanup()]] - code - gateway/tests/test_auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,3 +28,15 @@ members: 32
 TABLE source_file, type FROM #community/The_8D_Investigation_Process
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_test_dashboard.py]]
+- 4 edges to [[_COMMUNITY_Any]]
+- 3 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+
+## Top bridge nodes
+- [[test_auth.py]] - degree 11, connects to 2 communities
+- [[test_rate_limiter_allows_requests()]] - degree 3, connects to 1 community
+- [[test_rate_limiter_blocks_excess_requests()]] - degree 3, connects to 1 community
+- [[test_rate_limiter_separate_clients()]] - degree 3, connects to 1 community
+- [[test_rate_limiter_window_cleanup()]] - degree 3, connects to 1 community

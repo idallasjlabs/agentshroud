@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Workflow: Survey → Draft → Inject → Confirm
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Re-injection Command (for reference)]] - document - .github/agents/i-session-prompt.agent.md
-- [[Role_2]] - document - .github/agents/i-session-prompt.agent.md
-- [[Rules]] - document - .github/agents/i-session-prompt.agent.md
-- [[Skill Session Prompt Generator (SESSION-PROMPT)]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 1 — Survey the Repo]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 2 — Answer Six Questions]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 3 — Write SESSION_PROMPT]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 4 — Write the File]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 5 — Inject into All Three LLMs]] - document - .github/agents/i-session-prompt.agent.md
-- [[Step 6 — Confirm]] - document - .github/agents/i-session-prompt.agent.md
-- [[Trigger]] - document - .github/agents/i-session-prompt.agent.md
-- [[Workflow Survey → Draft → Inject → Confirm]] - document - .github/agents/i-session-prompt.agent.md
-- [[i-session-prompt.agent]] - document - .github/agents/i-session-prompt.agent.md
+- [[1. ContextGuard NEVER BLOCKS (Severity HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[2. Regex-Only Detection (Severity MEDIUM-HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[3. No Cross-Turn Analysis (Severity HIGH)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[4. No Semantic Understanding (Severity MEDIUM)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Critical Findings]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Current Defenses (3 Layers)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 1 PromptGuard (11 regex patterns) — P0, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 2 ContextGuard (23 patterns + session tracking) — P1, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 3 ToolResultInjectionScanner (12 patterns) — P1, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Layer 4 PromptProtection (outbound) — P2, ACTIVE]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P0 — Ship Blockers]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P1 — High Value]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[P2 — Defense in Depth]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Prompt Injection Assessment — AgentShroud v0.7.0]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[Threat Matrix What Gets Through]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[prompt-injection-assessment-2026-02-25]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
+- [[v0.8.0 Recommendations (Priority Order)]] - document - docs/planning/reviews/prompt-injection-assessment-2026-02-25.md
 
 ## Live Query (requires Dataview plugin)
 

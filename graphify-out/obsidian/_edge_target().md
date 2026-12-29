@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 72"
+community: "test_soc_realtime_coverage.py"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/test_soc_realtime_coveragepy
 ---
 
 # _edge_target()
@@ -16,4 +16,4 @@ tags:
 - [[edge_unkill()]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

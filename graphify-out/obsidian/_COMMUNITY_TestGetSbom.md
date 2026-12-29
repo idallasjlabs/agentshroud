@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # TestGetSbom
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_invalid_json()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_missing_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_no_files()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_valid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestGetSbom_1]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_form_message()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form message should keep healthcheck SKILL.md text unchanged when sandbox hint i]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__w]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
+- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
 
 ## Top bridge nodes
-- [[TestGetSbom_1]] - degree 5, connects to 1 community
-- [[dot-test_invalid_json()]] - degree 2, connects to 1 community
-- [[dot-test_valid()]] - degree 2, connects to 1 community
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_form_message()]] - degree 4, connects to 1 community

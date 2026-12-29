@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # TestScoreIncidentResponse
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-test_five_with_soc_correlation_and_killswitch()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_four_with_soc_correlation()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_one_baseline_neither_running()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[dot-test_three_with_falco_and_wazuh()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[TestScoreIncidentResponse]] - code - gateway/tests/test_scorecard_scoring.py
+- [[Apply inline Markdown spans to plain text (no recursive nesting).]] - rationale - docker/bots/hermes/render_md_email.py
+- [[_esc()]] - code - docker/bots/hermes/render_md_email.py
+- [[_inline()]] - code - docker/bots/hermes/render_md_email.py
+- [[_render_table()]] - code - docker/bots/hermes/render_md_email.py
+- [[main()_3]] - code - docker/bots/hermes/render_md_email.py
+- [[render()]] - code - docker/bots/hermes/render_md_email.py
+- [[render_md_email.py]] - code - docker/bots/hermes/render_md_email.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
+- 1 edge to [[_COMMUNITY_StdioConnection]]
 
 ## Top bridge nodes
-- [[TestScoreIncidentResponse]] - degree 5, connects to 1 community
+- [[render()]] - degree 5, connects to 1 community

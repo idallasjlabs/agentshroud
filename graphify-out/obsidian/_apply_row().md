@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 39"
+community: "asyncio"
 location: "L1146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/asyncio
 ---
 
 # _apply_row()
@@ -19,4 +19,4 @@ tags:
 - [[apply_inventory()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/asyncio

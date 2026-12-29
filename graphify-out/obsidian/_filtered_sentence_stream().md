@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 93"
+community: "_make_proxy()"
 location: "L805"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/_make_proxy
 ---
 
 # _filtered_sentence_stream()
@@ -21,6 +21,5 @@ tags:
 - [[test_filtered_stream_sentinel_stripped_fails_safe_by_releasing_all()]] - `calls` [EXTRACTED]
 - [[test_filtered_stream_single_sentence_flushed_alone()]] - `calls` [EXTRACTED]
 - [[test_filtered_stream_windows_are_pairs_joined_by_sentinel()]] - `calls` [EXTRACTED]
-- [[test_forward_stream.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

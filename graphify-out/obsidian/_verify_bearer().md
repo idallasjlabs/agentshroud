@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # _verify_bearer()
@@ -18,6 +18,5 @@ tags:
 - [[Constant-time comparison against the gateway shared secret.]] - `rationale_for` [EXTRACTED]
 - [[_resolve_caller()]] - `calls` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

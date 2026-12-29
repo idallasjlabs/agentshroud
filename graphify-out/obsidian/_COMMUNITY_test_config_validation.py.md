@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # test_config_validation.py
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-test_approval_queue_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_file_exists()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_kill_switch_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_pii_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_ssh_requires_approval()]] - code - gateway/tests/test_config_validation.py
-- [[dot-test_tailscale_enabled()]] - code - gateway/tests/test_config_validation.py
-- [[TestAllExampleConfigsExist]] - code - gateway/tests/test_config_validation.py
-- [[TestRecommendedConfig]] - code - gateway/tests/test_config_validation.py
-- [[Verify all referenced example configs exist.]] - rationale - gateway/tests/test_config_validation.py
-- [[parametrize_7]] - code
-- [[recommended.env should balance security and usability.]] - rationale - gateway/tests/test_config_validation.py
-- [[test_config_validation.py]] - code - gateway/tests/test_config_validation.py
+- [[Configured Hosts_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Key Class `SSHProxy`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Purpose_14]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Related Notes_11]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Responsibilities_10]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Security Notes_5]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[`execute(host str, command str, session_id str) → SSHExecResult`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[ssh_proxy.py_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[ssh_proxy.py]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,15 +24,3 @@ members: 12
 TABLE source_file, type FROM #community/test_config_validationpy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_TestMinimalConfig]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_TestConfigValidation]]
-- 1 edge to [[_COMMUNITY_TestParanoidConfig]]
-- 1 edge to [[_COMMUNITY__DropInvalidHTTPRequestFilter]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-
-## Top bridge nodes
-- [[test_config_validation.py]] - degree 9, connects to 6 communities
-- [[TestRecommendedConfig]] - degree 8, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 848"
+community: "test_e2e.py"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/test_e2epy
 ---
 
 # _build_egress_live_snapshot()
@@ -21,6 +21,5 @@ tags:
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_report()]] - `calls` [EXTRACTED]
 - [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - `calls` [EXTRACTED]
-- [[test_dashboard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_848
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

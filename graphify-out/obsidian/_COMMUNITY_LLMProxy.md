@@ -1,143 +1,75 @@
 ---
 type: community
-members: 130
+members: 62
 ---
 
 # LLMProxy
 
-**Members:** 130 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[dot-__init__()_83]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_apply_filters()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_enforce_tool_acl()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_failover_request()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_filter_outbound()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_filter_outbound_streaming()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_filter_streaming_event()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_flatten_fieldflare_schema()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_forward_request()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_get_local_model()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_get_local_secondary_model()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_is_connect_error()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_is_local_oom()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_local_backend_headers()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_local_backend_unavailable_response()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_local_failover_base()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_local_secondary_failover_request()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_merge_object_schemas()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_normalize_local_model()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_record_failover_event()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_scan_inbound()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_scan_request_data()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_strip_fieldflare_unsupported_fields()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-_widen_optional_tool_param_types()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-get_stats()_7]] - code - gateway/proxy/llm_proxy.py
-- [[dot-proxy_messages()]] - code - gateway/proxy/llm_proxy.py
-- [[dot-proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
-- [[A Gemma model that is NOT Turbo Fieldflare's exact ID still falls through to…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Add 'null' as an accepted type for every non-required tool parameter, in place.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Any_25]] - code
-- [[Apply XML and credential filters to text.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Apply outbound text filters to known streaming response formats. Also enforces…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Attempt a cloud→local failover dispatch. Returns (status, headers, body) from…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Attempt a local→local-secondary failover when the primary local model hits OOM.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[BaseException_1]] - code
-- [[Build a structured 503 for an unreachable local backend. Logs one WARNING per…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Build provider-compatible timeout fallback message to avoid silent Telegram…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Fieldflare and other no-auth local backends are left untouched.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Filter buffered SSE-like streaming responses for XMLcredential leaks and…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Filter outbound LLM response for credential leaks and XML.]] - rationale - gateway/proxy/llm_proxy.py
-- [[For Ollama backend the colon is kept (Ollama expects it).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Forward request to the real LLM API provider. Retries up to 3 times on…]] - rationale - gateway/proxy/llm_proxy.py
-- [[If the model already uses dashes (LM Studio native ID), normalizing again is a…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Inject per-backend auth for local backends that require it. Unlike LM Studio …]] - rationale - gateway/proxy/llm_proxy.py
-- [[LLMProxy]] - code - gateway/proxy/llm_proxy.py
-- [[Non-coder Qwen3 models (e.g. the 14B base) keep the generic LM Studio route —…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Only the known stalemismatched alias is rewritten; anything else forwards as-…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Persist a failover event to the audit chain if wired.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Proxies LLM API calls (Anthropic, OpenAI, Google) through the security pipeline.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Proxy a streaming LLM API request, yielding SSE chunks as they arrive. Used…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Proxy an LLM API request. Returns (status_code, response_headers,…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Qwen3-Coder-30B-A3B (registered opt-in coding model, served via oMLX) must win…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Remove OpenAI request fields TurboFieldfare rejects with HTTP 400, in place.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Resolve the local backend for failover dispatch via LOCAL_MODEL_ROUTES.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Return True if the response indicates a local-model OOM or backend_unavailable.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Return the bare secondary local model name, or None if not configured. Reads…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Returns a copy — never mutates the caller's headers dict in place.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Rewrite a tool-parameter JSON schema into the subset Fieldflare's Gemma…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Scan Anthropic tool_use blocks; replace denied tools with a text error block.…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Scan inbound user message text for PII and injection.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Scan request data for PII and injection across different provider formats.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Send a single Telegram notice per cooldown window when failover activates.]] - rationale - gateway/proxy/llm_proxy.py
-- [[Single-branch unions unwrap, null-only unions are left alone, and a union…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[True for connection-level failures (refused  unreachable  reset). Unwraps…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Turbo Fieldflare's exact model ID must win over the generic 'gemma' LM Studio…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Union several object schemas into one (see _flatten_fieldflare_schema).…]] - rationale - gateway/proxy/llm_proxy.py
-- [[Workstream C — Full local-model parity for both bots. Tests that every cloud-…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_bytes_only()]] - code - gateway/proxy/llm_proxy.py
-- [[_is_connect_error matches connection-level failures only.]] - rationale - gateway/tests/test_llm_proxy.py
-- [[_is_local_oom detects 'out of memory' in error message string.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_is_local_oom handles raw non-JSON bodies from some backends.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_is_local_oom returns False for cloud 429 quota errors (different failover…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_is_local_oom returns False for non-OOM raw 500 bodies.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_is_local_oom returns False for successful responses.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_is_local_oom returns True for backend_unavailable 503 bodies.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_local_failover_base resolves correct backend for secondary model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[_op()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_read_error_body()]] - code - gateway/proxy/llm_proxy.py
-- [[_skill_manage_like_request()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[_stream()]] - code - gateway/proxy/llm_proxy.py
-- [[_urlopen_and_read()]] - code - gateway/proxy/llm_proxy.py
-- [[gemma-4-12b-it-4bit is NOT renamed — oMLX accepts it case-insensitively…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[mlx_lm backend colon is kept (no LM Studio dash convention).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[oMLX requires a bearer token, unlike LM Studiomlx_lmFieldflare.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[oMLX's DeepSeek-R1-0528-Qwen3-8B must win over the generic 'deepseek-r1' -…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[oMLX's gemma-4-12B-it-4bit must win over the generic 'gemma' LM Studio route,…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[oMLX's own v1models only recognizes the exact-cased, exact-suffixed ID…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[ollamaqwen314b → qwen3-14b for LM Studio backend.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_collapses_type_list_to_one_concrete_type_plus_null()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_degenerate_unions()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_drops_parallel_tool_calls_true_and_false()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_drops_reasoning_effort()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_inlines_allof_and_recurses_into_nested_nodes()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_is_noop_without_the_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_keeps_first_branch_of_scalar_union()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_keeps_null_branch_when_merging()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_keeps_two_branch_nullable_union_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_leaves_accepted_tool_choice_strings_alone()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_leaves_representable_tool_schemas_alone()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_merges_multi_branch_object_union_into_one_object()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_rewrites_named_tool_choice_object_to_auto()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_rewrites_required_tool_choice_to_auto()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_fieldflare_shim_tolerates_malformed_tool_entries()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_connect_error_classification()]] - code - gateway/tests/test_llm_proxy.py
-- [[test_is_local_oom_detects_backend_unavailable()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_detects_oom_in_error_message()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_handles_non_json_body()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_raw_body_false_on_normal_500()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_returns_false_for_200()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_is_local_oom_returns_false_for_quota_429()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_llm_proxy_local_parity.py]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_backend_headers_does_not_mutate_input()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_backend_headers_injects_bearer_token_for_omlx()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_backend_headers_no_auth_for_fieldflare()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_other_gemma_models_still_route_to_lmstudio()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_other_qwen3_models_still_route_to_lmstudio()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_routes_fieldflare_gemma_before_generic_gemma()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_routes_omlx_deepseek_r1_qwen3_8b()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_routes_omlx_gemma_before_generic_gemma()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_failover_base_routes_omlx_qwen3_coder_before_generic_qwen3()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_local_secondary_failover_base_routes_correctly()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_already_dashed_is_idempotent()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_lmstudio_replaces_colon_with_dash()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_mlxlm_keeps_colon()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_ollama_keeps_colon()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_deepseek_renamed_to_real_catalog_id()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_normalize_local_model_omlx_unknown_model_passes_through_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[agent=direct must route to _call_llm (fast path), not forward.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[agent=hermes must route to _call_agent (gateway forward), not _call_llm.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'set volume' updates the tracked level so a later query reports it —     prove]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A 'use Claude' override must survive a reconnect a later connection     with no]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A STOP arriving outside SPEAKING (e.g. the tap landed just as TTS ended)     mus]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'tell Hermes' must NOT reach any agent yet it only sets the     sticky a]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare 'use Claude' must NOT reach any agent the server updates the     sticky]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A bare LISTEN after a stale partial upload must NOT prepend old audio.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A device 'STOP' text frame during the TTS send phase must abort the     remainin]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A drop mid-upload must not force a full resend the next connection     sends 'L]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A resume cache older than the freshness window must not replay.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A wedged TTS synthesis (e.g. blocked voice-pack download — live incident     202]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Before any set, 'what is the volume' speaks the unknown-state reply and     stil]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build a MagicMock WebSocket for direct voice_endpoint() tests.      Frames are d]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Direct-path replies must start TTS synthesis on the first sentence     while the]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Empty STT result no LLM call, state goes directly to idle.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[If the socket dies during the TTS downlink, the NEXT connection must     receive]] - rationale - gateway/tests/test_voice_gateway.py
+- [[LISTEN offset with an expired cache must behave like a fresh LISTEN     (the d]] - rationale - gateway/tests/test_voice_gateway.py
+- [[LISTEN → binary PCM → END → STT → forwardstream → TTS → PCM + END → idle.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Minimal S16LE silence.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Regression a single-sentence reply still produces exactly one synthesize call.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Remote-diag {log...} frames arriving DURING the TTS send phase must be     lo]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Sentence-chunked TTS synthesize() is called once per sentence; all PCM arrives]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Set volume 80. What time is it' must apply the volume AND route the     remaini]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Tell Hermes to check my email.' must switch the agent AND route the     remainin]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Use Claude. What's on my calendar' must switch the model AND route     the rema]] - rationale - gateway/tests/test_voice_gateway.py
+- [[What's the volume' must NOT reach the agent after a prior set the     server s]] - rationale - gateway/tests/test_voice_gateway.py
+- [[When split_for_speech returns multiple sentences, the pipelined TTS loop must]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_mock_ws()]] - code - gateway/tests/test_voice_gateway.py
+- [[_pcm_bytes()]] - code - gateway/tests/test_voice_gateway.py
+- [[set volume X%' must NOT reach the agent the server sends a     {cmdset_volu]] - rationale - gateway/tests/test_voice_gateway.py
+- [[test_bare_listen_starts_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_resumes_partial_upload()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_listen_offset_with_stale_cache_degrades_to_fresh()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_switch_overrides_persist_across_reconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_after_mid_stream_disconnect()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_tts_resume_stale_cache_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_device_log_during_speaking_still_recorded()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_calls_call_llm()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_direct_agent_streams_tts_before_full_reply()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_empty_transcript_goes_idle()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_full_utterance_state_sequence()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hermes_agent_calls_call_agent()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_hung_tts_synthesis_still_returns_idle()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_one_sentence_reply_unchanged()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_set_then_query_reports_the_set_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stale_stop_when_idle_is_ignored()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_stop_during_speaking_aborts_tts()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tell_agent_command_with_chained_instruction()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_tts_pipeline_sends_all_sentences()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_confirms_with_model_name()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_local_command_reflects_live_voice_model()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_use_model_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_command_with_chained_question()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_intercepted_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_volume_query_unknown_state_intercepted()]] - code - gateway/tests/test_voice_gateway.py
+- [[use local' must confirm with and display whatever _VOICE_MODEL     currently is,]] - rationale - gateway/tests/test_voice_gateway.py
+- [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with     the actu]] - rationale - gateway/tests/test_voice_gateway.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -147,26 +79,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY__make_proxy_2]]
-- 27 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 12 edges to [[_COMMUNITY_dot-_suppress_qwen3_thinking]]
-- 11 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-- 6 edges to [[_COMMUNITY_ResourceGuard]]
-- 6 edges to [[_COMMUNITY_test_gemini_openai_translator.py]]
-- 5 edges to [[_COMMUNITY_is_quota_exhausted]]
-- 4 edges to [[_COMMUNITY_LLMProxy.proxy_messages (non-streaming)]]
-- 3 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
-- 3 edges to [[_COMMUNITY_test_proxy_gemini_translation_failure_falls_through_gracefully]]
-- 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_is_overloaded]]
-- 1 edge to [[_COMMUNITY__FakeStreamClient]]
-- 1 edge to [[_COMMUNITY__FakeStreamResponse]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
+- 31 edges to [[_COMMUNITY_ModeRequest]]
+- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 118, connects to 8 communities
-- [[test_llm_proxy_local_parity.py]] - degree 84, connects to 6 communities
-- [[dot-proxy_messages()]] - degree 29, connects to 5 communities
-- [[_stream()]] - degree 15, connects to 5 communities
-- [[dot-_failover_request()]] - degree 13, connects to 2 communities
+- [[_mock_ws()]] - degree 25, connects to 2 communities
+- [[test_ws_stop_during_speaking_aborts_tts()]] - degree 5, connects to 2 communities
+- [[test_ws_empty_transcript_goes_idle()]] - degree 4, connects to 2 communities
+- [[_pcm_bytes()]] - degree 26, connects to 1 community
+- [[test_ws_direct_agent_streams_tts_before_full_reply()]] - degree 4, connects to 1 community

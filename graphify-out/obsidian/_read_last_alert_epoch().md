@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/crashwatch.sh"
 type: "code"
-community: "Community 1312"
+community: "TestWazuhSummary"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1312
+  - community/TestWazuhSummary
 ---
 
 # _read_last_alert_epoch()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[crashwatch.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1312
+#graphify/code #graphify/EXTRACTED #community/TestWazuhSummary

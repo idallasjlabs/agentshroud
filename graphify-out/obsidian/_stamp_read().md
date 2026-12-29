@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/security-scheduler.sh"
 type: "code"
-community: "Community 1507"
+community: "test_hermes_mcp_reconciliation.sh"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1507
+  - community/test_hermes_mcp_reconciliationsh
 ---
 
 # _stamp_read()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security-scheduler.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1507
+#graphify/code #graphify/EXTRACTED #community/test_hermes_mcp_reconciliationsh

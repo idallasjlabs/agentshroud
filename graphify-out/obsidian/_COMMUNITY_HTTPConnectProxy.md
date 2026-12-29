@@ -1,98 +1,70 @@
 ---
 type: community
-members: 85
+members: 57
 ---
 
 # HTTPConnectProxy
 
-**Members:** 85 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[dot-__init__()_205]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_21]] - code - gateway/tests/test_http_proxy.py
-- [[dot-close()_22]] - code - gateway/tests/test_http_proxy.py
-- [[dot-drain()_2]] - code - gateway/tests/test_http_proxy.py
-- [[dot-drain()_3]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_extra_info()_1]] - code - gateway/tests/test_http_proxy.py
-- [[dot-get_stats()_13]] - code - gateway/proxy/http_proxy.py
-- [[dot-start()_1]] - code - gateway/proxy/http_proxy.py
-- [[dot-stop()_10]] - code - gateway/proxy/http_proxy.py
-- [[dot-write()_2]] - code - gateway/tests/test_http_proxy.py
-- [[dot-write()_3]] - code - gateway/tests/test_http_proxy.py
-- [[Asyncio HTTP CONNECT proxy server. Intercepts CONNECT tunnel requests,…]] - rationale - gateway/proxy/http_proxy.py
-- [[CONNECT to a private IP is blocked by SSRF protection.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Create a StreamReader loaded with data and a mock StreamWriter.]] - rationale - gateway/tests/test_http_proxy.py
-- [[HTTPConnectProxy]] - code - gateway/proxy/http_proxy.py
-- [[HTTPConnectProxy ships with a populated default allowlist.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Minimal asyncio.StreamWriter mock that captures written bytes.]] - rationale - gateway/tests/test_http_proxy.py
-- [[None peer falls back to generic label without error.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Return proxy traffic statistics.]] - rationale - gateway/proxy/http_proxy.py
-- [[Second call for same IP uses cache; rDNS is only called once, fDNS never.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Start the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
-- [[Startup registry hit returns correct bot_id immediately.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Stop the CONNECT proxy server.]] - rationale - gateway/proxy/http_proxy.py
-- [[System bypass domains should be logged to the SOC decision history.]] - rationale - gateway/tests/test_http_proxy.py
-- [[System bypass domains should not error when egress_filter is None.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Tests for HTTPConnectProxy — CONNECT tunnel server on port 8181.]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP resolved via reverse-DNS to a known bot hostname → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP whose rDNS doesn't match any bot, and fDNS fails → generic label,…]] - rationale - gateway/tests/test_http_proxy.py
-- [[Unknown IP with no bot_hostnames registered → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[_DummyTargetWriter_1]] - code - gateway/tests/test_http_proxy.py
-- [[_MockWriter_1]] - code - gateway/tests/test_http_proxy.py
-- [[_fake_clamscan()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_1]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_2]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fake_clamscan()_3]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[_fdns()]] - code - gateway/tests/test_http_proxy.py
-- [[_make_stream()_1]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_3]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_4]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_5]] - code - gateway/tests/test_http_proxy.py
-- [[_open_conn()_6]] - code - gateway/tests/test_http_proxy.py
-- [[_rdns()]] - code - gateway/tests/test_http_proxy.py
-- [[api.telegram.org must NOT be a system bypass domain. Direct CONNECT tunnels to…]] - rationale - gateway/tests/test_http_proxy.py
-- [[asyncio_78]] - code
-- [[check_async()_63]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_64]] - code - gateway/tests/test_http_proxy.py
-- [[check_async()_65]] - code - gateway/tests/test_http_proxy.py
-- [[clamscan binary missing (sidecar down) - no exception, temp file removed.]] - rationale - gateway/tests/test_http_proxy_coverage.py
-- [[log_external_decision()_1]] - code - gateway/tests/test_http_proxy.py
-- [[rDNS fails; forward DNS resolves bot hostname to source IP → correct bot_id…]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS fails; forward DNS resolves to a DIFFERENT IP → generic label, cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS failure + fDNS failure → generic label, cached, no exception.]] - rationale - gateway/tests/test_http_proxy.py
-- [[rDNS returns non-matching hostname; forward DNS matches → correct bot_id cached.]] - rationale - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_cached_after_first_lookup()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_forward_dns_no_ip_match()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_known_ip()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_error()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_lazy_rdns_miss()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_none_peer()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_rdns_miss_forward_dns_hit()]] - code - gateway/tests/test_http_proxy.py
-- [[test_agent_id_for_peer_unknown_no_hostnames()]] - code - gateway/tests/test_http_proxy.py
-- [[test_blocked_domain_is_tracked_in_recent()]] - code - gateway/tests/test_http_proxy.py
-- [[test_clamav_scan_clean_records_nothing()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_infected_records_stats()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_unavailable_degrades_silently()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_clamav_scan_unlink_failure_swallowed()]] - code - gateway/tests/test_http_proxy_coverage.py
-- [[test_connect_blocked_domain_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_denied_by_egress_filter_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - code - gateway/tests/test_http_proxy.py
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - code - gateway/tests/test_http_proxy.py
-- [[test_default_allowed_domains_non_empty()]] - code - gateway/tests/test_http_proxy.py
-- [[test_http_proxy.py]] - code - gateway/tests/test_http_proxy.py
-- [[test_initial_stats_are_zero()]] - code - gateway/tests/test_http_proxy.py
-- [[test_malformed_request_line_returns_400()]] - code - gateway/tests/test_http_proxy.py
-- [[test_non_connect_method_returns_405()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_custom_web_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_default_web_proxy()]] - code - gateway/tests/test_http_proxy.py
-- [[test_proxy_created_with_egress_filter()]] - code - gateway/tests/test_http_proxy.py
-- [[test_ssrf_attempt_returns_403()]] - code - gateway/tests/test_http_proxy.py
-- [[test_stats_structure()]] - code - gateway/tests/test_http_proxy.py
-- [[test_system_bypass_domain_logs_external_decision()]] - code - gateway/tests/test_http_proxy.py
-- [[test_system_bypass_without_egress_filter()]] - code - gateway/tests/test_http_proxy.py
-- [[test_telegram_is_force_blocked_not_bypass()]] - code - gateway/tests/test_http_proxy.py
+- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[.matches_topic()]] - code - gateway/security/group_config.py
+- [[.normalise_topics()]] - code - gateway/security/group_config.py
+- [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
+- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[ProjectConfig]] - code - gateway/security/group_config.py
+- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
+- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
+- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
+- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
+- [[project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()]] - code - gateway/tests/test_collaborator_responses.py
+- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -102,16 +74,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_test_http_proxy_coverage.py]]
-- 22 edges to [[_COMMUNITY_WebProxy]]
-- 7 edges to [[_COMMUNITY_EgressFilter]]
-- 7 edges to [[_COMMUNITY_dot-_relay]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 17 edges to [[_COMMUNITY_ResourceGuard]]
+- 12 edges to [[_COMMUNITY_scanner_integration.py]]
+- 4 edges to [[_COMMUNITY_Security Module Inventory]]
+- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
 
 ## Top bridge nodes
-- [[HTTPConnectProxy]] - degree 84, connects to 6 communities
-- [[test_http_proxy.py]] - degree 41, connects to 2 communities
-- [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - degree 11, connects to 2 communities
-- [[test_connect_system_bypass_domain_skips_policy_checks()]] - degree 10, connects to 2 communities
-- [[test_connect_denied_by_egress_filter_returns_403()]] - degree 9, connects to 2 communities
+- [[ProjectConfig]] - degree 15, connects to 3 communities
+- [[._handle_addtogroup_command()]] - degree 7, connects to 2 communities
+- [[._handle_rmfromgroup_command()]] - degree 7, connects to 2 communities
+- [[collaborator_responses.py]] - degree 12, connects to 1 community
+- [[TestConstantMessages]] - degree 8, connects to 1 community

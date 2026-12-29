@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # egress_config.py
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_24]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Allowlist]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Default Denylist Categories]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig._matches_any_pattern(domain, patterns)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.from_environment()]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.get_effective_allowlist(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[EgressFilterConfig.is_denylisted(domain)]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Function Details_38]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Key Classes  Functions_41]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Purpose_174]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Related_45]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Responsibilities_45]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[Threat Model_20]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
-- [[egress_config.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_config.py.md
+- [[_RETRY_TEST()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_SPACE()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_bounce()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_enforce_for()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_guard_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_hc()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_head_check()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_lock_try()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_mk()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_render_build()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_up_says()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_ver_verdict()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[_wait_result()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[check()_11]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[hc_run()]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[test_colima_and_sdk_patch_fallback_resolution.sh]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
+- [[test_colima_and_sdk_patch_fallback_resolution.sh script]] - code - tests/startup_smoke/test_colima_and_sdk_patch_fallback_resolution.sh
 
 ## Live Query (requires Dataview plugin)
 

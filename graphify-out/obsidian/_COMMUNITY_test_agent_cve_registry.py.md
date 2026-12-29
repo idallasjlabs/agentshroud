@@ -1,99 +1,186 @@
 ---
 type: community
-members: 86
+members: 173
 ---
 
 # test_agent_cve_registry.py
 
-**Members:** 86 nodes
+**Members:** 173 nodes
 
 ## Members
-- [[A real CVE always came from a GHSA advisory, so cve_id implies ghsa_id.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[A single shared output path makes multi-agent coverage impossible.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[ASH-HERMES-001 through 014 came from a hand audit (7 app-level, 7 found in the…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[An agent with no version source must be refused, never verdicted. Emitting…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Any_48]] - code
-- [[Backward compatibility the default openclaw run must still exit 0.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[CRITICAL GUARD no entry `id` may look like a real CVE id. This is the load-…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[CompletedProcess_5]] - code
-- [[Coverage gaps must be loud and must fail an automated caller.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Every `id` must be a zero-padded ASH-OCLAW-NNN  ASH-HERMES-NNN ref.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Every registry must be reachable, not just openclaw.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Freshly-synced advisories must never arrive pre-marked as mitigated — that…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Hermes has no NATIVE GHSA advisory feed (nousresearchhermes-agent publishes…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Import the triage script by path. It must be registered in sys.modules before…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Return a summary of the advisory registry for the specified agent. Counts are…]] - rationale - gateway/security/agent_cve_registry.py
-- [[Same integrity guard as test_no_entry_id_looks_like_a_cve, extended to the…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Synthetic ids are unique and numbered 1..N in list order for each agent.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Tests for gatewaysecurityagent_cve_registry.py — multi-agent advisory…]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[The first curated OpenClaw entry (Feishu media download) survives migration.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[The migration produced a real (non-zero) verified GHSA match set.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[_all_entries()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[_hermes_by_title()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[_load_triage_module()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[_run_triage()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[cve_id must be either None or a real-looking CVE id — never junk.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[get_agent_cve_summary()]] - code - gateway/security/agent_cve_registry.py
-- [[ghsacvepending counts must be internally consistent and honest.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[ghsa_id must be either None or a real-looking GHSA id.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[test_agent_cve_registries_contains_both()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_agent_cve_registries_objects_match_lists()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_agent_cve_registry.py]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_agent_cve_registry_alias_is_openclaw_list()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_agent_cve_registry_alias_nonempty()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_all_agents_flag_exists()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_all_agents_run_reports_untriaged_and_exits_nonzero()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_ash_ids_are_unique_and_stable_order()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_cve_id_field_only_holds_real_looking_cve_ids()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_default_single_agent_run_still_succeeds()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_default_summary_equals_openclaw_summary()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_default_summary_wrapped_agent_openclaw()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_empty_bot_id_raises_key_error()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_entry_with_cve_id_also_has_ghsa_id()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_every_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_every_security_tool_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_gap_reports_are_per_agent()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_ghsa_id_field_only_holds_real_looking_ghsa_ids()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_cvss_are_numeric()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_defense_layers_are_lists()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_required_titles_present()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_severities_valid()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_all_statuses_valid()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_audited_entries_are_never_dropped()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_auth_entries_use_gateway_auth_gate()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_by_severity_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_by_status_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_command_injection_high_severity()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_cve_registry_public_alias()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_summary_count_matches_registry()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_summary_cves_is_hermes_list()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_summary_keys()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_summary_wrapped_agent_is_hermes()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_symlink_entry_upstream_fix()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_verified_ids_are_never_fabricated()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_hermes_wechat_adapter_fully_mitigated()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_no_entry_id_looks_like_a_cve()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_no_security_tool_entry_id_looks_like_a_cve()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_all_cves_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_all_severities_valid()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_all_statuses_valid()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_by_severity_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_by_status_totals_match()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_first_entry_is_feishu_media_download()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_has_some_confident_ghsa_matches()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_match_counts_are_consistent()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_summary_count_matches_registry()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_summary_cves_is_openclaw_list()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_openclaw_summary_keys()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_security_tool_entries_ghsa_and_cve_ids_well_formed()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_security_tool_entries_have_required_fields()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_security_tool_entries_have_valid_status_and_severity()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_security_tool_entries_start_as_under_review_never_pre_claimed_mitigated()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_security_tool_registries_present_in_registries_dict()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_unknown_bot_id_raises_key_error()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_untriageable_agents_are_refused_not_guessed()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_wrapped_agent_constant_unchanged()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[.__init__()_81]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__post_init__()_3]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.__post_init__()_9]] - code - gateway/security/trust_manager.py
+- [[._missing_()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[._propagate()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[._shared_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.build_full_mesh()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.close()_10]] - code - gateway/security/trust_manager.py
+- [[.get_history()]] - code - gateway/security/trust_manager.py
+- [[.get_incidents()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.incident_count()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.peers_of()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.record_incident()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.register_peer()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.register_trust_manager()]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[.setup_method()_28]] - code - gateway/tests/test_security_hardening.py
+- [[.teardown_method()_6]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_allowed_basic()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_denied_high_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_action_unknown_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_adding_a_fourth_bot_extends_the_mesh_to_everyone()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_basic_can_read()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_bot_without_registered_trust_manager_is_skipped()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_critical_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_custom_points()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_config()_8]] - code - gateway/tests/test_trust_manager.py
+- [[.test_default_policy_is_sane()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_demotion_on_violations()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_empty_bot_list_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_empty_ledger_has_no_incidents()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_event_type_validation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_every_bot_shares_the_same_trust_manager()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_failure_decreases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_failure_decreases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_fraction_above_one_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_from_string()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_incidents_by_source()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_incidents_with_limit()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_get_trust()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_registered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_get_trust_unknown()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_get_trust_unregistered()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_high_severity_propagates_full_fraction()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_history()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_history_empty_for_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_history_recorded()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_incident_limit_retained()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_on_one_bot_propagates_to_all_mesh_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incident_record_fields()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_incidents_are_recorded()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_invalid_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_low_severity_not_propagated()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_medium_severity_propagates_to_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_no_self_propagation()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_non_string_returns_none()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_ordering()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_persistence_across_instances()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_promotion_on_threshold()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_propagated_to_is_empty_for_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_limited_to_max_depth()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_propagation_registers_unregistered_peer_agent()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_rate_limiting_prevents_rapid_escalation()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_agent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_register_idempotent()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_new_agent()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_register_peer()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_register_peer_is_bidirectional_by_default()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_score_floor_at_zero()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_score_never_negative()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_single_bot_has_no_peers_and_does_not_raise()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_sqlite_persistence()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_success_increases_score()_1]] - code - gateway/tests/test_trust_manager.py
+- [[.test_three_bots_form_a_full_mesh()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_thresholds_populated()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_trust_escalation_attack()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_level_enforcement()]] - code - gateway/tests/test_security_audit.py
+- [[.test_trust_level_ordering()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_trust_level_progression()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_trust_recovery()]] - code - gateway/tests/test_security_audit.py
+- [[.test_two_bots_are_mutual_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_unregistered_bot_has_no_peers()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_unregistered_denied()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_untrusted_limited()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_violation_large_decrease()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_violation_severe_penalty()]] - code - gateway/tests/test_trust_manager.py
+- [[.test_zero_decay_fraction_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.test_zero_max_depth_rejected()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[.vouch_for_agent()]] - code - gateway/security/trust_manager.py
+- [[A single cross-bot incident recorded in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Agent should be demoted on violations.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Agent should be promoted when score crosses threshold.]] - rationale - gateway/tests/test_trust_manager.py
+- [[An incident on openclaw should not re-apply to openclaw via the ledger.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Attach a TrustManager instance to a bot name.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[BotIncidentSeverity]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[Build a ledger where every bot in bot_ids is a mutual peer of         every ot]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Config with strict thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Configuration for how incidents decay peer trust scores.      Attributes]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Create a temporary trust database.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Create a trust manager with temp DB.]] - rationale - gateway/tests/test_trust_manager.py
+- [[CrossBotTrustLedger]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[CrossBotTrustLedger_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Default propagation policy.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Depth-2 propagation A → B → C but NOT C → D when max_depth=2.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[End-to-end a real incident on bot A decays trust on bots B and C         in a 3]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Get trust history for an agent.]] - rationale - gateway/security/trust_manager.py
+- [[IncidentRecord]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[Log an incident and propagate trust decay to registered peers.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Low-trust agents should be blocked from high-risk actions.]] - rationale - gateway/tests/test_security_audit.py
+- [[Manage progressive trust for agents.]] - rationale - gateway/security/trust_manager.py
+- [[Ordered severity levels for cross-bot incidents.      Values map to IEC 62443 SL]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Owner vouches for an agent, unlocking VERIFIEDFULL promotion.]] - rationale - gateway/security/trust_manager.py
+- [[Peer agent not registered in TrustManager should be auto-registered.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Propagation to a peer with no registered TrustManager must not raise.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Rapid successes should be capped by rate limiting.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Recursive BFS propagation up to max_propagation_depth hops.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Register bot_b as a peer of bot_a.          Args             bot_a Source bot]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return incidents, optionally filtered by source bot.          Args]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return the number of incidents currently in the ledger.]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Return the registered peers for bot_name (empty list if none).]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Score should not go below 0.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Shared trust decay channel for multi-bot deployments.      Usage          ledg]] - rationale - gateway/security/cross_bot_trust_ledger.py
+- [[Test agent registration and initial trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test configuration options.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test earning and losing trust.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test that actions are gated by trust level.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust history tracking.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust level hierarchy and thresholds.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Test trust survives restart.]] - rationale - gateway/tests/test_trust_manager.py
+- [[TestActionGating]] - code - gateway/tests/test_trust_manager.py
+- [[TestAgentRegistration]] - code - gateway/tests/test_trust_manager.py
+- [[TestBotIncidentSeverity]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestBuildFullMesh]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestConfig]] - code - gateway/tests/test_trust_manager.py
+- [[TestCrossBotTrustLedgerConstruction]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestGetIncidentsLimit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestHistory]] - code - gateway/tests/test_trust_manager.py
+- [[TestIncidentAudit]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestIncidentPropagation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestPersistence_2]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustDecayPolicyValidation]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TestTrustLevels_1]] - code - gateway/tests/test_trust_manager.py
+- [[TestTrustManager]] - code - gateway/tests/test_security_hardening.py
+- [[TestTrustProgression]] - code - gateway/tests/test_trust_manager.py
+- [[The exact scenario the user asked for add a 4th bot and it just works.]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Trust manager starting at untrusted.]] - rationale - gateway/tests/test_trust_manager.py
+- [[Trust should recover after good behavior.]] - rationale - gateway/tests/test_security_audit.py
+- [[TrustConfig]] - code - gateway/security/trust_manager.py
+- [[TrustDecayPolicy]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[TrustDecayPolicy_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[TrustManager]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[TrustManager_1]] - code - gateway/security/trust_manager.py
+- [[TrustManager_3]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[Unknown event types should not inject SQL.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Verify you can't jump from UNTRUSTED to FULL in one step.]] - rationale - gateway/tests/test_security_hardening.py
+- [[build_full_mesh N-agent-scalable topology construction.      Adding a 3rd4thN]] - rationale - gateway/tests/test_cross_bot_trust_ledger.py
+- [[cross_bot_trust_ledger.py]] - code - gateway/security/cross_bot_trust_ledger.py
+- [[enhanced_queue.py]] - code - gateway/approval_queue/enhanced_queue.py
+- [[hermes_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[ledger()_1]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[manager()_4]] - code - gateway/tests/test_trust_manager.py
+- [[openclaw_tm()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[policy()]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[sanitizer.py]] - code - gateway/ingest_api/sanitizer.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[strict_config()_3]] - code - gateway/tests/test_trust_manager.py
+- [[strict_manager()]] - code - gateway/tests/test_trust_manager.py
+- [[test_cross_bot_trust_ledger.py]] - code - gateway/tests/test_cross_bot_trust_ledger.py
+- [[test_trust_manager.py]] - code - gateway/tests/test_trust_manager.py
+- [[trust_db()]] - code - gateway/tests/test_trust_manager.py
+- [[trust_manager()_2]] - code - gateway/tests/test_e2e_proxy.py
+- [[trust_manager.py]] - code - gateway/security/trust_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,10 +190,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_list_cve_agents]]
-- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
-- 1 edge to [[_COMMUNITY_socrouter.py]]
+- 50 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 47 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 46 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 27 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 17 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 10 edges to [[_COMMUNITY_SSHProxy]]
+- 8 edges to [[_COMMUNITY_IntelReportStore]]
+- 5 edges to [[_COMMUNITY_chatbotmain.py]]
+- 5 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 4 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
+- 4 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 3 edges to [[_COMMUNITY_FetchOutcome]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 2 edges to [[_COMMUNITY_WebhookReceiver]]
+- 2 edges to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 2 edges to [[_COMMUNITY_Community 1608]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_soc.js]]
+- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY__make_proxy()]]
+- 1 edge to [[_COMMUNITY_Skill Mindmap Architect (MM)]]
+- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 1 edge to [[_COMMUNITY_DelegationManager]]
+- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 1 edge to [[_COMMUNITY_test_security_integration.py]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 1 edge to [[_COMMUNITY_MCPServerConfig]]
+- 1 edge to [[_COMMUNITY_KeyRotationManager]]
+- 1 edge to [[_COMMUNITY_ProxyDashboard]]
+- 1 edge to [[_COMMUNITY_CollaboratorActivityTracker]]
 
 ## Top bridge nodes
-- [[get_agent_cve_summary()]] - degree 26, connects to 3 communities
-- [[test_agent_cve_registry.py]] - degree 68, connects to 1 community
+- [[TrustManager_1]] - degree 167, connects to 21 communities
+- [[state.py]] - degree 17, connects to 10 communities
+- [[TrustConfig]] - degree 94, connects to 9 communities
+- [[TestTrustManager]] - degree 35, connects to 7 communities
+- [[CrossBotTrustLedger]] - degree 36, connects to 2 communities

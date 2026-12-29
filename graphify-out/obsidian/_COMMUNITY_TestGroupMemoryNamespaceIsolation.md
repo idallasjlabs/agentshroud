@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # TestGroupMemoryNamespaceIsolation
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-test_group_a_write_invisible_from_group_b()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_group_b_write_invisible_from_group_a()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_group_id_uses_group_prefix_namespace()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_group_memory_physically_isolated()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_group_writes_are_independent_namespaces()]] - code - gateway/tests/test_group_isolation.py
-- [[Both groups store separate content with no cross-contamination.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content appended to group-A memory must not appear in group-B memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Content appended to group-B must not appear in group-A memory.]] - rationale - gateway/tests/test_group_isolation.py
-- [[TestGroupMemoryNamespaceIsolation]] - code - gateway/tests/test_group_isolation.py
-- [[Writes in group-A must not be readable from group-B.]] - rationale - gateway/tests/test_group_isolation.py
-- [[group-A and group-B memory files must be in separate directories.]] - rationale - gateway/tests/test_group_isolation.py
-- [[group-{chat_id} sessions must live under the 'groups' subdirectory.]] - rationale - gateway/tests/test_group_isolation.py
+- [[Boot Sequence (Numbered)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Common Startup Failures]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[First-Boot Notes]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Overview_16]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Related Notes_5]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Stage 1 Gateway Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Stage 2 Gateway Application Initialization (main.py lifespan)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Stage 3 Health Check]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Stage 4 Bot Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Stage 5 Fully Operational]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Startup Indicators]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Startup Sequence_1]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[Startup Sequence]] - document - docs/vault/01 - Architecture/Startup Sequence.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +28,3 @@ members: 12
 TABLE source_file, type FROM #community/TestGroupMemoryNamespaceIsolation
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_RBACConfig]]
-
-## Top bridge nodes
-- [[TestGroupMemoryNamespaceIsolation]] - degree 7, connects to 1 community

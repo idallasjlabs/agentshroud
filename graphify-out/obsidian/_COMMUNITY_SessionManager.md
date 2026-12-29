@@ -1,74 +1,160 @@
 ---
 type: community
-members: 61
+members: 147
 ---
 
 # SessionManager
 
-**Members:** 61 nodes
+**Members:** 147 nodes
 
 ## Members
-- [[dot-__init__()_162]] - code - gateway/security/session_security.py
-- [[dot-_fingerprint()]] - code - gateway/security/session_security.py
-- [[dot-cleanup_expired()_2]] - code - gateway/security/session_security.py
-- [[dot-create_session()]] - code - gateway/security/session_security.py
-- [[dot-destroy_session()]] - code - gateway/security/session_security.py
-- [[dot-generate_instruction_nonce()]] - code - gateway/security/session_security.py
-- [[dot-manager()_1]] - code - gateway/tests/test_session_security.py
-- [[dot-register_event_source()]] - code - gateway/security/session_security.py
-- [[dot-rotate_session()]] - code - gateway/security/session_security.py
-- [[dot-test_cleanup_expired()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_create_session()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_destroy_session()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_different_ips_not_rate_limited()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_expired_session_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_nonce_expired_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_nonce_first_use_passes()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_nonce_generation_unique()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_nonce_replay_blocked()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_rate_limit_exceeded()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_rate_limit_resets_after_window()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_rotate_session()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_rotated_session_valid()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_session_bound_to_identity()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_session_id_is_cryptographically_random()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_unknown_event_source_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_unknown_session_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_unregistered_session_event_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_valid_event_source_accepted()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_valid_session_accepted()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_wrong_ip_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-test_wrong_user_agent_rejected()]] - code - gateway/tests/test_session_security.py
-- [[dot-validate_event()]] - code - gateway/security/session_security.py
-- [[dot-validate_nonce()]] - code - gateway/security/session_security.py
-- [[dot-validate_session()]] - code - gateway/security/session_security.py
-- [[A freshly generated nonce validates on first use.]] - rationale - gateway/tests/test_session_security.py
-- [[A nonce with a timestamp outside the 5-min window is rejected.]] - rationale - gateway/tests/test_session_security.py
-- [[Any_57]] - code
-- [[Each call generates a distinct nonce.]] - rationale - gateway/tests/test_session_security.py
-- [[EventInjectionError]] - code - gateway/security/session_security.py
-- [[Exception_18]] - code
-- [[Generate a single-use, time-bound nonce for an instruction. Format…]] - rationale - gateway/security/session_security.py
-- [[RateLimitExceeded]] - code - gateway/security/session_security.py
-- [[Replaying the same nonce is rejected.]] - rationale - gateway/tests/test_session_security.py
-- [[Return True if the nonce is valid (not replayed, within 5-min window). Side-…]] - rationale - gateway/security/session_security.py
-- [[Session Security Module - Secure session management for MCP gateway. Provides…]] - rationale - gateway/security/session_security.py
-- [[SessionBindingError]] - code - gateway/security/session_security.py
-- [[SessionError]] - code - gateway/security/session_security.py
-- [[SessionExpired]] - code - gateway/security/session_security.py
-- [[SessionManager]] - code - gateway/security/session_security.py
-- [[TestEventInjection]] - code - gateway/tests/test_session_security.py
-- [[TestInstructionNonce]] - code - gateway/tests/test_session_security.py
-- [[TestRateLimiting]] - code - gateway/tests/test_session_security.py
-- [[TestSessionCleanup]] - code - gateway/tests/test_session_security.py
-- [[TestSessionCreation]] - code - gateway/tests/test_session_security.py
-- [[TestSessionRotation]] - code - gateway/tests/test_session_security.py
-- [[TestSessionValidation]] - code - gateway/tests/test_session_security.py
-- [[Tests for session_security module. TDD Written before implementation.]] - rationale - gateway/tests/test_session_security.py
-- [[fixture_90]] - code
-- [[manager()_4]] - code - gateway/tests/test_session_security.py
-- [[session_security.py]] - code - gateway/security/session_security.py
-- [[test_session_security.py]] - code - gateway/tests/test_session_security.py
+- [[.__call__()_10]] - code - gateway/tests/test_edge_pipeline.py
+- [[.__init__()_71]] - code - gateway/security/audit_store.py
+- [[.__init__()_90]] - code - gateway/security/encoding_detector.py
+- [[.__init__()_169]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.__init__()_173]] - code - gateway/tests/test_edge_pipeline.py
+- [[.__init__()_174]] - code - gateway/tests/test_edge_pipeline.py
+- [[._check_encoded()]] - code - gateway/security/canary_tripwire.py
+- [[._check_plain()]] - code - gateway/security/canary_tripwire.py
+- [[._day()]] - code - gateway/tests/test_edge_pipeline.py
+- [[._get_latest_hash()]] - code - gateway/security/audit_store.py
+- [[._normalize()]] - code - gateway/security/canary_tripwire.py
+- [[._record()_1]] - code - gateway/security/canary_tripwire.py
+- [[._wire()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.analyze()_1]] - code - gateway/security/encoding_detector.py
+- [[.audit_store()]] - code - gateway/tests/test_audit_export.py
+- [[.audit_store()_1]] - code - gateway/tests/test_audit_export.py
+- [[.close()_8]] - code - gateway/security/audit_store.py
+- [[.decode_base64_segments()]] - code - gateway/security/encoding_detector.py
+- [[.decode_hex()]] - code - gateway/security/encoding_detector.py
+- [[.decode_rot13()]] - code - gateway/security/encoding_detector.py
+- [[.decode_url()]] - code - gateway/security/encoding_detector.py
+- [[.detection_count()]] - code - gateway/security/canary_tripwire.py
+- [[.get_recent_entries()]] - code - gateway/security/audit_store.py
+- [[.get_stats()_14]] - code - gateway/security/audit_store.py
+- [[.initialize()_3]] - code - gateway/security/audit_store.py
+- [[.log_event()]] - code - gateway/security/audit_store.py
+- [[.mint_access()]] - code - gateway/inbound_edge/edge_jwt.py
+- [[.query_events()]] - code - gateway/security/audit_store.py
+- [[.register_canary()]] - code - gateway/security/canary_tripwire.py
+- [[.replace_homoglyphs()]] - code - gateway/security/encoding_detector.py
+- [[.run()_11]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.run()_12]] - code - gateway/tests/test_edge_pipeline.py
+- [[.scan()_2]] - code - gateway/security/canary_tripwire.py
+- [[.scan_response()_1]] - code - gateway/security/canary_tripwire.py
+- [[.setup_method()_5]] - code - gateway/tests/test_encoding_detector.py
+- [[.strip_zero_width()]] - code - gateway/security/encoding_detector.py
+- [[.test_api_key_scrubbed()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_approved_write_executes_once()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_auth_denial_is_audited_and_counted()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_bad_ticket_does_not_execute()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_base64_detected()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_benign_read_call_dispatches()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_canary_blocks_and_suspends()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_concurrency_cap()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_config_disable_base64()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_daily_call_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_delegation_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_vault_write_budget_is_separate()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_gets_nothing()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_listing_is_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_each_write_needs_an_approval_ticket()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_empty_input()_1]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_encoded_injection_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_escalation_ladder()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_extra_argument_rejected()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_garbage_token()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_homoglyph_replaced()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_injection_in_arguments_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_killed_vendor_listing_is_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_lists_only_profile_tools()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_local_agent_tools_hidden_without_local_agent()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_migration_adds_bot_id_column()]] - code - gateway/tests/test_audit_export.py
+- [[.test_monitor_mode_logs_but_allows_injection()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_nested_encoding()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_oversized_response_denied()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_client_rate_limit()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_vendor_rate_limit_spans_clients()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_blocks_in_block_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_redacted_in_redact_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_plain_text_no_detection()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_principal_is_never_the_owner()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_rate_window_slides()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_reads_need_no_ticket()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_recent_call_carries_vendor_and_timestamp()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_record_has_fr9_fields()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_short_base64_not_flagged()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_successful_listing_writes_no_audit_row()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_tool_not_in_vendor_profile()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_traversal_and_bad_slug_denied_by_schema()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unknown_budget_fails_closed()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unknown_tool_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unverifiable_token_listing_is_audited_without_identity()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_url_encoding_detected()]] - code - gateway/tests/test_encoding_detector.py
+- [[.test_vault_tools_hidden_without_facade()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_denial_names_the_vendor()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_switch()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_write_without_approval_never_executes()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_writes_disabled_at_escalated()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_zero_width_stripped()]] - code - gateway/tests/test_encoding_detector.py
+- [[AuditStore_1]] - code - gateway/security/audit_store.py
+- [[Bridge result returned by scan_response() for pipeline compatibility.]] - rationale - gateway/security/canary_tripwire.py
+- [[CanaryResult_1]] - code - gateway/security/canary_tripwire.py
+- [[CanaryTripwire]] - code - gateway/security/canary_tripwire.py
+- [[Clock_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[Close the database connection._1]] - rationale - gateway/security/audit_store.py
+- [[Create audit store with test data.]] - rationale - gateway/tests/test_audit_export.py
+- [[Create in-memory audit store for testing.]] - rationale - gateway/tests/test_audit_export.py
+- [[Decode rot13-obfuscated injection payloads.          rot13 is self-inverse and a]] - rationale - gateway/security/encoding_detector.py
+- [[DecodedLayer]] - code - gateway/security/encoding_detector.py
+- [[Edge calls must not inherit the pipeline's owner exemption.]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[EdgeDeps]] - code - gateway/inbound_edge/call_pipeline.py
+- [[EncodingConfig]] - code - gateway/security/encoding_detector.py
+- [[EncodingDetector]] - code - gateway/security/encoding_detector.py
+- [[EncodingResult]] - code - gateway/security/encoding_detector.py
+- [[Facade_1]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[FakeFacade]] - code - gateway/tests/test_edge_pipeline.py
+- [[Get audit store statistics.]] - rationale - gateway/security/audit_store.py
+- [[Get the entry_hash of the most recent event for chain continuation.]] - rationale - gateway/security/audit_store.py
+- [[LockdownLevel_1]] - code - gateway/security/progressive_lockdown.py
+- [[Log a new audit event with hash chain integrity.          Args             bot_]] - rationale - gateway/security/audit_store.py
+- [[Mint and authoritatively verify edge access tokens (gateway only).]] - rationale - gateway/inbound_edge/edge_jwt.py
+- [[Open the database, create the schema, and run column migrations.          Initia]] - rationale - gateway/security/audit_store.py
+- [[Opening a pre-migration DB (no bot_id column) should auto-migrate.]] - rationale - gateway/tests/test_audit_export.py
+- [[Path_9]] - code - gateway/security/audit_store.py
+- [[Pipeline-compatible bridge scan response text and return TripwireResponse.]] - rationale - gateway/security/canary_tripwire.py
+- [[Query audit events with optional filters.          Args             bot_id Whe]] - rationale - gateway/security/audit_store.py
+- [[Register a new canary value at runtime for dynamic tripwire testing.]] - rationale - gateway/security/canary_tripwire.py
+- [[Return the most recent audit entries (alias for query_events with limit).]] - rationale - gateway/security/audit_store.py
+- [[SQLite-backed audit event store with tamper-evident hash chain.]] - rationale - gateway/security/audit_store.py
+- [[TestAuditRecord]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestCommandCenterStats]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestEncodingDetector]] - code - gateway/tests/test_encoding_detector.py
+- [[TestMonitorMode]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestObsidianVaultWrites]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
+- [[The check_rot13 config flag gates the rot13 layer.]] - rationale - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[The real ObsidianVault facade behind the real pipeline (fake REST API, no networ]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[TokenService]] - code - gateway/inbound_edge/edge_jwt.py
+- [[TripwireResponse]] - code - gateway/security/canary_tripwire.py
+- [[_pct()]] - code - gateway/tests/test_edge_benchmark.py
+- [[_profile()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[_text()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[_token()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[canary_tripwire.py]] - code - gateway/security/canary_tripwire.py
+- [[edge()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[encoding_detector.py]] - code - gateway/security/encoding_detector.py
+- [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
+- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
+- [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
+- [[test_encoding_detector.py]] - code - gateway/tests/test_encoding_detector.py
+- [[test_encoding_detector_rot13_can_be_disabled()]] - code - gateway/tests/test_ws_e_rt2_inbound_encoding.py
+- [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,14 +164,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_TestAuth]]
-- 2 edges to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 93 edges to [[_COMMUNITY_TestProcScans]]
+- 54 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 34 edges to [[_COMMUNITY_._run_and_read()]]
+- 34 edges to [[_COMMUNITY_.mcp.json]]
+- 21 edges to [[_COMMUNITY__t()]]
+- 19 edges to [[_COMMUNITY_test_ptt_state.c]]
+- 14 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 14 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 14 edges to [[_COMMUNITY_climain.py]]
+- 13 edges to [[_COMMUNITY_test_a2a_policy.py]]
+- 12 edges to [[_COMMUNITY__make_tm()]]
+- 11 edges to [[_COMMUNITY_main.rs]]
+- 11 edges to [[_COMMUNITY__w()]]
+- 8 edges to [[_COMMUNITY_MCPInspector]]
+- 6 edges to [[_COMMUNITY_MiddlewareManager]]
+- 6 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 3 edges to [[_COMMUNITY_soc.js]]
+- 3 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 3 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_Community 2909]]
+- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
+- 1 edge to [[_COMMUNITY_Skills by Category]]
+- 1 edge to [[_COMMUNITY_AgentRegistry]]
 
 ## Top bridge nodes
-- [[SessionManager]] - degree 26, connects to 3 communities
-- [[session_security.py]] - degree 10, connects to 3 communities
-- [[dot-create_session()]] - degree 5, connects to 1 community
-- [[dot-rotate_session()]] - degree 3, connects to 1 community
+- [[EncodingDetector]] - degree 60, connects to 10 communities
+- [[Facade_1]] - degree 24, connects to 10 communities
+- [[LockdownLevel_1]] - degree 57, connects to 9 communities
+- [[TestObsidianVaultWrites]] - degree 29, connects to 8 communities
+- [[TestToolListing]] - degree 28, connects to 8 communities

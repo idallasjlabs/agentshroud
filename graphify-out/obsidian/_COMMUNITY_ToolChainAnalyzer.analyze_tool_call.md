@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # ToolChainAnalyzer.analyze_tool_call
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ToolChainAnalyzer._calculate_risk_score]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._cleanup_old_sessions]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._detect_chain_patterns]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._matches_source_pattern]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer._trigger_alert]] - code - gateway/security/tool_chain_analyzer.py
-- [[ToolChainAnalyzer.analyze_tool_call]] - code - gateway/security/tool_chain_analyzer.py
+- [[Approval queue (notify Isaiah via Telegram, wait up to 1 hour)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Execute action via HTTP CONNECT proxy]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Isaiah decides (approved  rejected  timeout)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[LLM inference (OpenAI GPT-4o or Anthropic Claude)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[MCP Inspector (injection scan, PII scan, sensitive op scan)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Main agent (agentshroud_bot)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Response delivered to user]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Threat level (NONELOW, MEDIUM, HIGH)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[User sends message or cron fires]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
+- [[Write audit entry to ledger.db (SHA-256 hash only)]] - concept - docs/diagrams/images/diagram-14-logic-flow.svg
 
 ## Live Query (requires Dataview plugin)
 

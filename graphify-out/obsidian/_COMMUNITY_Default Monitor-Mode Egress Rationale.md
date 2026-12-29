@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Default Monitor-Mode Egress Rationale
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[AgentShroud Egress Control Configuration]] - document - examples/egress-config.yml
-- [[AgentShroud MCP Proxy Configuration]] - document - examples/mcp-config.yml
-- [[Default Monitor-Mode Egress Rationale]] - rationale - examples/egress-config.yml
-- [[Default-Allow Web Proxy Design Rationale]] - rationale - examples/web-proxy-config.yml
-- [[MCP Proxy Default-Allow Philosophy]] - rationale - examples/mcp-config.yml
+- [[i-security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
+- [[security-reviewer]] - document - docker/config/hermes/agents/i-security-reviewer.md
 
 ## Live Query (requires Dataview plugin)
 

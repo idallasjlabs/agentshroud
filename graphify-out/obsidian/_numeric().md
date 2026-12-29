@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 39"
+community: "asyncio"
 location: "L594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/asyncio
 ---
 
 # _numeric()
@@ -20,4 +20,4 @@ tags:
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 - [[v5.2.2'  'clamav-1.5.5' - '5.2.2'.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/asyncio

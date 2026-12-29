@@ -1,24 +1,14 @@
 ---
 type: community
-members: 11
+members: 1
 ---
 
 # run-standalone.sh
 
-**Members:** 11 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[_dashboard_auth_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_dashboard_host_default()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_feedbin_env_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_secret_mount_args()]] - code - docker/bots/hermes/run-standalone.sh
-- [[_wait_for_gateway_healthy()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_down()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_logs()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_status()]] - code - docker/bots/hermes/run-standalone.sh
-- [[cmd_up()]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh]] - code - docker/bots/hermes/run-standalone.sh
-- [[run-standalone.sh script]] - code - docker/bots/hermes/run-standalone.sh
+- [[browser-extension package.json (Jest test harness)]] - code - browser-extension/package.json
 
 ## Live Query (requires Dataview plugin)
 

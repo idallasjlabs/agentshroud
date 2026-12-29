@@ -1,26 +1,39 @@
 ---
 type: community
-members: 13
+members: 26
 ---
 
 # TestAlertDispatcher
 
-**Members:** 13 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[dot-_make_dispatcher()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_cleanup_seen()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_dedup()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_get_stats()_2]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_medium_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_notify_failure()]] - code - gateway/tests/test_security_toolchain.py
-- [[dot-test_rate_limiting()]] - code - gateway/tests/test_security_toolchain.py
-- [[TestAlertDispatcher]] - code - gateway/tests/test_security_toolchain.py
+- [[A]] - document - docs/project/glossary.md
+- [[AgentShroud Project Terminology]] - document - docs/project/glossary.md
+- [[B]] - document - docs/project/glossary.md
+- [[C]] - document - docs/project/glossary.md
+- [[D]] - document - docs/project/glossary.md
+- [[E]] - document - docs/project/glossary.md
+- [[F]] - document - docs/project/glossary.md
+- [[Glossary]] - document - docs/project/glossary.md
+- [[H]] - document - docs/project/glossary.md
+- [[I]] - document - docs/project/glossary.md
+- [[K]] - document - docs/project/glossary.md
+- [[M]] - document - docs/project/glossary.md
+- [[N]] - document - docs/project/glossary.md
+- [[O]] - document - docs/project/glossary.md
+- [[Operational Terms]] - document - docs/project/glossary.md
+- [[P]] - document - docs/project/glossary.md
+- [[R]] - document - docs/project/glossary.md
+- [[S]] - document - docs/project/glossary.md
+- [[Security Terms]] - document - docs/project/glossary.md
+- [[T_1]] - document - docs/project/glossary.md
+- [[Technical Abbreviations]] - document - docs/project/glossary.md
+- [[U]] - document - docs/project/glossary.md
+- [[V]] - document - docs/project/glossary.md
+- [[W]] - document - docs/project/glossary.md
+- [[Z]] - document - docs/project/glossary.md
+- [[glossary]] - document - docs/project/glossary.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +41,3 @@ members: 13
 TABLE source_file, type FROM #community/TestAlertDispatcher
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
-
-## Top bridge nodes
-- [[TestAlertDispatcher]] - degree 14, connects to 2 communities
-- [[dot-_make_dispatcher()]] - degree 13, connects to 1 community

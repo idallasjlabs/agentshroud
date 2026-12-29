@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 149"
+community: "triage-cve-mitigations.py"
 location: "L409"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/triage-cve-mitigationspy
 ---
 
 # _StubForwarder
 
 ## Connections
-- [[.__init__()_169]] - `method` [EXTRACTED]
+- [[.__init__()_166]] - `method` [EXTRACTED]
 - [[.forward()_4]] - `method` [EXTRACTED]
 - [[AuditChain]] - `uses` [INFERRED]
 - [[EgressFilter_1]] - `uses` [INFERRED]
@@ -35,4 +35,4 @@ tags:
 - [[test_webhook_outbound_block_withheld()]] - `calls` [EXTRACTED]
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/triage-cve-mitigationspy

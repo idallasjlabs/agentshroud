@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Output Sections (ALL required)
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Scope of Change]] - document - .agents/skills/i-pca/SKILL.md
-- [[2. What Changes and Why]] - document - .agents/skills/i-pca/SKILL.md
-- [[3. Scalability Gate]] - document - .agents/skills/i-pca/SKILL.md
-- [[4. Blast Radius]] - document - .agents/skills/i-pca/SKILL.md
-- [[5. Known Limits and Assumptions]] - document - .agents/skills/i-pca/SKILL.md
-- [[6. Alternatives Considered]] - document - .agents/skills/i-pca/SKILL.md
-- [[7. Open Questions]] - document - .agents/skills/i-pca/SKILL.md
-- [[8. Verification Plan]] - document - .agents/skills/i-pca/SKILL.md
-- [[9. Current Production Status Reviewed]] - document - .agents/skills/i-pca/SKILL.md
-- [[Output Sections (ALL required)]] - document - .agents/skills/i-pca/SKILL.md
+- [[Environment Variables_14]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Function Details_41]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Invisible Characters Stripped]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Key Classes  Functions_44]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Mode Enforce vs Monitor_9]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Purpose_51]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Responsibilities_46]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Usage Context]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[detect_base64_payloads(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[input_normalizer.py_2]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[input_normalizer.py_1]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[normalize_input(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[strip_markdown_exfil(text)]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +30,3 @@ members: 10
 TABLE source_file, type FROM #community/Output_Sections_ALL_required
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 — 25-Domain Prompt Injection Defense Assessment & Roadmap]]
-- 1 edge to [[_COMMUNITY_Skill Pre-Change Analysis (PCA)]]
-
-## Top bridge nodes
-- [[Output Sections (ALL required)]] - degree 11, connects to 2 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "TestProcScans"
 location: "L114"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # _Denied
 
 ## Connections
-- [[.__init__()_10]] - `method` [EXTRACTED]
+- [[.__init__()_7]] - `method` [EXTRACTED]
 - [[._authenticate()]] - `calls` [EXTRACTED]
 - [[._check_limits()]] - `calls` [EXTRACTED]
 - [[.call_tool()]] - `calls` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[_write_budget()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/TestProcScans

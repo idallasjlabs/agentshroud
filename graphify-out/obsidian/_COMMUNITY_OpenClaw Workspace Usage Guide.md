@@ -8,46 +8,46 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[Advanced Direct Docker Commands]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Backup Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Backup and Restore]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Common Workflows]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Configuration_6]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Create Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Current Setup (Kept)]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Decision Summary]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Docker Volume Chosen Over Bind Mount]] - rationale - docs/architecture/WORKSPACE_DECISION.md
-- [[File Permissions]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Files Created]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Helper Script]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Integration with Bot]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Next Steps_4]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[OpenClaw Workspace Usage Guide]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Problem Container not running]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Problem File not found]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Problem Permission denied]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Quick Reference_2]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Recommended Structure]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Restore Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Summary_9]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Troubleshooting_8]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Using the Helper Script]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Via Skills]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Via Telegram_1]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[WORKSPACE_DECISION]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[WORKSPACE_USAGE]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[What is the Workspace]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Why Docker Volume vs Bind Mount]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Why This Matters for Read-Only Filesystem]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Workflow 1 Give Bot a File to Process]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workflow 2 Bot Creates Files for You]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workflow 3 Bot Takes Screenshots]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workflow 4 Bulk File Operations]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workflow 5 Interactive Editing]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workspace Configuration Decision]] - document - docs/architecture/WORKSPACE_DECISION.md
-- [[Workspace Organization Tips]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[Workspace Size]] - document - docs/architecture/WORKSPACE_USAGE.md
-- [[workspace.sh Helper Script]] - concept - docs/architecture/WORKSPACE_USAGE.md
+- [[Add a comment to an existing Jira issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[ArgumentParser]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Build (url, body, headers) for a POST to the gateway op-proxy.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Build the ADF (Atlassian Document Format) body for POST ...comment.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Build the REST v3 create-issue request body.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Create a Jira issue. Returns the new issue key (e.g. 'SCRUM-124').]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Fetch one secret field from the gateway op-proxy. Returns the value.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Issue one HTTP request and return (status_code, response_text).      HTTPError i]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Match a transition by its own name or its destination status name.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Move an issue to the named status (matched against available transitions).]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Parse argv, resolve credentials, dispatch the subcommand. Returns exit code.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 URL for creating an issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 add-comment URL for an arbitrary issue key.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[REST v3 transitions URL (GET to list, POST to apply) for an issue.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Resolve (token, email, cloud_id) via the gateway op-proxy plus a public     tena]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Resolve a site domain to its Atlassian cloud ID via the public,     unauthentica]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Return the HTTP Basic auth header value base64(emailtoken).]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[Unauthenticated site-to-cloud-ID discovery URL.]] - rationale - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_adf_doc()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_auth_headers()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_build_arg_parser()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_cloud_base_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[_http_request()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[add_comment()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_basic_auth_header()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_comment_payload()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_comment_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_create_issue_payload()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_issue_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_op_proxy_request()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_tenant_info_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[build_transitions_url()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[create_issue()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[fetch_credentials()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[fetch_op_secret()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[find_transition_id()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[jira_dev_ticket.py]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[resolve_cloud_id()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[run()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
+- [[transition_issue()]] - code - docker/config/hermes/workspace/jira_dev_ticket.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,31 +1,17 @@
 ---
 type: community
-members: 18
+members: 4
 ---
 
 # alert_dispatcher.py
 
-**Members:** 18 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Alert JSONL Format]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher._send_notification(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.cleanup_seen()]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.dispatch(alert)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[AlertDispatcher.get_digest(clear)]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Configuration_24]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Environment Variables_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Function Details_11]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Mode Enforce vs Monitor_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Module-Level Constants_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Purpose_132]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Related_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Responsibilities_16]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py_1]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[alert_dispatcher.py]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[SSH host connectivity status.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[TCP connect to port 22 to check if host is reachable.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[_check_host()]] - code - gateway/web/dashboard_endpoints.py
+- [[ssh_hosts()_1]] - code - gateway/web/dashboard_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +21,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 2 edges to [[_COMMUNITY_hermesSOUL]]
+- 1 edge to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_postmortem]]
 
 ## Top bridge nodes
-- [[alert_dispatcher.py]] - degree 2, connects to 1 community
+- [[_check_host()]] - degree 4, connects to 2 communities
+- [[ssh_hosts()_1]] - degree 4, connects to 2 communities

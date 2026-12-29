@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Integration tests for the full gateway stack]] - rationale - gateway/tests/test_integration.py
-- [[Test forward endpoint rejects requests without auth]] - rationale - gateway/tests/test_integration.py
-- [[Test forward endpoint with proper authentication]] - rationale - gateway/tests/test_integration.py
-- [[Test WebSocket authentication flow]] - rationale - gateway/tests/test_integration.py
-- [[Test ledger query endpoint]] - rationale - gateway/tests/test_integration.py
-- [[Test that status endpoint works without authentication]] - rationale - gateway/tests/test_integration.py
-- [[asyncio_3]] - code
-- [[test_forward_with_auth()]] - code - gateway/tests/test_integration.py
-- [[test_forward_without_auth()]] - code - gateway/tests/test_integration.py
-- [[test_health_check_no_auth()]] - code - gateway/tests/test_integration.py
-- [[test_integration.py]] - code - gateway/tests/test_integration.py
-- [[test_ledger_query()]] - code - gateway/tests/test_integration.py
-- [[test_websocket_auth()]] - code - gateway/tests/test_integration.py
+- [[Configuration  Environment Variables_3]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Function Details_9]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Key Classes  Functions_12]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPProxyConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[MCPServerConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel Ordering]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[PermissionLevel comparison operators]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Purpose_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Related_20]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[Responsibilities_14]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
+- [[mcp_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_config.py.md
 
 ## Live Query (requires Dataview plugin)
 

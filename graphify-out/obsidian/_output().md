@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 72"
+community: "test_soc_realtime_coverage.py"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/test_soc_realtime_coveragepy
 ---
 
 # _output()
@@ -44,6 +44,5 @@ tags:
 - [[scan()]] - `calls` [EXTRACTED]
 - [[set_mode()]] - `calls` [EXTRACTED]
 - [[stop_service()]] - `calls` [EXTRACTED]
-- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

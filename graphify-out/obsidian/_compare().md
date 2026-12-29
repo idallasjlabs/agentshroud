@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check_benchmark_regression.py"
 type: "code"
-community: "Community 1349"
+community: "Socrates — Dialogue Architect"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1349
+  - community/Socrates__Dialogue_Architect
 ---
 
 # _compare()
@@ -15,4 +15,4 @@ tags:
 - [[check()]] - `calls` [EXTRACTED]
 - [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1349
+#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

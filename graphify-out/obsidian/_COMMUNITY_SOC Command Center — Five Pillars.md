@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # SOC Command Center — Five Pillars
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Collaborator System (multi-user agentic workspace)]] - concept - docs/agentshroud-knowledge.md
-- [[Dashboard Overview (request volume, security events, audit trail)]] - concept - docs/user-guide.md
-- [[Kill Switch (freezeshutdowndisconnect)]] - concept - docs/user-guide.md
-- [[OpenClaw — primary integration target agent]] - concept - docs/agentshroud-knowledge.md
-- [[SOC Command Center — Five Pillars]] - concept - docs/agentshroud-knowledge.md
+- [[Debug Mode]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Description_6]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL_1]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[LOG_LEVEL]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Related Notes_34]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Set In_2]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[Values_3]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
 
 ## Live Query (requires Dataview plugin)
 

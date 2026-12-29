@@ -1,37 +1,22 @@
 ---
 type: community
-members: 24
+members: 9
 ---
 
 # What You Must Do When Invoked
 
-**Members:** 24 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[graphify]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For --update and --cluster-only]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For graphify add and --watch]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For graphify query]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[For the commit hook and native CLAUDE.md integration]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Honesty Rules]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Interpreter guard for subcommands]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part A - Structural extraction for code files_1]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part B - Semantic extraction (parallel subagents)_1]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Part C - Merge AST + semantic into final extraction_1]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 0 - GitHub repos and multi-path merge (only if a URL or several paths)]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 1 - Ensure graphify is installed]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 2 - Detect files]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 2.5 - Video and audio (only if video files detected)]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 3 - Extract entities and relationships]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 4 - Build graph, cluster, analyze, generate outputs]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 5 - Label communities]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 6 - Generate Obsidian vault (opt-in) + HTML]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Step 9 - Save manifest, update cost tracker, clean up, and report]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Steps 6b-8 - Wiki, Neo4j, SVG, GraphML, MCP, benchmark (only on their flags)]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[Usage_109]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[What You Must Do When Invoked]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[What graphify is for]] - document - docker/config/hermes/skills/graphify/SKILL.md
-- [[hermesskillsgraphifySKILL]] - document - docker/config/hermes/skills/graphify/SKILL.md
+- [[Collaborator Testing]] - document - docs/security/security-inventory.md
+- [[Owner Testing]] - document - docs/security/security-inventory.md
+- [[Security Architecture Documents (24)]] - document - docs/security/security-inventory.md
+- [[Security Configuration Files (9)]] - document - docs/security/security-inventory.md
+- [[Security Test Files (38)]] - document - docs/security/security-inventory.md
+- [[Summary_42]] - document - docs/security/security-inventory.md
+- [[Testing Checklist_1]] - document - docs/security/security-inventory.md
+- [[security-inventory]] - document - docs/security/security-inventory.md
+- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - document - docs/security/security-inventory.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,3 +24,9 @@ members: 24
 TABLE source_file, type FROM #community/What_You_Must_Do_When_Invoked
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud Brand Quick Reference]]
+
+## Top bridge nodes
+- [[🛡️ AgentShroud Security Inventory (v0.8.0)]] - degree 7, connects to 1 community

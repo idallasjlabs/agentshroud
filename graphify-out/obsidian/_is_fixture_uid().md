@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "Community 97"
+community: "_make_cve()"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/_make_cve
 ---
 
 # _is_fixture_uid()
@@ -20,6 +20,5 @@ tags:
 - [[test_is_fixture_uid_blocks_short_numeric()]] - `calls` [EXTRACTED]
 - [[test_is_fixture_uid_blocks_test_user_prefix()]] - `calls` [EXTRACTED]
 - [[test_is_fixture_uid_passes_real_uids()]] - `calls` [EXTRACTED]
-- [[test_lifespan_prune.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/_make_cve

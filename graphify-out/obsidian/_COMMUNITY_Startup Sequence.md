@@ -1,25 +1,29 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Startup Sequence
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Boot Sequence (Numbered)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Common Startup Failures]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[First-Boot Notes]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Overview_2]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Related Notes_6]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 1 Gateway Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 2 Gateway Application Initialization (main.py lifespan)]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 3 Health Check]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 4 Bot Container Startup]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Stage 5 Fully Operational]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Startup Indicators]] - document - docs/vault/01 - Architecture/Startup Sequence.md
-- [[Startup Sequence]] - document - docs/vault/01 - Architecture/Startup Sequence.md
+- [[1. Clone the Repository]] - document - docs/operations/linux.md
+- [[2. Install Docker]] - document - docs/operations/linux.md
+- [[3. Set Up Secrets]] - document - docs/operations/linux.md
+- [[4. Configure AgentShroud]] - document - docs/operations/linux.md
+- [[5. Build and Start]] - document - docs/operations/linux.md
+- [[6. Verify]] - document - docs/operations/linux.md
+- [[Architecture Notes]] - document - docs/operations/linux.md
+- [[Deploying AgentShroud on Linux (x86_64  aarch64)]] - document - docs/operations/linux.md
+- [[Firewall]] - document - docs/operations/linux.md
+- [[Fresh Install]] - document - docs/operations/linux.md
+- [[Non-Root User]] - document - docs/operations/linux.md
+- [[Prerequisites_4]] - document - docs/operations/linux.md
+- [[Systemd Service for Auto-Start]] - document - docs/operations/linux.md
+- [[Updating to Latest Release]] - document - docs/operations/linux.md
+- [[VPS Deployment Notes]] - document - docs/operations/linux.md
+- [[linux]] - document - docs/operations/linux.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +31,3 @@ members: 12
 TABLE source_file, type FROM #community/Startup_Sequence
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[Startup Sequence]] - degree 7, connects to 1 community

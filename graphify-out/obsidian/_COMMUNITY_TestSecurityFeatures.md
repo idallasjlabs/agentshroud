@@ -1,36 +1,19 @@
 ---
 type: community
-members: 23
+members: 6
 ---
 
 # TestSecurityFeatures
 
-**Members:** 23 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-test_get_features_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_get_features_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_get_features_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_missing_features()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_security_options_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_security_options_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_security_options_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_security_options_unknown()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_warn_missing()]] - code - gateway/tests/test_runtime_engines.py
-- [[A security feature with runtime support info.]] - rationale - gateway/runtime/security.py
-- [[Return features NOT available for a given runtime.]] - rationale - gateway/runtime/security.py
-- [[Return features available for a given runtime.]] - rationale - gateway/runtime/security.py
-- [[Return recommended security CLI options for a runtime.]] - rationale - gateway/runtime/security.py
-- [[Return warning messages for missing security features.]] - rationale - gateway/runtime/security.py
-- [[SecurityFeature]] - code - gateway/runtime/security.py
-- [[TestSecurityFeatures]] - code - gateway/tests/test_runtime_engines.py
-- [[Validate runtime name to prevent attribute access injection.]] - rationale - gateway/runtime/security.py
-- [[_validate_runtime()]] - code - gateway/runtime/security.py
-- [[get_features_for_runtime()]] - code - gateway/runtime/security.py
-- [[get_missing_features()]] - code - gateway/runtime/security.py
-- [[get_security_options()]] - code - gateway/runtime/security.py
-- [[security.py]] - code - gateway/runtime/security.py
-- [[warn_missing_features()]] - code - gateway/runtime/security.py
+- [[.test_has_timestamp()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_invalid_version_format()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[.test_valid_version()]] - code - gateway/tests/test_agentshroud_manager.py
+- [[Perform a security review before version change.      Checks     - Known CVEs f]] - rationale - gateway/tools/agentshroud_manager.py
+- [[TestSecurityReview]] - code - gateway/tests/test_agentshroud_manager.py
+- [[security_review()]] - code - gateway/tools/agentshroud_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 3 edges to [[_COMMUNITY_detect_runtime]]
-- 2 edges to [[_COMMUNITY_RuntimeConfig]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 2 edges to [[_COMMUNITY_trivy_report.py]]
+- 2 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
+- 1 edge to [[_COMMUNITY__process_inbound()]]
+- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
 
 ## Top bridge nodes
-- [[warn_missing_features()]] - degree 9, connects to 3 communities
-- [[TestSecurityFeatures]] - degree 11, connects to 2 communities
-- [[security.py]] - degree 9, connects to 2 communities
-- [[get_features_for_runtime()]] - degree 8, connects to 1 community
-- [[get_security_options()]] - degree 8, connects to 1 community
+- [[security_review()]] - degree 9, connects to 3 communities
+- [[TestSecurityReview]] - degree 4, connects to 1 community

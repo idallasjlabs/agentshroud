@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check-vendor-compat.sh"
 type: "code"
-community: "Community 113"
+community: "BaseModel"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/BaseModel
 ---
 
 # _run_cleanup()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check-vendor-compat.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/BaseModel

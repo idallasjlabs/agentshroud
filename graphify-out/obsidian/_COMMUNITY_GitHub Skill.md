@@ -1,27 +1,15 @@
 ---
 type: community
-members: 14
+members: 2
 ---
 
 # GitHub Skill
 
-**Members:** 14 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[API Queries]] - document - skills/openclaw/github/SKILL.md
-- [[CIWorkflow Runs]] - document - skills/openclaw/github/SKILL.md
-- [[Common Commands_3]] - document - skills/openclaw/github/SKILL.md
-- [[GitHub Skill]] - document - skills/openclaw/github/SKILL.md
-- [[Issue Triage]] - document - skills/openclaw/github/SKILL.md
-- [[Issues]] - document - skills/openclaw/github/SKILL.md
-- [[JSON Output]] - document - skills/openclaw/github/SKILL.md
-- [[Notes_12]] - document - skills/openclaw/github/SKILL.md
-- [[PR Review Summary]] - document - skills/openclaw/github/SKILL.md
-- [[Pull Requests]] - document - skills/openclaw/github/SKILL.md
-- [[Setup_14]] - document - skills/openclaw/github/SKILL.md
-- [[Templates]] - document - skills/openclaw/github/SKILL.md
-- [[When NOT to Use_3]] - document - skills/openclaw/github/SKILL.md
-- [[When to Use_4]] - document - skills/openclaw/github/SKILL.md
+- [[gemma-4-12b-it-4bit is NOT renamed — oMLX accepts it case-insensitively     (con]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_gh-issuesSKILL]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[GitHub Skill]] - degree 8, connects to 1 community
+- [[test_normalize_local_model_omlx_gemma_passes_through_unchanged()]] - degree 2, connects to 1 community

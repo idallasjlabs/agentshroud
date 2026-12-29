@@ -1,11 +1,11 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 183"
+community: "export-bot-conversations.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/export-bot-conversationspy
 ---
 
 # _HERMES_CVE_REGISTRY
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_AGENT_CVE_REGISTRIES]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

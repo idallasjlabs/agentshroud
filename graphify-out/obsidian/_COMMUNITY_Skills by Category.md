@@ -1,25 +1,43 @@
 ---
 type: community
-members: 12
+members: 30
 ---
 
 # Skills by Category
 
-**Members:** 12 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Cloud & FinOps]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Content & Communication]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Core Development]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Data Operations]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Investigation]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[MCP Tools]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Production Safety]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Reference]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[SecureClaw (Project-Specific)]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Skills by Category]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[System Utilities]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
-- [[Workflow]] - document - docker/config/hermes/skills/i-reference/SKILLS_GUIDE.md
+- [[GO — Continue Development]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[1. Accomplishments This Phase (Feb 25 – Mar 3)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[2. Security Value Audit_2]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[3. Brutally Honest Self-Assessment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[4. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[5. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[6. Go  No-Go Recommendation]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[AgentShroud Phase Review — 2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we adding real value]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we covering known attack vectors]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Are we scanning for emerging threats]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Conditions for Continued Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Critical Risks]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deferred Items That Matter]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Delivered]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Deprioritized (complexity without proportional value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Design Decisions That Could Backfire]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Have we implemented real security]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Is the investment still justified]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Next Milestone That Validates the Investment]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[PARTIAL PROTECTION (real logic, but gaps or dependencies)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[REAL PROTECTION (functional enforcement, would stop actual attacks)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[SECURITY THEATER RISK (looks good, limited real value)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Should we continue or cut losses]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 1 Critical (directly increases real security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 2 Important (hardens existing security)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[Tier 3 Nice to Have (adds value but not critical)]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What This Means]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[What Would Change This to NO-GO]] - document - docs/planning/reviews/phase-review-2026-03-03.md
+- [[phase-review-2026-03-03]] - document - docs/planning/reviews/phase-review-2026-03-03.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +45,3 @@ members: 12
 TABLE source_file, type FROM #community/Skills_by_Category
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference]]
-
-## Top bridge nodes
-- [[Skills by Category]] - degree 12, connects to 1 community

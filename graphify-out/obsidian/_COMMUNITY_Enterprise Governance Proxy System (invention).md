@@ -1,20 +1,26 @@
 ---
 type: community
-members: 7
+members: 13
 ---
 
 # Enterprise Governance Proxy System (invention)
 
-**Members:** 7 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Collaborative Multi-Agent Governance]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Competitive Positioning — Proxy-Layer Inversion Differentiator]] - rationale - docs/agentshroud-knowledge.md
-- [[Delegated Authority Model (time-bounded privilege delegation)]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Enterprise Governance Proxy System (invention)]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Human-in-the-Loop Approval Queue]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[PII Detection and Redaction Engine]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[Transparent Interception Architecture]] - concept - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[Container management]] - document - examples/docker-commands.md
+- [[Container status]] - document - examples/docker-commands.md
+- [[Debugging read-only filesystem errors]] - document - examples/docker-commands.md
+- [[Docker Commands Reference]] - document - examples/docker-commands.md
+- [[Exec into containers]] - document - examples/docker-commands.md
+- [[Logs_4]] - document - examples/docker-commands.md
+- [[Networking_1]] - document - examples/docker-commands.md
+- [[OpenClaw CLI commands (run inside agentshroud-bot)]] - document - examples/docker-commands.md
+- [[Reading files from containers]] - document - examples/docker-commands.md
+- [[Secrets inspection (read-only check)]] - document - examples/docker-commands.md
+- [[Volume management]] - document - examples/docker-commands.md
+- [[Writing files to containers]] - document - examples/docker-commands.md
+- [[docker-commands]] - document - examples/docker-commands.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +28,3 @@ members: 7
 TABLE source_file, type FROM #community/Enterprise_Governance_Proxy_System_invention
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_34 Security Modules Pipeline (P0-P3)]]
-- 1 edge to [[_COMMUNITY_Owner vs Bot Telegram Identity Separation]]
-
-## Top bridge nodes
-- [[Enterprise Governance Proxy System (invention)]] - degree 8, connects to 2 communities

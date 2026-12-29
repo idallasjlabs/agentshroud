@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # openclaw/skills/i-value-stream-mapping/SKILL.md
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Skill value-stream-mapping_4]] - document - docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md
-- [[openclawskillsi-value-stream-mappingSKILL]] - document - docker/config/openclaw/skills/i-value-stream-mapping/SKILL.md
+- [[1. Agent Trust Levels]] - document - docs/flows/state-diagrams.md
+- [[2. Kill Switch States]] - document - docs/flows/state-diagrams.md
+- [[3. Approval Queue States]] - document - docs/flows/state-diagrams.md
+- [[4. Gateway Operational Modes]] - document - docs/flows/state-diagrams.md
+- [[AgentShroud State Diagrams]] - document - docs/flows/state-diagrams.md
+- [[state-diagrams]] - document - docs/flows/state-diagrams.md
 
 ## Live Query (requires Dataview plugin)
 

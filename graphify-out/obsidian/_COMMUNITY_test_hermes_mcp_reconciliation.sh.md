@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[check()_6]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[count_key()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[reconcile_noyaml()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[test_hermes_mcp_reconciliation.sh]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
-- [[test_hermes_mcp_reconciliation.sh script]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[_stamp_read()]] - code - docker/scripts/security-scheduler.sh
+- [[_stamp_write()]] - code - docker/scripts/security-scheduler.sh
+- [[log()_5]] - code - docker/scripts/security-scheduler.sh
+- [[security-scheduler.sh]] - code - docker/scripts/security-scheduler.sh
+- [[security-scheduler.sh script]] - code - docker/scripts/security-scheduler.sh
 
 ## Live Query (requires Dataview plugin)
 

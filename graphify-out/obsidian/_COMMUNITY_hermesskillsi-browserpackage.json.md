@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # hermes/skills/i-browser/package.json
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[author_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[description_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[hermesskillsi-browserpackage.json]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[keywords_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[license_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[main_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[name_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[scripts_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[test_1]] - code - docker/config/hermes/skills/i-browser/package.json
-- [[version_1]] - code - docker/config/hermes/skills/i-browser/package.json
+- [[sql-fixtures.sh]] - code - scripts/testing/sql-fixtures.sh
+- [[sql-fixtures.sh script]] - code - scripts/testing/sql-fixtures.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Call Gemini API and return the review text and exit code. Returns tuple…]] - rationale - scripts/gemini-review.py
-- [[Lightweight Gemini API reviewer — no heavy CLI, just REST calls. Usage echo…]] - rationale - scripts/gemini-review.py
-- [[PATH_20]] - code - scripts/peer-review.sh
-- [[call_gemini()]] - code - scripts/gemini-review.py
-- [[gemini-review.py]] - code - scripts/gemini-review.py
-- [[main()_15]] - code - scripts/gemini-review.py
-- [[peer-review.sh]] - code - scripts/peer-review.sh
-- [[peer-review.sh script]] - code - scripts/peer-review.sh
+- [[Description_3]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[GATEWAY_OP_PROXY_URL_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[GATEWAY_OP_PROXY_URL]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Related Notes_31]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Security_10]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Set In_1]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Usage Flow]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
+- [[Value_2]] - document - docs/vault/04 - Environment Variables/GATEWAY_OP_PROXY_URL.md
 
 ## Live Query (requires Dataview plugin)
 

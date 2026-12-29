@@ -1,56 +1,64 @@
 ---
 type: community
-members: 43
+members: 51
 ---
 
 # SecureBrowser Skill
 
-**Members:** 43 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[Approval required but none granted]] - document - skills/custom/securebrowser/README.md
-- [[Browser timeout]] - document - skills/custom/securebrowser/README.md
-- [[CAPTCHA detected]] - document - skills/custom/securebrowser/README.md
-- [[Credential extraction blocked]] - document - skills/custom/securebrowser/README.md
-- [[URL not in allowlist]] - document - skills/custom/securebrowser/README.md
-- [[1. Verify Installation]] - document - skills/custom/securebrowser/README.md
-- [[2. Configure Allowlist]] - document - skills/custom/securebrowser/README.md
-- [[3. Test Navigation]] - document - skills/custom/securebrowser/README.md
-- [[Approval Workflow]] - document - skills/custom/securebrowser/README.md
-- [[Audit Trail]] - document - skills/custom/securebrowser/README.md
-- [[CLI Reference]] - document - skills/custom/securebrowser/README.md
-- [[Click]] - document - skills/custom/securebrowser/README.md
-- [[Configuration_4]] - document - skills/custom/securebrowser/README.md
-- [[Example 1 Simple Navigation]] - document - skills/custom/securebrowser/README.md
-- [[Example 2 Fill Form (Non-Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 3 Fill Password (Sensitive)]] - document - skills/custom/securebrowser/README.md
-- [[Example 4 Handle CAPTCHA]] - document - skills/custom/securebrowser/README.md
-- [[Extract]] - document - skills/custom/securebrowser/README.md
-- [[Fill Field]] - document - skills/custom/securebrowser/README.md
-- [[Full Configuration Example]] - document - skills/custom/securebrowser/README.md
-- [[Integration_2]] - document - skills/custom/securebrowser/README.md
-- [[Key Features_2]] - document - skills/custom/securebrowser/README.md
-- [[License_4]] - document - skills/custom/securebrowser/README.md
-- [[Limitations]] - document - skills/custom/securebrowser/README.md
-- [[Navigate]] - document - skills/custom/securebrowser/README.md
-- [[Overview_11]] - document - skills/custom/securebrowser/README.md
-- [[Publishing to ClawHub]] - document - skills/custom/securebrowser/README.md
-- [[Quick Start_4]] - document - skills/custom/securebrowser/README.md
-- [[Risk Classification]] - document - skills/custom/securebrowser/README.md
-- [[Screenshot]] - document - skills/custom/securebrowser/README.md
-- [[SecureBrowser Skill]] - document - skills/custom/securebrowser/README.md
-- [[Security Guarantees]] - document - skills/custom/securebrowser/README.md
-- [[Security Model]] - document - skills/custom/securebrowser/README.md
-- [[Step 1 Package Skill]] - document - skills/custom/securebrowser/README.md
-- [[Step 2 Test Locally]] - document - skills/custom/securebrowser/README.md
-- [[Step 3 Publish]] - document - skills/custom/securebrowser/README.md
-- [[Support]] - document - skills/custom/securebrowser/README.md
-- [[Troubleshooting_6]] - document - skills/custom/securebrowser/README.md
-- [[URL Access Control]] - document - skills/custom/securebrowser/README.md
-- [[Usage Examples_2]] - document - skills/custom/securebrowser/README.md
-- [[With 1Password]] - document - skills/custom/securebrowser/README.md
-- [[With AgentShroud Gateway]] - document - skills/custom/securebrowser/README.md
-- [[securebrowserREADME]] - document - skills/custom/securebrowser/README.md
+- [[A connection-level error (not a statustimeout) also falls back to the     troub]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A non-400 HTTP error (e.g. 500) is a real failure, not the OpenClaw     no-strea]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A read-timeout (worst-case latency) is still recorded, then falls back.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[A single corrupted SSE line logs a warning and is skipped — it must not     abor]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A stream that goes straight to 'done' with no sentence events (e.g.     everythi]] - rationale - gateway/tests/test_voice_gateway.py
+- [[A turn exceeding the soft threshold is flagged as an outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[A turn under the soft threshold is recorded as a non-outlier.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Agents with no streaming-compatible chat_path (OpenClaw) get a 400 from     the]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Build the ``metadata`` dict attached to a voice ``forward`` request.      Defau]] - rationale - voice_gateway/server.py
+- [[DEFAULT OFF forwardstream body carries NO metadata key — byte-for-byte legacy]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[DEFAULT OFF no_memory=False → empty metadata (request unchanged).]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Emit a structured per-turn latency record for a voice ``forward`` call.      Re]] - rationale - voice_gateway/server.py
+- [[Exactly at the threshold is NOT an outlier (strict , not =).]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Mock httpx.Response usable as the yield value of a mocked     AsyncClient.stream]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Normal (sub-threshold) turns log at INFO, not WARNING.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[ON forwardstream body carries metadata={no_memory True}.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[ON no_memory=True → {no_memory True} ephemeral tag.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Outliers log at WARNING; normal turns do not.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[Route a voice utterance to a proxied agent via the AgentShroud gateway's     POS]] - rationale - voice_gateway/server.py
+- [[SSE keepalive comments (' ...') and blank lines are ignored, not     treated as]] - rationale - gateway/tests/test_voice_gateway.py
+- [[The module-level default flag is OFF unless VG_VOICE_NO_MEMORY is set.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[When soft_threshold_s is omitted it is read from the module config at call time.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[_call_agent_stream POSTs to forwardstream and yields each sentence     event a]] - rationale - gateway/tests/test_voice_gateway.py
+- [[_call_agent_stream emits a latency record on the success path.]] - rationale - gateway/tests/test_voice_latency_guard.py
+- [[_call_agent_stream()]] - code - voice_gateway/server.py
+- [[_mock_stream_resp()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_record_turn_latency()]] - code - voice_gateway/server.py
+- [[_sse_body()]] - code - gateway/tests/test_voice_gateway.py
+- [[_sse_body()_1]] - code - gateway/tests/test_voice_latency_guard.py
+- [[_voice_forward_metadata()]] - code - voice_gateway/server.py
+- [[test_call_agent_default_body_has_no_metadata()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_no_memory_on_adds_ephemeral_tag()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_records_latency_on_read_timeout()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_records_latency_on_success()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_call_agent_stream_empty_stream_yields_nothing()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_generic_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_malformed_json_line_skipped_not_fatal()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_non_400_http_error_falls_back()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_non_streaming_agent_returns_telegram_notice()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_skips_blank_and_comment_lines()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_call_agent_stream_yields_sentences_in_order()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_record_turn_latency_boundary_is_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_default_threshold_from_module()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_normal_logs_info()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_normal_not_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_outlier_logs_warning()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_record_turn_latency_over_threshold_is_outlier()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_default_off_is_empty()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_module_default_is_off()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_forward_metadata_on_sets_no_memory_tag()]] - code - gateway/tests/test_voice_latency_guard.py
+- [[test_voice_latency_guard.py]] - code - gateway/tests/test_voice_latency_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,3 +66,14 @@ members: 43
 TABLE source_file, type FROM #community/SecureBrowser_Skill
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_ModeRequest]]
+- 4 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+
+## Top bridge nodes
+- [[_call_agent_stream()]] - degree 17, connects to 2 communities
+- [[_record_turn_latency()]] - degree 9, connects to 1 community
+- [[_sse_body()]] - degree 5, connects to 1 community
+- [[_voice_forward_metadata()]] - degree 5, connects to 1 community
+- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 4, connects to 1 community

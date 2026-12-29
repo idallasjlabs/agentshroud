@@ -1,56 +1,48 @@
 ---
 type: community
-members: 43
+members: 35
 ---
 
 # discover_upstream_versions.py
 
-**Members:** 43 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
-- [[Any_49]] - code
-- [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a bump…]] - rationale - scripts/discover_upstream_versions.py
-- [[Discover the latest upstream releases of the tools AgentShroud wraps. WHY THIS…]] - rationale - scripts/discover_upstream_versions.py
-- [[Merge each Dependabot PR whose CI is green into the run's branch, so its bump…]] - rationale - scripts/discover_upstream_versions.py
-- [[One row per pinned component in ``root``. Never omits a pin.]] - rationale - scripts/discover_upstream_versions.py
-- [[Path_44]] - code
-- [[Pattern]] - code
-- [[Tag records for a Docker Hub repository, newest first (via curl). curl, not…]] - rationale - scripts/discover_upstream_versions.py
-- [[The report's upgrade table — one line per row, nothing dropped.]] - rationale - scripts/discover_upstream_versions.py
-- [[Tracked Dockerfiles and compose files — never doc copies of them.]] - rationale - scripts/discover_upstream_versions.py
-- [[Version - comparable int tuple, or None if not numeric. A trailing ``-N``…]] - rationale - scripts/discover_upstream_versions.py
-- [[Write every BEHIND row's edits, without committing.]] - rationale - scripts/discover_upstream_versions.py
-- [[Write one BEHIND row's edits; mark it UPDATED. A row whose edit no longer…]] - rationale - scripts/discover_upstream_versions.py
-- [[_agent_rows()]] - code - scripts/discover_upstream_versions.py
-- [[_apply_row()]] - code - scripts/discover_upstream_versions.py
-- [[_arg_rows()]] - code - scripts/discover_upstream_versions.py
-- [[_conduit_row()]] - code - scripts/discover_upstream_versions.py
-- [[_digest_for_tag()]] - code - scripts/discover_upstream_versions.py
-- [[_edit()]] - code - scripts/discover_upstream_versions.py
-- [[_image_rows()]] - code - scripts/discover_upstream_versions.py
-- [[_numeric()]] - code - scripts/discover_upstream_versions.py
-- [[_pin_files()]] - code - scripts/discover_upstream_versions.py
-- [[_read_env()_1]] - code - scripts/discover_upstream_versions.py
-- [[_report_rows()]] - code - scripts/discover_upstream_versions.py
-- [[_row()]] - code - scripts/discover_upstream_versions.py
-- [[_sortable()]] - code - scripts/discover_upstream_versions.py
-- [[_tag_pattern()]] - code - scripts/discover_upstream_versions.py
-- [[_vkey()]] - code - scripts/discover_upstream_versions.py
-- [[_wazuh_row()]] - code - scripts/discover_upstream_versions.py
-- [[_yaml_list()]] - code - scripts/discover_upstream_versions.py
-- [[_yaml_scalar()]] - code - scripts/discover_upstream_versions.py
-- [[apply_and_commit()]] - code - scripts/discover_upstream_versions.py
-- [[apply_inventory()]] - code - scripts/discover_upstream_versions.py
-- [[build_inventory()]] - code - scripts/discover_upstream_versions.py
-- [[discover_upstream_versions.py]] - code - scripts/discover_upstream_versions.py
-- [[fetch_dockerhub_tags()]] - code - scripts/discover_upstream_versions.py
-- [[fetch_npm_versions()]] - code - scripts/discover_upstream_versions.py
-- [[main()_26]] - code - scripts/discover_upstream_versions.py
-- [[merge_green_dependabot()]] - code - scripts/discover_upstream_versions.py
-- [[render_markdown()]] - code - scripts/discover_upstream_versions.py
-- [[run_inventory()]] - code - scripts/discover_upstream_versions.py
-- [[v5.2.2'  'clamav-1.5.5' - '5.2.2'.]] - rationale - scripts/discover_upstream_versions.py
+- [[EgressAllowlistResponse]] - code - gateway/web/management.py
+- [[EgressAllowlistUpdate]] - code - gateway/web/management.py
+- [[Falco runtime security alerts viewer.]] - rationale - gateway/web/management.py
+- [[Get current egress allowlist configuration.]] - rationale - gateway/web/management.py
+- [[Get overall credential health score and status summary.]] - rationale - gateway/web/management.py
+- [[Get status of all managed credentials including age and rotation schedule.]] - rationale - gateway/web/management.py
+- [[Request model for updating egress allowlist.]] - rationale - gateway/web/management.py
+- [[Response model for egress allowlist.]] - rationale - gateway/web/management.py
+- [[Security tools overview — links to all tool-specific dashboards.]] - rationale - gateway/web/management.py
+- [[Serve the SSH hosts page.]] - rationale - gateway/web/management.py
+- [[Serve the approval queue page.]] - rationale - gateway/web/management.py
+- [[Serve the audit log page.]] - rationale - gateway/web/management.py
+- [[Serve the collaborators page (dynamic — fetches live activity data).]] - rationale - gateway/web/management.py
+- [[Serve the emergency kill switch page.]] - rationale - gateway/web/management.py
+- [[Serve the main dashboard page.]] - rationale - gateway/web/management.py
+- [[Serve the main management dashboard.]] - rationale - gateway/web/management.py
+- [[Serve the security modules page (dynamic — fetches live data).]] - rationale - gateway/web/management.py
+- [[Trigger manual rotation for a specific credential (owner only).]] - rationale - gateway/web/management.py
+- [[Wazuh HIDS alerts and FIM events viewer.]] - rationale - gateway/web/management.py
+- [[approvals()]] - code - gateway/web/management.py
+- [[audit()_1]] - code - gateway/web/management.py
+- [[collaborators()]] - code - gateway/web/management.py
+- [[credentials_health()]] - code - gateway/web/management.py
+- [[credentials_status()]] - code - gateway/web/management.py
+- [[dashboard()]] - code - gateway/web/management.py
+- [[dashboard_main()]] - code - gateway/web/management.py
+- [[falco_dashboard()]] - code - gateway/web/management.py
+- [[get_egress_allowlist()]] - code - gateway/web/management.py
+- [[killswitch()_1]] - code - gateway/web/management.py
+- [[management.py]] - code - gateway/web/management.py
+- [[modules()]] - code - gateway/web/management.py
+- [[rotate_credential()]] - code - gateway/web/management.py
+- [[security_overview()]] - code - gateway/web/management.py
+- [[ssh()]] - code - gateway/web/management.py
+- [[wazuh_dashboard()]] - code - gateway/web/management.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,21 +52,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_pick_latest_stable]]
-- 5 edges to [[_COMMUNITY_discover]]
-- 5 edges to [[_COMMUNITY_upgrade-2026-09-21]]
-- 4 edges to [[_COMMUNITY_dot-_run]]
-- 3 edges to [[_COMMUNITY__guarded_fetch]]
-- 2 edges to [[_COMMUNITY__retry]]
-- 2 edges to [[_COMMUNITY_is_stable]]
-- 1 edge to [[_COMMUNITY_pick_latest_hermes_tag]]
-- 1 edge to [[_COMMUNITY_test_discover_upstream_versions.py]]
-- 1 edge to [[_COMMUNITY_Sunday Upgrade 2026-10-18 (DEV run, whoami=agentshroud-bot)]]
-- 1 edge to [[_COMMUNITY_plan_remediation]]
+- 5 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 5 edges to [[_COMMUNITY_CollaboratorGreeter]]
+- 4 edges to [[_COMMUNITY_ToolACLEnforcer]]
+- 3 edges to [[_COMMUNITY_ServiceManager]]
+- 2 edges to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[discover_upstream_versions.py]] - degree 43, connects to 11 communities
-- [[Any_49]] - degree 19, connects to 3 communities
-- [[run_inventory()]] - degree 10, connects to 2 communities
-- [[_wazuh_row()]] - degree 10, connects to 2 communities
-- [[_arg_rows()]] - degree 9, connects to 1 community
+- [[EgressAllowlistUpdate]] - degree 6, connects to 4 communities
+- [[EgressAllowlistResponse]] - degree 6, connects to 3 communities
+- [[rotate_credential()]] - degree 5, connects to 3 communities
+- [[management.py]] - degree 20, connects to 2 communities
+- [[credentials_status()]] - degree 4, connects to 2 communities

@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Docker Commands Reference
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud Minimal Docker Compose]] - document - examples/docker-compose.minimal.yml
-- [[AgentShroud Production Docker Compose]] - document - examples/docker-compose.production.yml
-- [[Container management_2]] - document - examples/docker-commands.md
-- [[Container status_1]] - document - examples/docker-commands.md
-- [[Debugging read-only filesystem errors]] - document - examples/docker-commands.md
-- [[Docker Commands Reference]] - document - examples/docker-commands.md
-- [[Exec into containers]] - document - examples/docker-commands.md
-- [[Logs_4]] - document - examples/docker-commands.md
-- [[Networking_1]] - document - examples/docker-commands.md
-- [[OpenClaw CLI commands (run inside agentshroud-bot)]] - document - examples/docker-commands.md
-- [[Reading files from containers]] - document - examples/docker-commands.md
-- [[Secrets inspection (read-only check)]] - document - examples/docker-commands.md
-- [[Volume management]] - document - examples/docker-commands.md
-- [[Writing files to containers]] - document - examples/docker-commands.md
-- [[docker-commands]] - document - examples/docker-commands.md
+- [[collectCoverageFrom]] - code - browser-extension/package.json
+- [[description_1]] - code - browser-extension/package.json
+- [[devDependencies]] - code - browser-extension/package.json
+- [[jest]] - code - browser-extension/package.json
+- [[jest_1]] - code - browser-extension/package.json
+- [[license]] - code - browser-extension/package.json
+- [[name_1]] - code - browser-extension/package.json
+- [[package.json]] - code - browser-extension/package.json
+- [[private]] - code - browser-extension/package.json
+- [[scripts]] - code - browser-extension/package.json
+- [[test]] - code - browser-extension/package.json
+- [[testcoverage]] - code - browser-extension/package.json
+- [[testEnvironment]] - code - browser-extension/package.json
+- [[version_1]] - code - browser-extension/package.json
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # TestOAuthInjection
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-_make_anthropic_injector()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_adds_oauth_beta_header_when_injecting()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_anthropic_version_auto_injected_when_absent()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_existing_anthropic_beta_preserved_and_oauth_appended_no_duplicate()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_existing_anthropic_version_preserved()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_inject_if_absent_skips_when_bearer_already_present()]] - code - gateway/tests/test_credential_injector.py
-- [[dot-test_x_api_key_stripped_and_bearer_plus_beta_injected()]] - code - gateway/tests/test_credential_injector.py
-- [[Caller-supplied anthropic-version (e.g. a newer beta date) must not be…]] - rationale - gateway/tests/test_credential_injector.py
-- [[Existing anthropic-beta values are kept; oauth-2025-04-20 is appended once.]] - rationale - gateway/tests/test_credential_injector.py
-- [[Path_73]] - code
-- [[TestOAuthInjection]] - code - gateway/tests/test_credential_injector.py
-- [[Verify gateway-side OAuth-token translation for the Anthropic path. Root cause…]] - rationale - gateway/tests/test_credential_injector.py
-- [[anthropic-version is required on every v1messages call; the gateway adds it…]] - rationale - gateway/tests/test_credential_injector.py
-- [[inject_headers does NOT overwrite an existing Authorization Bearer token, but…]] - rationale - gateway/tests/test_credential_injector.py
-- [[inject_headers sets anthropic-beta oauth-2025-04-20 when Bearer is injected.]] - rationale - gateway/tests/test_credential_injector.py
-- [[x-api-key is stripped; Authorization Bearer and anthropic-beta are added.]] - rationale - gateway/tests/test_credential_injector.py
+- [[1. Anthropic API Credits Exhausted]] - document - docs/project/REPORTED_ISSUES.md
+- [[10. Colima VM Internet Connectivity Loss]] - document - docs/project/REPORTED_ISSUES.md
+- [[11. Missing Test Coverage for Core Modules]] - document - docs/project/REPORTED_ISSUES.md
+- [[12. PII Redaction Issues]] - document - docs/project/REPORTED_ISSUES.md
+- [[13. Duplicate Imports & Verbose Pydantic Init]] - document - docs/project/REPORTED_ISSUES.md
+- [[14. Hardcoded Database Paths]] - document - docs/project/REPORTED_ISSUES.md
+- [[15. Debug Artifacts in Production Code]] - document - docs/project/REPORTED_ISSUES.md
+- [[16. Missing Newlines]] - document - docs/project/REPORTED_ISSUES.md
+- [[17. Hardcoded JWT Metadata]] - document - docs/project/REPORTED_ISSUES.md
+- [[2. iMessage Integration Permission Denied]] - document - docs/project/REPORTED_ISSUES.md
+- [[3. Unpinned Base Image in Dockerfile]] - document - docs/project/REPORTED_ISSUES.md
+- [[9. Streaming Responses Bypass Outbound Filtering]] - document - docs/project/REPORTED_ISSUES.md
+- [[AgentShroud Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
+- [[AgentShroud™ Consolidated Issues Report]] - document - docs/project/REPORTED_ISSUES.md
+- [[REPORTED_ISSUES]] - document - docs/project/REPORTED_ISSUES.md
+- [[📁 Infrastructure Limitations]] - document - docs/project/REPORTED_ISSUES.md
+- [[📝 General TODOs & Wishlist]] - document - docs/project/REPORTED_ISSUES.md
+- [[🔴 CRITICAL Operational Blockers]] - document - docs/project/REPORTED_ISSUES.md
+- [[🔵 LOW Improvements & Formatting]] - document - docs/project/REPORTED_ISSUES.md
+- [[🟡 MEDIUM Technical Debt & Bugs]] - document - docs/project/REPORTED_ISSUES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,10 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_CredentialInjectorConfig]]
-- 2 edges to [[_COMMUNITY_CredentialInjector]]
-- 1 edge to [[_COMMUNITY_test_credential_injector.py]]
+- 2 edges to [[_COMMUNITY_TestDashboardCookieAuth]]
+- 1 edge to [[_COMMUNITY_docker-cleanup.sh]]
 
 ## Top bridge nodes
-- [[TestOAuthInjection]] - degree 11, connects to 3 communities
-- [[dot-_make_anthropic_injector()]] - degree 10, connects to 2 communities
+- [[AgentShroud Consolidated Issues Report]] - degree 7, connects to 2 communities
+- [[AgentShroud™ Consolidated Issues Report]] - degree 7, connects to 1 community

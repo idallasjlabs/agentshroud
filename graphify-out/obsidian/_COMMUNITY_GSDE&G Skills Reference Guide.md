@@ -1,14 +1,158 @@
 ---
 type: community
-members: 1
+members: 145
 ---
 
 # GSDE&G Skills Reference Guide
 
-**Members:** 1 nodes
+**Members:** 145 nodes
 
 ## Members
-- [[GSDE&G Skills Reference Guide]] - document - docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md
+- [[.__init__()_53]] - code - gateway/proxy/telegram_proxy.py
+- [[.__init__()_141]] - code - gateway/soc/auth.py
+- [[.__init__()_142]] - code - gateway/soc/contributors.py
+- [[.__init__()_209]] - code - gateway/tests/test_soc_contributors.py
+- [[._build_record()]] - code - gateway/soc/contributors.py
+- [[._ensure_rbac()]] - code - gateway/soc/contributors.py
+- [[._ensure_teams()]] - code - gateway/soc/contributors.py
+- [[._get_engine()]] - code - gateway/soc/services.py
+- [[._load_paused_ids()]] - code - gateway/soc/contributors.py
+- [[._logs_via_socket()]] - code - gateway/soc/services.py
+- [[.body_not_empty()]] - code - gateway/ingest_api/models.py
+- [[.get_contributor()]] - code - gateway/soc/contributors.py
+- [[.get_logs()_1]] - code - gateway/soc/services.py
+- [[.get_user_role()_3]] - code - gateway/tests/test_soc_contributors.py
+- [[.is_group_admin()_1]] - code - gateway/soc/auth.py
+- [[.is_owner()_2]] - code - gateway/soc/auth.py
+- [[.list_contributors()]] - code - gateway/soc/contributors.py
+- [[.mgr_with_engine()]] - code - gateway/tests/test_soc_services.py
+- [[.require()]] - code - gateway/soc/auth.py
+- [[.restart_service()_1]] - code - gateway/soc/services.py
+- [[.start_service()]] - code - gateway/soc/services.py
+- [[.stop_service()_1]] - code - gateway/soc/services.py
+- [[.subject_not_empty()]] - code - gateway/ingest_api/models.py
+- [[.test_all_actions_false_without_engine()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_build_record_defaults_to_normal_when_no_lockdown_state()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_does_not_crash_if_lockdown_missing()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_real_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_build_record_reports_suspended_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_empty_info_means_container_not_found()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_failure_falls_back_to_socket_data()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_engine_failure_falls_back_to_socket_then_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_full_running_descriptor()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_get_logs_module_filter_case_insensitive()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_empty_returns_all()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_excludes_non_matching()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_module_filter_keeps_matching_lines()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_no_engine_returns_empty()]] - code - gateway/tests/test_soc_services.py
+- [[.test_get_logs_no_filter_returns_tail()]] - code - gateway/tests/test_soc_services.py
+- [[.test_import()]] - code - gateway/tests/test_soc_services.py
+- [[.test_injected_engine_returned()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_instantiate_without_engine()]] - code - gateway/tests/test_soc_services.py
+- [[.test_internal_probe_failure_keeps_container_descriptors()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_internal_services_status_mapping()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_list_contributors_populates_paused_per_user()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_load_paused_ids_defaults_to_empty_set_on_error()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_malformed_sections_fall_back_to_defaults()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_non_paused_user_reports_paused_false()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_parse_exception_returns_unknown()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_paused_is_independent_of_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_paused_user_reports_paused_true()]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_resolution_failure_returns_none()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_resolved_from_runtime_module()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_restart_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_start_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_stop_success_and_failure()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_unparseable_started_at_yields_no_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_update_engine_without_pull_support()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_update_pull_failure_still_restarts()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_update_pull_then_restart()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_update_restart_failure_returns_false()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.test_zero_started_at_skips_uptime()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[.update_service()]] - code - gateway/soc/services.py
+- [[Action_2]] - code - gateway/soc/auth.py
+- [[AddCollaboratorRequest]] - code - gateway/soc/router.py
+- [[AddGroupMemberRequest]] - code - gateway/soc/router.py
+- [[ApprovalDecisionRequest]] - code - gateway/soc/router.py
+- [[AuditLogEntry]] - code - gateway/soc/models.py
+- [[AuditResult]] - code - gateway/soc/models.py
+- [[AuditResult_1]] - code - gateway/soc/router.py
+- [[BaseModel]] - code
+- [[Bug 2 contributors.py must call get_status(), not the nonexistent get_level().]] - rationale - gateway/tests/test_soc_contributors.py
+- [[Builds ContributorRecord instances from RBACConfig + TeamsConfig.]] - rationale - gateway/soc/contributors.py
+- [[Check group admin status via TeamsConfig if available.]] - rationale - gateway/soc/auth.py
+- [[Constraint check paused (owner-initiated) and lockdown_level         (auto-esca]] - rationale - gateway/tests/test_soc_contributors.py
+- [[Container name → health, or its status when not running.      Empty when the con]] - rationale - gateway/soc/router.py
+- [[ContributorManager]] - code - gateway/soc/contributors.py
+- [[ContributorRecord]] - code - gateway/soc/contributors.py
+- [[CreateDelegationRequest]] - code - gateway/soc/router.py
+- [[CreateGroupRequest]] - code - gateway/soc/router.py
+- [[DisconnectRequest]] - code - gateway/soc/router.py
+- [[EdgeEnrollRequest]] - code - gateway/soc/router.py
+- [[EdgeKillRequest]] - code - gateway/soc/router.py
+- [[EdgeUnkillRequest]] - code - gateway/soc/router.py
+- [[EgressApproveRequest]] - code - gateway/soc/router.py
+- [[EgressRuleOverrideRequest]] - code - gateway/soc/router.py
+- [[EgressScopeRequest]] - code - gateway/soc/router.py
+- [[EmailSendRequest]] - code - gateway/ingest_api/models.py
+- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
+- [[EmergencyBlockRequest]] - code - gateway/soc/router.py
+- [[Exchange gateway token for a session cookie.]] - rationale - gateway/soc/router.py
+- [[Fallback minimal dashboard when template file is missing.]] - rationale - gateway/soc/router.py
+- [[ForwardResponse]] - code - gateway/ingest_api/models.py
+- [[LoginRequest]] - code - gateway/soc/router.py
+- [[Pull the latest image then restart the container.]] - rationale - gateway/soc/services.py
+- [[RBACManager_2]] - code - gateway/soc/auth.py
+- [[Raise 403 if the caller lacks the required permission.]] - rationale - gateway/soc/auth.py
+- [[Read container logs via Docker Unix socket — fallback when engine unavailable.]] - rationale - gateway/soc/services.py
+- [[Read persisted paused-collaborator IDs from disk.      Owner-initiated manual pa]] - rationale - gateway/security/rbac_config.py
+- [[RenameGroupRequest]] - code - gateway/soc/router.py
+- [[Request_7]] - code - gateway/soc/router.py
+- [[Request to send an email through the gateway (P3 channel ownership).      The b]] - rationale - gateway/ingest_api/models.py
+- [[Resolved identity of the SCL caller, including role and user_id.]] - rationale - gateway/soc/auth.py
+- [[Resource_2]] - code - gateway/soc/auth.py
+- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
+- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
+- [[Return the container engine from app_state if not injected.]] - rationale - gateway/soc/services.py
+- [[Role_2]] - code - gateway/soc/auth.py
+- [[SCLCaller]] - code - gateway/soc/auth.py
+- [[SCLConfirmationRequired]] - code - gateway/soc/models.py
+- [[SCLInterface]] - code - gateway/soc/models.py
+- [[SCLInterface_1]] - code - gateway/soc/router.py
+- [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[ScanRequest_1]] - code - gateway/soc/router.py
+- [[Serve the unified SOC web dashboard.]] - rationale - gateway/soc/router.py
+- [[ServiceManager]] - code - gateway/soc/services.py
+- [[SetLogLevelRequest]] - code - gateway/soc/router.py
+- [[SetModeRequest]] - code - gateway/soc/router.py
+- [[SetModuleModeRequest]] - code - gateway/soc/router.py
+- [[SetRoleRequest]] - code - gateway/soc/router.py
+- [[SetUserModeRequest]] - code - gateway/soc/router.py
+- [[TestDescribeService]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestGetEngine_1]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestLifecycleActions]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestListServices]] - code - gateway/tests/test_soc_services_coverage.py
+- [[TestLockdownLevelWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[TestPausedFieldWiring]] - code - gateway/tests/test_soc_contributors.py
+- [[TestServiceManagerGetLogs]] - code - gateway/tests/test_soc_services.py
+- [[TestServiceManagerImport]] - code - gateway/tests/test_soc_services.py
+- [[Thin wrapper around the container engine that produces ServiceDescriptors.]] - rationale - gateway/soc/services.py
+- [[Unit tests for ServiceManager.get_logs — including module_filter behaviour.]] - rationale - gateway/tests/test_soc_services.py
+- [[UpdateDisplayNameRequest]] - code - gateway/soc/router.py
+- [[Verify ServiceManager can be imported without a running container engine.]] - rationale - gateway/tests/test_soc_services.py
+- [[WebSocket_5]] - code - gateway/soc/router.py
+- [[_FakeRBAC_1]] - code - gateway/tests/test_soc_contributors.py
+- [[_full_inspect_info()]] - code - gateway/tests/test_soc_services_coverage.py
+- [[_load_paused_ids must never crash record-building if the persisted         store]] - rationale - gateway/tests/test_soc_contributors.py
+- [[_local_agent_health()]] - code - gateway/soc/router.py
+- [[_minimal_dashboard_html()]] - code - gateway/soc/router.py
+- [[auth_login()]] - code - gateway/soc/router.py
+- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[paused feature ContributorRecord.paused reflects the persisted paused set.]] - rationale - gateway/tests/test_soc_contributors.py
+- [[soc_dashboard()]] - code - gateway/soc/router.py
+- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
+- [[test_soc_services.py]] - code - gateway/tests/test_soc_services.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +160,48 @@ members: 1
 TABLE source_file, type FROM #community/GSDEG_Skills_Reference_Guide
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 92 edges to [[_COMMUNITY_AgentTarget]]
+- 24 edges to [[_COMMUNITY_Crash Recovery]]
+- 21 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 20 edges to [[_COMMUNITY_TrustManager]]
+- 19 edges to [[_COMMUNITY_lifespan.py]]
+- 11 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 9 edges to [[_COMMUNITY_.mcp.json]]
+- 6 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 5 edges to [[_COMMUNITY_TestProcScans]]
+- 5 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
+- 3 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 3 edges to [[_COMMUNITY_Community 1996]]
+- 2 edges to [[_COMMUNITY_version_routes.py]]
+- 2 edges to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
+- 2 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 2 edges to [[_COMMUNITY_trivy_report.py]]
+- 2 edges to [[_COMMUNITY__make_proxy()]]
+- 2 edges to [[_COMMUNITY_ResourceGuard]]
+- 2 edges to [[_COMMUNITY_ServiceManager]]
+- 2 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 2 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 2 edges to [[_COMMUNITY_gen.py]]
+- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_TestOpenAPIContract]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 1 edge to [[_COMMUNITY_BotConfig]]
+- 1 edge to [[_COMMUNITY_TestEgressTelegramNotify]]
+- 1 edge to [[_COMMUNITY_group_config.py]]
+- 1 edge to [[_COMMUNITY_DelegationManager]]
+- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
+- 1 edge to [[_COMMUNITY_test_playback_state.c]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 1 edge to [[_COMMUNITY_load_config()]]
+
+## Top bridge nodes
+- [[BaseModel]] - degree 87, connects to 28 communities
+- [[ServiceManager]] - degree 106, connects to 5 communities
+- [[SCLCaller]] - degree 47, connects to 4 communities
+- [[SCLConfirmationRequired]] - degree 36, connects to 4 communities
+- [[.__init__()_53]] - degree 5, connects to 4 communities

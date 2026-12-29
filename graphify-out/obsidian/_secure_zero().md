@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/encrypted_store.py"
 type: "code"
-community: "Community 367"
+community: "SecureBrowser - Enterprise Secure Browser Automa"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/SecureBrowser_-_Enterprise_Secure_Browser_Automa
 ---
 
 # _secure_zero()
@@ -20,6 +20,5 @@ tags:
 - [[.test_secure_zero_empty()]] - `calls` [EXTRACTED]
 - [[Best-effort zeroing of key material using ctypes.memset.      Works on bytearray]] - `rationale_for` [EXTRACTED]
 - [[encrypted_store.py]] - `contains` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser_-_Enterprise_Secure_Browser_Automa

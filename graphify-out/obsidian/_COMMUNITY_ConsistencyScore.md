@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # ConsistencyScore
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-score_response_consistency()]] - code - gateway/security/multi_turn_tracker.py
-- [[Compute a heuristic consistency score between query and response. Returns…]] - rationale - gateway/security/multi_turn_tracker.py
-- [[ConsistencyScore]] - code - gateway/security/multi_turn_tracker.py
-- [[Heuristic consistency score between a query and its response.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[Defense-in-Depth]] - concept - docs/project/glossary.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +16,3 @@ members: 4
 TABLE source_file, type FROM #community/ConsistencyScore
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_multi_turn_tracker.py]]
-- 1 edge to [[_COMMUNITY_MultiTurnTracker]]
-
-## Top bridge nodes
-- [[ConsistencyScore]] - degree 3, connects to 1 community
-- [[dot-score_response_consistency()]] - degree 3, connects to 1 community

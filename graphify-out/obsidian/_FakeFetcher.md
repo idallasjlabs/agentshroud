@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 107"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # _FakeFetcher
 
 ## Connections
 - [[.__call__()_3]] - `method` [EXTRACTED]
-- [[.__init__()_156]] - `method` [EXTRACTED]
+- [[.__init__()_153]] - `method` [EXTRACTED]
 - [[._verifier()]] - `calls` [EXTRACTED]
 - [[._verifier()_1]] - `calls` [EXTRACTED]
 - [[.test_host_confusion_urls_rejected_and_never_fetched()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[test_citation_verifier.py]] - `contains` [EXTRACTED]
 - [[test_default_allowlist_uses_permanent_egress_domains()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Release_Notes_-_AgentShroud_v090

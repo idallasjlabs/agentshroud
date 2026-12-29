@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 68"
+community: "EgressFilter"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/EgressFilter
 ---
 
 # _MockWriter
 
 ## Connections
-- [[.__init__()_184]] - `method` [EXTRACTED]
-- [[.close()_15]] - `method` [EXTRACTED]
+- [[.__init__()_181]] - `method` [EXTRACTED]
+- [[.close()_12]] - `method` [EXTRACTED]
 - [[.drain()]] - `method` [EXTRACTED]
 - [[.get_extra_info()]] - `method` [EXTRACTED]
 - [[.write()]] - `method` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[test_system_bypass_domain_logs_external_decision()]] - `calls` [EXTRACTED]
 - [[test_system_bypass_without_egress_filter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/EgressFilter

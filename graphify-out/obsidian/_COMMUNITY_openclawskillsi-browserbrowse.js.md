@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # openclaw/skills/i-browser/browse.js
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[appendLog()_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
-- [[browserFetch()_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
-- [[fs_3]] - code - docker/config/openclaw/skills/i-browser/browse.js
-- [[openclawskillsi-browserbrowse.js]] - code - docker/config/openclaw/skills/i-browser/browse.js
-- [[path_24]] - code - docker/config/openclaw/skills/i-browser/browse.js
-- [[{ chromium }_2]] - code - docker/config/openclaw/skills/i-browser/browse.js
+- [[IDENTITY_1]] - document - docs/architecture/IDENTITY.md
+- [[Identity Reference - AgentShroud System]] - document - docs/architecture/IDENTITY.md
+- [[Via Control UI_1]] - document - docs/architecture/IDENTITY.md
+- [[Via Telegram_1]] - document - docs/architecture/IDENTITY.md
+- [[🎯 Bot Identity Configuration]] - document - docs/architecture/IDENTITY.md
+- [[👤 You (The Real Person)]] - document - docs/architecture/IDENTITY.md
+- [[💬 Communication Flow]] - document - docs/architecture/IDENTITY.md
+- [[📱 How It Works]] - document - docs/architecture/IDENTITY.md
+- [[🔐 Security]] - document - docs/architecture/IDENTITY.md
+- [[🤖 Your AI Bot]] - document - docs/architecture/IDENTITY.md
 
 ## Live Query (requires Dataview plugin)
 

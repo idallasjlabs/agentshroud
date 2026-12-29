@@ -1,77 +1,59 @@
 ---
 type: community
-members: 64
+members: 46
 ---
 
 # DNSBlocklist
 
-**Members:** 64 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[dot-__init__()_209]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-_periodic_update_loop()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-download_blocklist()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-is_blocked()_2]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-load_from_text()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-parse_hosts_line()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-setup_method()_27]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-setup_method()_28]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-start_periodic_updates()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-stats()]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-stop()_11]] - code - gateway/proxy/dns_blocklist.py
-- [[dot-test_allowlist_overrides_blocklist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_allowlist_skip()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_case_normalization()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_comments_skipped()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_custom_denylist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_deduplication()_1]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_download_failure_falls_back_to_cache()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_download_failure_no_cache_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_download_success_caches_to_disk()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_empty_text()_1]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_exact_match()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_hosts_line_without_domain_returns_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_multi_line_parsing()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_not_blocked()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_parent_allowlist_overrides_grandparent_block()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_parent_domain_wildcard()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_periodic_loop_survives_errors_until_cancelled()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_start_creates_task()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_stats_attributes()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_stats_returns_counts()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_stop_cancels_task()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_system_allowlist()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_trailing_dot_normalization()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_update_rebuilds_blocked_domains()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-test_wildcard_denylist_blocks_subdomains()]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[dot-update()]] - code - gateway/proxy/dns_blocklist.py
-- [[Background loop update blocklists every UPDATE_INTERVAL_SECONDS.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Check if a domain should be blocked. Checks the domain and all parent domains…]] - rationale - gateway/proxy/dns_blocklist.py
-- [[DNSBlocklist]] - code - gateway/proxy/dns_blocklist.py
-- [[Domain blocklist with Pi-hole-compatible list parsing.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Download a blocklist URL. Uses the gateway's own HTTP client.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Download all blocklists and rebuild the blocked domains set.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Lifecycle start_periodic_updates()stop() task management.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[Parse a single line from a hosts-format or domain-only blocklist. Supports -…]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Parse blocklist text and add domains. Returns count of new domains.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Path_68]] - code
-- [[Return blocklist statistics.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Start background task for periodic blocklist updates.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[Stop periodic updates.]] - rationale - gateway/proxy/dns_blocklist.py
-- [[TestBlocklistDownload]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestBlocklistUpdate]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestBlocklistWildcardsAndAllowlist]] - code - gateway/tests/test_dns_canvas_coverage.py
-- [[TestIsBlocked]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestLifecycle]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestLoadFromText]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestStats]] - code - gateway/tests/test_dns_blocklist.py
-- [[Tests for the in-process DNS blocklist (replaced Pi-hole integration).]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[asyncio_79]] - code
-- [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[load_from_text() — multi-line parsing, dedup, allowlist skip.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[stats() returns the expected keys.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[stats() — verify blockedallowlistdenylist counts.]] - rationale - gateway/tests/test_dns_blocklist.py
-- [[test_dns_blocklist.py]] - code - gateway/tests/test_dns_blocklist.py
+- [[._active_send_token()]] - code - gateway/proxy/telegram_proxy.py
+- [[._answer_callback_query()]] - code - gateway/proxy/telegram_proxy.py
+- [[._collaborator_rate_limit_retry_after_seconds()]] - code - gateway/proxy/telegram_proxy.py
+- [[._edit_telegram_message()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_to_telegram()]] - code - gateway/proxy/telegram_proxy.py
+- [[._queue_collaborator_access_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_display_name()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_collaborator_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_healthcheck_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_help_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_model_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_notice_with_fallback()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_start_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_status_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_local_whoami_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_activity_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_collabs_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_pending_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_stranger_rate_limit_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_telegram_with_keyboard()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_create_invite_link()]] - code - gateway/proxy/telegram_proxy.py
+- [[._telegram_kick_member()]] - code - gateway/proxy/telegram_proxy.py
+- [[Create a single-use invite link for a Telegram group. Returns URL or None.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Dismiss the Telegram inline button spinner with a brief toast.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Edit an existing Telegram message in-place (removes inline keyboard too).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Estimate seconds until collaborator rate limit window opens again.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Forward request to real Telegram API and return parsed response.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Kick (ban + unban) a user from a Telegram group. Returns True on success.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify a collaborator they have exceeded the hourly rate limit.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Notify an unknownunapproved user they have exceeded the access request rate lim]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Per-request bot token for gateway-originated Telegram sends.          Returns th]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Queue owner approval request for unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Resolve a readable label for user id when available.          Priority user sel]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send a Telegram message with an inline keyboard.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic help command list without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic start notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic status summary without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic gateway health status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic identityrole notice to simplify approval workflows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic model status without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner pending-approval snapshot.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic pending-approval notice to unknownrevoked users.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send local command response with deterministic fallback text.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner a summary of recent collaborator activity (last hour).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send owner-friendly collaborator roster with known labels.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,14 +63,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_test_dns_canvas_coverage.py]]
-- 4 edges to [[_COMMUNITY_AsyncMock]]
-- 3 edges to [[_COMMUNITY_TestParseHostsLine]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 32 edges to [[_COMMUNITY_scanner_integration.py]]
+- 2 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 2 edges to [[_COMMUNITY_system-requirements]]
 
 ## Top bridge nodes
-- [[DNSBlocklist]] - degree 42, connects to 3 communities
-- [[test_dns_blocklist.py]] - degree 9, connects to 2 communities
-- [[TestBlocklistDownload]] - degree 5, connects to 1 community
-- [[TestBlocklistWildcardsAndAllowlist]] - degree 5, connects to 1 community
-- [[TestBlocklistUpdate]] - degree 4, connects to 1 community
+- [[._active_send_token()]] - degree 13, connects to 2 communities
+- [[._send_local_notice_with_fallback()]] - degree 13, connects to 2 communities
+- [[._resolve_display_name()]] - degree 6, connects to 2 communities
+- [[._forward_to_telegram()]] - degree 5, connects to 2 communities
+- [[._queue_collaborator_access_request()]] - degree 6, connects to 1 community

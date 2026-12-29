@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Container Security Policy — AgentShroud
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[1. Container Hardening]] - document - docs/security/container-policy.md
-- [[1.1 Capabilities]] - document - docs/security/container-policy.md
-- [[1.2 Seccomp Profile]] - document - docs/security/container-policy.md
-- [[1.3 Read-Only Filesystem (Planned)]] - document - docs/security/container-policy.md
-- [[1.4 Non-Root Execution]] - document - docs/security/container-policy.md
-- [[1.5 Resource Limits]] - document - docs/security/container-policy.md
-- [[3. Secret Management]] - document - docs/security/container-policy.md
-- [[3.1 Hierarchy]] - document - docs/security/container-policy.md
-- [[3.2 Rules]] - document - docs/security/container-policy.md
-- [[3.3 Secret Rotation]] - document - docs/security/container-policy.md
-- [[4. Image Provenance and Updates]] - document - docs/security/container-policy.md
-- [[4.1 Base Images]] - document - docs/security/container-policy.md
-- [[4.2 Dependencies]] - document - docs/security/container-policy.md
-- [[4.3 Image Build]] - document - docs/security/container-policy.md
-- [[4.4 Image Storage]] - document - docs/security/container-policy.md
-- [[5. Runtime Monitoring]] - document - docs/security/container-policy.md
-- [[5.1 Health Checks]] - document - docs/security/container-policy.md
-- [[5.2 Logging]] - document - docs/security/container-policy.md
-- [[5.3 Monitoring Checklist]] - document - docs/security/container-policy.md
-- [[6. Incident Response (Container-Specific)]] - document - docs/security/container-policy.md
-- [[Container Security Policy — AgentShroud]] - document - docs/security/container-policy.md
+- [[AgentShroud Security Scripts Reference]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Alerting]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Automation Examples]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Best Practices]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[CICD Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Daily Security Check (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Logging]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 1 freeze]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 2 shutdown]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Mode 3 disconnect (⚠️ DANGEROUS)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Monitoring Integration]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[PrometheusGrafana]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[SECURITY_SCRIPTS_REFERENCE]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Script Permissions]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Troubleshooting_10]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[Weekly Compliance Scan (cron)]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[killswitch.sh doesn't confirm]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[scan.sh reports missing OpenSCAP]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh_1]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
+- [[verify-security.sh fails]] - document - docs/security/SECURITY_SCRIPTS_REFERENCE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +37,3 @@ members: 21
 TABLE source_file, type FROM #community/Container_Security_Policy__AgentShroud
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_dashboardREADME]]
-- 1 edge to [[_COMMUNITY_Security Controls]]
-
-## Top bridge nodes
-- [[Container Security Policy — AgentShroud]] - degree 7, connects to 2 communities

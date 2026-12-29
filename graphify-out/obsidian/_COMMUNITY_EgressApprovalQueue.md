@@ -1,41 +1,38 @@
 ---
 type: community
-members: 28
+members: 25
 ---
 
 # EgressApprovalQueue
 
-**Members:** 28 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-_rule_to_dict()]] - code - gateway/security/egress_approval.py
-- [[dot-_save_rules()]] - code - gateway/security/egress_approval.py
-- [[dot-assess_risk()]] - code - gateway/security/egress_approval.py
-- [[dot-cleanup_expired()_1]] - code - gateway/security/egress_approval.py
-- [[dot-get_all_rules()]] - code - gateway/security/egress_approval.py
-- [[dot-get_decision_log()]] - code - gateway/security/egress_approval.py
-- [[dot-get_emergency_status()]] - code - gateway/security/egress_approval.py
-- [[dot-get_pending_requests()]] - code - gateway/security/egress_approval.py
-- [[dot-log_external_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-remove_rule()]] - code - gateway/security/egress_approval.py
-- [[dot-revoke_decision()]] - code - gateway/security/egress_approval.py
-- [[dot-set_emergency_block_all()]] - code - gateway/security/egress_approval.py
-- [[dot-set_event_bus()_2]] - code - gateway/security/egress_approval.py
-- [[Assess risk level for a domainport combination. Returns RiskLevel.GREEN…]] - rationale - gateway/security/egress_approval.py
-- [[EgressApprovalQueue]] - code - gateway/security/egress_approval.py
-- [[Enabledisable emergency global egress deny.]] - rationale - gateway/security/egress_approval.py
-- [[Get all rules (permanent and session) with scope information.]] - rationale - gateway/security/egress_approval.py
-- [[Get emergency block-all state.]] - rationale - gateway/security/egress_approval.py
-- [[Get list of pending approval requests.]] - rationale - gateway/security/egress_approval.py
-- [[Log an automatic allowdeny from EgressFilter.check() (non-interactive).…]] - rationale - gateway/security/egress_approval.py
-- [[Public risk assessment helper for managementAPI surfaces.]] - rationale - gateway/security/egress_approval.py
-- [[Remove an egress rule. Args domain Domain to remove rule for Returns True if…]] - rationale - gateway/security/egress_approval.py
-- [[Remove expired session rules and timed-out requests.]] - rationale - gateway/security/egress_approval.py
-- [[Return recent approvaldenial decisions (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Revoke an active rule associated with a decision log entry (CC-40).]] - rationale - gateway/security/egress_approval.py
-- [[Save rules to persistent storage.]] - rationale - gateway/security/egress_approval.py
-- [[Set optional event bus for approval telemetry.]] - rationale - gateway/security/egress_approval.py
-- [[Thread-safe asyncio queue for managing egress approval requests. Features -…]] - rationale - gateway/security/egress_approval.py
+- [[._time_one_filter()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_common_tools_not_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_context_aware_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_credential_path_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_initialization_default()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_mcp_tool_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_partial_xml_tool_tag_is_filtered()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_performance()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_private_ip_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_security_architecture_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_tailnet_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[.test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Split-fragment XML tags must still be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test context-aware user ID filtering.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test filter initializes with default configuration.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test suite for the outbound information filter.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that Telegram user IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that common English words are not filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that credential paths are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that filtering performance is acceptable.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that private IP addresses are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that security module references are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that sensitive MCP tool names are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[Test that tailnet IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
+- [[TestOutboundInfoFilter]] - code - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,17 +42,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_EgressRule]]
-- 6 edges to [[_COMMUNITY_EgressScope]]
-- 5 edges to [[_COMMUNITY_ApprovalMode]]
-- 2 edges to [[_COMMUNITY_fixture]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_asyncio_6]]
-- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
-- 1 edge to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 3 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_Community 2196]]
+- 1 edge to [[_COMMUNITY_1.4 Implementation Plan]]
+- 1 edge to [[_COMMUNITY_llm_proxy.py]]
+- 1 edge to [[_COMMUNITY_Mode A — Single task]]
+- 1 edge to [[_COMMUNITY_Skill MCP Auth Reset (MCPM-AUTH-RESET)]]
+- 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
+- 1 edge to [[_COMMUNITY__build_image_targets()]]
+- 1 edge to [[_COMMUNITY_Community 2165]]
+- 1 edge to [[_COMMUNITY_Community 2197]]
+- 1 edge to [[_COMMUNITY_DeniedRequest]]
+- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
+- 1 edge to [[_COMMUNITY_Backup & Restore Runbook — AgentShroud]]
+- 1 edge to [[_COMMUNITY_Test-Driven Development README]]
+- 1 edge to [[_COMMUNITY_Features]]
+- 1 edge to [[_COMMUNITY_ledger.py]]
+- 1 edge to [[_COMMUNITY_TestHandleEvent]]
+- 1 edge to [[_COMMUNITY_Community 2166]]
+- 1 edge to [[_COMMUNITY_Community 2047]]
+- 1 edge to [[_COMMUNITY_TestNetworkValidator]]
 
 ## Top bridge nodes
-- [[EgressApprovalQueue]] - degree 32, connects to 7 communities
-- [[dot-_save_rules()]] - degree 9, connects to 2 communities
-- [[dot-_rule_to_dict()]] - degree 4, connects to 2 communities
-- [[dot-assess_risk()]] - degree 4, connects to 1 community
+- [[TestOutboundInfoFilter]] - degree 35, connects to 20 communities

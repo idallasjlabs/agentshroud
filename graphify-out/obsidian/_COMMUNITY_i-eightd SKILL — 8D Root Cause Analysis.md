@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # i-eightd SKILL — 8D Root Cause Analysis
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AWS Agent (Athena data retrieval layer)]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[AWS Athena  Data Lake]] - concept - docker/config/hermes/skills/i-eightd/SKILL.md
-- [[i-data README — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/README.md
-- [[i-data SKILL — Data Validation (DATA-VAL)]] - document - docker/config/hermes/skills/i-data/SKILL.md
-- [[i-eightd README — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/README.md
-- [[i-eightd SKILL — 8D Root Cause Analysis]] - document - docker/config/hermes/skills/i-eightd/SKILL.md
+- [[alert_if_critical()]] - code - docker/scripts/security-scan.sh
+- [[log()_4]] - code - docker/scripts/security-scan.sh
+- [[run_clamav()]] - code - docker/scripts/security-scan.sh
+- [[run_oscap()]] - code - docker/scripts/security-scan.sh
+- [[run_sbom()]] - code - docker/scripts/security-scan.sh
+- [[run_trivy()]] - code - docker/scripts/security-scan.sh
+- [[security-scan.sh]] - code - docker/scripts/security-scan.sh
+- [[security-scan.sh script]] - code - docker/scripts/security-scan.sh
 
 ## Live Query (requires Dataview plugin)
 

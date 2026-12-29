@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # _proxy_with_connect_refused()
@@ -18,4 +18,4 @@ tags:
 - [[test_mlxlm_connect_failure_returns_structured_503()]] - `calls` [EXTRACTED]
 - [[test_ollama_connect_failure_returns_structured_503()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

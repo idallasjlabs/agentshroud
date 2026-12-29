@@ -1,46 +1,56 @@
 ---
 type: community
-members: 33
+members: 43
 ---
 
 # OutboundInfoFilter
 
-**Members:** 33 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-__init__()_222]] - code - gateway/security/outbound_filter.py
-- [[dot-_classify_response_risk()]] - code - gateway/security/outbound_filter.py
-- [[dot-_compile_patterns()_1]] - code - gateway/security/outbound_filter.py
-- [[dot-_is_allowed_for_trust()]] - code - gateway/security/outbound_filter.py
-- [[dot-filter_response()_2]] - code - gateway/security/outbound_filter.py
-- [[dot-get_stats()_19]] - code - gateway/security/outbound_filter.py
-- [[dot-setup_method()_34]] - code - gateway/tests/test_outbound_filter.py
-- [[dot-test_real_world_agent_responses()]] - code - gateway/tests/test_outbound_filter.py
-- [[dot-test_with_pii_sanitizer_compatibility()]] - code - gateway/tests/test_outbound_filter.py
-- [[A single match found by the outbound filter.]] - rationale - gateway/security/outbound_filter.py
-- [[Any_89]] - code
-- [[Categories of information that may need filtering.]] - rationale - gateway/security/outbound_filter.py
-- [[Check if a disclosure category is permitted for the user's trust level. Default…]] - rationale - gateway/security/outbound_filter.py
-- [[Classify the risk level of a response based on info disclosure density.]] - rationale - gateway/security/outbound_filter.py
-- [[Compile all filter patterns into regex objects.]] - rationale - gateway/security/outbound_filter.py
-- [[Comprehensive tests for the Outbound Information Filter Tests all filtering…]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Enum_39]] - code
-- [[Filter agent response for sensitive information disclosure. Args…]] - rationale - gateway/security/outbound_filter.py
-- [[FilterMatch]] - code - gateway/security/outbound_filter.py
-- [[FilterResult_1]] - code - gateway/security/outbound_filter.py
-- [[Get filter statistics.]] - rationale - gateway/security/outbound_filter.py
-- [[InfoCategory]] - code - gateway/security/outbound_filter.py
-- [[Initialize the outbound information filter. Args config Configuration…]] - rationale - gateway/security/outbound_filter.py
-- [[Integration tests with other security components.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Main outbound information filtering engine. Uses compiled regex patterns to…]] - rationale - gateway/security/outbound_filter.py
-- [[Outbound Information Filter for AgentShroud Gateway Prevents disclosure of…]] - rationale - gateway/security/outbound_filter.py
-- [[OutboundInfoFilter]] - code - gateway/security/outbound_filter.py
-- [[Result of filtering agent response content.]] - rationale - gateway/security/outbound_filter.py
-- [[Test that outbound filter works alongside PII sanitizer.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[Test with realistic agent response patterns.]] - rationale - gateway/tests/test_outbound_filter.py
-- [[TestIntegration_1]] - code - gateway/tests/test_outbound_filter.py
-- [[outbound_filter.py]] - code - gateway/security/outbound_filter.py
-- [[test_outbound_filter.py]] - code - gateway/tests/test_outbound_filter.py
+- [[._build_timeout_fallback_response()]] - code - gateway/proxy/llm_proxy.py
+- [[._emit_failover_notice()]] - code - gateway/proxy/llm_proxy.py
+- [[._enforce_tool_acl()]] - code - gateway/proxy/llm_proxy.py
+- [[._failover_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._forward_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._get_local_model()]] - code - gateway/proxy/llm_proxy.py
+- [[._get_local_secondary_model()]] - code - gateway/proxy/llm_proxy.py
+- [[._is_connect_error()]] - code - gateway/proxy/llm_proxy.py
+- [[._is_local_oom()]] - code - gateway/proxy/llm_proxy.py
+- [[._local_backend_headers()]] - code - gateway/proxy/llm_proxy.py
+- [[._local_backend_unavailable_response()]] - code - gateway/proxy/llm_proxy.py
+- [[._local_failover_base()]] - code - gateway/proxy/llm_proxy.py
+- [[._local_secondary_failover_request()]] - code - gateway/proxy/llm_proxy.py
+- [[._normalize_local_model()]] - code - gateway/proxy/llm_proxy.py
+- [[._record_failover_event()]] - code - gateway/proxy/llm_proxy.py
+- [[._scan_inbound()]] - code - gateway/proxy/llm_proxy.py
+- [[._scan_request_data()]] - code - gateway/proxy/llm_proxy.py
+- [[._strip_fieldflare_unsupported_fields()]] - code - gateway/proxy/llm_proxy.py
+- [[._suppress_qwen3_thinking()]] - code - gateway/proxy/llm_proxy.py
+- [[._widen_optional_tool_param_types()]] - code - gateway/proxy/llm_proxy.py
+- [[.proxy_messages()]] - code - gateway/proxy/llm_proxy.py
+- [[.proxy_messages_streaming()]] - code - gateway/proxy/llm_proxy.py
+- [[Add 'null' as an accepted type for every non-required tool parameter, in place.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Append 'no_think' to the last user message, in place, if not already present.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Attempt a cloud→local failover dispatch.          Returns (status, headers, body]] - rationale - gateway/proxy/llm_proxy.py
+- [[Attempt a local→local-secondary failover when the primary local model hits OOM.]] - rationale - gateway/proxy/llm_proxy.py
+- [[BaseException]] - code - gateway/proxy/llm_proxy.py
+- [[Build a structured 503 for an unreachable local backend.          Logs one WARNI]] - rationale - gateway/proxy/llm_proxy.py
+- [[Build provider-compatible timeout fallback message to avoid silent Telegram fail]] - rationale - gateway/proxy/llm_proxy.py
+- [[Forward request to the real LLM API provider.          Retries up to 3 times on]] - rationale - gateway/proxy/llm_proxy.py
+- [[Inject per-backend auth for local backends that require it.          Unlike LM S]] - rationale - gateway/proxy/llm_proxy.py
+- [[Persist a failover event to the audit chain if wired.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Proxy a streaming LLM API request, yielding SSE chunks as they arrive.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Proxy an LLM API request.          Returns (status_code, response_headers, respo]] - rationale - gateway/proxy/llm_proxy.py
+- [[Remove OpenAI request fields TurboFieldfare rejects with HTTP 400, in place.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Resolve the local backend for failover dispatch via LOCAL_MODEL_ROUTES.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Return True if the response indicates a local-model OOM or backend_unavailable.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Return the bare secondary local model name, or None if not configured.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Scan Anthropic tool_use blocks; replace denied tools with a text error block.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Scan inbound user message text for PII and injection.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Scan request data for PII and injection across different provider formats.]] - rationale - gateway/proxy/llm_proxy.py
+- [[Send a single Telegram notice per cooldown window when failover activates.]] - rationale - gateway/proxy/llm_proxy.py
+- [[True for connection-level failures (refused  unreachable  reset).          Unw]] - rationale - gateway/proxy/llm_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,20 +60,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_SecurityPipeline]]
-- 4 edges to [[_COMMUNITY_TestFabricatedSecurityNotice]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_TestOutboundInfoFilter]]
-- 2 edges to [[_COMMUNITY_test_e2e_proxy.py]]
-- 1 edge to [[_COMMUNITY_dot-setup_method_1]]
-- 1 edge to [[_COMMUNITY_dot-test_custom_patterns]]
-- 1 edge to [[_COMMUNITY_dot-test_initialization_with_config]]
-- 1 edge to [[_COMMUNITY_dot-test_monitor_mode]]
-- 1 edge to [[_COMMUNITY_dot-test_trust_level_overrides]]
+- 22 edges to [[_COMMUNITY_WebProxyConfig]]
+- 6 edges to [[_COMMUNITY__call_agent_stream()]]
+- 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 3 edges to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
+- 1 edge to [[_COMMUNITY_Test Augmentation Specialist]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
+- 1 edge to [[_COMMUNITY_detect_runtime()]]
+- 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
 
 ## Top bridge nodes
-- [[OutboundInfoFilter]] - degree 25, connects to 9 communities
-- [[outbound_filter.py]] - degree 9, connects to 2 communities
-- [[test_outbound_filter.py]] - degree 7, connects to 2 communities
-- [[FilterResult_1]] - degree 5, connects to 2 communities
-- [[InfoCategory]] - degree 7, connects to 1 community
+- [[.proxy_messages()]] - degree 29, connects to 7 communities
+- [[._failover_request()]] - degree 13, connects to 3 communities
+- [[._local_secondary_failover_request()]] - degree 9, connects to 2 communities
+- [[.proxy_messages_streaming()]] - degree 9, connects to 2 communities
+- [[._strip_fieldflare_unsupported_fields()]] - degree 5, connects to 2 communities

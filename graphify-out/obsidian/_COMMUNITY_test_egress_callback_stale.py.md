@@ -1,24 +1,33 @@
 ---
 type: community
-members: 11
+members: 20
 ---
 
 # test_egress_callback_stale.py
 
-**Members:** 11 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Stale-callback handling for EgressTelegramNotifier (kaizen fix). Telegram…]] - rationale - gateway/tests/test_egress_callback_stale.py
-- [[_real_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[_stale_callback_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[_stale_edit_err()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[asyncio_9]] - code
-- [[test_answer_callback_real_error_still_logs_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_answer_callback_stale_logs_debug_not_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_edit_decision_message_real_error_still_logs_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_edit_decision_message_stale_logs_debug_not_error()]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_egress_callback_stale.py]] - code - gateway/tests/test_egress_callback_stale.py
-- [[test_stale_detectors()]] - code - gateway/tests/test_egress_callback_stale.py
+- [[.__init__()_36]] - code - gateway/proxy/dns_forwarder.py
+- [[._handle_query()]] - code - gateway/proxy/dns_forwarder.py
+- [[.close()_11]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.connection_made()]] - code - gateway/proxy/dns_forwarder.py
+- [[.datagram_received()]] - code - gateway/proxy/dns_forwarder.py
+- [[.error_received()]] - code - gateway/proxy/dns_forwarder.py
+- [[.test_binds_and_returns_transport()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_error_received_logs()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[AgentShroud DNS Forwarder — Lightweight DNS proxy for gateway container.  Routes]] - rationale - gateway/proxy/dns_forwarder.py
+- [[DNSForwarderProtocol]] - code - gateway/proxy/dns_forwarder.py
+- [[DatagramTransport]] - code - gateway/proxy/dns_forwarder.py
+- [[Handle incoming DNS query.]] - rationale - gateway/proxy/dns_forwarder.py
+- [[Process a single DNS query log, forward, respond.]] - rationale - gateway/proxy/dns_forwarder.py
+- [[Start the DNS forwarding server with optional blocklist.      Returns the transp]] - rationale - gateway/proxy/dns_forwarder.py
+- [[TestStartDNSForwarder]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[UDP protocol handler for DNS forwarding with optional blocklist.]] - rationale - gateway/proxy/dns_forwarder.py
+- [[dns_blocklist.py]] - code - gateway/proxy/dns_blocklist.py
+- [[dns_forwarder.py]] - code - gateway/proxy/dns_forwarder.py
+- [[main()_11]] - code - gateway/proxy/dns_forwarder.py
+- [[start_dns_forwarder()]] - code - gateway/proxy/dns_forwarder.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_EgressTelegramNotifier]]
-- 5 edges to [[_COMMUNITY_telegram_egress_notify.py]]
+- 8 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 5 edges to [[_COMMUNITY_v1.3.0 — Platform Expansion (53 items)]]
+- 5 edges to [[_COMMUNITY_TestLooksLikeSafeCollaboratorInfoQuery]]
+- 4 edges to [[_COMMUNITY_oracle — best use]]
+- 3 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 3 edges to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
+- 1 edge to [[_COMMUNITY__any_detector_fires()]]
 
 ## Top bridge nodes
-- [[test_egress_callback_stale.py]] - degree 13, connects to 2 communities
-- [[test_stale_detectors()]] - degree 6, connects to 1 community
-- [[test_answer_callback_real_error_still_logs_error()]] - degree 4, connects to 1 community
-- [[test_answer_callback_stale_logs_debug_not_error()]] - degree 4, connects to 1 community
-- [[test_edit_decision_message_real_error_still_logs_error()]] - degree 4, connects to 1 community
+- [[DNSForwarderProtocol]] - degree 30, connects to 8 communities
+- [[dns_forwarder.py]] - degree 8, connects to 3 communities
+- [[._handle_query()]] - degree 5, connects to 2 communities
+- [[TestStartDNSForwarder]] - degree 4, connects to 2 communities
+- [[start_dns_forwarder()]] - degree 8, connects to 1 community

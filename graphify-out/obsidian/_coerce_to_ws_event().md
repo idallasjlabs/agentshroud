@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/websocket.py"
 type: "code"
-community: "Community 60"
+community: "AgentRegistry"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/AgentRegistry
 ---
 
 # _coerce_to_ws_event()
@@ -32,9 +32,6 @@ tags:
 - [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - `rationale_for` [EXTRACTED]
 - [[WSEvent]] - `calls` [EXTRACTED]
 - [[WSEvent_1]] - `references` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
-- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/AgentRegistry

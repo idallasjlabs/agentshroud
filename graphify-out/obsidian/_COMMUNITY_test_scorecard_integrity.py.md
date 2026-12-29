@@ -1,52 +1,36 @@
 ---
 type: community
-members: 39
+members: 23
 ---
 
 # test_scorecard_integrity.py
 
-**Members:** 39 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-test_initial_when_has_criticals()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_initial_when_infected()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_initial_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_initial_when_not_run()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_managed_when_no_criticals_but_high()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_measured_or_higher_when_fully_clean()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_measured_when_clean_not_fresh()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_optimizing_when_installed_clean_no_timestamp()]] - code - gateway/tests/test_scanner_integration.py
-- [[dot-test_optimizing_when_installed_clean_no_timestamp()_1]] - code - gateway/tests/test_scanner_integration.py
-- [[A report that is 48h old must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Fresh clean report with zero CVEs should score 5.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Score domain 2 Vulnerability Management (0-5). 1=module installed but no…]] - rationale - gateway/security/scanner_integration.py
-- [[Score domain 6 Malware Defense (0-5). 1=module installed or not_run, 3=clamd…]] - rationale - gateway/security/scanner_integration.py
-- [[Scorecard integrity tests — verify no stubemptystale data can inflate scores.…]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[Stale ClamAV report (48h) must not score above 1.]] - rationale - gateway/tests/test_scorecard_integrity.py
-- [[TestScoreMalwareDefense]] - code - gateway/tests/test_scanner_integration.py
-- [[TestScoreVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration.py
-- [[_clean_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_clean_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_not_run_clamav()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_not_run_trivy()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[_score_malware_defense()]] - code - gateway/security/scanner_integration.py
-- [[_score_vulnerability_management()]] - code - gateway/security/scanner_integration.py
-- [[test_empty_collaborator_activity_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_empty_key_rotation_log_no_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_host_hardening_empty_audit_log_no_bonus()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_host_hardening_nonempty_audit_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_fresh_clean_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_malware_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_no_scan_reports_malware_defense_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_no_scan_reports_vuln_management_le_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_nonempty_collaborator_activity_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_nonempty_key_rotation_log_adds_score()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_scorecard_integrity.py]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_fresh_clean_report_scores_5()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_no_report_dir_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_not_run_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
-- [[test_vuln_stale_report_scores_1()]] - code - gateway/tests/test_scorecard_integrity.py
+- [[._run_owner_cmd()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[._run_owner_cmd()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_includes_unlock_hint()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_lists_suspended_user()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_no_active_lockdowns()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_locked_shows_all_non_normal_users()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_owner_messages_pass_despite_collab_suspension()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspended_drop_notice_respects_cooldown()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_suspended_user_gets_drop_notice()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_clears_suspended_drop_cooldown()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_known_user_succeeds()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_unknown_user_reports_no_state()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[.test_unlock_without_user_id_shows_usage()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Drive a single owner command through the proxy and capture admin notices.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Owner messages must never be blocked by the suspension logic.]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[Return a TelegramAPIProxy wired with fake deps (no real HTTP).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[TestLockedCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestSuspendedDropNotice]] - code - gateway/tests/test_progressive_lockdown.py
+- [[TestUnlockCommand]] - code - gateway/tests/test_progressive_lockdown.py
+- [[Verify suspended users get a drop notice (rate-limited to avoid spam).]] - rationale - gateway/tests/test_progressive_lockdown.py
+- [[_make_proxy()_1]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_make_update()]] - code - gateway/tests/test_progressive_lockdown.py
+- [[_wrap()]] - code - gateway/tests/test_progressive_lockdown.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,13 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_test_scanner_integration.py]]
-- 5 edges to [[_COMMUNITY_scanner_integration.py]]
-- 2 edges to [[_COMMUNITY_get_trivy_summary]]
+- 14 edges to [[_COMMUNITY_.mcp.json]]
+- 4 edges to [[_COMMUNITY_scanner_integration.py]]
+- 3 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 3 edges to [[_COMMUNITY_SessionManager]]
+- 1 edge to [[_COMMUNITY_Skills by Category]]
 
 ## Top bridge nodes
-- [[_score_vulnerability_management()]] - degree 17, connects to 3 communities
-- [[_score_malware_defense()]] - degree 15, connects to 3 communities
-- [[test_scorecard_integrity.py]] - degree 23, connects to 1 community
-- [[TestScoreVulnerabilityManagement]] - degree 6, connects to 1 community
-- [[TestScoreMalwareDefense]] - degree 5, connects to 1 community
+- [[TestLockedCommand]] - degree 10, connects to 4 communities
+- [[TestUnlockCommand]] - degree 10, connects to 4 communities
+- [[TestSuspendedDropNotice]] - degree 9, connects to 4 communities
+- [[_make_proxy()_1]] - degree 18, connects to 3 communities
+- [[._run_owner_cmd()_1]] - degree 12, connects to 1 community

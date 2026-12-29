@@ -1,57 +1,111 @@
 ---
 type: community
-members: 44
+members: 98
 ---
 
 # test_voice_stt_model_ab.py
 
-**Members:** 44 nodes
+**Members:** 98 nodes
 
 ## Members
-- [[A garbage WHISPER_MODEL_SIZE env value does not break startup.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[A valid requested value overrides the default (the AB knob).]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[An unknown model size does NOT crash — it falls back to the default.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Duration is rounded for stable, log-friendly records.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Emit a structured per-transcription latency record for the STT AB. Tags each…]] - rationale - voice_gateway/stt.py
-- [[No requested value → the default is used (behaviour unchanged).]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Operator-friendly trims + lowercases before matching.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Read WHISPER_MODEL_SIZE from the environment and validate it (AB knob).]] - rationale - voice_gateway/stt.py
-- [[Release the loaded model (for testing  memory pressure).]] - rationale - voice_gateway/stt.py
-- [[Resolve a requested Whisper model size, with a safe default fallback. Pure…]] - rationale - voice_gateway/stt.py
-- [[SCRUM-57 — STT model AB (Whisper small.en ↔ base.en). Covers the config-driven…]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Setting WHISPER_MODEL_SIZE=base.en flips the resolved model (AB).]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Speech-to-Text using faster-whisper (local CPU inference).]] - rationale - voice_gateway/stt.py
-- [[The AB measurement fires on the real transcribe path (model mocked). Proves…]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[The documented AB knob values are all accepted.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[The fallback is visible to operators (WARNING, not silent).]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[The helper returns a record tagged with model size + duration.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[The record is emitted through the module logger for AB comparison.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Transcribe raw 16-bit signed PCM mono audio to text. Args pcm_bytes Raw S16LE…]] - rationale - voice_gateway/stt.py
-- [[With WHISPER_MODEL_SIZE unset, the resolved size stays small.en.]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[Zero  unknown audio length → rtf is None (no divide-by-zero).]] - rationale - gateway/tests/test_voice_stt_model_ab.py
-- [[_get_model()]] - code - voice_gateway/stt.py
-- [[_resolve_model_size()]] - code - voice_gateway/stt.py
-- [[record_transcription_latency()]] - code - voice_gateway/stt.py
-- [[reset_model()]] - code - voice_gateway/stt.py
-- [[select_model_size()]] - code - voice_gateway/stt.py
-- [[stt.py]] - code - voice_gateway/stt.py
-- [[test_module_model_size_defaults_to_small_en()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_module_model_size_env_override()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_module_model_size_invalid_env_falls_back()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_record_transcription_latency_handles_zero_audio()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_record_transcription_latency_logs_info()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_record_transcription_latency_returns_structured_record()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_record_transcription_latency_rounds_duration()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_select_model_size_default_when_unset()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_select_model_size_env_override_selects_configured_model()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_select_model_size_invalid_falls_back_to_default()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_select_model_size_invalid_logs_warning()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_select_model_size_is_case_and_whitespace_insensitive()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_stt_transcribe_empty_bytes_returns_empty()]] - code - gateway/tests/test_voice_gateway.py
-- [[test_transcribe_emits_latency_record()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_valid_model_sizes_contains_documented_ab_set()]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[test_voice_stt_model_ab.py]] - code - gateway/tests/test_voice_stt_model_ab.py
-- [[transcribe()]] - code - voice_gateway/stt.py
+- [[._check_description_parameter_mismatch()]] - code - gateway/security/approval_hardening.py
+- [[._check_misleading_language()]] - code - gateway/security/approval_hardening.py
+- [[._check_parameter_obfuscation()]] - code - gateway/security/approval_hardening.py
+- [[._check_repeat_request_patterns()]] - code - gateway/security/approval_hardening.py
+- [[._cleanup_old_denied_requests()]] - code - gateway/security/approval_hardening.py
+- [[._create_parameter_fingerprint()]] - code - gateway/security/approval_hardening.py
+- [[._format_parameters_with_highlighting()]] - code - gateway/security/approval_hardening.py
+- [[._normalize_description()]] - code - gateway/security/approval_hardening.py
+- [[.analyze_request()]] - code - gateway/security/approval_hardening.py
+- [[.config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.format_hardened_message()]] - code - gateway/security/approval_hardening.py
+- [[.get_stats()_13]] - code - gateway/security/approval_hardening.py
+- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
+- [[.is_request_in_cooldown()]] - code - gateway/security/approval_hardening.py
+- [[.record_denied_request()]] - code - gateway/security/approval_hardening.py
+- [[.test_basic_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cleanup_old_denied_requests()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cooldown_period_enforcement()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_custom_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_benign_request()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_default_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_denied_request_creation()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_different_requests_not_in_cooldown()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_basic()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_normalization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_hardened_message_with_security_concerns()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_get_stats()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_initialization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[Analyze an approval request for potential deception or social engineering.]] - rationale - gateway/security/approval_hardening.py
+- [[Any_42]] - code - gateway/security/approval_hardening.py
+- [[Check for misleading language patterns in description.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for mismatch between description and actual parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for obfuscated or encoded parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Check for patterns indicating repeat request attempts.]] - rationale - gateway/security/approval_hardening.py
+- [[Check if a similar request is still in cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Clean up old denied requests beyond cooldown period.]] - rationale - gateway/security/approval_hardening.py
+- [[Create a fingerprint for request parameters.]] - rationale - gateway/security/approval_hardening.py
+- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[DeceptionDetection]] - code - gateway/security/approval_hardening.py
+- [[DeniedRequest]] - code - gateway/security/approval_hardening.py
+- [[Format an approval message with hardening measures applied.]] - rationale - gateway/security/approval_hardening.py
+- [[Format parameters with risk highlighting.]] - rationale - gateway/security/approval_hardening.py
+- [[Get statistics about approval hardening.]] - rationale - gateway/security/approval_hardening.py
+- [[Normalize description by removing misleading language.]] - rationale - gateway/security/approval_hardening.py
+- [[Record a denied request for cooldown tracking.]] - rationale - gateway/security/approval_hardening.py
+- [[Record of a denied approval request.]] - rationale - gateway/security/approval_hardening.py
+- [[Result of deception detection analysis.]] - rationale - gateway/security/approval_hardening.py
+- [[Test DeceptionDetection dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test DeniedRequest dataclass.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic detection result creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test basic hardened message formatting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cleanup of old denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cooldown period enforcement for denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test custom configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test deception detection with legitimate request.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test default configuration values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test denied request creation.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection with default values.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting when description is normalized.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardened message formatting with security concerns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different requests are not affected by cooldown.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardeningConfig]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeceptionDetection]] - code - gateway/tests/test_approval_hardening.py
+- [[TestDeniedRequest]] - code - gateway/tests/test_approval_hardening.py
+- [[test_approval_hardening.py]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,9 +115,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_server.py]]
+- 29 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[stt.py]] - degree 10, connects to 2 communities
-- [[test_stt_transcribe_empty_bytes_returns_empty()]] - degree 2, connects to 1 community
+- [[TestApprovalHardening]] - degree 32, connects to 1 community
+- [[DeceptionDetection]] - degree 17, connects to 1 community
+- [[.analyze_request()]] - degree 9, connects to 1 community
+- [[DeniedRequest]] - degree 8, connects to 1 community
+- [[TestApprovalHardeningConfig]] - degree 8, connects to 1 community

@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # config.py
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Configuration  Environment Variables_3]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Environment Variables]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Function Details_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Key Classes  Functions_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Purpose_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Related_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Responsibilities_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[RuntimeConfig.from_env()]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py_1]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[config.py]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
+- [[author_1]] - code - skills/custom/browser-fetch/skill.json
+- [[dependencies]] - code - skills/custom/browser-fetch/skill.json
+- [[description_3]] - code - skills/custom/browser-fetch/skill.json
+- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[keywords_1]] - code - skills/custom/browser-fetch/skill.json
+- [[name_3]] - code - skills/custom/browser-fetch/skill.json
+- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
+- [[playwright]] - code - skills/custom/browser-fetch/skill.json
+- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
+- [[security]] - code - skills/custom/browser-fetch/skill.json
+- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
+- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
+- [[version_5]] - code - skills/custom/browser-fetch/skill.json
 
 ## Live Query (requires Dataview plugin)
 

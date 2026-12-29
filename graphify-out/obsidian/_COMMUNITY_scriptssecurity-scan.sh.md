@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # scripts/security-scan.sh
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[error()]] - code - scripts/security-scan.sh
-- [[info()_1]] - code - scripts/security-scan.sh
-- [[require_tool()]] - code - scripts/security-scan.sh
-- [[scriptssecurity-scan.sh]] - code - scripts/security-scan.sh
-- [[security-scan.sh script_1]] - code - scripts/security-scan.sh
-- [[success()]] - code - scripts/security-scan.sh
-- [[warn()_3]] - code - scripts/security-scan.sh
+- [[Current Status_12]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[Description_5]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[Gateway Proxy Port]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[HTTP_PROXY  HTTPS_PROXY]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[HTTP_PROXY]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[Related Notes_33]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[Value_3]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[When Enabled]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,24 +1,34 @@
 ---
 type: community
-members: 11
+members: 21
 ---
 
 # Quick Reference — AgentShroud
 
-**Members:** 11 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Common Issues]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Configuration Files]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Environment Variables (required)]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Health Checks_2]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Key Ports]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Kill Switch]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Logs]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Quick Reference — AgentShroud]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Related Notes_9]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Security Mode Toggle]] - document - docs/vault/00 - START HERE/Quick Reference.md
-- [[Start  Stop]] - document - docs/vault/00 - START HERE/Quick Reference.md
+- [[.script_content()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_creates_incident_record()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_disconnect_exports_ledger()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_freeze_pauses_containers()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_has_confirmation_prompt()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_has_usage_function()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_invalid_mode_shows_usage()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_paranoid_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_paranoid_env_kill_switch_action()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_recommended_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_script_exists()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_script_is_executable()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_sets_strict_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_disconnect_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_freeze_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[.test_supports_shutdown_mode()]] - code - gateway/tests/test_killswitch_modes.py
+- [[Kill switch configuration in example configs.]] - rationale - gateway/tests/test_killswitch_modes.py
+- [[TestKillSwitchConfig]] - code - gateway/tests/test_killswitch_modes.py
+- [[TestKillSwitchScript]] - code - gateway/tests/test_killswitch_modes.py
+- [[Verify the kill switch script structure and modes.]] - rationale - gateway/tests/test_killswitch_modes.py
+- [[test_killswitch_modes.py]] - code - gateway/tests/test_killswitch_modes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +36,3 @@ members: 11
 TABLE source_file, type FROM #community/Quick_Reference__AgentShroud
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[Quick Reference — AgentShroud]] - degree 11, connects to 1 community

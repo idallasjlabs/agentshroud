@@ -1,30 +1,36 @@
 ---
 type: community
-members: 17
+members: 23
 ---
 
 # Phase 3: MITIGATE (Rollback First!)
 
-**Members:** 17 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-agentsagentsi-production]] - document - .agents/agents/i-production.md
-- [[Follow-up (within 48 hours)]] - document - .agents/agents/i-production.md
-- [[Glue Job Rollback]] - document - .agents/agents/i-production.md
-- [[Immediate (within 2 hours)]] - document - .agents/agents/i-production.md
-- [[Incident Response Workflow]] - document - .agents/agents/i-production.md
-- [[Phase 1 ASSESS (Max 5 minutes)]] - document - .agents/agents/i-production.md
-- [[Phase 2 COMMUNICATE (Concurrent with assess)]] - document - .agents/agents/i-production.md
-- [[Phase 3 MITIGATE (Rollback First!)]] - document - .agents/agents/i-production.md
-- [[Post-Incident]] - document - .agents/agents/i-production.md
-- [[Post-Mortem Template]] - document - .agents/agents/i-production.md
-- [[RDS Rollback (Point-in-Time or Snapshot)]] - document - .agents/agents/i-production.md
-- [[Role_228]] - document - .agents/agents/i-production.md
-- [[S3 Data Rollback]] - document - .agents/agents/i-production.md
-- [[Severity Matrix]] - document - .agents/agents/i-production.md
-- [[Skill Incident Response (INCIDENT)]] - document - .agents/agents/i-production.md
-- [[Step Function Rollback]] - document - .agents/agents/i-production.md
-- [[Zabbix Rollback]] - document - .agents/agents/i-production.md
+- [[Buffered streaming filter (`_filter_outbound_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Claude Opus intercept]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Configuration_6]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Constructor dependencies (dependency injection)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Environment variables]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover chain]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover controls]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Failover notifications]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Header pass-through policy]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Key Classes  Functions_10]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[LLM Providers]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Model prefix routing (`LOCAL_MODEL_ROUTES`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Overview_18]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Provider prefix normalization]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Quota Failover]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Retry policy (`_forward_request`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Stats tracked]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[Streaming]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[True-streaming path (`proxy_messages_streaming`)]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[`think` tag stripping]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
+- [[llm_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/llm_proxy.py.md
 
 ## Live Query (requires Dataview plugin)
 

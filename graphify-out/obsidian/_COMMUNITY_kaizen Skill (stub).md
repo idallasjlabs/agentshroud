@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # kaizen Skill (stub)
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[incident-response Skill (stub)]] - document - .agents/skills/i-incident-response/SKILL.md
-- [[kaizen Skill (stub)]] - document - .agents/skills/i-kaizen/SKILL.md
-- [[kanban Skill (stub)]] - document - .agents/skills/i-kanban/SKILL.md
+- [[_hermes_cron_ids_names()]] - code - docker/bots/hermes/init-config.sh
+- [[_seed_cron()]] - code - docker/bots/hermes/init-config.sh
+- [[_write_soul()]] - code - docker/bots/hermes/init-config.sh
+- [[init-config.sh]] - code - docker/bots/hermes/init-config.sh
+- [[init-config.sh script]] - code - docker/bots/hermes/init-config.sh
 
 ## Live Query (requires Dataview plugin)
 

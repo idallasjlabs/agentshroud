@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # agentshroud-ssh-exec.sh
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[_json_escape()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[_read_token_file()]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh]] - code - docker/scripts/agentshroud-ssh-exec.sh
-- [[agentshroud-ssh-exec.sh script]] - code - docker/scripts/agentshroud-ssh-exec.sh
+- [[.test_healthcheck_skill_sandbox_cannot_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Cannot access' healthcheck SKILL.md sandbox wording should rewrite for form payl]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +17,9 @@ members: 4
 TABLE source_file, type FROM #community/agentshroud-ssh-execsh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
+
+## Top bridge nodes
+- [[.test_healthcheck_skill_sandbox_cannot_variant_is_rewritten_for_form_payload()]] - degree 4, connects to 1 community

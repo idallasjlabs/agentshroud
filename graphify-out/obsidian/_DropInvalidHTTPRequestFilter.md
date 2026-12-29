@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 372"
+community: "MiddlewareManager"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_372
+  - community/MiddlewareManager
 ---
 
 # _DropInvalidHTTPRequestFilter
@@ -26,6 +26,5 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[_install_uvicorn_warning_filter()]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `contains` [EXTRACTED]
-- [[test_config_validation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_372
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

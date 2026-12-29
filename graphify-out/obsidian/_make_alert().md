@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_falco_watcher.py"
 type: "code"
-community: "Community 301"
+community: "DNSFilterConfig"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/DNSFilterConfig
 ---
 
 # _make_alert()
@@ -19,4 +19,4 @@ tags:
 - [[test_no_progressive_lockdown_configured()]] - `calls` [EXTRACTED]
 - [[test_warning_alert_not_blocked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

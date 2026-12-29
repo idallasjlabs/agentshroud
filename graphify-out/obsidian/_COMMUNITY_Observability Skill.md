@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Observability Skill
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[Observability Skill]] - document - .agents/skills/i-observability/SKILL.md
+- [[alert_critical()]] - code - docker/scripts/security-entrypoint.sh
+- [[log()_1]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh]] - code - docker/scripts/security-entrypoint.sh
+- [[security-entrypoint.sh script]] - code - docker/scripts/security-entrypoint.sh
 
 ## Live Query (requires Dataview plugin)
 

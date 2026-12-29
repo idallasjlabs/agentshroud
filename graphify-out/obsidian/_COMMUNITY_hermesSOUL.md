@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # hermes/SOUL.md
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AgentShroud Gateway]] - concept - docker/config/hermes/SOUL.md
-- [[AgentShroud Hermes System Identity (agentshermes-soul.md)]] - document - docker/config/hermes/agents/hermes-soul.md
-- [[Agents Folder README]] - document - docker/config/hermes/agents/_README.txt
-- [[Hermes MCP Servers Config]] - document - docker/config/hermes/mcp/servers.json
-- [[Isaiah Jefferson (Owner)]] - concept - docker/config/hermes/SOUL.md
-- [[OpenClaw_3]] - concept - docker/config/hermes/SOUL.md
-- [[OpenClawAgentShroud Bot Identity]] - document - docker/config/hermes/agents/openclaw-identity.md
-- [[PII Sanitizer_2]] - concept - docker/config/hermes/SOUL.md
-- [[Security Reviewer Agent]] - document - docker/config/hermes/agents/i-security-reviewer.md
-- [[agentshroud-gateway MCP proxy entry (disabled)]] - concept - docker/config/hermes/mcp/servers.json
-- [[agentshroud-ssh-exec.sh helper]] - concept - docker/config/hermes/SOUL.md
-- [[hermesSOUL]] - document - docker/config/hermes/SOUL.md
-- [[marvin (dev host, per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
-- [[marvin (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[raspberrypi (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[raspberrypi (per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
-- [[tirith command-safety scanner]] - concept - docker/config/hermes/SOUL.md
-- [[trillian (lab host)]] - concept - docker/config/hermes/SOUL.md
-- [[trillian (per openclaw-identity.md)]] - concept - docker/config/hermes/agents/openclaw-identity.md
+- [[.__init__()_230]] - code - gateway/web/dashboard_endpoints.py
+- [[.push()_4]] - code - gateway/web/dashboard_endpoints.py
+- [[.summary()]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert]] - code - gateway/web/dashboard_endpoints.py
+- [[Alert counts by severity.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[AlertStore]] - code - gateway/web/dashboard_endpoints.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Simple in-memory alert store. Thread-safe enough for single-process use.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
+- [[alerts_summary()]] - code - gateway/web/dashboard_endpoints.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[test_alert_store_push_and_summary()]] - code - gateway/tests/test_dashboard_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_IDENTITY.md - Who I Am]]
-- 1 edge to [[_COMMUNITY_AgentShroud Hermes — System Identity_2]]
-- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower Release Plan]]
-- 1 edge to [[_COMMUNITY_TrustManager_1]]
+- 2 edges to [[_COMMUNITY_postmortem]]
+- 2 edges to [[_COMMUNITY_alert_dispatcher.py]]
+- 2 edges to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_TestKillSwitchScript]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_gateway.security.agent_cve_registry]]
 
 ## Top bridge nodes
-- [[hermesSOUL]] - degree 13, connects to 3 communities
-- [[OpenClawAgentShroud Bot Identity]] - degree 7, connects to 1 community
+- [[dashboard_endpoints.py]] - degree 12, connects to 6 communities
+- [[AlertStore]] - degree 7, connects to 1 community
+- [[.push()_4]] - degree 3, connects to 1 community
+- [[test_alert_store_push_and_summary()]] - degree 2, connects to 1 community

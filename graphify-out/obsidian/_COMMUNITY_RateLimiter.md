@@ -1,43 +1,77 @@
 ---
 type: community
-members: 30
+members: 64
 ---
 
 # RateLimiter
 
-**Members:** 30 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[dot-__init__()_54]] - code - gateway/ingest_api/auth.py
-- [[dot-check()_1]] - code - gateway/ingest_api/auth.py
-- [[dot-test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_resets_after_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_retry_after_seconds_uses_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_collaborator_rate_limit_uses_user_id_when_chat_id_differs()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_owner_unaffected_by_collaborator_rate_limiter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[After the rate-limit window expires, collaborator messages go through normally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Args max_requests Maximum requests allowed in the time window window_seconds…]] - rationale - gateway/ingest_api/auth.py
-- [[Check if client is within rate limit Args client_id Usually client IP address…]] - rationale - gateway/ingest_api/auth.py
-- [[If notice send fails, cooldown should not suppress the next retry attempt.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Messages within the window are blocked; after the window passes they succeed.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner messages are never rate-limited by the collaborator limiter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Rate-limit notice path should key retry window by user_id, not chat_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Rate-limit notice should retry without Markdown when parse-mode send fails.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[RateLimiter]] - code - gateway/ingest_api/auth.py
-- [[Repeated rate-limited messages should each receive a deterministic notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Simple token-bucket rate limiter Limits requests per client IP to prevent…]] - rationale - gateway/ingest_api/auth.py
-- [[TestCollaboratorRateLimitRecovery]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_rate_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_rate_notice()_1]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_rate_notice()_2]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_rl_notice()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_send()_24]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_38]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[fake_urlopen()_39]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.__init__()_83]] - code - gateway/security/delegation.py
+- [[._load()]] - code - gateway/security/delegation.py
+- [[._require_owner()]] - code - gateway/security/delegation.py
+- [[._revoke_by_user_privilege()]] - code - gateway/security/delegation.py
+- [[._save()]] - code - gateway/security/delegation.py
+- [[.cleanup_expired()_1]] - code - gateway/security/delegation.py
+- [[.delegate()]] - code - gateway/security/delegation.py
+- [[.from_dict()_4]] - code - gateway/security/delegation.py
+- [[.get_active_delegations()]] - code - gateway/security/delegation.py
+- [[.get_delegations_for_user()]] - code - gateway/security/delegation.py
+- [[.is_active()]] - code - gateway/security/delegation.py
+- [[.is_delegated()]] - code - gateway/security/delegation.py
+- [[.revoke()]] - code - gateway/security/delegation.py
+- [[.revoke_all_for_user()]] - code - gateway/security/delegation.py
+- [[.test_cleanup_expired_removes_and_returns_count()]] - code - gateway/tests/test_delegation.py
+- [[.test_create_egress_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_create_user_management_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_expires_correctly()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_has_unique_id()]] - code - gateway/tests/test_delegation.py
+- [[.test_delegation_to_dict_and_back()]] - code - gateway/tests/test_delegation.py
+- [[.test_duration_over_max_rejected()]] - code - gateway/tests/test_delegation.py
+- [[.test_duration_zero_rejected()]] - code - gateway/tests/test_delegation.py
+- [[.test_get_active_delegations_excludes_expired()]] - code - gateway/tests/test_delegation.py
+- [[.test_get_delegations_for_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_after_expiry()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_privilege()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_false_for_other_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_is_delegated_returns_true_for_active()]] - code - gateway/tests/test_delegation.py
+- [[.test_no_active_delegations_initially()]] - code - gateway/tests/test_delegation.py
+- [[.test_non_owner_cannot_delegate()]] - code - gateway/tests/test_delegation.py
+- [[.test_non_owner_cannot_revoke()]] - code - gateway/tests/test_delegation.py
+- [[.test_owner_cannot_self_delegate()]] - code - gateway/tests/test_delegation.py
+- [[.test_redelegate_replaces_existing()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_all_for_user()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_removes_delegation()]] - code - gateway/tests/test_delegation.py
+- [[.test_revoke_returns_false_when_nothing_to_revoke()]] - code - gateway/tests/test_delegation.py
+- [[.to_dict()_6]] - code - gateway/security/delegation.py
+- [[A single time-bounded privilege delegation record.]] - rationale - gateway/security/delegation.py
+- [[Create a time-bounded delegation.          Args             owner_id Must matc]] - rationale - gateway/security/delegation.py
+- [[Delegation]] - code - gateway/security/delegation.py
+- [[DelegationError]] - code - gateway/security/delegation.py
+- [[DelegationManager]] - code - gateway/security/delegation.py
+- [[DelegationManager_1]] - code - gateway/tests/test_delegation.py
+- [[DelegationPrivilege]] - code - gateway/security/delegation.py
+- [[In-memory delegation manager (no disk IO).]] - rationale - gateway/tests/test_delegation.py
+- [[Manages owner-away privilege delegations.      Thread-safe via file locking for]] - rationale - gateway/security/delegation.py
+- [[Raised when a delegation operation is invalid.]] - rationale - gateway/security/delegation.py
+- [[Remove expired delegations, persist result. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Return True if the user currently holds the delegated privilege.]] - rationale - gateway/security/delegation.py
+- [[Return all active delegations held by a specific user.]] - rationale - gateway/security/delegation.py
+- [[Return all currently active (non-expired) delegations.]] - rationale - gateway/security/delegation.py
+- [[Revoke all delegations for a specific user. Returns count removed.]] - rationale - gateway/security/delegation.py
+- [[Revoke an active delegation.          Returns True if a matching active delegati]] - rationale - gateway/security/delegation.py
+- [[Subset of privileges that can be delegated by the owner.]] - rationale - gateway/security/delegation.py
+- [[TestAccessControl]] - code - gateway/tests/test_delegation.py
+- [[TestDelegateBasic]] - code - gateway/tests/test_delegation.py
+- [[TestIsDelegated]] - code - gateway/tests/test_delegation.py
+- [[TestListAndCleanup]] - code - gateway/tests/test_delegation.py
+- [[TestRedelegation]] - code - gateway/tests/test_delegation.py
+- [[TestRevoke]] - code - gateway/tests/test_delegation.py
+- [[TestSerialization]] - code - gateway/tests/test_delegation.py
+- [[delegation.py]] - code - gateway/security/delegation.py
+- [[mgr()]] - code - gateway/tests/test_delegation.py
+- [[test_delegation.py]] - code - gateway/tests/test_delegation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,21 +81,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_FakeRBAC]]
-- 7 edges to [[_COMMUNITY_asyncio_4]]
-- 6 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 6 edges to [[_COMMUNITY__wrap_response]]
-- 3 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 2 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_ForwardRequest]]
-- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
-- 2 edges to [[_COMMUNITY_fake_urlopen]]
-- 1 edge to [[_COMMUNITY_dot-test_stranger_within_limit_triggers_approval_workflow]]
+- 3 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_scanner_integration.py]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[RateLimiter]] - degree 25, connects to 7 communities
-- [[dot-test_collaborator_rate_limit_resets_after_window()]] - degree 10, connects to 4 communities
-- [[dot-test_collaborator_rate_limit_notice_includes_retry_window()]] - degree 10, connects to 4 communities
-- [[dot-test_owner_unaffected_by_collaborator_rate_limiter()]] - degree 9, connects to 4 communities
-- [[dot-test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - degree 10, connects to 3 communities
+- [[DelegationPrivilege]] - degree 22, connects to 5 communities
+- [[DelegationManager]] - degree 24, connects to 1 community
+- [[DelegationError]] - degree 13, connects to 1 community
+- [[delegation.py]] - degree 5, connects to 1 community
+- [[.from_dict()_4]] - degree 3, connects to 1 community

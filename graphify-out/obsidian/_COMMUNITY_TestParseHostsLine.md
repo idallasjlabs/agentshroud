@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # TestParseHostsLine
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-setup_method()_38]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_adblock_format()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_adblock_format_invalid_chars()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_blank_whitespace()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_comment_line()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_domain_only()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_empty_line()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_hosts_format_localhost()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_hosts_format_localhost_skip()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_hosts_format_zero()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_inline_comment_stripped()]] - code - gateway/tests/test_dns_blocklist.py
-- [[dot-test_invalid_no_dot()]] - code - gateway/tests/test_dns_blocklist.py
-- [[TestParseHostsLine]] - code - gateway/tests/test_dns_blocklist.py
-- [[parse_hosts_line() — hosts format, adblock format, comments, empty, localhost.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[Bootstrap cron copy must also exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Bootstrap cron copy must also have denial-token avoidance — except the     Daily]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Every collaborator report prompt must instruct LLM to exclude short UIDs.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Every collaborator report prompt must instruct the LLM to avoid 'denied' —     e]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Path_33]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[SSH config must have a Host .tail240ea8.ts.net block BEFORE Host  block.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[Tailnet Host block must route through the gateway CONNECT proxy.]] - rationale - gateway/tests/test_cron_jobs_prompts.py
+- [[_collab_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[_load_jobs()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_bots_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_bots_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_jobs_prompts.py]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_prompts_exclude_short_uids()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_cron_prompts_warn_against_denied_token()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_ssh_config_routes_tailnet_fqdn()]] - code - gateway/tests/test_cron_jobs_prompts.py
+- [[test_ssh_tailnet_block_has_proxy_command()]] - code - gateway/tests/test_cron_jobs_prompts.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +31,3 @@ members: 14
 TABLE source_file, type FROM #community/TestParseHostsLine
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_DNSBlocklist]]
-
-## Top bridge nodes
-- [[TestParseHostsLine]] - degree 15, connects to 1 community
-- [[dot-setup_method()_38]] - degree 2, connects to 1 community

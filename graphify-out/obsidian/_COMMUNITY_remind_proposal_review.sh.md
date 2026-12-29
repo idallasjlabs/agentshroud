@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # remind_proposal_review.sh
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[remind_proposal_review.sh]] - code - .claude/scripts/claude-hooks/remind_proposal_review.sh
-- [[remind_proposal_review.sh script]] - code - .claude/scripts/claude-hooks/remind_proposal_review.sh
+- [[check()_16]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[count_key()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[reconcile_noyaml()]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[test_hermes_mcp_reconciliation.sh]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
+- [[test_hermes_mcp_reconciliation.sh script]] - code - tests/startup_smoke/test_hermes_mcp_reconciliation.sh
 
 ## Live Query (requires Dataview plugin)
 

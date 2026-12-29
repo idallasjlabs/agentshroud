@@ -1,35 +1,21 @@
 ---
 type: community
-members: 22
+members: 8
 ---
 
 # SessionContext
 
-**Members:** 22 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-_add_disclosure_event()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_analyze_agent_response()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_analyze_user_message()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_check_thresholds()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_normalize_query()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_score_message_patterns()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_score_response_patterns()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-_trigger_alert()]] - code - gateway/security/multi_turn_tracker.py
-- [[dot-track_message()]] - code - gateway/security/multi_turn_tracker.py
-- [[A single disclosure event in a session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Add a disclosure event to the session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Analyze agent response for potential information leaks.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Analyze user message for disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Check session score against thresholds and take action.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Context tracking for a single session.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[DisclosureEvent]] - code - gateway/security/multi_turn_tracker.py
-- [[Normalize query for repeated query detection.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Score agent response for potential leaks.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Score message based on disclosure patterns.]] - rationale - gateway/security/multi_turn_tracker.py
-- [[SessionContext_1]] - code - gateway/security/multi_turn_tracker.py
-- [[Track a message and response pair for disclosure analysis. Args session_id…]] - rationale - gateway/security/multi_turn_tracker.py
-- [[Trigger alert callbacks.]] - rationale - gateway/security/multi_turn_tracker.py
+- [[ADR-008 Progressive Trust Level System]] - concept - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[Approval DB (SQLiteaiosqlite)]] - image - docs/diagrams/images/diagram-02-c4-container.svg
+- [[ApprovalRequest (data entity)]] - concept - docs/data/data-dictionary.md
+- [[RateLimitBucket (data entity)]] - concept - docs/data/data-dictionary.md
+- [[TrustLevel (data entity)]] - concept - docs/data/data-dictionary.md
+- [[agent_trust SQLite table]] - code - docs/data/schema-documentation.md
+- [[agentshroud.yaml (main config schema)]] - code - docs/data/schema-documentation.md
+- [[approval_requests SQLite table]] - code - docs/data/schema-documentation.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,12 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_MultiTurnTracker]]
-- 4 edges to [[_COMMUNITY_multi_turn_tracker.py]]
+- 1 edge to [[_COMMUNITY_.analyze_message()]]
+- 1 edge to [[_COMMUNITY_Required ≥ 4.5 for text, ≥ 3.0 for UI elements]]
 
 ## Top bridge nodes
-- [[dot-_add_disclosure_event()]] - degree 8, connects to 2 communities
-- [[dot-_trigger_alert()]] - degree 5, connects to 2 communities
-- [[SessionContext_1]] - degree 10, connects to 1 community
-- [[dot-_analyze_user_message()]] - degree 7, connects to 1 community
-- [[dot-track_message()]] - degree 7, connects to 1 community
+- [[ADR-008 Progressive Trust Level System]] - degree 3, connects to 1 community
+- [[Approval DB (SQLiteaiosqlite)]] - degree 2, connects to 1 community

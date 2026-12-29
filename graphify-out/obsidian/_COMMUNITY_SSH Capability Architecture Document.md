@@ -1,28 +1,15 @@
 ---
 type: community
-members: 15
+members: 2
 ---
 
 # SSH Capability Architecture Document
 
-**Members:** 15 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[API Endpoints (`gatewayingest_apimain.py`)]] - document - docs/ssh-capability.md
-- [[Approval-Required Commands]] - document - docs/ssh-capability.md
-- [[Architecture_11]] - document - docs/ssh-capability.md
-- [[Auto-Approved Commands]] - document - docs/ssh-capability.md
-- [[Components_2]] - document - docs/ssh-capability.md
-- [[Denied Commands]] - document - docs/ssh-capability.md
-- [[Overview_47]] - document - docs/ssh-capability.md
-- [[Request Flow]] - document - docs/ssh-capability.md
-- [[RequestResponse Models (`gatewayingest_apimodels.py`)]] - document - docs/ssh-capability.md
-- [[SSH Capability Architecture Document]] - document - docs/ssh-capability.md
-- [[SSH Capability — Architecture Document]] - document - docs/ssh-capability.md
-- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - concept - docs/ssh-capability.md
-- [[Security Layers]] - document - docs/ssh-capability.md
-- [[`SSHConfig`  `SSHHostConfig` (`gatewayingest_apissh_config.py`)]] - document - docs/ssh-capability.md
-- [[`SSHProxy` (`gatewayssh_proxyproxy.py`)]] - document - docs/ssh-capability.md
+- [[The shim must not leak onto backends that accept these fields (LM Studio).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_non_fieldflare_local_route_keeps_fields()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Red Team Assessment v1.2.0]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+- 1 edge to [[_COMMUNITY_.proxy_messages()]]
 
 ## Top bridge nodes
-- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - degree 2, connects to 1 community
+- [[test_non_fieldflare_local_route_keeps_fields()]] - degree 3, connects to 2 communities
