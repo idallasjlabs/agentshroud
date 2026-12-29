@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24.md"
 type: "document"
-community: "Community 219"
+community: "CI/CD Pipeline Advisor (README)"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/CI/CD_Pipeline_Advisor_README
 ---
 
 # 🧠 **Enhanced PII Detection Pipeline**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1. Accomplishments This Phase_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_219
+#graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_README

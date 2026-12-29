@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/REPORTED_ISSUES.md"
 type: "document"
-community: "Community 614"
+community: "TestOAuthInjection"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_614
+  - community/TestOAuthInjection
 ---
 
 # 🔴 CRITICAL: Operational Blockers
@@ -18,4 +18,4 @@ tags:
 - [[AgentShroud Consolidated Issues Report]] - `contains` [EXTRACTED]
 - [[AgentShroud™ Consolidated Issues Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_614
+#graphify/document #graphify/EXTRACTED #community/TestOAuthInjection

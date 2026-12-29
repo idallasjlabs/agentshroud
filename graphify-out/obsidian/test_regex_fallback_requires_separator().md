@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "soc/router.py"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/soc/routerpy
 ---
 
 # test_regex_fallback_requires_separator()
@@ -15,4 +15,4 @@ tags:
 - [[Regex-only path must not match bare 10-digit digit string as phone number.]] - `rationale_for` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

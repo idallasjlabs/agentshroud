@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-final.md"
 type: "document"
-community: "Community 281"
+community: "agentshroud-blueteam/SKILL.md"
 location: "L123"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_281
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # 🚨 **P0 — Critical Security Gaps (Immediate)**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Remaining Work — Prioritized by Security Value]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_281
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

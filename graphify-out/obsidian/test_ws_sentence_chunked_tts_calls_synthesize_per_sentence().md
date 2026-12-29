@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 56"
+community: "LLMProxy"
 location: "L1328"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # test_ws_sentence_chunked_tts_calls_synthesize_per_sentence()
@@ -16,4 +16,4 @@ tags:
 - [[_pcm_bytes()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

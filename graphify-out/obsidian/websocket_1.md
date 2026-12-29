@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Community 38"
+community: "KillSwitchMonitor"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/KillSwitchMonitor
 ---
 
 # WebSocket
@@ -15,4 +15,4 @@ tags:
 - [[.connect()_1]] - `references` [EXTRACTED]
 - [[.disconnect()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

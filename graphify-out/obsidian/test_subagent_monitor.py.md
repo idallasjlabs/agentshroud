@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_subagent_monitor.py"
 type: "code"
-community: "Community 124"
+community: "_make_token()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/_make_token
 ---
 
 # test_subagent_monitor.py
 
 ## Connections
-- [[SubagentEventType]] - `imports` [EXTRACTED]
-- [[SubagentMonitor]] - `imports` [EXTRACTED]
-- [[SubagentMonitorConfig]] - `imports` [EXTRACTED]
 - [[TestAuditTrail_2]] - `contains` [EXTRACTED]
 - [[TestConcurrentLimits]] - `contains` [EXTRACTED]
 - [[TestKillSwitch]] - `contains` [EXTRACTED]
@@ -28,4 +25,4 @@ tags:
 - [[strict_config()_2]] - `contains` [EXTRACTED]
 - [[strict_monitor()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/_make_token

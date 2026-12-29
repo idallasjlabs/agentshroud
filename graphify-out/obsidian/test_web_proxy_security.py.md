@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "code"
-community: "Community 714"
+community: "EgressPolicy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/EgressPolicy
 ---
 
 # test_web_proxy_security.py
@@ -18,9 +18,6 @@ tags:
 - [[MockEgressEvent]] - `contains` [EXTRACTED]
 - [[MockThreatLevel]] - `contains` [EXTRACTED]
 - [[MockURLResult]] - `contains` [EXTRACTED]
-- [[ProxyAction]] - `imports` [EXTRACTED]
 - [[TestWebProxySecurityIntegration]] - `contains` [EXTRACTED]
-- [[WebProxy_1]] - `imports` [EXTRACTED]
-- [[WebProxyResult]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_714
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

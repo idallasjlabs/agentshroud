@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_pipeline.py"
 type: "code"
-community: "Community 101"
+community: "DraftEntry"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/DraftEntry
 ---
 
 # test_telegram_pipeline.py
 
 ## Connections
-- [[PipelineAction]] - `imports` [EXTRACTED]
-- [[PipelineResult]] - `imports` [EXTRACTED]
-- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestInboundFallbackToDirectSanitizer]] - `contains` [EXTRACTED]
 - [[TestInboundPipelineBlockedNonOwner]] - `contains` [EXTRACTED]
 - [[TestInboundPipelineBlockedOwner]] - `contains` [EXTRACTED]
@@ -28,4 +25,4 @@ tags:
 - [[_make_proxy()_4]] - `contains` [EXTRACTED]
 - [[_make_update()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

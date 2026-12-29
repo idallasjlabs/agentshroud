@@ -1,12 +1,12 @@
 ---
 source_file: "docs/README.md"
 type: "document"
-community: "Community 268"
+community: "lvgl_kawaii_face.c"
 location: "L88"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/lvgl_kawaii_facec
 ---
 
 # 🚀 Quick Start
@@ -16,4 +16,4 @@ tags:
 - [[For Developers]] - `contains` [EXTRACTED]
 - [[For New Users]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_268
+#graphify/document #graphify/EXTRACTED #community/lvgl_kawaii_facec

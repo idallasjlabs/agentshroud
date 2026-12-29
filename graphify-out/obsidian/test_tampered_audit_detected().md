@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 149"
+community: "CollaboratorActivityTracker"
 location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/CollaboratorActivityTracker
 ---
 
 # test_tampered_audit_detected()
@@ -16,4 +16,4 @@ tags:
 - [[Insert messages, modify a hash — verify chain integrity check fails.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

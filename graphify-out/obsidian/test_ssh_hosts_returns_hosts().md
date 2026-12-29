@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "TestKillSwitchScript"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/TestKillSwitchScript
 ---
 
 # test_ssh_hosts_returns_hosts()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_run_logs.sh"
 type: "code"
-community: "Community 1709"
+community: "EnhancedApprovalQueue.submit_tool_request"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1709
+  - community/EnhancedApprovalQueuesubmit_tool_request
 ---
 
 # test_run_logs.sh
@@ -19,4 +19,4 @@ tags:
 - [[run_g()]] - `defines` [EXTRACTED]
 - [[test_run_logs.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1709
+#graphify/code #graphify/EXTRACTED #community/EnhancedApprovalQueuesubmit_tool_request

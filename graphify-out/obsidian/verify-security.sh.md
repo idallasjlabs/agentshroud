@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/verify-security.sh"
 type: "code"
-community: "Community 1508"
+community: "test_openclaw_model_provider_consistency.sh"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1508
+  - community/test_openclaw_model_provider_consistencysh
 ---
 
 # verify-security.sh
@@ -17,4 +17,4 @@ tags:
 - [[check_warn()]] - `defines` [EXTRACTED]
 - [[verify-security.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1508
+#graphify/code #graphify/EXTRACTED #community/test_openclaw_model_provider_consistencysh

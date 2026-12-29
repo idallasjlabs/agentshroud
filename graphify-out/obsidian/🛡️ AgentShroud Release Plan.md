@@ -1,34 +1,32 @@
 ---
 source_file: "docs/planning/RELEASE-PLAN.md"
 type: "document"
-community: "Community 350"
+community: "AgentShroud™ — Trademark Prior Use Record"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_350
+  - community/AgentShroud__Trademark_Prior_Use_Record
 ---
 
 # 🛡️ AgentShroud Release Plan
 
 ## Connections
 - [[Current Execution Tracker (2026-03-14)]] - `contains` [EXTRACTED]
-- [[Dependencies_48]] - `contains` [EXTRACTED]
-- [[Features_2]] - `contains` [EXTRACTED]
+- [[Dependencies]] - `contains` [EXTRACTED]
 - [[Features_3]] - `contains` [EXTRACTED]
+- [[Features_4]] - `contains` [EXTRACTED]
 - [[Milestones]] - `contains` [EXTRACTED]
 - [[RELEASE-PLAN]] - `contains` [EXTRACTED]
 - [[Risk Register]] - `contains` [EXTRACTED]
 - [[Success Criteria_2]] - `contains` [EXTRACTED]
-- [[Summary_28]] - `contains` [EXTRACTED]
+- [[Summary_29]] - `contains` [EXTRACTED]
 - [[v0.8.0 Watchtower — Security Fixes + Module Wiring (104 items)]] - `contains` [EXTRACTED]
-- [[v0.8.0-release-plan]] - `contains` [EXTRACTED]
 - [[v0.9.0 Sentinel — Data Isolation + SOC + Remediation (37 items)]] - `contains` [EXTRACTED]
 - [[v0.9.0 — Apple Messages Integration]] - `contains` [EXTRACTED]
-- [[v0.9.0-release-plan]] - `contains` [EXTRACTED]
 - [[v1.0.0 Fortress — Ship-Ready Public Release (116 items)]] - `contains` [EXTRACTED]
 - [[v1.1.0 Groups — Workspaces for Teams (6 items)]] - `contains` [EXTRACTED]
 - [[v1.2.0 Local LLMs — Offline Model Support (4 items)]] - `contains` [EXTRACTED]
 - [[v1.3.0 — Platform Expansion (53 items)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_350
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

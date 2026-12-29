@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # test_streaming_connect_failure_keeps_in_stream_error_frame()
@@ -17,4 +17,4 @@ tags:
 - [[_FakeSanitizer]] - `calls` [EXTRACTED]
 - [[test_llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

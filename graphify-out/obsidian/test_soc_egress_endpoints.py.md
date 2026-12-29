@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_egress_endpoints.py"
 type: "code"
-community: "Community 434"
+community: "Skill: Technical Illustrator (TI)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_434
+  - community/Skill_Technical_Illustrator_TI
 ---
 
 # test_soc_egress_endpoints.py
 
 ## Connections
 - [[client()_15]] - `contains` [EXTRACTED]
-- [[make_event()]] - `imports` [EXTRACTED]
 - [[test_manage_egress_add_remove_rule_and_risk()]] - `contains` [EXTRACTED]
 - [[test_manage_egress_emergency_toggle()]] - `contains` [EXTRACTED]
 - [[test_manage_egress_log_endpoint()]] - `contains` [EXTRACTED]
@@ -38,4 +37,4 @@ tags:
 - [[test_soc_scanners_recent_returns_history()]] - `contains` [EXTRACTED]
 - [[test_soc_scanners_recent_status_filter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_434
+#graphify/code #graphify/EXTRACTED #community/Skill_Technical_Illustrator_TI

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 56"
+community: "LLMProxy"
 location: "L2978"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # test_ws_use_local_command_confirms_with_model_name()
@@ -17,4 +17,4 @@ tags:
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 - [[use qwen' sets agent='direct', model='qwen3-14b', and confirms with     the actu]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

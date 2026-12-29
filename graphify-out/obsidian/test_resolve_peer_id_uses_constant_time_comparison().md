@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "Community 58"
+community: "MCPToolCall"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/MCPToolCall
 ---
 
 # test_resolve_peer_id_uses_constant_time_comparison()
@@ -16,4 +16,4 @@ tags:
 - [[Token comparison must not leak timing information — same guarantee as     Hermes]] - `rationale_for` [EXTRACTED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/MCPToolCall

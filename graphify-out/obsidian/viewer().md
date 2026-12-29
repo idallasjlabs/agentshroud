@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: ".send()"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/send
 ---
 
 # viewer()
@@ -20,4 +20,4 @@ tags:
 - [[test_leaking_lazydocker_is_closed()]] - `calls` [EXTRACTED]
 - [[test_only_this_accounts_lazydocker_is_considered()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/send

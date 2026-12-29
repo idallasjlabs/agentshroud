@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/browse.js"
+source_file: "skills/custom/browser-fetch/browser-fetch.js"
 type: "code"
-community: "Community 1358"
+community: "TestAlreadyCheckedUpstreamToday"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1358
+  - community/TestAlreadyCheckedUpstreamToday
 ---
 
 # { chromium }
 
 ## Connections
-- [[browse.js]] - `contains` [EXTRACTED]
+- [[browser-fetch.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1358
+#graphify/code #graphify/EXTRACTED #community/TestAlreadyCheckedUpstreamToday

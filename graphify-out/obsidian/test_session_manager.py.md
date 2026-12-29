@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 541"
+community: "migrate-cve-registry-ghsa.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_541
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # test_session_manager.py
@@ -22,8 +22,6 @@ tags:
 - [[TestSessionIsolation]] - `contains` [EXTRACTED]
 - [[TestSystemPromptReanchoring]] - `contains` [EXTRACTED]
 - [[TestTrustLevel]] - `contains` [EXTRACTED]
-- [[UserSession]] - `imports` [EXTRACTED]
-- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[mgr()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_541
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

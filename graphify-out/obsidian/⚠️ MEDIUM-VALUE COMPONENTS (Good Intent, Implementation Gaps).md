@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-final.md"
 type: "document"
-community: "Community 281"
+community: "agentshroud-blueteam/SKILL.md"
 location: "L92"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_281
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # ⚠️ **MEDIUM-VALUE COMPONENTS (Good Intent, Implementation Gaps)**
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[2. Security Value Audit — Real Protection vs. Theater Assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_281
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

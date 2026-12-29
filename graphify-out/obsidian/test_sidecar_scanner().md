@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "code"
-community: "Community 149"
+community: "triage-cve-mitigations.py"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/triage-cve-mitigationspy
 ---
 
 # test_sidecar_scanner()
@@ -17,4 +17,4 @@ tags:
 - [[Verify sidecar scanner works.]] - `rationale_for` [EXTRACTED]
 - [[test_e2e_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

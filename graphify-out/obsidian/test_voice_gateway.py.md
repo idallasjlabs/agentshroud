@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
+community: "ModeRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # test_voice_gateway.py
@@ -29,9 +29,7 @@ tags:
 - [[_run_disconnect_test()]] - `contains` [EXTRACTED]
 - [[_sse_body()]] - `contains` [EXTRACTED]
 - [[normalize_for_speech()]] - `imports` [EXTRACTED]
-- [[server.py]] - `imports_from` [EXTRACTED]
 - [[split_for_speech()]] - `imports` [EXTRACTED]
-- [[stt.py]] - `imports_from` [EXTRACTED]
 - [[test_answer_volume_query_returns_tracked_level()]] - `contains` [EXTRACTED]
 - [[test_answer_volume_query_unknown_before_any_set()]] - `contains` [EXTRACTED]
 - [[test_bare_listen_starts_fresh()]] - `contains` [EXTRACTED]
@@ -129,6 +127,5 @@ tags:
 - [[test_ws_volume_command_with_chained_question()]] - `contains` [EXTRACTED]
 - [[test_ws_volume_query_intercepted_returns_tracked_level()]] - `contains` [EXTRACTED]
 - [[test_ws_volume_query_unknown_state_intercepted()]] - `contains` [EXTRACTED]
-- [[tts.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

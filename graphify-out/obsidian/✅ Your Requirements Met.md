@@ -1,18 +1,17 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "document"
-community: "Community 242"
+community: "OutputSchemaEnforcer"
 location: "L401"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/OutputSchemaEnforcer
 ---
 
 # ✅ Your Requirements Met
 
 ## Connections
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - `contains` [EXTRACTED]
 - [[Credential Protection - Implementation Complete ✅]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_242
+#graphify/document #graphify/EXTRACTED #community/OutputSchemaEnforcer

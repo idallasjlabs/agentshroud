@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/GOOGLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 197"
+community: "TestMultilingualInjection"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/TestMultilingualInjection
 ---
 
 # 📞 Google Contacts (CardDAV)
@@ -17,4 +17,4 @@ tags:
 - [[Python Integration_1]] - `contains` [EXTRACTED]
 - [[Server Settings_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_197
+#graphify/document #graphify/EXTRACTED #community/TestMultilingualInjection

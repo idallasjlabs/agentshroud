@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "Community 794"
+community: "mcp_config.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_794
+  - community/mcp_configpy
 ---
 
 # test_scorecard_scoring.py
@@ -38,6 +38,5 @@ tags:
 - [[not_run_falco()]] - `contains` [EXTRACTED]
 - [[not_run_openscap()]] - `contains` [EXTRACTED]
 - [[not_run_trivy()]] - `contains` [EXTRACTED]
-- [[scanner_integration.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_794
+#graphify/code #graphify/EXTRACTED #community/mcp_configpy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/ICLOUD-SERVICES-SETUP.md"
 type: "document"
-community: "Community 256"
+community: "TestFileSandbox"
 location: "L80"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/TestFileSandbox
 ---
 
 # 📅 iCloud Calendar (CalDAV)
@@ -17,4 +17,4 @@ tags:
 - [[Test CalDAV Connection]] - `contains` [EXTRACTED]
 - [[iCloud Services Setup - Complete Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_256
+#graphify/document #graphify/EXTRACTED #community/TestFileSandbox

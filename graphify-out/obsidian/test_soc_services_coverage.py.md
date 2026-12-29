@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "Community 41"
+community: "Crash Recovery"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Crash_Recovery
 ---
 
 # test_soc_services_coverage.py
 
 ## Connections
-- [[HealthStatus]] - `imports` [EXTRACTED]
-- [[ServiceManager]] - `imports` [EXTRACTED]
-- [[ServiceStatus]] - `imports` [EXTRACTED]
 - [[TestCheckClamd]] - `contains` [EXTRACTED]
 - [[TestCheckFluentBit]] - `contains` [EXTRACTED]
 - [[TestCheckOpenscap]] - `contains` [EXTRACTED]
@@ -36,4 +33,4 @@ tags:
 - [[_patch_http_connection()]] - `contains` [EXTRACTED]
 - [[_patch_open()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Crash_Recovery

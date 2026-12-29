@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "export-bot-conversations.py"
 location: "L105"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_86
+  - community/export-bot-conversationspy
 ---
 
 # write_pin()
@@ -23,4 +23,4 @@ tags:
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
 - [[test_pin_revert_restores_the_exact_original_string]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_86
+#graphify/code #graphify/INFERRED #community/export-bot-conversationspy

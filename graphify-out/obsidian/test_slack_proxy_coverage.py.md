@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_slack_proxy_coverage.py"
 type: "code"
-community: "Community 15"
+community: "EncryptedStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/EncryptedStore
 ---
 
 # test_slack_proxy_coverage.py
 
 ## Connections
-- [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[TestBodyParsing]] - `contains` [EXTRACTED]
 - [[TestCallSlackApi]] - `contains` [EXTRACTED]
 - [[TestInviteChannelMember]] - `contains` [EXTRACTED]
@@ -23,4 +22,4 @@ tags:
 - [[_RaisingRedactionResult]] - `contains` [EXTRACTED]
 - [[_make_proxy()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

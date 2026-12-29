@@ -1,16 +1,13 @@
 ---
 source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "concept"
-community: "Community 169"
+community: "audio.c"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/audioc
 ---
 
 # workspace.sh Helper Script
 
-## Connections
-- [[WORKSPACE_USAGE]] - `conceptually_related_to` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_169
+#graphify/concept #graphify/EXTRACTED #community/audioc

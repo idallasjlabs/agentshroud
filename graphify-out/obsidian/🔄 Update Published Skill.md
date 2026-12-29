@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "Community 962"
+community: "TestStrangerRateLimit"
 location: "L293"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_962
+  - community/TestStrangerRateLimit
 ---
 
 # 🔄 Update Published Skill
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Publish SecureBrowser to ClawHub - Step-by-Step Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_962
+#graphify/document #graphify/EXTRACTED #community/TestStrangerRateLimit

@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # test_web_proxy.py
 
 ## Connections
-- [[AuditChain]] - `imports` [EXTRACTED]
-- [[DomainSettings]] - `imports` [EXTRACTED]
-- [[ProxyAction]] - `imports` [EXTRACTED]
-- [[RateLimiter_1]] - `imports` [EXTRACTED]
 - [[TestAllowlistMode]] - `contains` [EXTRACTED]
 - [[TestAuditChain_1]] - `contains` [EXTRACTED]
 - [[TestContentTypeFiltering]] - `contains` [EXTRACTED]
@@ -33,11 +29,9 @@ tags:
 - [[TestStats_1]] - `contains` [EXTRACTED]
 - [[TestWebProxyConfig]] - `contains` [EXTRACTED]
 - [[TestZeroWidthAttacks]] - `contains` [EXTRACTED]
-- [[WebProxy_1]] - `imports` [EXTRACTED]
-- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[audit_chain()]] - `contains` [EXTRACTED]
 - [[config()_4]] - `contains` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `contains` [EXTRACTED]
 - [[proxy()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/EgressPolicy

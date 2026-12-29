@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 198"
+community: "main.rs"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/mainrs
 ---
 
 # verify_signature_only()
@@ -18,8 +18,6 @@ tags:
 - [[Any_9]] - `references` [EXTRACTED]
 - [[Edge-side pre-screen signature, alg, iss, aud, exp. No revocation check.]] - `rationale_for` [EXTRACTED]
 - [[_decode()]] - `calls` [EXTRACTED]
-- [[edge_app.py]] - `imports` [EXTRACTED]
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
-- [[test_edge_jwt.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/mainrs

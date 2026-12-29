@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-inventory.md"
 type: "document"
-community: "Community 599"
+community: "What You Must Do When Invoked"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_599
+  - community/What_You_Must_Do_When_Invoked
 ---
 
 # 🛡️ AgentShroud Security Inventory (v0.8.0)
@@ -20,4 +20,4 @@ tags:
 - [[Testing Checklist_1]] - `contains` [EXTRACTED]
 - [[security-inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_599
+#graphify/document #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked
