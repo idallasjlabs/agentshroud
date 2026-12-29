@@ -150,7 +150,9 @@ class TestProcessGhsaAdvisories:
 
     def test_per_agent_prefix_applied(self):
         mod = _sync()
-        out = mod.process_ghsa_advisories([_adv(ghsa_id="GHSA-herm-herm-herm")], [], "ASH-HERMES")
+        out = mod.process_ghsa_advisories(
+            [_adv(ghsa_id="GHSA-herm-herm-herm")], [], "ASH-HERMES"
+        )
         assert out[0]["id"] == "ASH-HERMES-001"
 
 
@@ -293,7 +295,9 @@ class TestLiveRegistryLayout:
         mod = _sync()
         from gateway.security.agent_cve_registry import _AGENT_CVE_REGISTRIES
 
-        live = (REPO_ROOT / "gateway" / "security" / "agent_cve_registry.py").read_text()
+        live = (
+            REPO_ROOT / "gateway" / "security" / "agent_cve_registry.py"
+        ).read_text()
         for agent_id, entries in _AGENT_CVE_REGISTRIES.items():
             var = mod._registry_var_for(live, agent_id)
             assert mod._count_list_entries(live, var) == len(entries), agent_id
@@ -302,7 +306,9 @@ class TestLiveRegistryLayout:
             new = mod._insert_into_list(
                 live,
                 var,
-                lambda indent: "\n".join(mod._ghsa_entry_to_py(e, indent) for e in new_entries),
+                lambda indent: "\n".join(
+                    mod._ghsa_entry_to_py(e, indent) for e in new_entries
+                ),
             )
             assert mod._count_list_entries(new, var) == len(entries) + 1, agent_id
             compile(new, "agent_cve_registry.py", "exec")
@@ -338,8 +344,13 @@ class TestNvdAppend:
 
     def test_openclaw_and_hermes_lists_each_get_their_own_entry(self, registry):
         mod = _sync()
-        assert mod.append_to_registry([self._nvd_entry("CVE-A")], False, "2026.10.4") == 1
-        assert mod.append_to_hermes_registry([self._nvd_entry("CVE-H")], False, "v0.22") == 1
+        assert (
+            mod.append_to_registry([self._nvd_entry("CVE-A")], False, "2026.10.4") == 1
+        )
+        assert (
+            mod.append_to_hermes_registry([self._nvd_entry("CVE-H")], False, "v0.22")
+            == 1
+        )
         ns = _exec_registry(registry.read_text())
         assert [e["id"] for e in ns["_OPENCLAW_CVE_REGISTRY"]] == ["CVE-A"]
         assert [e["id"] for e in ns["_HERMES_CVE_REGISTRY"]] == ["CVE-H"]
@@ -378,7 +389,9 @@ class TestNvdReportOnly:
         monkeypatch.setattr(mod, "append_to_registry", _no_write)
         monkeypatch.setattr(mod, "append_to_hermes_registry", _no_write)
         monkeypatch.setattr(mod, "_insert_into_list", _no_write)
-        args = argparse.Namespace(dry_run=False, openclaw_version="2026.10.4", hermes_version="v0")
+        args = argparse.Namespace(
+            dry_run=False, openclaw_version="2026.10.4", hermes_version="v0"
+        )
         mod._run_nvd_sync(args)
         return mod, capsys.readouterr().out
 
@@ -397,7 +410,10 @@ class TestNvdReportOnly:
         import io
         import json
 
-        body = {"totalResults": total, "vulnerabilities": [{"cve": {"id": i}} for i in range(n)]}
+        body = {
+            "totalResults": total,
+            "vulnerabilities": [{"cve": {"id": i}} for i in range(n)],
+        }
         return io.BytesIO(json.dumps(body).encode("utf-8"))
 
     def test_transient_read_timeout_is_retried(self, monkeypatch):
@@ -439,7 +455,9 @@ class TestFailsLoudly:
         target = tmp_path / "gateway" / "security" / "agent_cve_registry.py"
         target.write_text("R = [\n]\n")
         # An insertion that silently produces nothing must not count as success.
-        monkeypatch.setattr(mod, "_insert_into_list", lambda content, var, render: content)
+        monkeypatch.setattr(
+            mod, "_insert_into_list", lambda content, var, render: content
+        )
         with pytest.raises(mod.RegistryLayoutError):
             mod._append_verified("R", lambda indent: "", 1, dry_run=False)
         assert target.read_text() == "R = [\n]\n"
@@ -650,8 +668,14 @@ class TestSnapshotSmoke:
         # ghsa_id is one the snapshot would itself introduce -- the same dedup
         # key process_ghsa_advisories uses, so this baseline is correct no
         # matter what status those entries currently carry in the live registry.
-        snapshot_ghsa_ids = {a.get("ghsa_id") for a in snap["openclaw"] if a.get("ghsa_id")}
-        baseline = [e for e in _OPENCLAW_CVE_REGISTRY if e.get("ghsa_id") not in snapshot_ghsa_ids]
+        snapshot_ghsa_ids = {
+            a.get("ghsa_id") for a in snap["openclaw"] if a.get("ghsa_id")
+        }
+        baseline = [
+            e
+            for e in _OPENCLAW_CVE_REGISTRY
+            if e.get("ghsa_id") not in snapshot_ghsa_ids
+        ]
         out = mod.process_ghsa_advisories(snap["openclaw"], baseline, "ASH-OCLAW")
         assert len(out) > 0
         assert all(e["status"] == "under_review" for e in out)
@@ -691,6 +715,124 @@ class TestSnapshotSmoke:
             snap.get("hermes", []), list(_HERMES_CVE_REGISTRY), "ASH-HERMES"
         )
         assert out == []
+
+
+# ── upstream rate limit (SCRUM-800, run 52390985325 of 2026-12-28) ────────────
+
+
+def _rate_limited(req, reset_in=None, retry_after=None):
+    """An HTTPError shaped like GitHub's primary/secondary rate-limit 403."""
+    import time
+    import urllib.error
+    from email.message import Message
+
+    hdrs = Message()
+    hdrs["X-RateLimit-Remaining"] = "0"
+    if reset_in is not None:
+        hdrs["X-RateLimit-Reset"] = str(int(time.time()) + reset_in)
+    if retry_after is not None:
+        hdrs["Retry-After"] = str(retry_after)
+    return urllib.error.HTTPError(req.full_url, 403, "rate limit exceeded", hdrs, None)
+
+
+class TestRateLimit:
+    def test_short_rate_limit_waits_and_retries(self, monkeypatch):
+        mod = _sync()
+        slept = []
+        monkeypatch.setattr(mod.time, "sleep", slept.append)
+        calls = {"n": 0}
+
+        def _fake_urlopen(req, timeout=30):
+            calls["n"] += 1
+            if calls["n"] == 1:
+                raise _rate_limited(req, retry_after=20)
+            return TestFetch._json_resp([_adv(ghsa_id="GHSA-r1r1-r1r1-r1r1")])
+
+        with patch.object(mod.urllib.request, "urlopen", _fake_urlopen):
+            out = mod.fetch_ghsa_advisories("aquasecurity/trivy")
+        assert [a["ghsa_id"] for a in out] == ["GHSA-r1r1-r1r1-r1r1"]
+        assert slept and 20 <= slept[0] <= 25
+
+    def test_long_rate_limit_raises_deferred_not_urlerror(self, monkeypatch):
+        mod = _sync()
+        slept = []
+        monkeypatch.setattr(mod.time, "sleep", slept.append)
+
+        def _fake_urlopen(req, timeout=30):
+            raise _rate_limited(req, reset_in=3000)
+
+        with patch.object(mod.urllib.request, "urlopen", _fake_urlopen):
+            with pytest.raises(mod.GhsaRateLimited) as exc:
+                mod.fetch_ghsa_advisories("aquasecurity/trivy")
+        assert "aquasecurity/trivy" in str(exc.value)
+        assert slept == []  # never sleeps past the budget
+        assert not isinstance(exc.value, OSError)  # would be counted as a failed sync
+
+    def test_token_refusal_then_rate_limit_is_deferred(self, monkeypatch):
+        """The exact 12-28 sequence: token refused, anonymous retry rate limited."""
+        import urllib.error
+
+        mod = _sync()
+        monkeypatch.setattr(mod.time, "sleep", lambda s: None)
+
+        def _fake_urlopen(req, timeout=30):
+            if req.get_header("Authorization"):
+                raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+            raise _rate_limited(req, reset_in=3000)
+
+        with patch.object(mod.urllib.request, "urlopen", _fake_urlopen):
+            with pytest.raises(mod.GhsaRateLimited):
+                mod.fetch_ghsa_advisories("aquasecurity/trivy", github_token="tok")
+
+    def test_plain_403_is_still_a_failure(self):
+        """A 403 with no rate-limit signal is a refusal, not a quota: still raises."""
+        import urllib.error
+
+        mod = _sync()
+
+        def _fake_urlopen(req, timeout=30):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+
+        with patch.object(mod.urllib.request, "urlopen", _fake_urlopen):
+            with pytest.raises(urllib.error.HTTPError):
+                mod.fetch_ghsa_advisories("aquasecurity/trivy")
+
+    def _main(self, monkeypatch, tmp_path, fetch):
+        mod = _sync()
+        monkeypatch.setattr(mod, "fetch_ghsa_advisories", fetch)
+        monkeypatch.setattr(
+            "gateway.security.agent_cve_registry.list_cve_agents", lambda: ["wazuh"]
+        )
+        summary = tmp_path / "summary.md"
+        summary.write_text("")
+        monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(summary))
+        monkeypatch.setattr(sys, "argv", ["sync-cve-registry.py", "--source", "ghsa"])
+        with pytest.raises(SystemExit) as exc:
+            mod.main()
+        return exc.value.code, summary
+
+    def test_deferred_feed_exits_3_and_says_so(self, monkeypatch, tmp_path, capsys):
+        """Deferred has its own exit code and is written down: never a silent pass."""
+        mod = _sync()
+
+        def _limited(*a, **k):
+            raise mod.GhsaRateLimited("wazuh/wazuh", 1767000000)
+
+        code, summary = self._main(monkeypatch, tmp_path, _limited)
+        assert code == 3
+        out = capsys.readouterr()
+        assert "DEFERRED" in out.out + out.err and "wazuh" in out.out + out.err
+        assert "wazuh" in summary.read_text() and "DEFERRED" in summary.read_text()
+
+    def test_real_failure_outranks_deferral(self, monkeypatch, tmp_path):
+        mod = _sync()
+        mod._DEFERRED_FEEDS.clear()
+
+        def _both(repo, *a, **k):
+            raise mod.urllib.error.URLError("timed out")
+
+        code, _ = self._main(monkeypatch, tmp_path, _both)
+        assert code == 2
 
 
 if __name__ == "__main__":
