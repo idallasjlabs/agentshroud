@@ -150,9 +150,7 @@ class TestProcessGhsaAdvisories:
 
     def test_per_agent_prefix_applied(self):
         mod = _sync()
-        out = mod.process_ghsa_advisories(
-            [_adv(ghsa_id="GHSA-herm-herm-herm")], [], "ASH-HERMES"
-        )
+        out = mod.process_ghsa_advisories([_adv(ghsa_id="GHSA-herm-herm-herm")], [], "ASH-HERMES")
         assert out[0]["id"] == "ASH-HERMES-001"
 
 
@@ -295,9 +293,7 @@ class TestLiveRegistryLayout:
         mod = _sync()
         from gateway.security.agent_cve_registry import _AGENT_CVE_REGISTRIES
 
-        live = (
-            REPO_ROOT / "gateway" / "security" / "agent_cve_registry.py"
-        ).read_text()
+        live = (REPO_ROOT / "gateway" / "security" / "agent_cve_registry.py").read_text()
         for agent_id, entries in _AGENT_CVE_REGISTRIES.items():
             var = mod._registry_var_for(live, agent_id)
             assert mod._count_list_entries(live, var) == len(entries), agent_id
@@ -306,9 +302,7 @@ class TestLiveRegistryLayout:
             new = mod._insert_into_list(
                 live,
                 var,
-                lambda indent: "\n".join(
-                    mod._ghsa_entry_to_py(e, indent) for e in new_entries
-                ),
+                lambda indent: "\n".join(mod._ghsa_entry_to_py(e, indent) for e in new_entries),
             )
             assert mod._count_list_entries(new, var) == len(entries) + 1, agent_id
             compile(new, "agent_cve_registry.py", "exec")
@@ -344,13 +338,8 @@ class TestNvdAppend:
 
     def test_openclaw_and_hermes_lists_each_get_their_own_entry(self, registry):
         mod = _sync()
-        assert (
-            mod.append_to_registry([self._nvd_entry("CVE-A")], False, "2026.10.4") == 1
-        )
-        assert (
-            mod.append_to_hermes_registry([self._nvd_entry("CVE-H")], False, "v0.22")
-            == 1
-        )
+        assert mod.append_to_registry([self._nvd_entry("CVE-A")], False, "2026.10.4") == 1
+        assert mod.append_to_hermes_registry([self._nvd_entry("CVE-H")], False, "v0.22") == 1
         ns = _exec_registry(registry.read_text())
         assert [e["id"] for e in ns["_OPENCLAW_CVE_REGISTRY"]] == ["CVE-A"]
         assert [e["id"] for e in ns["_HERMES_CVE_REGISTRY"]] == ["CVE-H"]
@@ -389,9 +378,7 @@ class TestNvdReportOnly:
         monkeypatch.setattr(mod, "append_to_registry", _no_write)
         monkeypatch.setattr(mod, "append_to_hermes_registry", _no_write)
         monkeypatch.setattr(mod, "_insert_into_list", _no_write)
-        args = argparse.Namespace(
-            dry_run=False, openclaw_version="2026.10.4", hermes_version="v0"
-        )
+        args = argparse.Namespace(dry_run=False, openclaw_version="2026.10.4", hermes_version="v0")
         mod._run_nvd_sync(args)
         return mod, capsys.readouterr().out
 
@@ -410,10 +397,7 @@ class TestNvdReportOnly:
         import io
         import json
 
-        body = {
-            "totalResults": total,
-            "vulnerabilities": [{"cve": {"id": i}} for i in range(n)],
-        }
+        body = {"totalResults": total, "vulnerabilities": [{"cve": {"id": i}} for i in range(n)]}
         return io.BytesIO(json.dumps(body).encode("utf-8"))
 
     def test_transient_read_timeout_is_retried(self, monkeypatch):
@@ -455,9 +439,7 @@ class TestFailsLoudly:
         target = tmp_path / "gateway" / "security" / "agent_cve_registry.py"
         target.write_text("R = [\n]\n")
         # An insertion that silently produces nothing must not count as success.
-        monkeypatch.setattr(
-            mod, "_insert_into_list", lambda content, var, render: content
-        )
+        monkeypatch.setattr(mod, "_insert_into_list", lambda content, var, render: content)
         with pytest.raises(mod.RegistryLayoutError):
             mod._append_verified("R", lambda indent: "", 1, dry_run=False)
         assert target.read_text() == "R = [\n]\n"
@@ -668,14 +650,8 @@ class TestSnapshotSmoke:
         # ghsa_id is one the snapshot would itself introduce -- the same dedup
         # key process_ghsa_advisories uses, so this baseline is correct no
         # matter what status those entries currently carry in the live registry.
-        snapshot_ghsa_ids = {
-            a.get("ghsa_id") for a in snap["openclaw"] if a.get("ghsa_id")
-        }
-        baseline = [
-            e
-            for e in _OPENCLAW_CVE_REGISTRY
-            if e.get("ghsa_id") not in snapshot_ghsa_ids
-        ]
+        snapshot_ghsa_ids = {a.get("ghsa_id") for a in snap["openclaw"] if a.get("ghsa_id")}
+        baseline = [e for e in _OPENCLAW_CVE_REGISTRY if e.get("ghsa_id") not in snapshot_ghsa_ids]
         out = mod.process_ghsa_advisories(snap["openclaw"], baseline, "ASH-OCLAW")
         assert len(out) > 0
         assert all(e["status"] == "under_review" for e in out)
