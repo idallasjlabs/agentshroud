@@ -1,23 +1,17 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # test_a2a_trust_scoring.py
 
 ## Connections
-- [[A2APolicyConfig]] - `imports` [EXTRACTED]
-- [[A2APolicyEngine_1]] - `imports` [EXTRACTED]
-- [[A2AProxy]] - `imports` [EXTRACTED]
-- [[ProgressiveTrustConfig]] - `imports` [EXTRACTED]
-- [[TrustManager_1]] - `imports` [EXTRACTED]
-- [[ViolationType]] - `imports` [EXTRACTED]
 - [[_StubForwarder_1]] - `contains` [EXTRACTED]
 - [[_jsonrpc()_2]] - `contains` [EXTRACTED]
 - [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - `contains` [EXTRACTED]
@@ -30,4 +24,4 @@ tags:
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `contains` [EXTRACTED]
 - [[trust_manager()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

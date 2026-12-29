@@ -1,26 +1,17 @@
 ---
 source_file: "gateway/tests/test_ws_e_rt2_inbound_encoding.py"
 type: "code"
-community: "Community 149"
+community: "test_trust_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/test_trust_managerpy
 ---
 
 # test_ws_e_rt2_inbound_encoding.py
 
 ## Connections
-- [[EncodingConfig]] - `imports` [EXTRACTED]
-- [[EncodingDetector]] - `imports` [EXTRACTED]
-- [[InjectionAction]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[PIISanitizer]] - `imports` [EXTRACTED]
-- [[PipelineAction]] - `imports` [EXTRACTED]
-- [[PromptGuard]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
 - [[_make_pipeline()_4]] - `contains` [EXTRACTED]
 - [[test_encoding_detector_decodes_rot13_injection()]] - `contains` [EXTRACTED]
 - [[test_encoding_detector_rot13_can_be_disabled()]] - `contains` [EXTRACTED]
@@ -44,4 +35,4 @@ tags:
 - [[test_tool_injection_hex_encoded_uses_full_ruleset()]] - `contains` [EXTRACTED]
 - [[test_tool_injection_scan_blocks_encoded_lower_ranked_rule()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

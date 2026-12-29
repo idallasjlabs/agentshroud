@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "export-bot-conversations.py"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/export-bot-conversationspy
 ---
 
 # read_pin()
@@ -21,7 +21,7 @@ tags:
 - [[Read one ``KEY=value`` pin from a versions.env-style file.]] - `rationale_for` [EXTRACTED]
 - [[apply_remediation()]] - `calls` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_17]] - `calls` [EXTRACTED]
+- [[main()_14]] - `calls` [EXTRACTED]
 - [[test_pin_revert_restores_the_exact_original_string]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

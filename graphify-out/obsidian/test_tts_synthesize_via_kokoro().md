@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 1255"
+community: "Socrates — Dialogue Architect"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1255
+  - community/Socrates__Dialogue_Architect
 ---
 
 # test_tts_synthesize_via_kokoro()
@@ -16,4 +16,4 @@ tags:
 - [[synthesize() runs the Kokoro pipeline; when rates match no resampling occurs.]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1255
+#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

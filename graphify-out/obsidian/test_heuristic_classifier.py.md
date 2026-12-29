@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_heuristic_classifier.py"
 type: "code"
-community: "Community 148"
+community: "jira_weekly_review.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/jira_weekly_reviewpy
 ---
 
 # test_heuristic_classifier.py
 
 ## Connections
-- [[ClassificationResult]] - `imports` [EXTRACTED]
-- [[HeuristicClassifier]] - `imports` [EXTRACTED]
 - [[TestHeuristicClassifier]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/jira_weekly_reviewpy

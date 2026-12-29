@@ -1,26 +1,17 @@
 ---
-source_file: "cli/src/main.rs"
+source_file: "docker/bots/hermes/dashboard_bridge.py"
 type: "code"
-community: "Community 59"
-location: "L631"
+community: "TestOutputTrustScoring"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/TestOutputTrustScoring
 ---
 
 # main()
 
 ## Connections
-- [[.get()_1]] - `calls` [EXTRACTED]
-- [[.new()_2]] - `calls` [EXTRACTED]
-- [[.ok()]] - `calls` [EXTRACTED]
-- [[.post()_1]] - `calls` [EXTRACTED]
-- [[Result]] - `references` [EXTRACTED]
-- [[main.rs]] - `contains` [EXTRACTED]
-- [[print_output()]] - `calls` [EXTRACTED]
-- [[resolve_token()]] - `calls` [EXTRACTED]
-- [[run_approvals_decide()]] - `calls` [EXTRACTED]
-- [[run_approvals_list()]] - `calls` [EXTRACTED]
+- [[dashboard_bridge.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/TestOutputTrustScoring

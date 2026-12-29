@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
+community: "ModeRequest"
 location: "L3737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # test_dockerfile_build_fails_if_curated_transformers_still_importable()
@@ -15,4 +15,4 @@ tags:
 - [[_dockerfile_text()]] - `calls` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

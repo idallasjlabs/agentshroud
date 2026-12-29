@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_store.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # test_store_survives_restart()
@@ -18,4 +18,4 @@ tags:
 - [[_make_item()]] - `calls` [EXTRACTED]
 - [[test_approval_store.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

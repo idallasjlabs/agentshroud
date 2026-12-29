@@ -1,12 +1,12 @@
 ---
 source_file: "skills/custom/browser-fetch/skill.json"
 type: "code"
-community: "Community 801"
+community: "config.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_801
+  - community/configpy
 ---
 
 # networkAccess
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[security]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_801
+#graphify/code #graphify/EXTRACTED #community/configpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "Community 1240"
+community: "TestScoreMalwareDefense"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1240
+  - community/TestScoreMalwareDefense
 ---
 
 # test_succeeds_after_one_transient_failure()
@@ -15,4 +15,4 @@ tags:
 - [[_alert()]] - `calls` [EXTRACTED]
 - [[test_alert_dispatcher_retry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1240
+#graphify/code #graphify/EXTRACTED #community/TestScoreMalwareDefense

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 585"
+community: "FetchOutcome"
 location: "L744"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/FetchOutcome
 ---
 
 # reload_config()
@@ -19,11 +19,10 @@ tags:
 - [[config.py]] - `contains` [EXTRACTED]
 - [[config_watcher()]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 - [[test_reload_applies_valid_change()]] - `calls` [EXTRACTED]
 - [[test_reload_missing_file_keeps_last_good()]] - `calls` [EXTRACTED]
 - [[test_reload_no_reloadable_field_changed()]] - `calls` [EXTRACTED]
 - [[test_reload_rejects_invalid_and_keeps_last_good()]] - `calls` [EXTRACTED]
 - [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/FetchOutcome

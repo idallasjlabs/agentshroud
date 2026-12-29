@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/op-wrapper.sh"
 type: "code"
-community: "Community 1942"
+community: "notion"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1942
+  - community/notion
 ---
 
 # op-wrapper.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[op-wrapper.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1942
+#graphify/code #graphify/EXTRACTED #community/notion

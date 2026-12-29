@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/security.py.md"
 type: "document"
-community: "Community 835"
+community: "Red Team Assessment v1.2.0"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_835
+  - community/Red_Team_Assessment_v120
 ---
 
 # security.py
@@ -15,10 +15,10 @@ tags:
 - [[Configuration  Environment Variables_19]] - `contains` [EXTRACTED]
 - [[Function Details_25]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_28]] - `contains` [EXTRACTED]
-- [[Purpose_146]] - `contains` [EXTRACTED]
-- [[Related_32]] - `contains` [EXTRACTED]
+- [[Purpose_35]] - `contains` [EXTRACTED]
+- [[Related_37]] - `contains` [EXTRACTED]
 - [[Responsibilities_30]] - `contains` [EXTRACTED]
 - [[Security Feature Registry]] - `contains` [EXTRACTED]
 - [[security.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_835
+#graphify/document #graphify/EXTRACTED #community/Red_Team_Assessment_v120

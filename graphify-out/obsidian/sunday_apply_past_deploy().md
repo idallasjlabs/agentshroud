@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/sunday-scan.sh"
 type: "code"
-community: "Community 129"
-location: "L928"
+community: "03-data.md"
+location: "L946"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/03-datamd
 ---
 
 # sunday_apply_past_deploy()
@@ -15,4 +15,4 @@ tags:
 - [[sunday-scan.sh]] - `defines` [EXTRACTED]
 - [[sunday_cutoff_action()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/03-datamd

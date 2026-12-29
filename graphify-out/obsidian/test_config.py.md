@@ -1,24 +1,18 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "code"
-community: "Community 585"
+community: "AgentShroud Device Pairing Management"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # test_config.py
 
 ## Connections
-- [[BotConfig]] - `imports` [EXTRACTED]
-- [[GatewayConfig_1]] - `imports` [EXTRACTED]
-- [[RouterConfig]] - `imports` [EXTRACTED]
-- [[_bot_service_names()]] - `imports` [EXTRACTED]
-- [[_entity_type_mapping()]] - `imports` [EXTRACTED]
 - [[_load_config()]] - `contains` [EXTRACTED]
-- [[load_config()]] - `imports` [EXTRACTED]
 - [[test_bot_config_base_url()]] - `contains` [EXTRACTED]
 - [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - `contains` [EXTRACTED]
 - [[test_bot_config_resolved_container_name_uses_explicit_override()]] - `contains` [EXTRACTED]
@@ -31,4 +25,4 @@ tags:
 - [[test_router_config_accepts_docker_service_hostname()]] - `contains` [EXTRACTED]
 - [[test_router_config_accepts_hermes_hostname()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

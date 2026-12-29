@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "setup-https-proxy.js"
 location: "L392"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/setup-https-proxyjs
 ---
 
 # remove_role on a user not in map is a no-op (no exception).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_remove_role_noop_for_missing_user()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs

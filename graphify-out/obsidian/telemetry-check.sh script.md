@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/telemetry-check.sh"
 type: "code"
-community: "Community 2003"
+community: "REPORT STRUCTURE"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2003
+  - community/REPORT_STRUCTURE
 ---
 
 # telemetry-check.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[telemetry-check.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2003
+#graphify/code #graphify/EXTRACTED #community/REPORT_STRUCTURE

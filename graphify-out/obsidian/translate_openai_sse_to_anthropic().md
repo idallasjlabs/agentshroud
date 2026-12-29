@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_sse_translator.py"
 type: "code"
-community: "Community 69"
+community: "Skill: MCP Auth Reset (MCPM-AUTH-RESET)"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET
 ---
 
 # translate_openai_sse_to_anthropic()
@@ -17,7 +17,5 @@ tags:
 - [[_random_msg_id()]] - `calls` [EXTRACTED]
 - [[_sse()]] - `calls` [EXTRACTED]
 - [[anthropic_openai_sse_translator.py]] - `contains` [EXTRACTED]
-- [[llm_proxy.py]] - `imports` [EXTRACTED]
-- [[test_anthropic_openai_translator.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Skill_MCP_Auth_Reset_MCPM-AUTH-RESET

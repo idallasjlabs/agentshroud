@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "Community 52"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # test_security_headers_middleware_catches_exception_group()
@@ -16,4 +16,4 @@ tags:
 - [[security_headers_middleware()]] - `calls` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

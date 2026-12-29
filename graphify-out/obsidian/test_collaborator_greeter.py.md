@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_collaborator_greeter.py"
 type: "code"
-community: "Community 161"
+community: "AuditChain"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_161
+  - community/AuditChain
 ---
 
 # test_collaborator_greeter.py
 
 ## Connections
-- [[CollaboratorGreeter]] - `imports` [EXTRACTED]
 - [[_err_response()]] - `contains` [EXTRACTED]
 - [[_make_greeter()]] - `contains` [EXTRACTED]
 - [[_ok_response()]] - `contains` [EXTRACTED]
@@ -35,4 +34,4 @@ tags:
 - [[test_send_failure_does_not_persist_state()]] - `contains` [EXTRACTED]
 - [[test_state_file_corruption_recovers()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_161
+#graphify/code #graphify/EXTRACTED #community/AuditChain

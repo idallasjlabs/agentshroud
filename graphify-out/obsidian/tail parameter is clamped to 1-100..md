@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "rationale"
-community: "Community 452"
+community: "TestKillSwitchScript"
 location: "L176"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/TestKillSwitchScript
 ---
 
 # tail parameter is clamped to 1-100.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_logs_recent_tail_clamped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_452
+#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchScript

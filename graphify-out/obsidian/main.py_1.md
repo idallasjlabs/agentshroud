@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 72"
+community: "test_soc_realtime_coverage.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/test_soc_realtime_coveragepy
 ---
 
 # main.py
 
 ## Connections
-- [[SCLClient]] - `imports` [EXTRACTED]
 - [[_default_format()]] - `contains` [EXTRACTED]
 - [[_edge_result()]] - `contains` [EXTRACTED]
 - [[_edge_target()]] - `contains` [EXTRACTED]
@@ -44,7 +43,7 @@ tags:
 - [[get_risk()]] - `contains` [EXTRACTED]
 - [[get_services()]] - `contains` [EXTRACTED]
 - [[get_users()]] - `contains` [EXTRACTED]
-- [[main()_11]] - `contains` [EXTRACTED]
+- [[main()_8]] - `contains` [EXTRACTED]
 - [[restart()]] - `contains` [EXTRACTED]
 - [[restart_service()]] - `contains` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
@@ -54,4 +53,4 @@ tags:
 - [[stop_service()]] - `contains` [EXTRACTED]
 - [[tail()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

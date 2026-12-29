@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/setup-https-proxy.js"
 type: "code"
-community: "Community 952"
+community: "AgentShroud Threat Model (STRIDE Analysis)"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_952
+  - community/AgentShroud_Threat_Model_STRIDE_Analysis
 ---
 
 # tls
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[setup-https-proxy.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_952
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Threat_Model_STRIDE_Analysis

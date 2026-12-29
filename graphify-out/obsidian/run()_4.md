@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/canary-deploy.sh"
 type: "code"
-community: "Community 1527"
+community: "Scrum Ceremony Facilitation"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1527
+  - community/Scrum_Ceremony_Facilitation
 ---
 
 # run()
@@ -16,4 +16,4 @@ tags:
 - [[canary-deploy.sh script]] - `calls` [EXTRACTED]
 - [[deploy_ref()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1527
+#graphify/code #graphify/EXTRACTED #community/Scrum_Ceremony_Facilitation

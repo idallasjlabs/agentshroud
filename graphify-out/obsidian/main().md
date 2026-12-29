@@ -1,25 +1,26 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 125"
-location: "L459"
+community: "TestAuth"
+location: "L631"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/TestAuth
 ---
 
 # main()
 
 ## Connections
-- [[._take_screenshot()]] - `calls` [EXTRACTED]
-- [[.click()]] - `calls` [EXTRACTED]
-- [[.close()]] - `calls` [EXTRACTED]
-- [[.extract()]] - `calls` [EXTRACTED]
-- [[.fill_field()]] - `calls` [EXTRACTED]
-- [[.navigate()]] - `calls` [EXTRACTED]
-- [[CLI interface for SecureBrowser]] - `rationale_for` [EXTRACTED]
-- [[SecureBrowser]] - `calls` [EXTRACTED]
-- [[browse.py]] - `contains` [EXTRACTED]
+- [[.get()_1]] - `calls` [EXTRACTED]
+- [[.new()_2]] - `calls` [EXTRACTED]
+- [[.ok()]] - `calls` [EXTRACTED]
+- [[.post()_1]] - `calls` [EXTRACTED]
+- [[Result]] - `references` [EXTRACTED]
+- [[main.rs]] - `contains` [EXTRACTED]
+- [[print_output()]] - `calls` [EXTRACTED]
+- [[resolve_token()]] - `calls` [EXTRACTED]
+- [[run_approvals_decide()]] - `calls` [EXTRACTED]
+- [[run_approvals_list()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/TestAuth

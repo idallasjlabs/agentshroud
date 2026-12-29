@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_resource_guard.py"
 type: "rationale"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # stop() should cancel background monitor cleanly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_stop_cancels_monitor_task()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_147
+#graphify/rationale #graphify/EXTRACTED #community/ProxyDashboard

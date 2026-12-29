@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/generate-job-schedule.py"
 type: "code"
-community: "Community 1263"
+community: "Browser — Secure Browser Automation"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1263
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # render_html()
@@ -15,6 +15,6 @@ tags:
 - [[describe_cron()]] - `calls` [EXTRACTED]
 - [[fmt_ts()]] - `calls` [EXTRACTED]
 - [[generate-job-schedule.py]] - `contains` [EXTRACTED]
-- [[main()_24]] - `calls` [EXTRACTED]
+- [[main()_21]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1263
+#graphify/code #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

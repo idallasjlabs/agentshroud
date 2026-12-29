@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "rationale"
-community: "Community 2134"
+community: "TestEgressTelegramNotify"
 location: "L252"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2134
+  - community/TestEgressTelegramNotify
 ---
 
 # openclaw init patch script must seed Telegram group allowlist when policy is all
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_openclaw_patch_script_seeds_group_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2134
+#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify

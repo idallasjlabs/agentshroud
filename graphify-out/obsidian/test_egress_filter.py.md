@@ -1,23 +1,17 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # test_egress_filter.py
 
 ## Connections
-- [[ApprovalResult]] - `imports` [EXTRACTED]
-- [[EgressAction]] - `imports` [EXTRACTED]
-- [[EgressAttempt]] - `imports` [EXTRACTED]
-- [[EgressFilter_1]] - `imports` [EXTRACTED]
-- [[EgressFilterConfig]] - `imports` [EXTRACTED]
-- [[EgressPolicy]] - `imports` [EXTRACTED]
 - [[FakeAuditStore]] - `contains` [EXTRACTED]
 - [[TestAuditStorePersistence]] - `contains` [EXTRACTED]
 - [[TestEgressAttempt]] - `contains` [EXTRACTED]
@@ -42,4 +36,4 @@ tags:
 - [[test_grant_timed_approval_expired_falls_back_to_deny()]] - `contains` [EXTRACTED]
 - [[test_grant_timed_approval_invalid_iso_is_ignored()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

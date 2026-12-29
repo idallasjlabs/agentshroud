@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # test_ssrf_callback_rejection_triggers_severe_demotion()
@@ -19,4 +19,4 @@ tags:
 - [[_jsonrpc()_2]] - `calls` [EXTRACTED]
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

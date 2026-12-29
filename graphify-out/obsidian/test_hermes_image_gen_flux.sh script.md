@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_image_gen_flux.sh"
 type: "code"
-community: "Community 1699"
+community: "MCP Server: github-fluence"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1699
+  - community/MCP_Server_github-fluence
 ---
 
 # test_hermes_image_gen_flux.sh script
@@ -16,4 +16,4 @@ tags:
 - [[run_block()_1]] - `calls` [EXTRACTED]
 - [[test_hermes_image_gen_flux.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1699
+#graphify/code #graphify/EXTRACTED #community/MCP_Server_github-fluence

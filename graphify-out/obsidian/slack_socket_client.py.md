@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # slack_socket_client.py
 
 ## Connections
-- [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[SlackSocketClient]] - `contains` [EXTRACTED]
 - [[compute_backoff()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

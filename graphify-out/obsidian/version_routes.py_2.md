@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "Community 705"
+community: "AgentShroud Blue Team Security Auditor"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_705
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # version_routes.py
@@ -18,10 +18,10 @@ tags:
 - [[Imports From  Exports To_8]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_8]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes_9]] - `contains` [EXTRACTED]
-- [[Purpose_119]] - `contains` [EXTRACTED]
-- [[Related_10]] - `contains` [EXTRACTED]
+- [[Purpose_8]] - `contains` [EXTRACTED]
+- [[Related_15]] - `contains` [EXTRACTED]
 - [[Responsibilities_8]] - `contains` [EXTRACTED]
 - [[VersionRequest Fields]] - `contains` [EXTRACTED]
 - [[version_routes.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_705
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

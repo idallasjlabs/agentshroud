@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security.py"
 type: "code"
-community: "Community 123"
+community: "test_scorecard_integrity.py"
 location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/test_scorecard_integritypy
 ---
 
 # test_shortcut_content_types_accepted()
@@ -16,4 +16,4 @@ tags:
 - [[ForwardRequest]] - `calls` [EXTRACTED]
 - [[test_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

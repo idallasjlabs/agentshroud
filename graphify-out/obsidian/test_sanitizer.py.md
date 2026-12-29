@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "soc/router.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/soc/routerpy
 ---
 
 # test_sanitizer.py
 
 ## Connections
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[_FakeAnalyzer]] - `contains` [EXTRACTED]
 - [[_FakeAnonymizer]] - `contains` [EXTRACTED]
 - [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]
@@ -43,4 +41,4 @@ tags:
 - [[test_telegram_uid_not_redacted_as_phone()]] - `contains` [EXTRACTED]
 - [[test_uid_inside_parens_preserved()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

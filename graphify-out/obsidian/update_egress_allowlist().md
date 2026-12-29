@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/management.py"
 type: "code"
-community: "Community 248"
+community: "discover_upstream_versions.py"
 location: "L951"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/discover_upstream_versionspy
 ---
 
 # update_egress_allowlist()
@@ -20,4 +20,4 @@ tags:
 - [[management.py]] - `contains` [EXTRACTED]
 - [[set_egress_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/discover_upstream_versionspy

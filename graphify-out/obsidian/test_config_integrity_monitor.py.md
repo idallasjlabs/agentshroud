@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_config_integrity_monitor.py"
 type: "code"
-community: "Community 187"
+community: "AgentShroud Access Control Matrix"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/AgentShroud_Access_Control_Matrix
 ---
 
 # test_config_integrity_monitor.py
 
 ## Connections
-- [[ConfigIntegrityMonitor]] - `imports` [EXTRACTED]
 - [[_write_openclaw()]] - `contains` [EXTRACTED]
 - [[dirs()]] - `contains` [EXTRACTED]
 - [[test_added_file_is_detected()]] - `contains` [EXTRACTED]
@@ -30,4 +29,4 @@ tags:
 - [[test_tamper_baseline_is_not_advanced_so_alert_refires()]] - `contains` [EXTRACTED]
 - [[test_unchanged_second_run_reports_no_changes()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Access_Control_Matrix

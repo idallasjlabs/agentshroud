@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "Community 27"
+community: "ModeRequest"
 location: "L1205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # test_call_agent_stream_posts_to_forward_stream_endpoint()
@@ -15,4 +15,4 @@ tags:
 - [[_call_agent_stream must POST to forwardstream with streamtrue, not     the ol]] - `rationale_for` [EXTRACTED]
 - [[test_voice_gateway.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

@@ -1,34 +1,26 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "Community 93"
+community: "_make_proxy()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/_make_proxy
 ---
 
 # test_forward_stream.py
 
 ## Connections
-- [[AgentTarget]] - `imports` [EXTRACTED]
-- [[ForwardError]] - `imports` [EXTRACTED]
-- [[ForwardRequest]] - `imports` [EXTRACTED]
 - [[_BlockingPipeline]] - `contains` [EXTRACTED]
 - [[_PassthroughPipeline]] - `contains` [EXTRACTED]
 - [[_aiter()]] - `contains` [EXTRACTED]
-- [[_filtered_sentence_stream()]] - `imports` [EXTRACTED]
 - [[_make_stream_app_state()]] - `contains` [EXTRACTED]
 - [[_parse_sse_events()]] - `contains` [EXTRACTED]
 - [[_post_forward()]] - `contains` [EXTRACTED]
 - [[_post_stream()]] - `contains` [EXTRACTED]
 - [[_request()]] - `contains` [EXTRACTED]
-- [[_resolve_user_trust_level()]] - `imports` [EXTRACTED]
-- [[_sentences_from_deltas()]] - `imports` [EXTRACTED]
 - [[_target()]] - `contains` [EXTRACTED]
-- [[auth_dep()]] - `imports` [EXTRACTED]
-- [[auth_dep()_3]] - `imports` [EXTRACTED]
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - `contains` [EXTRACTED]
 - [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - `contains` [EXTRACTED]
 - [[test_filtered_stream_redaction_applies_to_released_sentence()]] - `contains` [EXTRACTED]
@@ -57,4 +49,4 @@ tags:
 - [[test_sentences_from_deltas_single_delta_full_sentence()]] - `contains` [EXTRACTED]
 - [[test_sentences_from_deltas_splits_on_boundaries()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

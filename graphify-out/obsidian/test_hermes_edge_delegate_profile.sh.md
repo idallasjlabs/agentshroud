@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_edge_delegate_profile.sh"
 type: "code"
-community: "Community 1531"
+community: "asb CLI — Deployment Tool"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1531
+  - community/asb_CLI__Deployment_Tool
 ---
 
 # test_hermes_edge_delegate_profile.sh
@@ -17,4 +17,4 @@ tags:
 - [[test_hermes_edge_delegate_profile.sh script]] - `contains` [EXTRACTED]
 - [[yaml_get()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1531
+#graphify/code #graphify/EXTRACTED #community/asb_CLI__Deployment_Tool

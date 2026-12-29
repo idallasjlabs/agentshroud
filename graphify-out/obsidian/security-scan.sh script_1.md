@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/security-scan.sh"
 type: "code"
-community: "Community 1529"
+community: ".agents/skills/i-value-stream-mapping/SKILL.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1529
+  - community/agents/skills/i-value-stream-mapping/SKILLmd
 ---
 
 # security-scan.sh script
@@ -19,4 +19,4 @@ tags:
 - [[success()]] - `calls` [EXTRACTED]
 - [[warn()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1529
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-value-stream-mapping/SKILLmd

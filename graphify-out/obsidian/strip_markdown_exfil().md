@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "Community 3"
+community: "DifferentialPIIDetector"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/DifferentialPIIDetector
 ---
 
 # strip_markdown_exfil()
@@ -17,7 +17,5 @@ tags:
 - [[.scan_tool_result()_3]] - `calls` [EXTRACTED]
 - [[Strip potentially malicious markdown from tool results.      Removes     - Mark]] - `rationale_for` [EXTRACTED]
 - [[input_normalizer.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[tool_result_injection.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

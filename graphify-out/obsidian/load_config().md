@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 585"
+community: "Production Safety Checklist (SKILL)"
 location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # load_config()
@@ -34,7 +34,7 @@ tags:
 - [[Path_3]] - `references` [EXTRACTED]
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[SSHConfig]] - `calls` [EXTRACTED]
-- [[SecurityConfig_3]] - `calls` [EXTRACTED]
+- [[SecurityConfig]] - `calls` [EXTRACTED]
 - [[TeamsConfig]] - `calls` [EXTRACTED]
 - [[ToolRiskConfig_1]] - `calls` [EXTRACTED]
 - [[_bot_service_names()]] - `calls` [EXTRACTED]
@@ -46,22 +46,13 @@ tags:
 - [[_load_config()]] - `calls` [EXTRACTED]
 - [[_resolve_bot_container()]] - `calls` [EXTRACTED]
 - [[_valid_services()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[rebuild()]] - `calls` [EXTRACTED]
 - [[reload_config()]] - `calls` [EXTRACTED]
 - [[require_auth()_1]] - `calls` [EXTRACTED]
 - [[resolve_config_path()]] - `calls` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[services.py]] - `imports` [EXTRACTED]
-- [[test_config.py]] - `imports` [EXTRACTED]
-- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
-- [[test_mcp_policy_default_failclosed.py]] - `imports` [EXTRACTED]
-- [[test_mcp_result_endpoint.py]] - `imports` [EXTRACTED]
 - [[upgrade_agentshroud()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Community 57"
+community: "Validation Runner Specialist"
 location: "L557"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Validation_Runner_Specialist
 ---
 
 # validate_network_security()
@@ -20,6 +20,5 @@ tags:
 - [[Convenience function to validate network security.]] - `rationale_for` [EXTRACTED]
 - [[NetworkValidator]] - `references` [EXTRACTED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
-- [[test_network_validator_gate.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Validation_Runner_Specialist

@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/skills/icloud/scripts/calendar.js"
+source_file: "skills/custom/icloud/scripts/calendar.js"
 type: "code"
-community: "Community 1044"
+community: "LLMProxy.proxy_messages"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1044
+  - community/LLMProxyproxy_messages
 ---
 
 # makeRequest()
@@ -16,4 +16,4 @@ tags:
 - [[createEvent()]] - `calls` [EXTRACTED]
 - [[listEvents()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1044
+#graphify/code #graphify/EXTRACTED #community/LLMProxyproxy_messages

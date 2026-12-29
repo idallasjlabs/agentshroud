@@ -1,17 +1,17 @@
 ---
 source_file: "browser-extension/README.md"
 type: "document"
-community: "Community 783"
+community: "workspace.sh"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_783
+  - community/workspacesh
 ---
 
 # Safari
 
 ## Connections
-- [[Structure]] - `contains` [EXTRACTED]
+- [[Structure_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_783
+#graphify/document #graphify/EXTRACTED #community/workspacesh

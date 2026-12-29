@@ -1,25 +1,17 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 1239"
+community: "cli/main.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/cli/mainpy
 ---
 
 # test_mfa_guard.py
 
 ## Connections
-- [[ApprovalQueue]] - `imports` [EXTRACTED]
-- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
-- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
-- [[ApprovalStore_1]] - `imports` [EXTRACTED]
-- [[EnhancedApprovalQueue]] - `imports` [EXTRACTED]
-- [[MFAGuard_2]] - `imports` [EXTRACTED]
-- [[MFAResult]] - `imports` [EXTRACTED]
-- [[ToolRiskConfig_1]] - `imports` [EXTRACTED]
 - [[_queue()]] - `contains` [EXTRACTED]
 - [[_ref_totp()]] - `contains` [EXTRACTED]
 - [[_submit_enhanced_high_risk()]] - `contains` [EXTRACTED]
@@ -69,4 +61,4 @@ tags:
 - [[test_valid_totp_prev_window_allowed()]] - `contains` [EXTRACTED]
 - [[test_wrong_length_code_denies()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/cli/mainpy

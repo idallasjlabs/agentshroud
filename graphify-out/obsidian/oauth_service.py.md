@@ -1,23 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "code"
-community: "Community 198"
+community: "A2APolicyEngine"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/A2APolicyEngine
 ---
 
 # oauth_service.py
 
 ## Connections
 - [[EdgeOAuthService]] - `contains` [EXTRACTED]
-- [[EdgeStore_4]] - `imports` [EXTRACTED]
 - [[OAuthFailure]] - `contains` [EXTRACTED]
-- [[TokenRejected]] - `imports` [EXTRACTED]
-- [[TokenService]] - `imports` [EXTRACTED]
-- [[VendorProfile_2]] - `imports` [EXTRACTED]
 - [[derive_seal_key()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

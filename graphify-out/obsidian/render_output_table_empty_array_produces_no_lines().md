@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "Community 59"
+community: "TestEgressTargetExtraction"
 location: "L1307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/TestEgressTargetExtraction
 ---
 
 # render_output_table_empty_array_produces_no_lines()
@@ -15,4 +15,4 @@ tags:
 - [[main.rs]] - `contains` [EXTRACTED]
 - [[render_output_lines()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction

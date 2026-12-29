@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 1013"
+community: "TestInjectionDetection"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1013
+  - community/TestInjectionDetection
 ---
 
 # source_cidrs
@@ -17,4 +17,4 @@ tags:
 - [[properties]] - `contains` [EXTRACTED]
 - [[type_12]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1013
+#graphify/code #graphify/EXTRACTED #community/TestInjectionDetection

@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "Community 320"
+community: "OpenClaw Management Scripts"
 location: "L462"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_320
+  - community/OpenClaw_Management_Scripts
 ---
 
 # wakeword_set_tts_playing()
@@ -17,4 +17,4 @@ tags:
 - [[tts_task()]] - `calls` [INFERRED]
 - [[wakeword.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_320
+#graphify/code #graphify/INFERRED #community/OpenClaw_Management_Scripts

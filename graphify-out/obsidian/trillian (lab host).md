@@ -1,16 +1,13 @@
 ---
 source_file: "docker/config/hermes/SOUL.md"
 type: "concept"
-community: "Community 647"
+community: "Management Dashboard"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_647
+  - community/Management_Dashboard
 ---
 
 # trillian (lab host)
 
-## Connections
-- [[SOUL_2]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_647
+#graphify/concept #graphify/EXTRACTED #community/Management_Dashboard

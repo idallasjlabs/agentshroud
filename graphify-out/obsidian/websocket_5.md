@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 489"
+community: "ingest_api/main.py"
 location: "L3235"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/ingest_api/mainpy
 ---
 
 # WebSocket
@@ -21,4 +21,4 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[soc_websocket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/ingest_api/mainpy

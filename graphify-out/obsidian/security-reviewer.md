@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/i-security-reviewer.md"
+source_file: "docker/config/hermes/agents/i-security-reviewer.md"
 type: "document"
-community: "Community 1797"
-location: "L8"
+community: "Default Monitor-Mode Egress Rationale"
+location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1797
+  - community/Default_Monitor-Mode_Egress_Rationale
 ---
 
 # security-reviewer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[i-security-reviewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1797
+#graphify/document #graphify/EXTRACTED #community/Default_Monitor-Mode_Egress_Rationale

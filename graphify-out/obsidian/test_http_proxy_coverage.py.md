@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 32"
+community: "TrustConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/TrustConfig
 ---
 
 # test_http_proxy_coverage.py
 
 ## Connections
-- [[HTTPConnectProxy]] - `imports` [EXTRACTED]
-- [[WebProxy_1]] - `imports` [EXTRACTED]
-- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[_CloseRaisesTargetWriter]] - `contains` [EXTRACTED]
 - [[_CloseRaisesWriter]] - `contains` [EXTRACTED]
 - [[_DummyTargetWriter_1]] - `contains` [EXTRACTED]
@@ -64,4 +61,4 @@ tags:
 - [[test_tunnel_retries_then_succeeds()]] - `contains` [EXTRACTED]
 - [[test_tunnel_target_writer_close_failure_swallowed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/TrustConfig

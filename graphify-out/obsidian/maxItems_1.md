@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 812"
+community: "Local LLM Support — Implementation Review"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Local_LLM_Support__Implementation_Review
 ---
 
 # maxItems
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[redirect_uris]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_812
+#graphify/code #graphify/EXTRACTED #community/Local_LLM_Support__Implementation_Review

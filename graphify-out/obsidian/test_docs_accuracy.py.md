@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "Community 92"
+community: "AsyncMock"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/AsyncMock
 ---
 
 # test_docs_accuracy.py
 
 ## Connections
-- [[MiddlewareManager]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[TestContributingMdAccuracy]] - `contains` [EXTRACTED]
 - [[TestLifespanWiresEveryPipelineModule]] - `contains` [EXTRACTED]
 - [[TestManageModulesEndpointAccuracy]] - `contains` [EXTRACTED]
@@ -22,6 +20,5 @@ tags:
 - [[TestSecurityMdAccuracy]] - `contains` [EXTRACTED]
 - [[TestTestCountAccuracy]] - `contains` [EXTRACTED]
 - [[_read_file()]] - `contains` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

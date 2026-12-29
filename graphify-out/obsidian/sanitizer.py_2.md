@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/sanitizer.py.md"
 type: "document"
-community: "Community 704"
+community: "System Audit & Documentation"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_704
+  - community/System_Audit__Documentation
 ---
 
 # sanitizer.py
@@ -18,9 +18,9 @@ tags:
 - [[Imports From  Exports To_6]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_6]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes_7]] - `contains` [EXTRACTED]
-- [[Purpose_117]] - `contains` [EXTRACTED]
-- [[Related_8]] - `contains` [EXTRACTED]
+- [[Purpose_6]] - `contains` [EXTRACTED]
+- [[Related_13]] - `contains` [EXTRACTED]
 - [[Responsibilities_6]] - `contains` [EXTRACTED]
 - [[sanitizer.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_704
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

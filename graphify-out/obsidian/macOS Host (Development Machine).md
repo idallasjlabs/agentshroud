@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-04-infrastructure-hosting.svg"
 type: "image"
-community: "Community 253"
+community: "Common Queries"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Common_Queries
 ---
 
 # macOS Host (Development Machine)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Tailscale Overlay Network (tail240ea8.ts.net)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_253
+#graphify/image #graphify/EXTRACTED #community/Common_Queries

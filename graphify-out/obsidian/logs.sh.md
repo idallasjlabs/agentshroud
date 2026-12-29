@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/logs.sh"
 type: "code"
-community: "Community 1941"
+community: "USPTO Trademark Application — AgentShroud™"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1941
+  - community/USPTO_Trademark_Application__AgentShroud
 ---
 
 # logs.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[logs.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1941
+#graphify/code #graphify/EXTRACTED #community/USPTO_Trademark_Application__AgentShroud

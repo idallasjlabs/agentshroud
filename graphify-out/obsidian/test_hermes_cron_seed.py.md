@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_hermes_cron_seed.py"
 type: "code"
-community: "Community 430"
+community: "Prompt: Hermes Competitive Intelligence Email (A"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_430
+  - community/Prompt_Hermes_Competitive_Intelligence_Email_A
 ---
 
 # test_hermes_cron_seed.py
@@ -28,4 +28,4 @@ tags:
 - [[test_seed_cron_supports_optional_model_and_provider_args()]] - `contains` [EXTRACTED]
 - [[test_stability_report_job_present()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_430
+#graphify/code #graphify/EXTRACTED #community/Prompt_Hermes_Competitive_Intelligence_Email_A

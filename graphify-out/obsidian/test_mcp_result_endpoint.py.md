@@ -1,28 +1,21 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "Community 585"
+community: "Container Errors"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/Container_Errors
 ---
 
 # test_mcp_result_endpoint.py
 
 ## Connections
-- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
-- [[GatewayConfig_1]] - `imports` [EXTRACTED]
-- [[LedgerConfig]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[ProxyResult]] - `imports` [EXTRACTED]
-- [[RouterConfig]] - `imports` [EXTRACTED]
 - [[TestMCPProxyConfigLoading]] - `contains` [EXTRACTED]
 - [[TestMCPResultEndpoint]] - `contains` [EXTRACTED]
 - [[auth_headers()_2]] - `contains` [EXTRACTED]
 - [[client()_10]] - `contains` [EXTRACTED]
-- [[load_config()]] - `imports` [EXTRACTED]
 - [[test_config()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/Container_Errors

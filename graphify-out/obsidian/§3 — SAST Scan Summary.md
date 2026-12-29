@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/red-team-assessment-v1.2.0.md"
 type: "document"
-community: "Community 1354"
+community: "Outbound Infrastructure Content Filter (deny-lis"
 location: "L340"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1354
+  - community/Outbound_Infrastructure_Content_Filter_deny-lis
 ---
 
 # §3 — SAST Scan Summary
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud v1.2.0 — Red Team Assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1354
+#graphify/document #graphify/EXTRACTED #community/Outbound_Infrastructure_Content_Filter_deny-lis

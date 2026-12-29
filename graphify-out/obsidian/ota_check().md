@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ota.c"
 type: "code"
-community: "Community 1316"
+community: "12. OTA Wireless Firmware Updates"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1316
+  - community/12_OTA_Wireless_Firmware_Updates
 ---
 
 # ota_check()
@@ -19,4 +19,4 @@ tags:
 - [[esp_err_t_1]] - `references` [EXTRACTED]
 - [[ota.c]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1316
+#graphify/code #graphify/EXTRACTED #community/12_OTA_Wireless_Firmware_Updates

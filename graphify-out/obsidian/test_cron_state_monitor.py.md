@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # test_cron_state_monitor.py
 
 ## Connections
-- [[CronStateMonitor]] - `imports` [EXTRACTED]
 - [[TestAdversarial]] - `contains` [EXTRACTED]
 - [[TestParsing]] - `contains` [EXTRACTED]
 - [[TestRunHistory]] - `contains` [EXTRACTED]
@@ -25,4 +24,4 @@ tags:
 - [[_openclaw_store()]] - `contains` [EXTRACTED]
 - [[test_poll_loop_runs_and_stops()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

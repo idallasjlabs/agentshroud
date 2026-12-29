@@ -1,18 +1,20 @@
 ---
-source_file: "scripts/check_benchmark_regression.py"
+source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "Community 1349"
-location: "L141"
+community: "check_upstream_cves()"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1349
+  - community/check_upstream_cves
 ---
 
 # main()
 
 ## Connections
-- [[check()]] - `calls` [EXTRACTED]
-- [[check_benchmark_regression.py]] - `contains` [EXTRACTED]
+- [[Path_57]] - `calls` [EXTRACTED]
+- [[_parse_since()_1]] - `calls` [EXTRACTED]
+- [[export-email-reports.py]] - `contains` [EXTRACTED]
+- [[export_bot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1349
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

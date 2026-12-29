@@ -1,17 +1,17 @@
 ---
-source_file: "browser-extension/package.json"
+source_file: "docker/config/hermes/manifest.json"
 type: "code"
-community: "Community 837"
-location: "L3"
+community: "activate-lockdown.sh"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_837
+  - community/activate-lockdownsh
 ---
 
 # version
 
 ## Connections
-- [[package.json_1]] - `contains` [EXTRACTED]
+- [[manifest.json_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_837
+#graphify/code #graphify/EXTRACTED #community/activate-lockdownsh

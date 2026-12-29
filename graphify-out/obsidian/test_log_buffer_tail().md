@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard_endpoints.py"
 type: "code"
-community: "Community 452"
+community: "gateway.security.agent_cve_registry"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_452
+  - community/gatewaysecurityagent_cve_registry
 ---
 
 # test_log_buffer_tail()
@@ -15,4 +15,4 @@ tags:
 - [[LogBuffer]] - `calls` [EXTRACTED]
 - [[test_dashboard_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_452
+#graphify/code #graphify/EXTRACTED #community/gatewaysecurityagent_cve_registry

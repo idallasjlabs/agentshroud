@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "Community 91"
+community: "test_llm_proxy.py"
 location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/test_llm_proxypy
 ---
 
 # validate_manifest()
@@ -20,6 +20,5 @@ tags:
 - [[Return names of entries that are missing or hash-mismatched in dest.      Retu]] - `rationale_for` [EXTRACTED]
 - [[SkillsManifest]] - `references` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
-- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

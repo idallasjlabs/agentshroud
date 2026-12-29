@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project-map/src/check.mjs"
 type: "code"
-community: "Community 793"
+community: "parse_query()"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_793
+  - community/parse_query
 ---
 
 # sleep()
@@ -16,4 +16,4 @@ tags:
 - [[connect()]] - `calls` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_793
+#graphify/code #graphify/EXTRACTED #community/parse_query

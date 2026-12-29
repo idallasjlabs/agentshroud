@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 26"
+community: "TrustManager"
 location: "L4795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/TrustManager
 ---
 
 # slack_ws_relay()
@@ -16,4 +16,4 @@ tags:
 - [[WebSocket relay for Slack Socket Mode inbound traffic.      Bot connects here (w]] - `rationale_for` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/TrustManager

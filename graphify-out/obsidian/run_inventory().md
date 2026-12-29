@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 39"
+community: "asyncio"
 location: "L1310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/asyncio
 ---
 
 # run_inventory()
@@ -20,8 +20,8 @@ tags:
 - [[build_inventory()]] - `calls` [EXTRACTED]
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
-- [[main()_19]] - `calls` [EXTRACTED]
+- [[main()_16]] - `calls` [EXTRACTED]
 - [[merge_green_dependabot()]] - `calls` [EXTRACTED]
 - [[render_markdown()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/asyncio

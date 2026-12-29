@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 56"
+community: "LLMProxy"
 location: "L2549"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/LLMProxy
 ---
 
 # set volume X%' must NOT reach the agent: the server sends a     {"cmd":"set_volu
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_volume_command_intercepted()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_56
+#graphify/rationale #graphify/EXTRACTED #community/LLMProxy

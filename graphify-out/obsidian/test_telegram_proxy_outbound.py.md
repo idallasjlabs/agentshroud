@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 19"
+community: "KeyVault"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/KeyVault
 ---
 
 # test_telegram_proxy_outbound.py
 
 ## Connections
-- [[CollaboratorActivityTracker]] - `imports` [EXTRACTED]
-- [[PIIConfig]] - `imports` [EXTRACTED]
-- [[PIISanitizer]] - `imports` [EXTRACTED]
-- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestBuildCollaboratorSafeInfoResponse]] - `contains` [EXTRACTED]
 - [[TestDefaultBotId]] - `contains` [EXTRACTED]
 - [[TestDomainValidationHelper]] - `contains` [EXTRACTED]
@@ -46,6 +42,5 @@ tags:
 - [[_make_sanitizer()]] - `contains` [EXTRACTED]
 - [[_proxy_for_forward()]] - `contains` [EXTRACTED]
 - [[_run_forward()]] - `contains` [EXTRACTED]
-- [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/KeyVault

@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_data_exfil_volume_guard.py"
 type: "code"
-community: "Community 153"
+community: "_sleep()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/_sleep
 ---
 
 # test_data_exfil_volume_guard.py
 
 ## Connections
-- [[DataExfilVolumeConfig]] - `imports` [EXTRACTED]
-- [[DataExfilVolumeGuard]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[_make_pipeline()_1]] - `contains` [EXTRACTED]
 - [[test_accepts_str_and_bytes()]] - `contains` [EXTRACTED]
 - [[test_adaptive_floor_prevents_noise_blocks()]] - `contains` [EXTRACTED]
@@ -34,4 +31,4 @@ tags:
 - [[test_single_response_over_cap_blocks()]] - `contains` [EXTRACTED]
 - [[test_under_single_cap_allows()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/_sleep

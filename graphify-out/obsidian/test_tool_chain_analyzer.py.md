@@ -1,28 +1,22 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "code"
-community: "Community 131"
+community: "Hermes Cron Jobs Reference & Recreation Guide"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
 ---
 
 # test_tool_chain_analyzer.py
 
 ## Connections
-- [[ChainAction]] - `imports` [EXTRACTED]
-- [[ChainMatch]] - `imports` [EXTRACTED]
-- [[ParamScanResult]] - `imports` [EXTRACTED]
-- [[ReversibilityScore]] - `imports` [EXTRACTED]
-- [[RiskLevel_4]] - `imports` [EXTRACTED]
 - [[TestParamSanitization]] - `contains` [EXTRACTED]
 - [[TestReversibilityScoring]] - `contains` [EXTRACTED]
 - [[TestShellBleedPatterns]] - `contains` [EXTRACTED]
 - [[TestToolChainAnalyzer_1]] - `contains` [EXTRACTED]
-- [[ToolChainAnalyzer]] - `imports` [EXTRACTED]
 - [[mock_alert_callback()_1]] - `contains` [EXTRACTED]
 - [[tool_chain_analyzer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide

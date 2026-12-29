@@ -1,23 +1,19 @@
 ---
 source_file: "gateway/tests/test_alert_telegram_relay.py"
 type: "code"
-community: "Community 46"
+community: "hermes/skills/i-bs/README.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # test_alert_telegram_relay.py
 
 ## Connections
-- [[AlertTelegramRelay]] - `imports` [EXTRACTED]
-- [[EventBus]] - `imports` [EXTRACTED]
 - [[_SendSpy]] - `contains` [EXTRACTED]
 - [[_alert_event()]] - `contains` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
-- [[make_event()]] - `imports` [EXTRACTED]
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `contains` [EXTRACTED]
 - [[test_async_sanitizer_supported()]] - `contains` [EXTRACTED]
 - [[test_critical_alert_relayed_to_owner()]] - `contains` [EXTRACTED]
@@ -36,4 +32,4 @@ tags:
 - [[test_warning_alert_relayed_with_orange_marker()]] - `contains` [EXTRACTED]
 - [[test_warning_flood_cannot_starve_critical()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

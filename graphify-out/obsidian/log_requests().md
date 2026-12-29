@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 52"
+community: "TrustManager"
 location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/TrustManager
 ---
 
 # log_requests()
@@ -16,6 +16,5 @@ tags:
 - [[Request_2]] - `references` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[test_log_requests_middleware()]] - `calls` [EXTRACTED]
-- [[test_main_simple.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/TrustManager

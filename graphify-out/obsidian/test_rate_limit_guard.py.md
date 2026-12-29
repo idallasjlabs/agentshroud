@@ -1,21 +1,18 @@
 ---
 source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "code"
-community: "Community 154"
+community: "Colima & Docker Operations Guide — AgentShroud"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Colima__Docker_Operations_Guide__AgentShroud
 ---
 
 # test_rate_limit_guard.py
 
 ## Connections
 - [[FakeClock_1]] - `contains` [EXTRACTED]
-- [[RateLimitConfig]] - `imports` [EXTRACTED]
-- [[RateLimitGuard]] - `imports` [EXTRACTED]
-- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[_make_pipeline()_3]] - `contains` [EXTRACTED]
 - [[clock()]] - `contains` [EXTRACTED]
 - [[test_burst_clears_after_burst_window()]] - `contains` [EXTRACTED]
@@ -34,4 +31,4 @@ tags:
 - [[test_under_limit_allows()]] - `contains` [EXTRACTED]
 - [[test_window_slides_and_allows_again()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Colima__Docker_Operations_Guide__AgentShroud

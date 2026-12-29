@@ -1,19 +1,17 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "code"
-community: "Community 348"
+community: "auth.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_348
+  - community/authpy
 ---
 
 # test_group_approval_routing.py
 
 ## Connections
-- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
-- [[GroupApprovalRouter]] - `imports` [EXTRACTED]
 - [[TestDMApprovalOwnerOnly]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalOwnerDM]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalRouterContextDetection]] - `contains` [EXTRACTED]
@@ -22,4 +20,4 @@ tags:
 - [[router()]] - `contains` [EXTRACTED]
 - [[router_with_sent()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_348
+#graphify/code #graphify/EXTRACTED #community/authpy

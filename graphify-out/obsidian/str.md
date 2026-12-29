@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "Telegram Formatting Rule (bold only, no headers "
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # str
@@ -18,7 +18,7 @@ tags:
 - [[AuditResult]] - `inherits` [EXTRACTED]
 - [[ChainAction]] - `inherits` [EXTRACTED]
 - [[Coverage]] - `inherits` [EXTRACTED]
-- [[Decision]] - `inherits` [EXTRACTED]
+- [[Decision_1]] - `inherits` [EXTRACTED]
 - [[DelegationPrivilege]] - `inherits` [EXTRACTED]
 - [[DisclosureCategory]] - `inherits` [EXTRACTED]
 - [[EgressAction]] - `inherits` [EXTRACTED]
@@ -39,8 +39,8 @@ tags:
 - [[Platform]] - `inherits` [EXTRACTED]
 - [[ProxyAction]] - `inherits` [EXTRACTED]
 - [[Resource_1]] - `inherits` [EXTRACTED]
-- [[RiskLevel_4]] - `inherits` [EXTRACTED]
-- [[RiskLevel_5]] - `inherits` [EXTRACTED]
+- [[RiskLevel_1]] - `inherits` [EXTRACTED]
+- [[RiskLevel_2]] - `inherits` [EXTRACTED]
 - [[Role_1]] - `inherits` [EXTRACTED]
 - [[SCLInterface]] - `inherits` [EXTRACTED]
 - [[ServicePrivacy]] - `inherits` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[VulnClass]] - `inherits` [EXTRACTED]
 - [[WSEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

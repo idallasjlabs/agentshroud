@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 310"
+community: "is_overloaded()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/is_overloaded
 ---
 
 # test_scanner_integration_coverage.py
@@ -60,4 +60,4 @@ tags:
 - [[fs()]] - `contains` [EXTRACTED]
 - [[tools()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/is_overloaded

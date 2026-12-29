@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 186"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # tool_chain_analyzer.py
@@ -18,9 +18,9 @@ tags:
 - [[Enum]] - `imports_from` [EXTRACTED]
 - [[ParamScanResult]] - `contains` [EXTRACTED]
 - [[ReversibilityScore]] - `contains` [EXTRACTED]
-- [[RiskLevel_4]] - `contains` [EXTRACTED]
+- [[RiskLevel_1]] - `contains` [EXTRACTED]
 - [[SessionChainContext]] - `contains` [EXTRACTED]
 - [[ToolCall]] - `contains` [EXTRACTED]
 - [[ToolChainAnalyzer]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/report_store.py"
 type: "code"
-community: "Community 1234"
+community: "_FakeHTTPResponse"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1234
+  - community/_FakeHTTPResponse
 ---
 
 # report_store.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ReportStore]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1234
+#graphify/code #graphify/EXTRACTED #community/_FakeHTTPResponse

@@ -1,18 +1,17 @@
 ---
 source_file: ".claude/statusline.sh"
 type: "code"
-community: "Community 1962"
+community: "Skill: Security Review (SEC)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1962
+  - community/Skill_Security_Review_SEC
 ---
 
 # statusline.sh
 
 ## Connections
-- [[Claude Code Statusline Documentation]] - `cites` [EXTRACTED]
 - [[statusline.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1962
+#graphify/code #graphify/EXTRACTED #community/Skill_Security_Review_SEC

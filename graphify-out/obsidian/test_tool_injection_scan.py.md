@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "code"
-community: "Community 31"
+community: "iCloud Services"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/iCloud_Services
 ---
 
 # test_tool_injection_scan.py
 
 ## Connections
-- [[InjectionAction]] - `imports` [EXTRACTED]
-- [[InjectionSeverity]] - `imports` [EXTRACTED]
 - [[TestToolResultInjectionScanner]] - `contains` [EXTRACTED]
-- [[ToolResultInjectionScanner]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

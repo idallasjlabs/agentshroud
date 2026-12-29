@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_thinking_suppression.py"
 type: "code"
-community: "Community 1088"
+community: "A2A (Agent-to-Agent) Protocol Threat Analysis"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1088
+  - community/A2A_Agent-to-Agent_Protocol_Threat_Analysis
 ---
 
 # test_qwen_model_gets_no_think_suffix()
@@ -15,4 +15,4 @@ tags:
 - [[_req()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_thinking_suppression.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1088
+#graphify/code #graphify/EXTRACTED #community/A2A_Agent-to-Agent_Protocol_Threat_Analysis

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_browser_security.py"
 type: "code"
-community: "Community 82"
+community: "TestEgressApprovalQueue"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/TestEgressApprovalQueue
 ---
 
 # test_browser_security.py
@@ -16,7 +16,6 @@ tags:
 - [[TestScreenshotAnalysis]] - `contains` [EXTRACTED]
 - [[TestSocialEngineeringDetection]] - `contains` [EXTRACTED]
 - [[TestURLReputation]] - `contains` [EXTRACTED]
-- [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[guard()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

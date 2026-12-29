@@ -1,21 +1,17 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "Community 38"
+community: "TestNormalizeForSpeech"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/TestNormalizeForSpeech
 ---
 
 # test_router_streaming.py
 
 ## Connections
-- [[AgentTarget]] - `imports` [EXTRACTED]
-- [[ForwardError]] - `imports` [EXTRACTED]
-- [[MultiAgentRouter]] - `imports` [EXTRACTED]
-- [[RouterConfig]] - `imports` [EXTRACTED]
 - [[_mock_stream_response()]] - `contains` [EXTRACTED]
 - [[_sse_lines()]] - `contains` [EXTRACTED]
 - [[router()_3]] - `contains` [EXTRACTED]
@@ -28,4 +24,4 @@ tags:
 - [[test_stream_skips_chunk_missing_choices_key_and_continues()]] - `contains` [EXTRACTED]
 - [[test_stream_yields_content_deltas_in_order()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

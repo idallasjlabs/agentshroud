@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_trust_scoring.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # test_a2a_violation_types_exist()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_a2a_trust_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

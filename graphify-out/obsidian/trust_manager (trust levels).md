@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.svg"
 type: "image"
-community: "Community 731"
+community: "sync-llm-settings.sh"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_731
+  - community/sync-llm-settingssh
 ---
 
 # trust_manager (trust levels)
@@ -14,4 +14,4 @@ tags:
 - [[Security Modules (30+, gateway diagram)]] - `shares_data_with` [EXTRACTED]
 - [[TrustManager_5]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_731
+#graphify/image #graphify/EXTRACTED #community/sync-llm-settingssh

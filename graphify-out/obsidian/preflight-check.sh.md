@@ -1,20 +1,18 @@
 ---
 source_file: "scripts/preflight-check.sh"
 type: "code"
-community: "Community 630"
+community: "AgentShroud Red Team Adversarial Tester"
 location: "L1"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_630
+  - graphify/EXTRACTED
+  - community/AgentShroud_Red_Team_Adversarial_Tester
 ---
 
 # preflight-check.sh
 
 ## Connections
 - [[check()_2]] - `defines` [EXTRACTED]
-- [[infra-check.sh]] - `semantically_similar_to` [INFERRED]
 - [[preflight-check.sh script]] - `contains` [EXTRACTED]
-- [[verify-proxy.sh]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_630
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Red_Team_Adversarial_Tester

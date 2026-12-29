@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "Production Safety Checklist (SKILL)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # sanitizer.py
 
 ## Connections
-- [[PIIConfig]] - `imports` [EXTRACTED]
 - [[PIISanitizer]] - `contains` [EXTRACTED]
-- [[RedactionDetail]] - `imports` [EXTRACTED]
-- [[RedactionResult]] - `imports` [EXTRACTED]
 - [[config.py]] - `imports_from` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[models.py]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

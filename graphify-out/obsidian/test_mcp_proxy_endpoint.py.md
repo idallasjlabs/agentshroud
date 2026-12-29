@@ -1,19 +1,18 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "code"
-community: "Community 453"
+community: "TestMCPProxyEndpoint"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/TestMCPProxyEndpoint
 ---
 
 # test_mcp_proxy_endpoint.py
 
 ## Connections
-- [[ProxyResult]] - `imports` [EXTRACTED]
 - [[TestMCPProxyEndpoint_1]] - `contains` [EXTRACTED]
 - [[client()_9]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_453
+#graphify/code #graphify/EXTRACTED #community/TestMCPProxyEndpoint

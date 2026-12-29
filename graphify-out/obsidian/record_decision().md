@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "code"
-community: "Community 252"
+community: "forward.py"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/forwardpy
 ---
 
 # record_decision()
@@ -22,12 +22,6 @@ tags:
 - [[.test_record_decision_helper()]] - `calls` [EXTRACTED]
 - [[.test_record_decision_never_raises()]] - `calls` [EXTRACTED]
 - [[Ergonomic recorder for enforcement points — never raises.      ``sanitized=True`]] - `rationale_for` [EXTRACTED]
-- [[a2a_policy.py]] - `imports` [EXTRACTED]
-- [[a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[egress_filter.py]] - `imports` [EXTRACTED]
-- [[mcp_policy.py]] - `imports` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/forwardpy

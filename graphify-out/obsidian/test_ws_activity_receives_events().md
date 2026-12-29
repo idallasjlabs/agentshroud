@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "Community 2116"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2116
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # test_ws_activity_receives_events()
@@ -17,4 +17,4 @@ tags:
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2116
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
