@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/audit-specification.md"
 type: "document"
-community: "Community 134"
+community: "MCPPermissionManager"
 location: "L489"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/MCPPermissionManager
 ---
 
 # SOX Compliance (Section 404)
@@ -15,4 +15,4 @@ tags:
 - [[Compliance Mapping]] - `contains` [EXTRACTED]
 - [[Internal Controls Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_134
+#graphify/document #graphify/EXTRACTED #community/MCPPermissionManager

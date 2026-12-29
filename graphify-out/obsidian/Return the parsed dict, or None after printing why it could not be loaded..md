@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check_benchmark_regression.py"
 type: "rationale"
-community: "Community 1349"
+community: "Socrates — Dialogue Architect"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1349
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Return the parsed dict, or None after printing why it could not be loaded.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_load_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1349
+#graphify/rationale #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

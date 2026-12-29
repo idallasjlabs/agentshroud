@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "Gateway Management/Control-Plane API (v1.3.0)"
 location: "L272"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_30
+  - community/Gateway_Management/Control-Plane_API_v130
 ---
 
 # StreamHead
@@ -35,7 +35,5 @@ tags:
 - [[_HeadFakeResponse]] - `uses` [INFERRED]
 - [[_TrackingInjector]] - `uses` [INFERRED]
 - [[llm_proxy.py]] - `contains` [EXTRACTED]
-- [[test_llm_proxy.py]] - `imports` [EXTRACTED]
-- [[test_main_endpoints.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_30
+#graphify/code #graphify/INFERRED #community/Gateway_Management/Control-Plane_API_v130

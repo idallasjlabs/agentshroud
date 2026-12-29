@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "rationale"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L343"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # SCRUM-78 — operational monitor↔enforce lever.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEnforcementMode]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

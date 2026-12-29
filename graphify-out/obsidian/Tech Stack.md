@@ -1,17 +1,17 @@
 ---
-source_file: "dashboard/README.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 480"
-location: "L48"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L109"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_480
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # Tech Stack
 
 ## Connections
-- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
+- [[Gateway Layer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_480
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

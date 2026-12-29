@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 7"
+community: "EgressFilterConfig"
 location: "L232"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/EgressFilterConfig
 ---
 
 # ServiceDescriptor
@@ -19,4 +19,4 @@ tags:
 - [[ServiceDescriptor]] - `uses` [INFERRED]
 - [[ServiceStatus]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/EgressFilterConfig

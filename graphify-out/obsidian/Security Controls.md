@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 726"
+community: "Goal: Codex is a secondary/tertiary agent used f"
 location: "L119"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_726
+  - community/Goal_Codex_is_a_secondary/tertiary_agent_used_f
 ---
 
 # Security Controls
@@ -21,6 +21,5 @@ tags:
 - [[6. Approval Queue]] - `contains` [EXTRACTED]
 - [[7. Secrets Management]] - `contains` [EXTRACTED]
 - [[8. Bot Identity Separation]] - `contains` [EXTRACTED]
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_726
+#graphify/document #graphify/EXTRACTED #community/Goal_Codex_is_a_secondary/tertiary_agent_used_f

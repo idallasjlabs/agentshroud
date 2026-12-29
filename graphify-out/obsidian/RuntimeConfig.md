@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "code"
-community: "Community 191"
+community: "_sync()"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_191
+  - community/_sync
 ---
 
 # RuntimeConfig
@@ -19,8 +19,6 @@ tags:
 - [[.test_effective_rootless_override()]] - `calls` [EXTRACTED]
 - [[.test_effective_rootless_podman()]] - `calls` [EXTRACTED]
 - [[Configuration for container runtime selection and behavior.      Loaded from env]] - `rationale_for` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
 - [[config.py_1]] - `contains` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_191
+#graphify/code #graphify/EXTRACTED #community/_sync

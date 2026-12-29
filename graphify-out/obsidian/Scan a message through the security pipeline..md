@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/sidecar.py"
 type: "rationale"
-community: "Community 149"
+community: "CollaboratorActivityTracker"
 location: "L67"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/CollaboratorActivityTracker
 ---
 
 # Scan a message through the security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_149
+#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker

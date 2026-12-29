@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 50"
+community: "asyncio"
 location: "L2188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/asyncio
 ---
 
 # System startup notice should be deduplicated in a short cooldown window.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proxy_request_suppresses_duplicate_system_startup_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_50
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

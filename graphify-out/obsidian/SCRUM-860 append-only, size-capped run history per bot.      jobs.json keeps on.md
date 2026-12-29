@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "rationale"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L298"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # SCRUM-860: append-only, size-capped run history per bot.      jobs.json keeps on
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestRunHistory]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_84
+#graphify/rationale #graphify/EXTRACTED #community/GroupApprovalRouter

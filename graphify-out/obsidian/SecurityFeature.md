@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/security.py"
 type: "code"
-community: "Community 279"
+community: "AgentShroud v0.9.0 — Human Interface Testing Gui"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/AgentShroud_v090__Human_Interface_Testing_Gui
 ---
 
 # SecurityFeature
@@ -17,4 +17,4 @@ tags:
 - [[get_missing_features()]] - `references` [EXTRACTED]
 - [[security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v090__Human_Interface_Testing_Gui

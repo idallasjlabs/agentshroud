@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "rationale"
-community: "Community 125"
-location: "L451"
+community: "SlackSocketClient"
+location: "L400"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # Return complete audit log
 
 ## Connections
-- [[.get_audit_log()]] - `rationale_for` [EXTRACTED]
+- [[.get_audit_log()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_125
+#graphify/rationale #graphify/EXTRACTED #community/SlackSocketClient

@@ -1,18 +1,18 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "Community 125"
-location: "L59"
+community: "SlackSocketClient"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # SecureBrowser
 
 ## Connections
-- [[.__init__()]] - `method` [EXTRACTED]
+- [[.__init__()_234]] - `method` [EXTRACTED]
 - [[._classify_risk()]] - `method` [EXTRACTED]
 - [[._domain_matches()]] - `method` [EXTRACTED]
 - [[._init_browser()]] - `method` [EXTRACTED]
@@ -23,14 +23,13 @@ tags:
 - [[._take_screenshot()]] - `method` [EXTRACTED]
 - [[._validate_url()]] - `method` [EXTRACTED]
 - [[.click()]] - `method` [EXTRACTED]
-- [[.close()]] - `method` [EXTRACTED]
-- [[.detect_captcha()]] - `method` [EXTRACTED]
+- [[.close()_19]] - `method` [EXTRACTED]
 - [[.extract()]] - `method` [EXTRACTED]
 - [[.fill_field()]] - `method` [EXTRACTED]
-- [[.get_audit_log()]] - `method` [EXTRACTED]
+- [[.get_audit_log()_4]] - `method` [EXTRACTED]
 - [[.navigate()]] - `method` [EXTRACTED]
 - [[Secure browser automation with enterprise controls      Security guarantees]] - `rationale_for` [EXTRACTED]
 - [[browse.py]] - `contains` [EXTRACTED]
-- [[main()]] - `calls` [EXTRACTED]
+- [[main()_28]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/SlackSocketClient

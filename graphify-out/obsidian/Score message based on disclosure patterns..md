@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 141"
+community: "SecureBrowser"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/SecureBrowser
 ---
 
 # Score message based on disclosure patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._score_message_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_141
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

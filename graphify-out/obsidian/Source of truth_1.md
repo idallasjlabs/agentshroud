@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1534"
+community: "Mnemosyne — Retention Engineer"
 location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1534
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Source of truth
@@ -17,4 +17,4 @@ tags:
 - [[Workstream C Full Local-Model Parity (Both Bots)]] - `contains` [EXTRACTED]
 - [[Workstream E Blue and Red Team Security Scan (Both Bots)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1534
+#graphify/document #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

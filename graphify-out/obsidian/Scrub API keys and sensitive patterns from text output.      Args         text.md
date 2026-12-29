@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "Community 145"
+community: "SecureBrowser"
 location: "L461"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/SecureBrowser
 ---
 
 # Scrub API keys and sensitive patterns from text output.      Args:         text:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[scrub_output()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_145
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

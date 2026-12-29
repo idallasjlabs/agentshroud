@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1311"
+community: "TestTrivyImageSummaries"
 location: "L308"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1311
+  - community/TestTrivyImageSummaries
 ---
 
 # Status & Feedback Animations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Animation Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1311
+#graphify/document #graphify/EXTRACTED #community/TestTrivyImageSummaries

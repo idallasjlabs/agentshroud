@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 720"
+community: "System Audit & Documentation"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/System_Audit__Documentation
 ---
 
 # Security Considerations
@@ -16,4 +16,4 @@ tags:
 - [[Important Notes_2]] - `contains` [EXTRACTED]
 - [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "rationale"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # Seed stored score/level directly (same technique lifespan.py uses).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_set_state()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_6
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

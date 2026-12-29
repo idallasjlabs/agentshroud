@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/resource_guard.py"
 type: "code"
-community: "Community 147"
+community: "ProxyDashboard"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/ProxyDashboard
 ---
 
 # ResourceUsage
@@ -16,4 +16,4 @@ tags:
 - [[Current resource usage metrics.]] - `rationale_for` [EXTRACTED]
 - [[resource_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/ProxyDashboard

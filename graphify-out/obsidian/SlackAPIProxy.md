@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/slack_proxy.py"
 type: "code"
-community: "Community 15"
+community: "EncryptedStore"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_15
+  - graphify/INFERRED
+  - community/EncryptedStore
 ---
 
 # SlackAPIProxy
 
 ## Connections
-- [[.__init__()_53]] - `method` [EXTRACTED]
+- [[.__init__()_50]] - `method` [EXTRACTED]
 - [[._call_slack_api()]] - `method` [EXTRACTED]
 - [[._intercept_connections_open()]] - `method` [EXTRACTED]
 - [[._is_owner_channel()]] - `method` [EXTRACTED]
@@ -44,10 +44,6 @@ tags:
 - [[_RaisingRedactionResult]] - `uses` [INFERRED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
 - [[_make_proxy()_2]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[slack_proxy.py]] - `contains` [EXTRACTED]
-- [[slack_socket_client.py]] - `imports` [EXTRACTED]
-- [[test_slack_proxy.py]] - `imports` [EXTRACTED]
-- [[test_slack_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/INFERRED #community/EncryptedStore

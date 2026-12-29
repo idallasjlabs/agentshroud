@@ -1,16 +1,13 @@
 ---
 source_file: "docs/diagrams/05-behavior.md"
 type: "concept"
-community: "Community 2043"
+community: "3. Remaining Work — Prioritized by Value"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2043
+  - community/3_Remaining_Work__Prioritized_by_Value
 ---
 
 # State Machine — Bot Session / Context Lifecycle
 
-## Connections
-- [[05-behavior]] - `conceptually_related_to` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_2043
+#graphify/concept #graphify/EXTRACTED #community/3_Remaining_Work__Prioritized_by_Value

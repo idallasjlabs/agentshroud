@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "code"
-community: "Community 38"
+community: "Production Safety Checklist (SKILL)"
 location: "L56"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # RouterConfig
 
 ## Connections
-- [[.__init__()_33]] - `references` [EXTRACTED]
+- [[.__init__()_30]] - `references` [EXTRACTED]
 - [[AgentTarget]] - `uses` [INFERRED]
 - [[ForwardRequest]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

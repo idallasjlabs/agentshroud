@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "rationale"
-community: "Community 1097"
+community: "TestOpProxyEndpoint"
 location: "L1776"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1097
+  - community/TestOpProxyEndpoint
 ---
 
 # Score domain 22: Prompt Injection Defense (0-5). OWASP ASI-07, MITRE AML.T0051.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_score_prompt_injection_defense()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1097
+#graphify/rationale #graphify/EXTRACTED #community/TestOpProxyEndpoint

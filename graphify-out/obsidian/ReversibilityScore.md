@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 131"
+community: "Hermes Cron Jobs Reference & Recreation Guide"
 location: "L118"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_131
+  - graphify/INFERRED
+  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
 ---
 
 # ReversibilityScore
@@ -18,7 +18,6 @@ tags:
 - [[TestReversibilityScoring]] - `uses` [INFERRED]
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
 - [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
-- [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/INFERRED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide

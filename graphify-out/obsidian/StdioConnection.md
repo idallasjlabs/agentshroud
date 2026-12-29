@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "Community 1236"
+community: "TestRunningImageResolution"
 location: "L92"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1236
+  - community/TestRunningImageResolution
 ---
 
 # StdioConnection
 
 ## Connections
-- [[.__init__()_46]] - `method` [EXTRACTED]
+- [[.__init__()_43]] - `method` [EXTRACTED]
 - [[.get_or_create()]] - `references` [EXTRACTED]
 - [[.is_running()]] - `method` [EXTRACTED]
 - [[.send_request()]] - `method` [EXTRACTED]
@@ -49,6 +49,5 @@ tags:
 - [[TestSanitizeAdminPrivateData]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
-- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1236
+#graphify/code #graphify/INFERRED #community/TestRunningImageResolution

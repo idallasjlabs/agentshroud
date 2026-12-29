@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "code"
-community: "Community 270"
+community: "A2AMessage"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/A2AMessage
 ---
 
 # SCLClient
 
 ## Connections
-- [[.__init__()_7]] - `method` [EXTRACTED]
+- [[.__init__()_4]] - `method` [EXTRACTED]
 - [[._request()]] - `method` [EXTRACTED]
 - [[.add_collaborator()]] - `method` [EXTRACTED]
 - [[.add_group_member()]] - `method` [EXTRACTED]
@@ -67,9 +67,7 @@ tags:
 - [[cli()]] - `calls` [EXTRACTED]
 - [[client.py]] - `contains` [EXTRACTED]
 - [[client_from_env()]] - `references` [EXTRACTED]
-- [[main.py_1]] - `imports` [EXTRACTED]
 - [[tail()]] - `calls` [EXTRACTED]
-- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 - [[test_convenience_methods_hit_expected_endpoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/A2AMessage

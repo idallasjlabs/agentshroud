@@ -1,11 +1,11 @@
 ---
 source_file: "docs/governance/SPRINT_CADENCE.md"
 type: "document"
-community: "Community 2049"
+community: "OpenClaw Bot Container"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2049
+  - community/OpenClaw_Bot_Container
 ---
 
 # Sprint Cadence Decision (docs/governance/SPRINT_CADENCE.md)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GSD (Get Shit Done) cadence — adopted in place of formal ScrumSAFe sprints]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2049
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_Container

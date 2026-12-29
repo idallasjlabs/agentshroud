@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/dashboard/proxy_status.py"
 type: "rationale"
-community: "Community 112"
+community: "sync-cve-registry.py"
 location: "L41"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/sync-cve-registrypy
 ---
 
 # Return human-readable dashboard strings.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.to_display()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_112
+#graphify/rationale #graphify/EXTRACTED #community/sync-cve-registrypy

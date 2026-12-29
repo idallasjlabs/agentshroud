@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 1"
+community: "TrustManager"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/TrustManager
 ---
 
 # Resource
@@ -74,15 +74,7 @@ tags:
 - [[WebSocket_2]] - `uses` [INFERRED]
 - [[_FakeBus]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
-- [[auth.py_1]] - `imports` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[rbac.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_rbac.py]] - `imports` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
-- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/TrustManager

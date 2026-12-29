@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "rationale"
-community: "Community 70"
+community: "EgressAction"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/EgressAction
 ---
 
 # Scan content for security issues.          Args:             content: The web co
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_70
+#graphify/rationale #graphify/EXTRACTED #community/EgressAction

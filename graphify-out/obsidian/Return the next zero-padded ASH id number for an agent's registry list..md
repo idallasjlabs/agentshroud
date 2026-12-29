@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "Community 64"
-location: "L442"
+community: "StdioConnection"
+location: "L499"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # Return the next zero-padded ASH id number for an agent's registry list.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_next_ash_number()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_64
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

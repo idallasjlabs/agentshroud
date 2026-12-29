@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_security.py"
 type: "code"
-community: "Community 278"
+community: "api.py"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/apipy
 ---
 
 # Session
@@ -40,8 +40,6 @@ tags:
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[TestTimingAttacks]] - `uses` [INFERRED]
 - [[TestWebSecurity]] - `uses` [INFERRED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[session_security.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/apipy

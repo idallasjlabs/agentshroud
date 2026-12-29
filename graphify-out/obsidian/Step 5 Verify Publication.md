@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reference/PUBLISH-TO-CLAWHUB.md"
 type: "document"
-community: "Community 1526"
+community: "TestStrangerRateLimit"
 location: "L159"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1526
+  - community/TestStrangerRateLimit
 ---
 
 # Step 5: Verify Publication
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[📋 Detailed Step-by-Step]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1526
+#graphify/document #graphify/EXTRACTED #community/TestStrangerRateLimit

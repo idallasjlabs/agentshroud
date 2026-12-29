@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
 type: "document"
-community: "Community 470"
+community: "Multi-Agent Role Matrix"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_470
+  - community/Multi-Agent_Role_Matrix
 ---
 
 # Security Assessment v0.8.0
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud Security Overview v0.8.0]] - `references` [EXTRACTED]
 - [[v0.8.0 25-Domain Prompt Injection Defense Assessment]] - `conceptually_related_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_470
+#graphify/document #graphify/EXTRACTED #community/Multi-Agent_Role_Matrix

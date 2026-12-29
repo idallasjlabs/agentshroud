@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/per-agent-isolation.md"
 type: "rationale"
-community: "Community 983"
+community: "Apple Services Setup Guide"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_983
+  - community/Apple_Services_Setup_Guide
 ---
 
 # Shared-Nothing Isolation Design Principle
@@ -13,6 +13,5 @@ tags:
 ## Connections
 - [[NET_RAW Capability Removal]] - `semantically_similar_to` [INFERRED]
 - [[Trust Boundary Diagram]] - `semantically_similar_to` [INFERRED]
-- [[per-agent-isolation]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_983
+#graphify/rationale #graphify/INFERRED #community/Apple_Services_Setup_Guide

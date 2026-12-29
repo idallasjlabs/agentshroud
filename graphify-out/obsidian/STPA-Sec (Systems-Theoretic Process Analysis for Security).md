@@ -1,11 +1,11 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "concept"
-community: "Community 482"
+community: "get_trivy_summary()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_482
+  - community/get_trivy_summary
 ---
 
 # STPA-Sec (Systems-Theoretic Process Analysis for Security)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AgentShroud v0.9.0 Deep Hardening Release Notes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_482
+#graphify/concept #graphify/EXTRACTED #community/get_trivy_summary

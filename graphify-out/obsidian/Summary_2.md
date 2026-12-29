@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/architecture/WORKSPACE_USAGE.md"
 type: "document"
-community: "Community 250"
-location: "L163"
+community: "AgentShroud Agentic OS"
+location: "L366"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/AgentShroud_Agentic_OS
 ---
 
 # Summary
 
 ## Connections
-- [[1.5.3 (2026-08-23)]] - `contains` [EXTRACTED]
+- [[OpenClaw Workspace Usage Guide]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_250
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Agentic_OS

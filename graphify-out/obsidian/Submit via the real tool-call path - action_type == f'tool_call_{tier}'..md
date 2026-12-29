@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "rationale"
-community: "Community 1239"
+community: "cli/main.py"
 location: "L460"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/cli/mainpy
 ---
 
 # Submit via the real tool-call path -> action_type == f'tool_call_{tier}'.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_submit_tool_call()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/cli/mainpy

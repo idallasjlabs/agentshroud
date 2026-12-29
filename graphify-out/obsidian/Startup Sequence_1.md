@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/01 - Architecture/Startup Sequence.md"
 type: "document"
-community: "Community 860"
+community: "TestGroupMemoryNamespaceIsolation"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_860
+  - community/TestGroupMemoryNamespaceIsolation
 ---
 
 # Startup Sequence
@@ -15,9 +15,9 @@ tags:
 - [[Boot Sequence (Numbered)]] - `contains` [EXTRACTED]
 - [[Common Startup Failures]] - `contains` [EXTRACTED]
 - [[First-Boot Notes]] - `contains` [EXTRACTED]
-- [[Overview_25]] - `contains` [EXTRACTED]
+- [[Overview_16]] - `contains` [EXTRACTED]
 - [[Related Notes_5]] - `contains` [EXTRACTED]
 - [[Startup Indicators]] - `contains` [EXTRACTED]
 - [[Startup Sequence]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_860
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryNamespaceIsolation

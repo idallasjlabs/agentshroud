@@ -1,12 +1,12 @@
 ---
 source_file: "branding/guidelines/brand-guidelines.md"
 type: "document"
-community: "Community 1368"
+community: "8D Root Cause Analysis SKILL (OpenClaw)"
 location: "L127"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1368
+  - community/8D_Root_Cause_Analysis_SKILL_OpenClaw
 ---
 
 # Social Media
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Brand Applications]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1368
+#graphify/document #graphify/EXTRACTED #community/8D_Root_Cause_Analysis_SKILL_OpenClaw

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/08 - Runbooks/Restart Procedure.md"
 type: "document"
-community: "Community 1003"
+community: "📱 Required Accounts & Services"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1003
+  - community/_Required_Accounts__Services
 ---
 
 # Restart Procedure
@@ -23,4 +23,4 @@ tags:
 - [[When to Restart]] - `contains` [EXTRACTED]
 - [[Zero-Downtime Restart (Advanced)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1003
+#graphify/document #graphify/EXTRACTED #community/_Required_Accounts__Services

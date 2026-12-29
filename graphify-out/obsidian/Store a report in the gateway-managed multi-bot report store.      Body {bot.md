@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 100"
+community: "TrustManager"
 location: "L934"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/TrustManager
 ---
 
 # Store a report in the gateway-managed multi-bot report store.      Body: {"bot":
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[create_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_100
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

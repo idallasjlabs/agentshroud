@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 1252"
+community: "test_soc_router_coverage.py"
 location: "L559"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/test_soc_router_coveragepy
 ---
 
 # Return the list of tools the user is allowed to use (union of all sets).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_allowed_tools()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1252
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/weekly-kaizen-review.txt"
 type: "concept"
-community: "Community 1144"
+community: "TestSpawnAuthorization"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_1144
+  - community/TestSpawnAuthorization
 ---
 
 # SHIPPED / FRICTION / IMPROVE Retrospective Format
@@ -14,4 +14,4 @@ tags:
 - [[OpenClaw cron AgentShroud Weekly Summary]] - `semantically_similar_to` [INFERRED]
 - [[Prompt Weekly Kaizen Review]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_1144
+#graphify/concept #graphify/INFERRED #community/TestSpawnAuthorization

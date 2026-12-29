@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_deployment_mode.py"
 type: "rationale"
-community: "Community 491"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L137"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_491
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Run scripts/asb's real _deployment_setup and report the variables it leaves.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_asb_setup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_491
+#graphify/rationale #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 7"
+community: "MCPServerConfig"
 location: "L970"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MCPServerConfig
 ---
 
 # Rewrite ``status`` / ``mitigation`` / ``defense_layers`` in place.      For each
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[rewrite_registry_text()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig

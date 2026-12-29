@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 1405"
+community: ".test_owner_deny_without_target_auto_selects_sin"
 location: "L4480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1405
+  - community/test_owner_deny_without_target_auto_selects_sin
 ---
 
 # Return a urlopen mock that records the timeout kwarg and succeeds.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._fake_urlopen_factory()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1405
+#graphify/rationale #graphify/EXTRACTED #community/test_owner_deny_without_target_auto_selects_sin

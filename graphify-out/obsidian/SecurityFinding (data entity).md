@@ -1,11 +1,11 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "concept"
-community: "Community 682"
+community: "Socrates — Dialogue Architect"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_682
+  - community/Socrates__Dialogue_Architect
 ---
 
 # SecurityFinding (data entity)
@@ -14,4 +14,4 @@ tags:
 - [[InspectionResult (data entity)]] - `shares_data_with` [EXTRACTED]
 - [[URLAnalysisResult (data entity)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_682
+#graphify/concept #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
