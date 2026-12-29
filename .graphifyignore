@@ -1,0 +1,507 @@
+# .graphifyignore — what graphify leaves out of graphify-out/ (SCRUM-865).
+#
+# graphify 0.8.40 reads THIS file INSTEAD of .gitignore, never both
+# (graphify/detect.py _load_graphifyignore: "Prefer .graphifyignore; fall back
+# to .gitignore"). Section 1 is therefore a verbatim copy of .gitignore:
+# without it, gitignored trees (.claude/worktrees/, node_modules, caches)
+# would enter the graph. It comes FIRST so sections 2-4 win under
+# last-match-wins (its "!package-lock.json" and "!*/requirements.lock" lines
+# would otherwise re-include lock files). When .gitignore changes, replace
+# section 1 with the new copy.
+
+# ==== 1. copy of .gitignore — BEGIN
+# =============================================================================
+# AgentShroud .gitignore
+
+# Note:
+# - Keep `docker/secrets/*.example` tracked so collaborators have secret templates
+# SECRETS & CREDENTIALS (CRITICAL)
+# Real deployment config (contains personal IPs, phone numbers, hostnames)
+agentshroud.yaml
+# Docker secrets directory (contains runtime secrets)
+docker/secrets/
+!docker/secrets/*.example
+!docker/secrets/README.md
+!docker/secrets/setup-secrets.sh
+# agentshroud-dev
+docker/agentshroud-dev-secrets/
+!docker/agentshroud-dev-secrets/*.example
+!docker/agentshroud-dev-secrets/README.md
+!docker/agentshroud-dev-secrets/setup-secrets.sh
+# Environment variables
+.env
+.env.*
+!.env.example
+.llm_env
+.llm_env.*
+.llm_settings/env/.llm_env
+.llm_settings/mcp-servers/**/.env
+security_assessment/.assessment_env
+# SSH & GPG keys
+.ssh/
+*.pem
+# Public verification key for the signed Inbound Edge tool manifest (no secret).
+!config/inbound-edge/descriptors.pub.pem
+*.key
+!*.key.example
+*.p12
+*.pfx
+*.ppk
+id_rsa
+id_ed25519
+*.asc
+*.gpg
+# Credential files
+aws_credentials
+.pgpass
+.token
+# CHAT HISTORY & SESSION DATA (contains secrets from conversations)
+telegram_history.jsonl
+telegram_history.jsonl.tgz
+tg_export_session.session
+*.session
+# Early development session notes — purged from git history via filter-repo,
+# kept local-only. Contains tokens, passwords, and config dumps.
+archive/
+# GITLEAKS & SECURITY SCAN REPORTS
+*gitleaks-report*.json
+# PYTHON
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+.venv-*/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+# NODE.JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+# Personal LLM context / system prompt (private — baked into Docker image locally, not committed)
+docker/config/openclaw/workspace/SOUL.md
+# AI/LLM TOOLS (private — kept locally only, not shared in repo)
+# Claude Code
+.claude/agents/
+.claude/skills/
+.claude/scripts/
+.claude/ORCHESTRATOR.md
+.claude/SESSION_BRIEF.md
+.claude/settings.json
+.claude/settings.local.json
+.claude/*.local.*
+.claude/.cache/
+.claude/tmp/
+.claude/logs/
+.claude/plans/
+.claude/worktrees/
+# graphify build cache and runtime temp files (graph outputs ARE tracked)
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
+# Gemini CLI
+.gemini/
+# Codex CLI
+.codex/
+# LLM settings (MCP servers, CI/CD configs, skills, agent definitions)
+.llm_settings/
+# MCP local configs
+.mcp.local.json
+mcp-config.local.json
+# IDE & EDITORS
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.*.sw[op]
+# OS FILES
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+# BACKUPS & TEMP
+*.bak
+*.backup
+*.old
+*.tmp
+*.temp
+.scratch/
+tmp/
+temp/
+# DOCKER & BUILD
+# Docker image exports
+*-image.tar
+*-image.tar.gz
+# PROJECT SPECIFIC
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+# History files that may contain credentials
+history.env
+/secrets/
+# Memory backup archives — runtime-generated, not tracked
+memory-backups/
+# Large data files (adjust as needed)
+*.csv.gz
+*.parquet.gz
+# Data directory (raw/processed data)
+data/raw/
+data/processed/
+# Logs
+*.log
+logs/
+# Lock files
+*.lock
+!poetry.lock
+!gateway/requirements.lock
+!voice_gateway/requirements.lock
+!chatbot/requirements.lock
+!cli/Cargo.lock
+!Pipfile.lock
+!package-lock.json
+# Core dumps
+core
+core.*
+CONTINUE.md
+**/CONTINUE.md
+CONTINUE-*.md
+**/CONTINUE-*.md
+# SECRETS & CREDENTIALS (CRITICAL - DO NOT COMMIT)
+# Gitleaks security reports
+**/*gitleaks-report*.json
+# Keys & Certificates
+*.crt
+*.cer
+*.der
+*.credentials
+*credentials*
+credentials
+secrets.yaml
+secrets.yml
+config.json
+application-secrets.properties
+*_token
+api_keys.txt
+# Passwords & Secrets (pattern matching)
+*password*
+*secret*
+*token*
+# Allowlist: test utilities for secrets modules (no real secrets — only test fixtures and mocks)
+!gateway/tests/test_utils_secrets.py
+# Allowlist: detect-secrets baseline (tracks known false-positives; must be committed)
+!.secrets.baseline
+# Allowlist: s6 cont-init scripts that inject secrets (shell scripts, not credential files)
+!docker/bots/hermes/agentshroud-secrets.sh
+# SSH & GPG
+# AWS & CLOUD
+.aws/
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+override.tf
+override.tf.json
+# DATABASE
+# PostgreSQL
+*.sql.gz
+*.dump
+database.ini
+db_config.py
+pgpass
+# MySQL
+*.sql.bak
+my.cnf
+# SQLite
+# Byte-compiled / optimized / DLL files
+# Virtual environments
+venv.bak/
+env.bak/
+# Distribution / packaging
+lib/
+# scripts/lib/ holds tracked shell libraries (SCRUM-92 container-runtime shim),
+# not Python packaging output — exempt it from the broad lib/ ignore above.
+!scripts/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+# PyInstaller
+*.manifest
+*.spec
+# Unit test / coverage
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+# pyenv
+.python-version
+# Celery
+celerybeat-schedule
+celerybeat.pid
+# SageMath
+*.sage.py
+# Spyder
+.spyderproject
+.spyproject
+# Rope
+.ropeproject
+# mypy
+# Pyre
+# NODE.JS / JAVASCRIPT
+lerna-debug.log*
+.pnpm-debug.log*
+# package-lock.json / yarn.lock intentionally NOT ignored here — see the
+# "Lock files" block above (!package-lock.json): lockfiles are tracked for
+# supply-chain integrity, same as poetry.lock/Pipfile.lock/requirements.lock.
+# Do not re-add them here; a prior copy-paste of this block silently
+# re-ignored them repo-wide from 2026-03-22 to 2026-09-06 (Sunday upgrade),
+# leaving every npm audit against this repo running without a lockfile.
+.yarn-integrity
+# AI/LLM TOOLS & CLI
+# MCP configurations
+# OpenAI / AI responses
+.openai/
+ai_responses/
+# Visual Studio Code
+# JetBrains IDEs (PyCharm, IntelliJ, etc.)
+*.ipr
+*.iws
+# Vim
+# Emacs
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Atom
+.atom/
+# OPERATING SYSTEMS
+# macOS
+Icon
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+# Windows
+ehthumbs.db
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+# Linux
+.directory
+.Trash-*
+.nfs*
+# LOGS & MONITORING
+*.log.*
+# Zabbix (your monitoring setup)
+zabbix_agentd.conf
+zabbix_server.conf
+*zabbix*password*
+# TEMPORARY & CACHE FILES
+.cache/
+# BUILD & DISTRIBUTION
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.pyc
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+# Build outputs
+out/
+target/
+# DOCUMENTATION BUILDS
+docs/_build/
+site/
+.sphinx/
+mkdocs/
+# Large data files (adjust as needed for your data lakehouse work)
+# Fluence Energy specific (add as needed)
+# battery_data/
+# das_exports/
+# monitoring_dumps/
+# MISC
+# Lock files for testing
+# OS generated files
+.fuse_hidden*
+.asb-tmp/
+# Security scan reports (contain secret values from history)
+gitleaks-report.json
+gitleaks*.json
+trivy*.json
+trivy*.sarif
+# Python cache
+gateway/tests/__pycache__/
+**/__pycache__/
+# SQLite runtime files — never commit WAL/SHM artifacts
+data/ledger.db
+data/ledger.db-shm
+data/ledger.db-wal
+# Obsidian per-repo vaults (local only)
+.obsidian-vaults/
+.obsidian-personal/
+llm_settings/env/.llm_env
+llm_settings/mcp-servers/**/.env
+.gemini/settings.local.json
+.gemini/*.local.*
+.codex/config.local.toml
+.codex/*.local.*
+# ESP-IDF generated files — may contain WiFi credentials
+firmware/voice-terminal/sdkconfig
+# Timestamped sdkconfig backups (sdkconfig-YYYYMMDD-HHMM) carry the same
+# credentials as sdkconfig itself — confirmed 2026-08-27, two were about to
+# be committed with the WiFi password + voice-gateway WS token inside.
+firmware/voice-terminal/sdkconfig-*
+firmware/voice-terminal/build/
+firmware/voice-terminal/managed_components/
+firmware/voice-terminal/dependencies.lock
+firmware/voice-terminal/main/wifi_credentials.h
+# Promoted OTA payload (scripts/promote-firmware.sh) — the compiled binary
+# embeds WiFi password + WS auth token in cleartext, same as build/ above.
+firmware/voice-terminal/ota-release/
+# Local LLM model exports
+local-llms/exports/
+# Sunday upgrade run artifacts (reports are records, logs/backups are not)
+reports/upgrade-run-*.log
+# sunday-upgrade-apply.sh console output (100s of KB each, raw build logs).
+reports/sunday-apply-*.out
+backups/
+# Sunday upgrade run artifacts (baseline/scan JSON, generated rollback.sh, run logs).
+# Regenerated every run by scripts/sunday-upgrade-apply.sh — records, not source.
+reports/sunday/
+# Session continuation notes — transient state for picking up work across a
+# reboot or session handoff, not source. Never commit.
+package-lock.json
+yarn.lock
+
+# Benchmark run output (SCRUM-201); the baseline stays tracked
+.benchmarks/current.json
+
+# Widget relay local config (SCRUM-856): paths only, never committed
+widget_relay/relay.env
+widget_relay/.venv/
+# ==== 1. copy of .gitignore — END
+
+# ==== 2. llm-init deployed copies (owned by the llm_settings repo, not this one)
+.agents/
+.llm_settings/
+.claude/skills/
+.claude/agents/
+.claude/commands/
+.claude/scripts/
+.opencode/
+.omp/
+.gemini/
+.cursor/
+.codex/
+.pi/
+.github/agents/
+.github/prompts/
+.github/copilot-instructions.md
+.github/COPILOT_CLI_SETUP.md
+.github/mcp.json
+/.mcp.json
+/opencode.json
+/AGENTS.md
+/GEMINI.md
+# The bots' skill folders are byte-identical syncs of ~/.llm_settings/skills
+# (checked 2026-12-29: i-sec, i-ab, i-agile, graphify). CLAUDE.md is kept: in
+# this repo it holds the repo's own rules and has no llm-init block.
+docker/config/hermes/skills/
+docker/config/openclaw/skills/
+
+# ==== 3. Vendored code: OpenClaw's built-in skills, imported for reference
+# (skills/README.md). skills/custom/ is AgentShroud's own and stays.
+skills/openclaw/
+
+# ==== 4. Generated files and lock files
+# Sunday upgrade reports, written by scripts/sunday-upgrade*.sh on every run.
+reports/upgrade-*.md
+*.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+uv.lock
+
+
+# ==== 5. Nested .gitignore rules, re-anchored here. graphify reads only the
+# root ignore file (and ancestors), never nested ones (docker/.gitignore's
+# rules are already covered by section 1).
+docs/project-map/raw/
+docs/project-map/node_modules/
+docs/project-map/shots/
+docs/project-map/**/*.png
+docs/project-map/**/__pycache__/
+browser-extension/node_modules/
+browser-extension/coverage/
+browser-extension/*.log
+firmware/voice-terminal/test/test_wakeword_state/test_ptt_state
+
+# ==== 6. Changelogs (PM order all-graphify-3, decision 55): every version and
+# "Added"/"Fixed" heading became a node (170 here) that answers no code
+# question. The file stays in the repo; only the graph skips it.
+CHANGELOG*.md
+**/CHANGELOG*.md
+**/CHANGES.md
+**/HISTORY.md

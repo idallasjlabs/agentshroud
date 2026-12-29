@@ -66,3 +66,7 @@ Action → Threat Analysis → Log Everything → Progressive Enforcement
 - Intelligent alerting with threat prioritization
 
 This philosophy enables AgentShroud to protect against threats while preserving agent capabilities and building intelligence for future enforcement.
+
+## Related
+
+- [Agentic OS architecture](../agentic-os.md): its SecurityPipeline is where this default-allow-with-logging policy is applied to each request.

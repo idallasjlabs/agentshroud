@@ -8,7 +8,7 @@ gateway:
 security:
   pii_redaction: true
   pii_detection_engine: presidio
-  pii_min_confidence: 0.8
+  pii_min_confidence: 0.9  # CLAUDE.md 7.8: never below 0.9 (gateway/ingest_api/config.py default)
   approval_queue: true
   require_approval_for: []  # Deprecated - use tool_risk section instead
 

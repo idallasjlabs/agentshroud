@@ -127,3 +127,7 @@ curl -X POST http://localhost:8080/forward \
 - [x] FastAPI application
 - [x] Dockerfile
 - [x] Test suite (17 tests, all passing)
+
+## Related
+
+- [Dependency Graph](../docs/vault/09%20-%20Diagrams/Dependency%20Graph.md): diagram of how the gateway modules depend on each other.
