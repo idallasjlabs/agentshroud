@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mfa_guard.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # enhanced_mfa_queue()
@@ -19,4 +19,4 @@ tags:
 - [[ToolRiskConfig_1]] - `calls` [EXTRACTED]
 - [[test_mfa_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

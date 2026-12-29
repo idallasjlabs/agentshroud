@@ -1,18 +1,17 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 102"
+community: "test_a2a_policy.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/test_a2a_policypy
 ---
 
 # facades.py
 
 ## Connections
-- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
 - [[HermesDelegate]] - `contains` [EXTRACTED]
 - [[LabSearch]] - `contains` [EXTRACTED]
 - [[ObsidianVault]] - `contains` [EXTRACTED]
@@ -31,7 +30,5 @@ tags:
 - [[assert_vault_readable()]] - `contains` [EXTRACTED]
 - [[assert_vault_writable()]] - `contains` [EXTRACTED]
 - [[datetime_1]] - `imports_from` [EXTRACTED]
-- [[test_edge_obsidian_vault.py]] - `imports_from` [EXTRACTED]
-- [[wrap_untrusted()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

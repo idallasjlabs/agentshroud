@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_dev_ticket.py"
 type: "code"
-community: "Community 170"
+community: "OpenClaw Workspace Usage Guide"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/OpenClaw_Workspace_Usage_Guide
 ---
 
 # find_transition_id()
@@ -16,4 +16,4 @@ tags:
 - [[jira_dev_ticket.py]] - `contains` [EXTRACTED]
 - [[transition_issue()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_Workspace_Usage_Guide

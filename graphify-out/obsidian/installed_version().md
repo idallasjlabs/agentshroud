@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/update-conduit-push.sh"
 type: "code"
-community: "Community 1052"
+community: "Skill: Pull Request (PR) Generator"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1052
+  - community/Skill_Pull_Request_PR_Generator
 ---
 
 # installed_version()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[update-conduit-push.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1052
+#graphify/code #graphify/EXTRACTED #community/Skill_Pull_Request_PR_Generator

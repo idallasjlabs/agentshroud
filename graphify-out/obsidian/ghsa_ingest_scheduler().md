@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 103"
+community: "triage-cve-mitigations.py"
 location: "L1008"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/triage-cve-mitigationspy
 ---
 
 # ghsa_ingest_scheduler()
@@ -15,7 +15,6 @@ tags:
 - [[Background loop pull the GHSA feed as source of truth once per day.      This i]] - `rationale_for` [EXTRACTED]
 - [[_already_ingested_ghsa_today()]] - `calls` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[run_upstream_cve_check_all_agents()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy

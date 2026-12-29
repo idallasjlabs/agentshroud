@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/http_proxy.py.md"
 type: "document"
-community: "Community 418"
+community: "v0.8.0 — \"Watchtower\" (Complete Security + Every"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_418
+  - community/v080__Watchtower_Complete_Security__Every
 ---
 
 # http_proxy.py
@@ -20,11 +20,11 @@ tags:
 - [[Internal State (`_stats`)]] - `contains` [EXTRACTED]
 - [[Key Classes]] - `contains` [EXTRACTED]
 - [[Module-level Constants]] - `contains` [EXTRACTED]
-- [[Purpose_128]] - `contains` [EXTRACTED]
-- [[Related_12]] - `contains` [EXTRACTED]
+- [[Purpose_17]] - `contains` [EXTRACTED]
+- [[Related_17]] - `contains` [EXTRACTED]
 - [[Responsibilities_12]] - `contains` [EXTRACTED]
 - [[Security Notes_6]] - `contains` [EXTRACTED]
 - [[TCP Keepalive]] - `contains` [EXTRACTED]
 - [[http_proxy.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_418
+#graphify/document #graphify/EXTRACTED #community/v080__Watchtower_Complete_Security__Every

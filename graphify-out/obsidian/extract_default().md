@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_openclaw_model_provider_consistency.sh"
 type: "code"
-community: "Community 1752"
+community: "agentshroud-soc Cargo package"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1752
+  - community/agentshroud-soc_Cargo_package
 ---
 
 # extract_default()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_openclaw_model_provider_consistency.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1752
+#graphify/code #graphify/EXTRACTED #community/agentshroud-soc_Cargo_package

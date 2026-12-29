@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 373"
+community: "SecurityConfig"
 location: "L863"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/SecurityConfig
 ---
 
 # forward_content_stream()
@@ -21,4 +21,4 @@ tags:
 - [[_resolve_user_trust_level()]] - `calls` [EXTRACTED]
 - [[forward.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

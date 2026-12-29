@@ -1,19 +1,17 @@
 ---
 source_file: "scripts/infra-check.sh"
 type: "code"
-community: "Community 630"
+community: "Recommendations for Production Deployment"
 location: "L1"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_630
+  - graphify/EXTRACTED
+  - community/Recommendations_for_Production_Deployment
 ---
 
 # infra-check.sh
 
 ## Connections
 - [[infra-check.sh script]] - `contains` [EXTRACTED]
-- [[preflight-check.sh]] - `semantically_similar_to` [INFERRED]
-- [[tailscale-check.sh]] - `semantically_similar_to` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_630
+#graphify/code #graphify/EXTRACTED #community/Recommendations_for_Production_Deployment

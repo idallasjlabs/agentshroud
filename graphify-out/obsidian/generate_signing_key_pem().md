@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_jwt.py"
 type: "code"
-community: "Community 198"
+community: "_w()"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_w
 ---
 
 # generate_signing_key_pem()
@@ -20,10 +20,5 @@ tags:
 - [[stack()]] - `calls` [EXTRACTED]
 - [[svc()]] - `calls` [EXTRACTED]
 - [[svc()_1]] - `calls` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_jwt.py]] - `imports` [EXTRACTED]
-- [[test_edge_oauth.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/_w

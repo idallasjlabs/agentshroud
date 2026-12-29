@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "Community 3"
+community: "DifferentialPIIDetector"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/DifferentialPIIDetector
 ---
 
 # input_normalizer.py
@@ -16,4 +16,4 @@ tags:
 - [[normalize_input()]] - `contains` [EXTRACTED]
 - [[strip_markdown_exfil()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector

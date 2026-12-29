@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "A2AGovernanceProxy"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/A2AGovernanceProxy
 ---
 
 # downgrade()
@@ -23,7 +23,5 @@ tags:
 - [[downgrade_version()]] - `calls` [EXTRACTED]
 - [[rollback()]] - `calls` [EXTRACTED]
 - [[security_review()]] - `calls` [EXTRACTED]
-- [[test_agentshroud_manager.py]] - `imports` [EXTRACTED]
-- [[version_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/A2AGovernanceProxy

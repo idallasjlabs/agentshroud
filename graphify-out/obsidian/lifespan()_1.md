@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "Community 57"
+community: "gen.py"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/genpy
 ---
 
 # lifespan()
@@ -89,11 +89,10 @@ tags:
 - [[install_log_handler()]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[resolve_config_path()]] - `calls` [EXTRACTED]
 - [[resolve_enforcement_mode()]] - `calls` [EXTRACTED]
 - [[setup_resource_guard()]] - `calls` [EXTRACTED]
 - [[start_dns_forwarder()]] - `calls` [EXTRACTED]
 - [[start_edge_forwarder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/genpy

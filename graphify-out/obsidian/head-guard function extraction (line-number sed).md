@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_sunday_upgrade_head_guard.sh"
 type: "code"
-community: "Community 77"
+community: "BaseModel"
 location: "L20-L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # head-guard function extraction (line-number sed)
@@ -18,4 +18,4 @@ tags:
 - [[err()_1]] - `references` [EXTRACTED]
 - [[log()_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

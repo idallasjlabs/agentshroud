@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 37"
-location: "L19323"
+community: "Skill: Mindmap Architect (MM)"
+location: "L19338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # list_cve_agents()
@@ -16,15 +16,10 @@ tags:
 - [[Return the list of registered agent bot IDs with CVE coverage.      Returns]] - `rationale_for` [EXTRACTED]
 - [[_resolve_registries()]] - `calls` [EXTRACTED]
 - [[agent_cve_registry.py]] - `contains` [EXTRACTED]
-- [[daily_cve_report.py]] - `imports` [EXTRACTED]
-- [[generate-cve-page.py]] - `imports` [EXTRACTED]
 - [[run_ghsa_sync()]] - `calls` [EXTRACTED]
 - [[run_upstream_cve_check_all_agents()]] - `calls` [EXTRACTED]
-- [[sync-cve-registry.py]] - `imports` [EXTRACTED]
-- [[test_agent_cve_registry.py]] - `imports` [EXTRACTED]
 - [[test_all_registered_sources_are_wrapped_agents_plus_security_tools()]] - `calls` [EXTRACTED]
-- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[test_list_cve_agents_is_list_of_str()]] - `calls` [EXTRACTED]
 - [[test_list_cve_agents_returns_wrapped_agents_and_security_tools()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

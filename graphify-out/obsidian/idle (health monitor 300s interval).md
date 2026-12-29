@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-17-state-bot-session.svg"
 type: "concept"
-community: "Community 1727"
+community: "Favicon 512x512 (AgentShroud logo mark)"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1727
+  - community/Favicon_512x512_AgentShroud_logo_mark
 ---
 
 # idle (health monitor 300s interval)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[active]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1727
+#graphify/concept #graphify/EXTRACTED #community/Favicon_512x512_AgentShroud_logo_mark

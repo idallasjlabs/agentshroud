@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/IMESSAGE_FIX.md"
 type: "document"
-community: "Community 1077"
+community: "8. Performance & Testing"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1077
+  - community/8_Performance__Testing
 ---
 
 # iMessage Integration Fix - Using imsg + imessage-exporter
@@ -20,4 +20,4 @@ tags:
 - [[The Problem_1]] - `contains` [EXTRACTED]
 - [[Verification_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1077
+#graphify/document #graphify/EXTRACTED #community/8_Performance__Testing

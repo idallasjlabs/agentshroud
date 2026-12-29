@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "code"
-community: "Community 106"
+community: "Blue Team Security Assessment — AgentShroud v0.8"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Blue_Team_Security_Assessment__AgentShroud_v08
 ---
 
 # get_engine()
@@ -23,10 +23,7 @@ tags:
 - [[Return an appropriate container engine instance.      Args         preference]] - `rationale_for` [EXTRACTED]
 - [[__init__.py_9]] - `contains` [EXTRACTED]
 - [[_get_engine()]] - `calls` [EXTRACTED]
-- [[api.py]] - `imports` [EXTRACTED]
 - [[detect_runtime()]] - `calls` [EXTRACTED]
 - [[get_status()]] - `calls` [EXTRACTED]
-- [[health.py]] - `imports` [EXTRACTED]
-- [[test_runtime_engines.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v08

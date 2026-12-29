@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
 type: "document"
-community: "Community 907"
+community: "TestParseModeStrippedAfterPIIRedaction"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_907
+  - community/TestParseModeStrippedAfterPIIRedaction
 ---
 
 # generate_compose(services, runtime)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_20]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_907
+#graphify/document #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction

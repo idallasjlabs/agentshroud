@@ -5,14 +5,13 @@ community: "Community 1964"
 location: "L1"
 tags:
   - graphify/code
-  - graphify/AMBIGUOUS
+  - graphify/EXTRACTED
   - community/Community_1964
 ---
 
 # gen-code-graph.sh
 
 ## Connections
-- [[Obsidian code-architecture vault (.obsidian-vaultscode-architecture)]] - `references` [AMBIGUOUS]
 - [[gen-code-graph.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/AMBIGUOUS #community/Community_1964
+#graphify/code #graphify/EXTRACTED #community/Community_1964

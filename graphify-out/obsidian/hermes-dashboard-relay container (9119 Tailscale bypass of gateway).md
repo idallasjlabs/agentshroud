@@ -1,18 +1,17 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "concept"
-community: "Community 889"
+community: "AgentShroud Consolidated Issues Report"
 location: "34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_889
+  - community/AgentShroud_Consolidated_Issues_Report
 ---
 
 # hermes-dashboard-relay container (:9119 Tailscale bypass of gateway)
 
 ## Connections
 - [[Gateway hermes-dashboard reverse proxy 502 from hostTailscale]] - `rationale_for` [EXTRACTED]
-- [[tailscale-serve.sh]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_889
+#graphify/concept #graphify/EXTRACTED #community/AgentShroud_Consolidated_Issues_Report

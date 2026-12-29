@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "Community 502"
+community: "check_upstream_cves()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/check_upstream_cves
 ---
 
 # export-bot-conversations.py
@@ -18,6 +18,6 @@ tags:
 - [[datetime_7]] - `imports_from` [EXTRACTED]
 - [[export_hermes()]] - `contains` [EXTRACTED]
 - [[export_openclaw()]] - `contains` [EXTRACTED]
-- [[main()_20]] - `contains` [EXTRACTED]
+- [[main()_17]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

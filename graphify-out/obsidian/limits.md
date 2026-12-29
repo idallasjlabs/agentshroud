@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 663"
+community: "_build_image_targets"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_663
+  - community/_build_image_targets
 ---
 
 # limits
@@ -18,4 +18,4 @@ tags:
 - [[required_2]] - `contains` [EXTRACTED]
 - [[type_14]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_663
+#graphify/code #graphify/EXTRACTED #community/_build_image_targets

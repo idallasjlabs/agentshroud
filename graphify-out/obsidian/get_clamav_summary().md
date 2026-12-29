@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 1524"
+community: ".agents/skills/i-incident-response/SKILL.md"
 location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1524
+  - community/agents/skills/i-incident-response/SKILLmd
 ---
 
 # get_clamav_summary()
@@ -24,6 +24,5 @@ tags:
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1524
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-incident-response/SKILLmd

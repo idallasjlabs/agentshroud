@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 996"
+community: ".scan()"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_996
+  - community/scan
 ---
 
 # get_trivy_summary()
@@ -24,9 +24,6 @@ tags:
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[get_trivy_results()]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_996
+#graphify/code #graphify/EXTRACTED #community/scan

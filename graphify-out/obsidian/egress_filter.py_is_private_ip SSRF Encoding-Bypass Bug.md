@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "rationale"
-community: "Community 1230"
+community: "security-entrypoint.sh"
 location: "lines 459-480"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_1230
+  - community/security-entrypointsh
 ---
 
 # egress_filter.py::_is_private_ip SSRF Encoding-Bypass Bug
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[EgressFilter.check()]] - `shares_data_with` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_1230
+#graphify/rationale #graphify/INFERRED #community/security-entrypointsh

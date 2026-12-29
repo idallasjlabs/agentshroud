@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "Community 502"
+community: "check_upstream_cves()"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/check_upstream_cves
 ---
 
 # export_openclaw()
@@ -18,6 +18,6 @@ tags:
 - [[agentshroud-openclaw bot container]] - `references` [EXTRACTED]
 - [[datetime_7]] - `references` [EXTRACTED]
 - [[export-bot-conversations.py]] - `contains` [EXTRACTED]
-- [[main()_20]] - `calls` [EXTRACTED]
+- [[main()_17]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

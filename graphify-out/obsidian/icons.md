@@ -1,12 +1,12 @@
 ---
 source_file: "browser-extension/manifest.json"
 type: "code"
-community: "Community 562"
+community: "check_upstream_cves"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_562
+  - community/check_upstream_cves
 ---
 
 # icons
@@ -16,4 +16,4 @@ tags:
 - [[48]] - `contains` [EXTRACTED]
 - [[manifest.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_562
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

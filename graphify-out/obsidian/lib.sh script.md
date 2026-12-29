@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/lib.sh"
 type: "code"
-community: "Community 921"
+community: "browser-fetch/package.json"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_921
+  - community/browser-fetch/packagejson
 ---
 
 # lib.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lib.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_921
+#graphify/code #graphify/EXTRACTED #community/browser-fetch/packagejson

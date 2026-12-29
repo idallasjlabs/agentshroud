@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/egress_monitor.py.md"
 type: "document"
-community: "Community 775"
+community: "forwarder.js"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_775
+  - community/forwarderjs
 ---
 
 # egress_monitor.py
@@ -17,10 +17,10 @@ tags:
 - [[Default Thresholds]] - `contains` [EXTRACTED]
 - [[Function Details_36]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_39]] - `contains` [EXTRACTED]
-- [[Purpose_157]] - `contains` [EXTRACTED]
-- [[Related_43]] - `contains` [EXTRACTED]
+- [[Purpose_46]] - `contains` [EXTRACTED]
+- [[Related_48]] - `contains` [EXTRACTED]
 - [[Responsibilities_41]] - `contains` [EXTRACTED]
 - [[Threat Model_12]] - `contains` [EXTRACTED]
 - [[egress_monitor.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_775
+#graphify/document #graphify/EXTRACTED #community/forwarderjs

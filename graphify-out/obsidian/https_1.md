@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-icloud/scripts/calendar.js"
+source_file: "docker/scripts/mcp-proxy-wrapper.js"
 type: "code"
-community: "Community 1053"
-location: "L7"
+community: "ssh_config.py"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1053
+  - community/ssh_configpy
 ---
 
 # https
 
 ## Connections
-- [[calendar.js_1]] - `contains` [EXTRACTED]
+- [[mcp-proxy-wrapper.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1053
+#graphify/code #graphify/EXTRACTED #community/ssh_configpy
