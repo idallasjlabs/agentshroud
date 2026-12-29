@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "rationale"
-community: "A2AMethod"
+community: "test_runtime_engines.py"
 location: "L367"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/test_runtime_enginespy
 ---
 
 # Test cleanup of old threat records.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_threat_cleanup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/test_runtime_enginespy

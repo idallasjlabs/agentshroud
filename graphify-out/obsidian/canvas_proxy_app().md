@@ -17,5 +17,6 @@ tags:
 - [[_handle_http()]] - `calls` [EXTRACTED]
 - [[_handle_websocket()]] - `calls` [EXTRACTED]
 - [[canvas_proxy.py]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/encrypted_storepy

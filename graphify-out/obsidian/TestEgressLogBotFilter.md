@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "code"
-community: "TrustManager"
+community: "SOCWebSocketHandler"
 location: "L311"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/SOCWebSocketHandler
 ---
 
 # TestEgressLogBotFilter
@@ -17,4 +17,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[test_soc_bots.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "_make_tm()"
 location: "L588"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/_make_tm
 ---
 
 # Matched text is replaced with [RESPONSE_FILTERED].
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_redaction_applied()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/_make_tm

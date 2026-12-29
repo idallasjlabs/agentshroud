@@ -12,7 +12,7 @@ members: 14
 - [[Function Details_25]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 - [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 - [[Purpose_35]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Related_37]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[Related_36]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 - [[Responsibilities_30]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 - [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
 - [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md

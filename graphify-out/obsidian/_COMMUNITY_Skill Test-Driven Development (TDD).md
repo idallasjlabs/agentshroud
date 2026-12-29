@@ -12,7 +12,7 @@ members: 14
 - [[Function Details_15]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Key Classes  Functions_18]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Purpose_25]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
-- [[Related_27]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
+- [[Related_26]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[Responsibilities_20]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[SSRF Detection Coverage]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md
 - [[URLAnalyzer._check_base64(parsed, result)]] - document - docs/vault/02 - Modules/Proxy Layer/url_analyzer.py.md

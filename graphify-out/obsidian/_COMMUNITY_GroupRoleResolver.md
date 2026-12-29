@@ -1,85 +1,89 @@
 ---
 type: community
-members: 72
+members: 76
 ---
 
 # GroupRoleResolver
 
-**Members:** 72 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[.test_agent_failed_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_form_caption_tool_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_html_code_markup_is_stripped_and_parse_mode_removed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_collaborator_legacy_block_notice_is_normalized_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_block_cascade_blocks_followup_fragment()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_access_not_configured_user_id_leakage_is_redacted_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_caption_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_empty_text_with_message_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_high_risk_leakage_text_is_normalized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_legacy_block_notice_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_multiturn_block_text_is_normalized_to_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_pairing_code_leakage_is_redacted_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_collaborator_security_monitoring_threshold_notice_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_embedded_tool_call_json_is_removed_from_text()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_form_outbound_pipeline_called_when_available()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_forward_to_telegram_handles_http_error_non_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_forward_to_telegram_returns_http_error_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_healthcheck_skill_error_is_rewritten_for_json_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_sandbox_message_without_skill_md_is_not_rewritten_for_content_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_error_without_sandbox_hint_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_json_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_healthcheck_skill_message_without_sandbox_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_llm_timeout_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_healthcheck_skill_sandbox_error_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_error_without_embedding_provider_hint_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_memory_error_without_error_keyword_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_error_without_error_keyword_is_not_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_provider_error_hyphen_variant_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_provider_error_is_rewritten_for_json_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_memory_provider_error_underscore_variant_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_ollama_tools_unsupported_error_is_sanitized()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_outbound_owner_exempt_from_fail_closed()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_proxy_request_allows_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_consecutive_dot_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_domain_with_invalid_chars_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_explicit_md_tld_domain_still_queues_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_invalid_host_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_ip_host_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_raw_web_fetch_json_url_with_percent_encoded_control_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_memory_provider_error_variant_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_plain_no_reply_token_in_markdown_fence_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_allows_delayed_starting_then_online_sequence()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_sends_no_reply_wait_message_once()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_proxy_request_suppresses_duplicate_startup_notice_without_system_flag()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_tool_call_json_never_leaks()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_internal_suffix_domain_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_numeric_tld_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_raw_web_fetch_json_overlong_url_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_raw_web_fetch_json_url_with_whitespace_queues_approval_using_first_token()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_sanitize_reason_hides_internal_paths()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_skill_sandbox_message_without_healthcheck_is_not_rewritten_for_message_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_session_lock_error_is_sanitized_for_users()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_ssn_redacted_on_outbound()]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[.test_timeout_error_is_sanitized_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_plain_no_reply_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_caption_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[.test_urlencoded_without_content_type_empty_text_with_message_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Agent timeout prefix variants should also map to retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Collaborator outbound HTML codepre markup should be stripped to plain text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Consecutive-dot domains should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Domains containing invalid hostname characters must be rejected.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[A blocked fragment should cascade-block immediate follow-up chunks.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Caption-only payloads should not bypass collaborator leak normalization.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator multi-turn disclosure block prose should be normalized.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator outbound text with raw filetrace leakage markers should be blocked]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should never receive pairing codes or pairing approval commands.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborators should receive protected unavailable notice for timeout rewrite va]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Delayed-starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Domains with numeric TLDs should not enter approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Embeddingprovider hints without explicit error marker should not trigger rewrit]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Explicitly schemed domains should still queue approvals even for .md ccTLD.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form caption field should be filtered the same as textdraftmessage fields.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload embeddingprovider hints without 'error' should keep original text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload legacy notices should normalize to Protect wording.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload plain NO_REPLY should map to deterministic wait guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Embeddingprovider memory errors should also be rewritten for urlencoded payload]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when caption contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when message contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[First NO_REPLY payload should send safe wait guidance to Telegram.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload empty text should not shadow content filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload non-embedding memory errors should keep original text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload user-id enrollment leakage should also be blocked.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Form-encoded sendMessage bodies must also be scanned by the pipeline.          R]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[HTTPError JSON payloads should be returned as structured API responses.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck sandbox SKILL.md errors should rewrite when payload uses content fie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Healthcheck tool-call JSON should be rewritten to friendly status text.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Hyphen-separated embedding-provider wording should rewrite for form payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[If pipeline crashes, owner messages should still go through.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL messages without sandbox context should not trigger sandbox re]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[If tool-call JSON is embedded in prose, strip JSON block before delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Internal pseudo-TLD hosts should be rejected from approval queue.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Internal session lock errors should be rewritten to safe user guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON caption field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[JSON content field should keep healthcheck sandbox text unchanged when SKILL]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[JSON message field should keep healthcheck SKILL.md text unchanged when sandbox]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON message field should keep non-healthcheck SKILL.md sandbox text unchanged.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[JSON message field with embeddingprovider hints but no error keyword should rem]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Literal IP targets should not enter interactive domain approval flow.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Memory provider runtime errors should rewrite when payload uses message field.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type + empty text must not bypass message filtering for collabor]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Missing content-type must not bypass form caption leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Legacy bracket-style block notices should normalize to Protect wording.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[NO_REPLY wrapped in markdown fence should still normalize.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Non-JSON HTTPError payloads should still produce a safe fallback dict.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Non-domain hosts should not queue egress approval requests.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Percent-encoded control bytes should be rejected before queueing approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Raw model capability errors should be rewritten to actionable guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Raw timeout errors should be rewritten to deterministic retry guidance.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Sandbox SKILL.md messages must include healthcheck context before rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Starting and online notices are distinct and should both forward.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Overly long URLs should be rejected before approval queueing.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Raw tool-call JSON blobs must be suppressed before Telegram delivery.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[SSN in outbound messages must be redacted.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Startup notice dedupe should still apply when sender forgets system header.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[TestOutboundPipelineIntegration]] - code - gateway/tests/test_telegram_proxy_outbound.py
 - [[Tests that _filter_outbound calls the full security pipeline.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Threshold status disclosures should normalize to collaborator policy-block notic]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Timeout rewrites should apply to urlencoded Telegram payloads too.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
-- [[Underscore-delimited embedding_provider wording should still trigger rewrite.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[User-facing block reasons should not expose modules or file paths.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Variant wording should still map to generic runtime guidance by default.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 - [[Whitespace in leaked URL should queue approval using first URL token.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[Wording variants for healthcheck SKILL.md sandbox errors should be rewritten.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,121 +93,114 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 55 edges to [[_COMMUNITY_SlackAPIProxy]]
-- 53 edges to [[_COMMUNITY_asyncio]]
-- 2 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 59 edges to [[_COMMUNITY_asyncio]]
+- 57 edges to [[_COMMUNITY_SlackAPIProxy]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud System Status Report]]
-- 1 edge to [[_COMMUNITY_Community 1175]]
+- 1 edge to [[_COMMUNITY_Vulcan — Subject Matter Auditor]]
 - 1 edge to [[_COMMUNITY_TestOutputTrustScoring]]
 - 1 edge to [[_COMMUNITY_Key Messaging]]
 - 1 edge to [[_COMMUNITY__skills_reload_impl()]]
-- 1 edge to [[_COMMUNITY_AgentShroud Sequence Diagrams]]
+- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection]]
 - 1 edge to [[_COMMUNITY_TestCollaboratorAccess]]
 - 1 edge to [[_COMMUNITY_canary-deploy.sh]]
 - 1 edge to [[_COMMUNITY_Community 2195]]
-- 1 edge to [[_COMMUNITY_VII. v0.8.0 Remediation]]
+- 1 edge to [[_COMMUNITY_ADR-008-progressive-trust-levels]]
 - 1 edge to [[_COMMUNITY_TestToolAuthorization]]
-- 1 edge to [[_COMMUNITY_Startup Flow Diagram]]
+- 1 edge to [[_COMMUNITY_ADR-007 Zero-Config Security (docker-compose up]]
+- 1 edge to [[_COMMUNITY_TestConfig]]
+- 1 edge to [[_COMMUNITY__parse_env_file()]]
 - 1 edge to [[_COMMUNITY_deploy-crush.sh — global Crush skill deployment]]
-- 1 edge to [[_COMMUNITY_kaizen Skill (stub)]]
-- 1 edge to [[_COMMUNITY_Hermes Podcast Production Orchestrator README]]
-- 1 edge to [[_COMMUNITY_BROWSER_FETCH_SKILL]]
-- 1 edge to [[_COMMUNITY_11. Current status (v1.2.0)]]
-- 1 edge to [[_COMMUNITY_HeuristicClassifier]]
-- 1 edge to [[_COMMUNITY_TestAccessControl]]
-- 1 edge to [[_COMMUNITY_graphify reference transcribe video and audio]]
+- 1 edge to [[_COMMUNITY_TestPatternDetection]]
 - 1 edge to [[_COMMUNITY_Mode B — Comprehensive review sweep]]
-- 1 edge to [[_COMMUNITY_camsnapSKILL]]
 - 1 edge to [[_COMMUNITY_Community 2152]]
 - 1 edge to [[_COMMUNITY_Community 2282]]
 - 1 edge to [[_COMMUNITY_Community 2302]]
-- 1 edge to [[_COMMUNITY_§5 — Trivy Container Scan Results]]
-- 1 edge to [[_COMMUNITY_AGENTSHROUD_CONFIG]]
 - 1 edge to [[_COMMUNITY_Available MCP Servers]]
 - 1 edge to [[_COMMUNITY_.__init__()]]
+- 1 edge to [[_COMMUNITY_Approval queue (notify Isaiah via Telegram, wait]]
+- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection]]
 - 1 edge to [[_COMMUNITY_TestParserAndCommandResolution]]
+- 1 edge to [[_COMMUNITY_GSDE&G Development Master Checklist]]
 - 1 edge to [[_COMMUNITY_aiosqlite]]
+- 1 edge to [[_COMMUNITY_GSDE&G Development Master Checklist]]
 - 1 edge to [[_COMMUNITY_test_telegram_executor.py]]
 - 1 edge to [[_COMMUNITY_TestSpawnAuthorization]]
 - 1 edge to [[_COMMUNITY_active]]
 - 1 edge to [[_COMMUNITY_Community 2206]]
-- 1 edge to [[_COMMUNITY_TestComplianceMaths]]
-- 1 edge to [[_COMMUNITY_middleware.py]]
 - 1 edge to [[_COMMUNITY_CVE Triage — Gaps & Development Plan (OpenClaw)]]
-- 1 edge to [[_COMMUNITY_I - Information Disclosure]]
-- 1 edge to [[_COMMUNITY_Community 1300]]
 - 1 edge to [[_COMMUNITY__score_secure_development()]]
+- 1 edge to [[_COMMUNITY_34 Security Modules Pipeline (P0-P3)]]
+- 1 edge to [[_COMMUNITY_MCP Proxy Errors]]
 - 1 edge to [[_COMMUNITY_MCP Doctor (MCPM-DOCTOR)]]
-- 1 edge to [[_COMMUNITY_Security Review (SEC)]]
 - 1 edge to [[_COMMUNITY_5. Test Results]]
 - 1 edge to [[_COMMUNITY_Apple Platform Integration]]
-- 1 edge to [[_COMMUNITY_OPENCLAW_DISABLE_HOST_FILESYSTEM]]
+- 1 edge to [[_COMMUNITY_Phase 1 — Raw Collection]]
+- 1 edge to [[_COMMUNITY_Bear Notes]]
 - 1 edge to [[_COMMUNITY_Community 1434]]
+- 1 edge to [[_COMMUNITY_Community 1095]]
+- 1 edge to [[_COMMUNITY_Route map (by router)]]
 - 1 edge to [[_COMMUNITY_SECTION 9 IMPORTANT NOTES]]
-- 1 edge to [[_COMMUNITY_TestToolAuthorization]]
 - 1 edge to [[_COMMUNITY_Community 1432]]
 - 1 edge to [[_COMMUNITY_DELIVERABLE 3 — v0.8.0 Implementation Items]]
+- 1 edge to [[_COMMUNITY_ADR-003 Two-Network Container Isolation]]
 - 1 edge to [[_COMMUNITY_TestCollaboratorAccess]]
-- 1 edge to [[_COMMUNITY_Claude Code (PRIMARY agent)]]
-- 1 edge to [[_COMMUNITY_Jira Weekly Review]]
-- 1 edge to [[_COMMUNITY_statusline.sh]]
 - 1 edge to [[_COMMUNITY_Press Kit]]
+- 1 edge to [[_COMMUNITY_test_apply_patches.js]]
 - 1 edge to [[_COMMUNITY_TestRecommendedConfig]]
 - 1 edge to [[_COMMUNITY_MCP tools available — GitHub (reposPRsissues),]]
+- 1 edge to [[_COMMUNITY_Identity Reference - AgentShroud System]]
 - 1 edge to [[_COMMUNITY_devices.sh]]
-- 1 edge to [[_COMMUNITY_Awesome-List PR Templates]]
+- 1 edge to [[_COMMUNITY_hermesskillsi-browserpackage.json]]
+- 1 edge to [[_COMMUNITY_REPORT STRUCTURE]]
 - 1 edge to [[_COMMUNITY_CRITICAL — Must Fix Before Release]]
 - 1 edge to [[_COMMUNITY_HIGH — Should Fix]]
 - 1 edge to [[_COMMUNITY_AgentShroud Config with Tool Risk Tiers (example]]
-- 1 edge to [[_COMMUNITY_API Documentation]]
 - 1 edge to [[_COMMUNITY_TestOpenscapSummary]]
+- 1 edge to [[_COMMUNITY_.test_short_text_passes_through_unchanged()]]
 - 1 edge to [[_COMMUNITY_TestGetSbom]]
-- 1 edge to [[_COMMUNITY_Community 1306]]
+- 1 edge to [[_COMMUNITY_test_key_rotation.py]]
 - 1 edge to [[_COMMUNITY_OKE Channel — CPA Exam Prep Dialogue Guidelines]]
 - 1 edge to [[_COMMUNITY_TestTextReaders]]
-- 1 edge to [[_COMMUNITY_Community 1308]]
 - 1 edge to [[_COMMUNITY_8D Root Cause Analysis Skill]]
 - 1 edge to [[_COMMUNITY_Voice Gateway Service]]
-- 1 edge to [[_COMMUNITY_TestAlreadyCheckedUpstreamToday]]
 - 1 edge to [[_COMMUNITY_.test_owner_revoke_command_requires_target_user_]]
 - 1 edge to [[_COMMUNITY_Deliverables]]
 - 1 edge to [[_COMMUNITY_Branding Specialist (BS)]]
 - 1 edge to [[_COMMUNITY_AWS Cloud Management & FinOps]]
 - 1 edge to [[_COMMUNITY_test_canvas_proxy.py]]
-- 1 edge to [[_COMMUNITY_Mode B — Comprehensive review sweep]]
-- 1 edge to [[_COMMUNITY_i-vulcan SKILL.md (Subject Matter Auditor, podca]]
+- 1 edge to [[_COMMUNITY_AGENTS.md — Codex CLI Guidance]]
+- 1 edge to [[_COMMUNITY_Technical Illustrator (i-ti)]]
+- 1 edge to [[_COMMUNITY_LOW Findings]]
+- 1 edge to [[_COMMUNITY_sidecar.py]]
+- 1 edge to [[_COMMUNITY_Common Operations]]
 - 1 edge to [[_COMMUNITY_Red Team Adversarial Tester (SEC-OFFENSE)]]
 - 1 edge to [[_COMMUNITY_bsp_iot_button_create()]]
-- 1 edge to [[_COMMUNITY_TestLifecycle]]
-- 1 edge to [[_COMMUNITY_5. API Key Rotation]]
-- 1 edge to [[_COMMUNITY_.record()]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-icloudscriptscalendar.js]]
 - 1 edge to [[_COMMUNITY_Technical Details]]
+- 1 edge to [[_COMMUNITY_Plan Proxying HexStrike AI MCP Agents via Agent]]
+- 1 edge to [[_COMMUNITY_API Reference]]
 - 1 edge to [[_COMMUNITY_Manual Usage (Current Method)]]
 - 1 edge to [[_COMMUNITY_bsp_iot_button_create()]]
-- 1 edge to [[_COMMUNITY_🎨 Customize Skill Page (Optional)]]
 - 1 edge to [[_COMMUNITY_test-get-credential.sh]]
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
 - 1 edge to [[_COMMUNITY_TestEnforcementModeResolver]]
-- 1 edge to [[_COMMUNITY_block_credential_write.sh]]
-- 1 edge to [[_COMMUNITY_Remediation]]
-- 1 edge to [[_COMMUNITY_description of what this does]]
+- 1 edge to [[_COMMUNITY_brandingREADME]]
 - 1 edge to [[_COMMUNITY_FY26 Cost Reduction Context]]
-- 1 edge to [[_COMMUNITY_graphify reference GitHub clone and cross-repo]]
+- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
+- 1 edge to [[_COMMUNITY_TestLeakDetection]]
 - 1 edge to [[_COMMUNITY_Community 1440]]
 - 1 edge to [[_COMMUNITY_Community 2342]]
-- 1 edge to [[_COMMUNITY_TestClamavSummary]]
 - 1 edge to [[_COMMUNITY_agentshroud-manage.sh]]
+- 1 edge to [[_COMMUNITY_Recommendations for Production Deployment]]
 - 1 edge to [[_COMMUNITY_openclaw_triage.sh]]
+- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Provisional Patent Applicat]]
 - 1 edge to [[_COMMUNITY_launch-instance.sh]]
 - 1 edge to [[_COMMUNITY_Community 2146]]
-- 1 edge to [[_COMMUNITY_TestPeerManagement]]
+- 1 edge to [[_COMMUNITY_.__init__()]]
 
 ## Top bridge nodes
-- [[TestOutboundPipelineIntegration]] - degree 188, connects to 111 communities
-- [[.test_outbound_owner_exempt_from_fail_closed()]] - degree 4, connects to 2 communities
+- [[TestOutboundPipelineIntegration]] - degree 188, connects to 104 communities
+- [[.test_ssn_redacted_on_outbound()]] - degree 4, connects to 2 communities
 - [[.test_form_outbound_pipeline_called_when_available()]] - degree 4, connects to 2 communities
-- [[.test_healthcheck_sessions_spawn_json_is_rewritten()]] - degree 4, connects to 2 communities
-- [[.test_collaborator_legacy_block_notice_is_normalized_form()]] - degree 4, connects to 2 communities
+- [[.test_block_cascade_blocks_followup_fragment()]] - degree 4, connects to 2 communities
+- [[.test_raw_tool_call_json_never_leaks()]] - degree 4, connects to 2 communities

@@ -8,12 +8,12 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Accessibility_1]] - document - branding/guidelines/brand-guidelines.md
 - [[AgentShroud Brand Guidelines_1]] - document - branding/guidelines/brand-guidelines.md
 - [[Brand Personality]] - document - branding/guidelines/brand-guidelines.md
-- [[Color Usage]] - document - branding/guidelines/brand-guidelines.md
+- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
 - [[Contact]] - document - branding/guidelines/brand-guidelines.md
-- [[Primary Color Application]] - document - branding/guidelines/brand-guidelines.md
+- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
+- [[Logo Files_2]] - document - branding/guidelines/brand-guidelines.md
 - [[Voice & Tone_1]] - document - branding/guidelines/brand-guidelines.md
 - [[Writing Style]] - document - branding/guidelines/brand-guidelines.md
 - [[brand-guidelines]] - document - branding/guidelines/brand-guidelines.md
@@ -31,7 +31,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 1613]]
 - 1 edge to [[_COMMUNITY_Community 1618]]
 - 1 edge to [[_COMMUNITY_MCP OAuth preflight checker (mcp_oauth_preflight]]
-- 1 edge to [[_COMMUNITY_AgentShroud Typography Guidelines]]
+- 1 edge to [[_COMMUNITY_Socrates — Dialogue Architect]]
 - 1 edge to [[_COMMUNITY_i-hermes README (Podcast Production Orchestrator]]
 - 1 edge to [[_COMMUNITY_nano-pdf]]
 - 1 edge to [[_COMMUNITY_Community 2059]]

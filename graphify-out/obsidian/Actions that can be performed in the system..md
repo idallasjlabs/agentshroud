@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "rationale"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # Actions that can be performed in the system.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Action_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/lifespanpy

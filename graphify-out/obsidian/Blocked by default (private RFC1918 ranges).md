@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-05-network-topology.svg"
 type: "image"
-community: "Socrates — Dialogue Architect"
+community: ".analyze_message()"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/analyze_message
 ---
 
 # Blocked by default (private RFC1918 ranges)
@@ -14,4 +14,4 @@ tags:
 - [[URLAnalysisResult (data entity)]] - `conceptually_related_to` [EXTRACTED]
 - [[egress-config.yml]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/image #graphify/EXTRACTED #community/analyze_message

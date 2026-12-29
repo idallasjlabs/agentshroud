@@ -1,29 +1,52 @@
 ---
 type: community
-members: 16
+members: 39
 ---
 
 # mcp_oauth_preflight.py
 
-**Members:** 16 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
-- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
-- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
-- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
-- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
-- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
+- [[1. Clone]] - document - README.md
+- [[2. Store credentials]] - document - README.md
+- [[3. Start the stack]] - document - README.md
+- [[4. Verify]] - document - README.md
+- [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - document - README.md
+- [[75 Security Modules]] - document - README.md
+- [[Acknowledgments]] - document - README.md
+- [[Agent Containment]] - document - README.md
+- [[AgentShroud vs Unprotected Agent]] - document - README.md
+- [[Architecture]] - document - README.md
+- [[Content & Context Guards]] - document - README.md
+- [[Control Centers]] - document - README.md
+- [[Core Objectives]] - document - README.md
+- [[Core Security Pipeline]] - document - README.md
+- [[Development]] - document - README.md
+- [[Development Resources]] - document - README.md
+- [[Documentation]] - document - README.md
+- [[Example Configurations]] - document - README.md
+- [[Infrastructure & Monitoring]] - document - README.md
+- [[Media]] - document - README.md
+- [[Prerequisites]] - document - README.md
+- [[Proxy & Network Layer]] - document - README.md
+- [[Quick Start]] - document - README.md
+- [[Quickstart]] - document - README.md
+- [[README]] - document - README.md
+- [[Supporting Infrastructure]] - document - README.md
+- [[Technical Documentation]] - document - README.md
+- [[Terminal Control Center]] - document - README.md
+- [[Web Control Center]] - document - README.md
+- [[What's New — Local agents, hosted agents, or both the Inbound MCP Edge (in pilot, SCRUM-198)]] - document - README.md
+- [[What's New — v1.2.2 (June 2026)]] - document - README.md
+- [[What's New — v1.3.0 Reliability (July 2026)]] - document - README.md
+- [[Who It's For]] - document - README.md
+- [[Why AgentShroud]] - document - README.md
+- [[`asb` reference]] - document - README.md
+- [[v1.0.0 Fortress foundations (March 2026)]] - document - README.md
+- [[v1.1.x Hermes (May–June 2026)]] - document - README.md
+- [[v1.2.0 Voice (June 2026)]] - document - README.md
+- [[v1.2.1 (2026-06-27) — Quality sweep]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,19 +54,3 @@ members: 16
 TABLE source_file, type FROM #community/mcp_oauth_preflightpy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_AgentTarget]]
-- 2 edges to [[_COMMUNITY_EncryptedStore]]
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
-- 1 edge to [[_COMMUNITY_Skill Project Management (PM)]]
-
-## Top bridge nodes
-- [[TestTelegramTokenRegistryRebuildOnMiss]] - degree 9, connects to 3 communities
-- [[telegram_api_proxy()]] - degree 10, connects to 2 communities
-- [[.test_client_disconnect_returns_499()]] - degree 4, connects to 2 communities
-- [[._mock_request()]] - degree 5, connects to 1 community
-- [[_build_telegram_token_registry()]] - degree 3, connects to 1 community

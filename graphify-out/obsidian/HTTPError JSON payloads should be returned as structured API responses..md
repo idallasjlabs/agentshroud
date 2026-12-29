@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "GroupRoleResolver"
+community: "SlackAPIProxy"
 location: "L3639"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/SlackAPIProxy
 ---
 
 # HTTPError JSON payloads should be returned as structured API responses.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_forward_to_telegram_returns_http_error_json()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/SlackAPIProxy

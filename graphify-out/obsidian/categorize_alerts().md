@@ -18,5 +18,6 @@ tags:
 - [[Categorize alerts by severity.      Args         alerts List of parsed alerts.]] - `rationale_for` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 - [[generate_summary()_1]] - `calls` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

@@ -12,7 +12,7 @@ tags:
 # Option 3: Disable Credential Commands via Telegram
 
 ## Connections
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

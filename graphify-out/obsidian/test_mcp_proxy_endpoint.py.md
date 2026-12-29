@@ -12,6 +12,7 @@ tags:
 # test_mcp_proxy_endpoint.py
 
 ## Connections
+- [[ProxyResult]] - `imports` [EXTRACTED]
 - [[TestMCPProxyEndpoint_1]] - `contains` [EXTRACTED]
 - [[client()_9]] - `contains` [EXTRACTED]
 

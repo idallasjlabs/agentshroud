@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "CollaboratorActivityTracker"
+community: "test_trust_manager.py"
 location: "L475"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/test_trust_managerpy
 ---
 
 # If the outbound pipeline crashes, the bot response must be withheld.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

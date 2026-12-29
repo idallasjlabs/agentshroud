@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "wakeword.c"
+community: "test_voice_gateway.py"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/wakewordc
+  - community/test_voice_gatewaypy
 ---
 
 # True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on         its o
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/wakewordc
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

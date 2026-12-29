@@ -15,7 +15,7 @@ members: 14
 - [[Key Classes  Functions_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Known Issues  Notes_6]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Purpose_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Related_12]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[Related_11]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[Responsibilities_5]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
 - [[health_check(target)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md

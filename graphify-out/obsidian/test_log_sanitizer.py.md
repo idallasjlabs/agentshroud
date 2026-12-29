@@ -12,6 +12,8 @@ tags:
 # test_log_sanitizer.py
 
 ## Connections
+- [[LogSanitizer_1]] - `imports` [EXTRACTED]
 - [[TestLogSanitizer]] - `contains` [EXTRACTED]
+- [[install_log_sanitizer()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/container-net-diagsh

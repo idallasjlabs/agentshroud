@@ -18,5 +18,6 @@ tags:
 - [[SCLCaller_1]] - `references` [EXTRACTED]
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentTarget

@@ -1,17 +1,17 @@
 ---
-source_file: "BRAND.md"
+source_file: "branding/README.md"
 type: "document"
-community: "TrustLevel"
-location: "L30"
+community: "Dockerfile — Gateway"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Dockerfile__Gateway
 ---
 
 # Logo Usage
 
 ## Connections
-- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
+- [[Logos]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TrustLevel
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

@@ -95,6 +95,10 @@ tags:
 - [[pipeline.py]] - `contains` [EXTRACTED]
 - [[test_audit_chain_empty_valid()]] - `calls` [EXTRACTED]
 - [[test_audit_chain_single_entry()]] - `calls` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
 - [[test_inbound_outbound_both_audited()]] - `calls` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
+- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/WebProxy

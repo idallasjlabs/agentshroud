@@ -12,6 +12,8 @@ tags:
 # test_output_canary.py
 
 ## Connections
+- [[CanaryConfig_1]] - `imports` [EXTRACTED]
+- [[OutputCanary]] - `imports` [EXTRACTED]
 - [[TestOutputCanary]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090

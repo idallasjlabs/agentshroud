@@ -52,7 +52,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_gen.py]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
-- [[ConfigIntegrityMonitor]] - degree 24, connects to 1 community
+- [[ConfigIntegrityMonitor]] - degree 26, connects to 1 community

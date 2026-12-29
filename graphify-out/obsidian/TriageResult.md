@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "MCPServerConfig"
+community: "ConsentFramework"
 location: "L815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/ConsentFramework
 ---
 
 # TriageResult
@@ -22,4 +22,4 @@ tags:
 - [[triage_agent_full()]] - `references` [EXTRACTED]
 - [[triage_entry()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

@@ -1,17 +1,19 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "code"
-community: "AWS Cloud Management & FinOps Agent"
+community: "SecurityConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/SecurityConfig
 ---
 
 # test_auth.py
 
 ## Connections
+- [[RateLimiter]] - `imports` [EXTRACTED]
+- [[create_auth_dependency()]] - `imports` [EXTRACTED]
 - [[test_auth_dependency_invalid_scheme()]] - `contains` [EXTRACTED]
 - [[test_auth_dependency_invalid_token()]] - `contains` [EXTRACTED]
 - [[test_auth_dependency_missing_header()]] - `contains` [EXTRACTED]
@@ -23,5 +25,6 @@ tags:
 - [[test_verify_token_constant_time()]] - `contains` [EXTRACTED]
 - [[test_verify_token_invalid()]] - `contains` [EXTRACTED]
 - [[test_verify_token_valid()]] - `contains` [EXTRACTED]
+- [[verify_token()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

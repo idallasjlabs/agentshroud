@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "A2AMethod"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[.scan_file()]] - `references` [EXTRACTED]
 - [[MemoryIntegrityConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/A2AMethod
+#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

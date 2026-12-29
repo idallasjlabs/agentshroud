@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "code"
-community: "TestRunningImageResolution"
+community: "Path"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TestRunningImageResolution
+  - community/Path
 ---
 
 # MCPServerConfig
@@ -23,4 +23,4 @@ tags:
 - [[MCPServerConfig]] - `uses` [INFERRED]
 - [[MCPTransport]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TestRunningImageResolution
+#graphify/code #graphify/INFERRED #community/Path

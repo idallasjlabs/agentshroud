@@ -20,7 +20,7 @@ members: 17
 - [[PromptGuard._check_unicode_tricks(text)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 - [[PromptGuard.scan(text)]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 - [[Purpose_55]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
-- [[Related_57]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
+- [[Related_56]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 - [[Responsibilities_50]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 - [[Threat Model_21]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md
 - [[prompt_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/prompt_guard.py.md

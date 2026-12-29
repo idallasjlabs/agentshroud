@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "TestScoreIncidentResponse"
+community: "StdioConnection"
 location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScoreIncidentResponse
+  - community/StdioConnection
 ---
 
 # _count_list_entries()
@@ -16,4 +16,4 @@ tags:
 - [[_assigned_lists()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScoreIncidentResponse
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 60
 ---
 
 # server.py
 
-**Members:** 62 nodes
+**Members:** 60 nodes
 
 ## Members
 - [[._day()]] - code - gateway/tests/test_edge_pipeline.py
@@ -58,7 +58,6 @@ members: 62
 - [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
-- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
 - [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
 - [[The real ObsidianVault facade behind the real pipeline (fake REST API, no networ]] - rationale - gateway/tests/test_edge_pipeline.py
@@ -67,7 +66,6 @@ members: 62
 - [[_text()_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[_token()_1]] - code - gateway/tests/test_edge_pipeline.py
 - [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
-- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
 - [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
 - [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
 
@@ -79,21 +77,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY__t()]]
-- 32 edges to [[_COMMUNITY_TestProcScans]]
-- 15 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 8 edges to [[_COMMUNITY_test_a2a_policy.py]]
-- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 7 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 7 edges to [[_COMMUNITY_SessionManager]]
-- 7 edges to [[_COMMUNITY_MCPInspector]]
-- 7 edges to [[_COMMUNITY_test_trust_manager.py]]
-- 7 edges to [[_COMMUNITY_climain.py]]
-- 7 edges to [[_COMMUNITY_.mcp.json]]
+- 53 edges to [[_COMMUNITY__t()]]
+- 24 edges to [[_COMMUNITY_TestProcScans]]
+- 24 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 7 edges to [[_COMMUNITY_test_a2a_policy.py]]
+- 7 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 6 edges to [[_COMMUNITY_MCPInspector]]
+- 6 edges to [[_COMMUNITY_climain.py]]
+- 6 edges to [[_COMMUNITY_.mcp.json]]
 
 ## Top bridge nodes
-- [[TestObsidianVaultWrites]] - degree 29, connects to 11 communities
-- [[TestToolListing]] - degree 28, connects to 11 communities
-- [[TestT1ToolAbuse]] - degree 27, connects to 11 communities
-- [[TestT9Abuse]] - degree 27, connects to 11 communities
-- [[TestT2Exfiltration]] - degree 25, connects to 11 communities
+- [[TestObsidianVaultWrites]] - degree 29, connects to 8 communities
+- [[TestToolListing]] - degree 28, connects to 8 communities
+- [[TestT1ToolAbuse]] - degree 27, connects to 8 communities
+- [[TestT9Abuse]] - degree 27, connects to 8 communities
+- [[TestT2Exfiltration]] - degree 25, connects to 8 communities

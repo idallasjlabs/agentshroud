@@ -1,17 +1,20 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Implement gateway-level outbound information fil"
+community: "Quick Reference Commands"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/Quick_Reference_Commands
 ---
 
 # test_multi_host_test.py
 
 ## Connections
+- [[HostResult]] - `imports` [EXTRACTED]
+- [[HostStatus]] - `imports` [EXTRACTED]
+- [[MultiHostResult]] - `imports` [EXTRACTED]
 - [[TestBuildSshArgv]] - `contains` [EXTRACTED]
 - [[TestClassify]] - `contains` [EXTRACTED]
 - [[TestHostResult]] - `contains` [EXTRACTED]
@@ -26,5 +29,13 @@ tags:
 - [[_fake_runner()]] - `contains` [EXTRACTED]
 - [[_run_wrapper()]] - `contains` [EXTRACTED]
 - [[_write_exec()]] - `contains` [EXTRACTED]
+- [[build_parser()]] - `imports` [EXTRACTED]
+- [[build_ssh_argv()]] - `imports` [EXTRACTED]
+- [[classify()]] - `imports` [EXTRACTED]
+- [[main()_13]] - `imports` [EXTRACTED]
+- [[parse_hosts()]] - `imports` [EXTRACTED]
+- [[run_multi_host()]] - `imports` [EXTRACTED]
+- [[ssh_runner()]] - `imports` [EXTRACTED]
+- [[tail()_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands

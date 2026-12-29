@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Function Details"
+community: "KeyVaultConfig"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Function_Details
+  - community/KeyVaultConfig
 ---
 
 # Path
@@ -15,4 +15,4 @@ tags:
 - [[.__init__()_128]] - `references` [EXTRACTED]
 - [[.from_dict()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Function_Details
+#graphify/code #graphify/EXTRACTED #community/KeyVaultConfig

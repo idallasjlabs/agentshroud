@@ -57,10 +57,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 9 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_api.py]]
 
 ## Top bridge nodes
 - [[TestHealthScoring]] - degree 12, connects to 2 communities
+- [[health_report.py]] - degree 10, connects to 2 communities
 - [[TestHealthReport]] - degree 6, connects to 2 communities
 - [[TestHealthOverallScore]] - degree 5, connects to 2 communities
+- [[generate_report()]] - degree 12, connects to 1 community

@@ -12,6 +12,6 @@ tags:
 # Action Feed
 
 ## Connections
-- [[Features_2]] - `contains` [EXTRACTED]
+- [[Features_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

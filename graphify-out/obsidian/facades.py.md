@@ -12,6 +12,7 @@ tags:
 # facades.py
 
 ## Connections
+- [[EnvelopeSigner_1]] - `imports` [EXTRACTED]
 - [[HermesDelegate]] - `contains` [EXTRACTED]
 - [[LabSearch]] - `contains` [EXTRACTED]
 - [[ObsidianVault]] - `contains` [EXTRACTED]
@@ -30,5 +31,7 @@ tags:
 - [[assert_vault_readable()]] - `contains` [EXTRACTED]
 - [[assert_vault_writable()]] - `contains` [EXTRACTED]
 - [[datetime_1]] - `imports_from` [EXTRACTED]
+- [[test_edge_obsidian_vault.py]] - `imports_from` [EXTRACTED]
+- [[wrap_untrusted()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

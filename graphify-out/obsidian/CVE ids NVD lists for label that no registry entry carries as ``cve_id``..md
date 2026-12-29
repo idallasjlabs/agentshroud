@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "agentshroud-bot"
+community: "StdioConnection"
 location: "L728"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agentshroud-bot
+  - community/StdioConnection
 ---
 
 # CVE ids NVD lists for *label* that no registry entry carries as ``cve_id``.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_nvd_backlog()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agentshroud-bot
+#graphify/rationale #graphify/EXTRACTED #community/StdioConnection

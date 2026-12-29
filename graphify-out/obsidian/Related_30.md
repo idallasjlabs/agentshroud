@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/apple_engine.py.md"
 type: "document"
-community: "TestPatternDetection"
-location: "L72"
+community: "Himalaya Email CLI"
+location: "L71"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestPatternDetection
+  - community/Himalaya_Email_CLI
 ---
 
 # Related
 
 ## Connections
-- [[web_proxy.py_2]] - `contains` [EXTRACTED]
+- [[apple_engine.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestPatternDetection
+#graphify/document #graphify/EXTRACTED #community/Himalaya_Email_CLI

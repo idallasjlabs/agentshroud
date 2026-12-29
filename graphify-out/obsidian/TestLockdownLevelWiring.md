@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "code"
-community: "Development Workflow: Read-Only Filesystem Strat"
+community: ".mcp.json"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Development_Workflow_Read-Only_Filesystem_Strat
+  - community/mcpjson
 ---
 
 # TestLockdownLevelWiring
@@ -23,4 +23,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[test_soc_contributors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Development_Workflow_Read-Only_Filesystem_Strat
+#graphify/code #graphify/EXTRACTED #community/mcpjson

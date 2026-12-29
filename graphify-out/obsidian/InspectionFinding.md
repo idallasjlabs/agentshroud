@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_inspector.py"
 type: "code"
-community: "TestProductionCompose"
+community: "Path"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProductionCompose
+  - community/Path
 ---
 
 # InspectionFinding
@@ -16,6 +16,7 @@ tags:
 - [[._scan_value()]] - `references` [EXTRACTED]
 - [[._should_block()]] - `references` [EXTRACTED]
 - [[A single finding from inspection.]] - `rationale_for` [EXTRACTED]
+- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProductionCompose
+#graphify/code #graphify/EXTRACTED #community/Path

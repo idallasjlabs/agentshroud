@@ -1,13 +1,19 @@
 ---
 type: community
-members: 11
+members: 17
 ---
 
 # AgentShroud Branding Assets Index
 
-**Members:** 11 nodes
+**Members:** 17 nodes
 
 ## Members
+- [[1. Container Hardening]] - document - docs/security/container-policy.md
+- [[1.1 Capabilities]] - document - docs/security/container-policy.md
+- [[1.2 Seccomp Profile]] - document - docs/security/container-policy.md
+- [[1.3 Read-Only Filesystem (Planned)]] - document - docs/security/container-policy.md
+- [[1.4 Non-Root Execution]] - document - docs/security/container-policy.md
+- [[1.5 Resource Limits]] - document - docs/security/container-policy.md
 - [[3. Secret Management]] - document - docs/security/container-policy.md
 - [[3.1 Hierarchy]] - document - docs/security/container-policy.md
 - [[3.2 Rules]] - document - docs/security/container-policy.md
@@ -28,9 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestDNSForwarderProtocol]]
 - 1 edge to [[_COMMUNITY_router.py]]
 - 1 edge to [[_COMMUNITY_AgentShroud™ Communication Templates]]
 
 ## Top bridge nodes
-- [[Container Security Policy — AgentShroud]] - degree 7, connects to 3 communities
+- [[Container Security Policy — AgentShroud]] - degree 7, connects to 2 communities

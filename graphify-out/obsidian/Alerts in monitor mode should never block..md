@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_monitor.py"
 type: "rationale"
-community: "api.py"
+community: "ReportStore"
 location: "L265"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/ReportStore
 ---
 
 # Alerts in monitor mode should never block.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_alert_monitor_mode_no_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/ReportStore

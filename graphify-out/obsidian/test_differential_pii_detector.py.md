@@ -12,6 +12,10 @@ tags:
 # test_differential_pii_detector.py
 
 ## Connections
+- [[DifferentialPIIConfig]] - `imports` [EXTRACTED]
+- [[DifferentialPIIDetector]] - `imports` [EXTRACTED]
+- [[PIIHit]] - `imports` [EXTRACTED]
+- [[PIIHitSeverity]] - `imports` [EXTRACTED]
 - [[TestAdversarialFormattingCaught]] - `contains` [EXTRACTED]
 - [[TestAsymmetricFloor]] - `contains` [EXTRACTED]
 - [[TestDeterministicPresidioInit]] - `contains` [EXTRACTED]

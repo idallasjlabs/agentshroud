@@ -16,7 +16,7 @@ tags:
 - [[Architecture Comparison]] - `contains` [EXTRACTED]
 - [[Comparison Matrix]] - `contains` [EXTRACTED]
 - [[Concept Overview]] - `contains` [EXTRACTED]
-- [[Conclusion_1]] - `contains` [EXTRACTED]
+- [[Conclusion]] - `contains` [EXTRACTED]
 - [[Cost-Benefit Analysis]] - `contains` [EXTRACTED]
 - [[DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE]] - `contains` [EXTRACTED]
 - [[Implementation Plan]] - `contains` [EXTRACTED]

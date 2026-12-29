@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r2.md"
+source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md"
 type: "document"
-community: ".validate_docker_compose_config()"
+community: "AgentShroud™ — Project Knowledge Base"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/validate_docker_compose_config
+  - community/AgentShroud__Project_Knowledge_Base
 ---
 
 # Executive Summary
 
 ## Connections
-- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 2]] - `contains` [EXTRACTED]
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/validate_docker_compose_config
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Project_Knowledge_Base

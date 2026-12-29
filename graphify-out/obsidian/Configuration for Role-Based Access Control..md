@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "TrustManager"
+community: "SOCWebSocketHandler"
 location: "L54"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SOCWebSocketHandler
 ---
 
 # Configuration for Role-Based Access Control.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RBACConfig_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

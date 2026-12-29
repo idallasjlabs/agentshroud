@@ -14,7 +14,7 @@ members: 15
 - [[Key Classes  Functions_44]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 - [[Mode Enforce vs Monitor_9]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 - [[Purpose_51]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
-- [[Related_53]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
+- [[Related_52]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 - [[Responsibilities_46]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 - [[Threat Model_17]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md
 - [[Usage Context]] - document - docs/vault/02 - Modules/Security Modules/input_normalizer.py.md

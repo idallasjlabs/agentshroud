@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_rbac.py"
 type: "code"
-community: "setup-https-proxy.js"
+community: "SOCWebSocketHandler"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/setup-https-proxyjs
+  - community/SOCWebSocketHandler
 ---
 
 # GroupRoleResolver
@@ -44,5 +44,7 @@ tags:
 - [[ToolRateLimit]] - `uses` [INFERRED]
 - [[group_rbac.py]] - `contains` [EXTRACTED]
 - [[group_role_resolver()]] - `calls` [EXTRACTED]
+- [[test_group_rbac.py]] - `imports` [EXTRACTED]
+- [[tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/setup-https-proxyjs
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

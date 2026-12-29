@@ -1,19 +1,17 @@
 ---
 type: community
-members: 31
+members: 27
 ---
 
 # CollaboratorGreeter
 
-**Members:** 31 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[.__init__()_101]] - code - gateway/security/key_rotation.py
 - [[.add_custom_policy()]] - code - gateway/security/key_rotation_config.py
 - [[.get_op_reference()]] - code - gateway/security/key_rotation_config.py
 - [[.get_policy()_1]] - code - gateway/security/key_rotation_config.py
 - [[.is_emergency_trigger_enabled()]] - code - gateway/security/key_rotation_config.py
-- [[.register_credential()]] - code - gateway/security/key_rotation.py
 - [[.test_add_custom_policy()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_default_config_has_common_policies()]] - code - gateway/tests/test_key_rotation.py
 - [[.test_get_op_reference_builds_correctly()]] - code - gateway/tests/test_key_rotation.py
@@ -22,12 +20,11 @@ members: 31
 - [[Build a complete op reference for a credential.]] - rationale - gateway/security/key_rotation_config.py
 - [[Check if a specific emergency trigger is enabled.]] - rationale - gateway/security/key_rotation_config.py
 - [[Configuration for key rotation policies and schedules.]] - rationale - gateway/security/key_rotation_config.py
+- [[CredentialRotationPolicy]] - code - gateway/security/key_rotation.py
 - [[CredentialRotationPolicy_1]] - code - gateway/security/key_rotation_config.py
 - [[Get rotation policy for a credential type, falling back to api_key default.]] - rationale - gateway/security/key_rotation_config.py
-- [[Initialize the key rotation manager.]] - rationale - gateway/security/key_rotation.py
 - [[KeyRotationConfig]] - code - gateway/security/key_rotation.py
 - [[KeyRotationConfig_1]] - code - gateway/security/key_rotation_config.py
-- [[Register a credential for rotation management.]] - rationale - gateway/security/key_rotation.py
 - [[Rotation policy for a specific credential type.]] - rationale - gateway/security/key_rotation_config.py
 - [[Test adding custom policy for new credential type.]] - rationale - gateway/tests/test_key_rotation.py
 - [[Test default config includes policies for common credential types.]] - rationale - gateway/tests/test_key_rotation.py
@@ -38,7 +35,6 @@ members: 31
 - [[datetime_5]] - code - gateway/security/key_rotation.py
 - [[key_rotation.py]] - code - gateway/security/key_rotation.py
 - [[key_rotation_config.py]] - code - gateway/security/key_rotation_config.py
-- [[manager()_2]] - code - gateway/tests/test_key_rotation_internals.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,17 +44,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_start-agentshroud.sh]]
-- 12 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
-- 12 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 15 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 14 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 9 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
+- 6 edges to [[_COMMUNITY_AgentShroud™ Security Policy]]
 - 6 edges to [[_COMMUNITY_AgentShroud Operations Cheat Sheet]]
-- 5 edges to [[_COMMUNITY_discover_upstream_versions.py]]
-- 4 edges to [[_COMMUNITY_AgentShroud™ Security Policy]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 3 edges to [[_COMMUNITY_Any]]
+- 2 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_MCPInspector]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
+- 1 edge to [[_COMMUNITY_postmortem]]
 
 ## Top bridge nodes
-- [[KeyRotationConfig_1]] - degree 40, connects to 6 communities
-- [[CredentialRotationPolicy_1]] - degree 22, connects to 5 communities
+- [[KeyRotationConfig_1]] - degree 44, connects to 8 communities
+- [[CredentialRotationPolicy_1]] - degree 24, connects to 6 communities
+- [[key_rotation.py]] - degree 10, connects to 5 communities
 - [[TestKeyRotationConfig]] - degree 12, connects to 4 communities
-- [[key_rotation.py]] - degree 7, connects to 4 communities
-- [[.register_credential()]] - degree 5, connects to 2 communities
+- [[CredentialRotationPolicy]] - degree 4, connects to 1 community

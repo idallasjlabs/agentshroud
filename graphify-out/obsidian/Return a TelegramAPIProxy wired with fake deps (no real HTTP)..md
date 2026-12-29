@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L91"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # Return a TelegramAPIProxy wired with fake deps (no real HTTP).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_make_proxy()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mcpjson
+#graphify/rationale #graphify/EXTRACTED #community/TeamsConfig

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "Skills by Category"
+community: "TestNormalizeForSpeech"
 location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skills_by_Category
+  - community/TestNormalizeForSpeech
 ---
 
 # _TrustCaptor
@@ -26,4 +26,4 @@ tags:
 - [[_make_trust_app_state()]] - `references` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skills_by_Category
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

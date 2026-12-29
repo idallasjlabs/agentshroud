@@ -20,7 +20,7 @@ members: 18
 - [[Key Rotation Workflow]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 - [[Mode Enforce vs Monitor_7]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 - [[Purpose_47]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Related_49]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 - [[Responsibilities_42]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 - [[Threat Model_13]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
 - [[_secure_zero(buffer)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "CollaboratorActivityTracker"
+community: "A2APolicyEngine"
 location: "L398"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/A2APolicyEngine
 ---
 
 # Verify webhook receiver strips PII.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_webhook_strips_pii()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine

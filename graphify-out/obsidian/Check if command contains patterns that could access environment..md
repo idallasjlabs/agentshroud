@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/env_guard.py"
 type: "rationale"
-community: "SecureBrowser"
+community: "AuditExporter"
 location: "L201"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SecureBrowser
+  - community/AuditExporter
 ---
 
 # Check if command contains patterns that could access environment.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._contains_env_access_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser
+#graphify/rationale #graphify/EXTRACTED #community/AuditExporter

@@ -16,6 +16,8 @@ tags:
 - [[Translate an OpenAI chatcompletions request body to Gemini's     generateConten]] - `rationale_for` [EXTRACTED]
 - [[_openai_content_to_parts()]] - `calls` [EXTRACTED]
 - [[gemini_openai_translator.py]] - `contains` [EXTRACTED]
+- [[llm_proxy.py]] - `imports` [EXTRACTED]
+- [[test_gemini_openai_translator.py]] - `imports` [EXTRACTED]
 - [[test_openai_to_gemini_assistant_role_becomes_model()]] - `calls` [EXTRACTED]
 - [[test_openai_to_gemini_basic_request()]] - `calls` [EXTRACTED]
 - [[test_openai_to_gemini_content_block_list_flattened()]] - `calls` [EXTRACTED]

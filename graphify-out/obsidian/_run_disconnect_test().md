@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "code"
-community: "TestVersionRoutes"
+community: "ModeRequest"
 location: "L1656"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestVersionRoutes
+  - community/ModeRequest
 ---
 
 # _run_disconnect_test()
@@ -18,4 +18,4 @@ tags:
 - [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - `calls` [EXTRACTED]
 - [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestVersionRoutes
+#graphify/code #graphify/EXTRACTED #community/ModeRequest

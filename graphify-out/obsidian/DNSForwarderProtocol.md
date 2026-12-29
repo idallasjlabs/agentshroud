@@ -42,5 +42,6 @@ tags:
 - [[_FakeWSConnect]] - `uses` [INFERRED]
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
 - [[start_dns_forwarder()]] - `calls` [EXTRACTED]
+- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_egress_callback_stalepy

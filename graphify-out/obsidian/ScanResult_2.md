@@ -41,6 +41,8 @@ tags:
 - [[TestScanEntrypointInProcess]] - `uses` [INFERRED]
 - [[TestSecretAccess]] - `uses` [INFERRED]
 - [[TestSyncScriptPreflight]] - `uses` [INFERRED]
+- [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
+- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

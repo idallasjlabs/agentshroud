@@ -17,6 +17,7 @@ tags:
 - [[Enum]] - `imports_from` [EXTRACTED]
 - [[ThreatAssessment]] - `contains` [EXTRACTED]
 - [[ThreatLevel_1]] - `contains` [EXTRACTED]
+- [[test_browser_security.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/soc_correlation.py"
 type: "code"
-community: "AgentShroud v0.8.0 \"Watchtower\" — Comprehensive "
+community: "test_e2e.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_v080_Watchtower__Comprehensive_
+  - community/test_e2epy
 ---
 
 # CorrelationSummary
@@ -16,4 +16,4 @@ tags:
 - [[build_correlation_summary()]] - `references` [EXTRACTED]
 - [[soc_correlation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Comprehensive_
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

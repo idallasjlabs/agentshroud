@@ -51,8 +51,11 @@ tags:
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[TestTrustInheritance]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()_1]] - `calls` [EXTRACTED]
 - [[strict_monitor()]] - `calls` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/_make_token

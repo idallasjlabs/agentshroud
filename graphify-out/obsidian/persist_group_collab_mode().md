@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Security Module Inventory"
+community: "TestPathIsolationManager"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Security_Module_Inventory
+  - community/TestPathIsolationManager
 ---
 
 # persist_group_collab_mode()
@@ -17,6 +17,8 @@ tags:
 - [[_load_overrides()]] - `calls` [EXTRACTED]
 - [[_save_overrides()]] - `calls` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[set_group_mode()]] - `calls` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Security_Module_Inventory
+#graphify/code #graphify/EXTRACTED #community/TestPathIsolationManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "code"
-community: "Enum"
+community: "SOCWebSocketHandler"
 location: "L91"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Enum
+  - community/SOCWebSocketHandler
 ---
 
 # TeamsConfig
@@ -89,13 +89,26 @@ tags:
 - [[WorkspaceContext]] - `uses` [INFERRED]
 - [[_apply_persisted_overrides()]] - `references` [EXTRACTED]
 - [[_make_rbac()]] - `calls` [EXTRACTED]
+- [[collaborator_responses.py]] - `imports` [EXTRACTED]
+- [[config.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
+- [[group_workspace.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[rbac()_4]] - `calls` [EXTRACTED]
 - [[rbac()_5]] - `calls` [EXTRACTED]
+- [[rbac_config.py]] - `imports` [EXTRACTED]
 - [[teams()]] - `calls` [EXTRACTED]
 - [[teams()_2]] - `calls` [EXTRACTED]
 - [[teams()_3]] - `calls` [EXTRACTED]
 - [[teams()_4]] - `calls` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
+- [[test_group_config.py]] - `imports` [EXTRACTED]
+- [[test_group_isolation.py]] - `imports` [EXTRACTED]
+- [[test_group_rbac.py]] - `imports` [EXTRACTED]
+- [[test_group_workspace_manager.py]] - `imports` [EXTRACTED]
+- [[test_privacy_policy.py]] - `imports` [EXTRACTED]
+- [[test_shared_memory.py]] - `imports` [EXTRACTED]
+- [[test_shared_memory_write_acl.py]] - `imports` [EXTRACTED]
+- [[test_tool_acl.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Enum
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

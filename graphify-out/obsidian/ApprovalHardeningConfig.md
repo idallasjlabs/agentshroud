@@ -5,7 +5,7 @@ community: "Canvas Skill"
 location: "L37"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Canvas_Skill
 ---
 
@@ -34,6 +34,9 @@ tags:
 - [[TestDeniedRequest]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[approval_hardening.py]] - `contains` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

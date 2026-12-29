@@ -1,46 +1,37 @@
 ---
 type: community
-members: 33
+members: 24
 ---
 
 # hermes/workspace/jira_dev_ticket.py
 
-**Members:** 33 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[ApprovalDecision]] - code - gateway/ingest_api/models.py
-- [[Test ApprovalDecision with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ApprovalRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test FastAPI lifespan initialization]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest rejects empty content]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest rejects invalid source]] - rationale - gateway/tests/test_main_simple.py
-- [[Test ForwardRequest with valid data]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler]] - rationale - gateway/tests/test_main_simple.py
-- [[Test global exception handler with HTTPException]] - rationale - gateway/tests/test_main_simple.py
-- [[Test request logging middleware]] - rationale - gateway/tests/test_main_simple.py
-- [[User's decision on a pending approval request]] - rationale - gateway/ingest_api/models.py
-- [[limit_request_body re-injects a fully-read chunked body and calls downstream.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body rejects chunked bodies over 1MB with 413.]] - rationale - gateway/tests/test_main_simple.py
-- [[limit_request_body returns a clean 400 when the client drops mid-upload.      Wi]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware adds expected security headers.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware re-raises BaseExceptions that are not groups.]] - rationale - gateway/tests/test_main_simple.py
-- [[security_headers_middleware returns 500 when anyio BaseExceptionGroup is raised.]] - rationale - gateway/tests/test_main_simple.py
-- [[test_approval_decision_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_approval_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_valid()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_empty_content()]] - code - gateway/tests/test_main_simple.py
-- [[test_forward_request_validation_invalid_source()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler()]] - code - gateway/tests/test_main_simple.py
-- [[test_global_exception_handler_http_exception()]] - code - gateway/tests/test_main_simple.py
-- [[test_lifespan_initialization()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_over_limit_rejected()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_chunked_body_within_limit_passes_through()]] - code - gateway/tests/test_main_simple.py
-- [[test_limit_request_body_client_disconnect_returns_clean_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_log_requests_middleware()]] - code - gateway/tests/test_main_simple.py
-- [[test_main_simple.py]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_catches_exception_group()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_normal_response()]] - code - gateway/tests/test_main_simple.py
-- [[test_security_headers_middleware_reraises_non_group()]] - code - gateway/tests/test_main_simple.py
+- [[.__init__()_108]] - code - gateway/security/memory_integrity.py
+- [[._compute_file_hash()]] - code - gateway/security/memory_integrity.py
+- [[._detect_modification_source()]] - code - gateway/security/memory_integrity.py
+- [[._is_in_write_window()]] - code - gateway/security/memory_integrity.py
+- [[._load_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._load_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[._save_integrity_database()]] - code - gateway/security/memory_integrity.py
+- [[._save_write_windows()]] - code - gateway/security/memory_integrity.py
+- [[.register_expected_write()]] - code - gateway/security/memory_integrity.py
+- [[.scan_all_monitored_files()]] - code - gateway/security/memory_integrity.py
+- [[.scan_file()]] - code - gateway/security/memory_integrity.py
+- [[Attempt to detect the source of a file modification.          Detection strategy]] - rationale - gateway/security/memory_integrity.py
+- [[Check if a file is currently in a write grace window.]] - rationale - gateway/security/memory_integrity.py
+- [[Compute SHA-256 hash of a file.]] - rationale - gateway/security/memory_integrity.py
+- [[Load active write windows from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Load integrity database from disk.]] - rationale - gateway/security/memory_integrity.py
+- [[MemoryIntegrityMonitor]] - code - gateway/security/memory_integrity.py
+- [[Monitors integrity of critical memory files.]] - rationale - gateway/security/memory_integrity.py
+- [[Path_18]] - code - gateway/security/memory_integrity.py
+- [[Register an expected write to a file to prevent false alerts.]] - rationale - gateway/security/memory_integrity.py
+- [[Save active write windows to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Save integrity database to disk.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan a single file for integrity changes.]] - rationale - gateway/security/memory_integrity.py
+- [[Scan all configured monitored files and directories.]] - rationale - gateway/security/memory_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,15 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
+- 9 edges to [[_COMMUNITY_MCPAuditTrail]]
+- 5 edges to [[_COMMUNITY_app_main.c]]
+- 3 edges to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_WebhookReceiver]]
+- 1 edge to [[_COMMUNITY_A2AMethod]]
 
 ## Top bridge nodes
-- [[ApprovalDecision]] - degree 4, connects to 2 communities
-- [[test_global_exception_handler_http_exception()]] - degree 4, connects to 2 communities
-- [[test_log_requests_middleware()]] - degree 3, connects to 1 community
-- [[test_security_headers_middleware_normal_response()]] - degree 3, connects to 1 community
-- [[test_security_headers_middleware_catches_exception_group()]] - degree 3, connects to 1 community
+- [[MemoryIntegrityMonitor]] - degree 37, connects to 7 communities
+- [[.scan_file()]] - degree 9, connects to 1 community
+- [[._detect_modification_source()]] - degree 6, connects to 1 community
+- [[.__init__()_108]] - degree 5, connects to 1 community
+- [[Path_18]] - degree 5, connects to 1 community

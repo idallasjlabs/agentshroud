@@ -18,5 +18,6 @@ tags:
 - [[IsolationCheck]] - `contains` [EXTRACTED]
 - [[IsolationStatus]] - `contains` [EXTRACTED]
 - [[IsolationVerifier]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

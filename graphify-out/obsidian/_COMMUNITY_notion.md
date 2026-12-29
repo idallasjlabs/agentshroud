@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
-- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
+- [[.test_security_architecture_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that security module references are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/notion
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+
+## Top bridge nodes
+- [[.test_security_architecture_filtering()]] - degree 2, connects to 1 community

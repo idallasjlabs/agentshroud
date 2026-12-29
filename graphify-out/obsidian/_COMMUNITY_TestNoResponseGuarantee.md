@@ -18,7 +18,7 @@ members: 15
 - [[MCPProxy.process_tool_call(tool_call, execute)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[MCPProxy.process_tool_result(tool_result, agent_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[Purpose_22]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
-- [[Related_23]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
+- [[Related_22]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[Responsibilities_17]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[StdioConnection.send_request(method, params)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md
 - [[mcp_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md

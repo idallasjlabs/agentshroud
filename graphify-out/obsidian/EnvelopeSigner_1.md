@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "AgentShroud Security Architecture"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/AgentShroud_Security_Architecture
 ---
 
 # EnvelopeSigner
@@ -68,17 +68,27 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[date]] - `uses` [INFERRED]
 - [[datetime_1]] - `uses` [INFERRED]
+- [[facades.py]] - `imports` [EXTRACTED]
 - [[instruction_envelope.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
 - [[signer()]] - `calls` [EXTRACTED]
 - [[test_delegate_wraps_task_as_untrusted_and_targets_restricted_profile()]] - `calls` [EXTRACTED]
+- [[test_edge_facades.py]] - `imports` [EXTRACTED]
+- [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
+- [[test_edge_obsidian_vault.py]] - `imports` [EXTRACTED]
+- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_embedded_delimiters_are_neutralised()]] - `calls` [EXTRACTED]
+- [[test_instruction_envelope.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 - [[test_shellish_input_never_executes()]] - `calls` [EXTRACTED]
 - [[test_signature_verifies_and_detects_tampering()]] - `calls` [EXTRACTED]
 - [[test_source_is_sanitised()]] - `calls` [EXTRACTED]
+- [[test_untrusted_envelope.py]] - `imports` [EXTRACTED]
 - [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - `calls` [EXTRACTED]
 - [[test_wrapped_content_is_delimited_and_labelled()]] - `calls` [EXTRACTED]
 - [[unwrap_untrusted()]] - `references` [EXTRACTED]
 - [[wrap_untrusted()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

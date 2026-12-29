@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "AppleContainerEngine"
+community: "TestProcScans"
 location: "L437"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AppleContainerEngine
+  - community/TestProcScans
 ---
 
 # Load queue items from store file when present.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._load_pending_store()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AppleContainerEngine
+#graphify/rationale #graphify/EXTRACTED #community/TestProcScans

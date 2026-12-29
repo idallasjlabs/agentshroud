@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "test_trust_manager.py"
 location: "L202"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/test_trust_managerpy
 ---
 
 # Detect PII in content and apply the enforcement action          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.sanitize()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

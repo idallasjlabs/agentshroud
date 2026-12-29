@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[toggle-readonly.sh]] - code - docker/scripts/toggle-readonly.sh
-- [[toggle-readonly.sh script]] - code - docker/scripts/toggle-readonly.sh
+- [[.test_custom_patterns()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test adding custom filter patterns.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,10 @@ members: 2
 TABLE source_file, type FROM #community/Dockerfile__Bot_OpenClaw
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+
+## Top bridge nodes
+- [[.test_custom_patterns()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "code"
-community: "Blue Team Security Assessment — AgentShroud v0.8"
+community: "PermissionLevel"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Blue_Team_Security_Assessment__AgentShroud_v08
+  - community/PermissionLevel
 ---
 
 # ContainerEngine
@@ -18,4 +18,4 @@ tags:
 - [[PodmanEngine]] - `uses` [INFERRED]
 - [[get_engine()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Blue_Team_Security_Assessment__AgentShroud_v08
+#graphify/code #graphify/INFERRED #community/PermissionLevel

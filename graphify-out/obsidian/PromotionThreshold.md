@@ -27,5 +27,6 @@ tags:
 - [[TrustManager_4]] - `uses` [INFERRED]
 - [[_fast_ladder()]] - `calls` [EXTRACTED]
 - [[progressive_trust_config.py]] - `contains` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[.__init__()_231]] - code - gateway/web/dashboard_endpoints.py
-- [[LogBuffer]] - code - gateway/web/dashboard_endpoints.py
-- [[Ring buffer for recent logaudit entries.]] - rationale - gateway/web/dashboard_endpoints.py
-- [[test_log_buffer_ring()]] - code - gateway/tests/test_dashboard_endpoints.py
-- [[test_log_buffer_tail()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[.test_all_mapped_layers_exist_in_registry()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_proactive_only_layers_have_real_gateway_implementation()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[Every layer the engine can emit must already be used by a mitigated         entr]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Every name in _PROACTIVE_ONLY_LAYERS must be independently proven         wired]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[TestDefenseLayerVocabulary]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,12 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TestKillSwitchScript]]
-- 1 edge to [[_COMMUNITY_alert_dispatcher.py]]
-- 1 edge to [[_COMMUNITY_postmortem]]
-- 1 edge to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
+- 1 edge to [[_COMMUNITY_Error Index]]
+- 1 edge to [[_COMMUNITY_openclawskillsi-crSKILL]]
 
 ## Top bridge nodes
-- [[LogBuffer]] - degree 7, connects to 3 communities
-- [[test_log_buffer_ring()]] - degree 2, connects to 1 community
-- [[test_log_buffer_tail()]] - degree 2, connects to 1 community
+- [[TestDefenseLayerVocabulary]] - degree 4, connects to 2 communities
+- [[.test_all_mapped_layers_exist_in_registry()]] - degree 3, connects to 1 community

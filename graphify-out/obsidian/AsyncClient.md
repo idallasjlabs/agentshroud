@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "test_a2a_policy.py"
 location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/test_a2a_policypy
 ---
 
 # AsyncClient
@@ -18,4 +18,4 @@ tags:
 - [[.run()_3]] - `calls` [EXTRACTED]
 - [[EnvelopeSigner_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

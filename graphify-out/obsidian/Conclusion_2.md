@@ -1,18 +1,17 @@
 ---
-source_file: "docs/planning/reviews/phase-review-p0-2026-02-23.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Audit Ledger (SHA-256 hash only)"
-location: "L192"
+community: "Browser — Secure Browser Automation"
+location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Audit_Ledger_SHA-256_hash_only
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Conclusion
 
 ## Connections
-- [[Phase Review P0 - Core Pipeline Wiring]] - `contains` [EXTRACTED]
-- [[Phase Review P0 — Core Pipeline Wiring]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Audit_Ledger_SHA-256_hash_only
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

@@ -62,7 +62,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
 
 ## Top bridge nodes
-- [[test_filter_xml_blocks.py]] - degree 23, connects to 1 community
+- [[test_filter_xml_blocks.py]] - degree 25, connects to 1 community

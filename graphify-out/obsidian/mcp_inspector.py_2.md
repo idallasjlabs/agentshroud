@@ -17,7 +17,7 @@ tags:
 - [[Function Details_10]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_13]] - `contains` [EXTRACTED]
 - [[Purpose_20]] - `contains` [EXTRACTED]
-- [[Related_21]] - `contains` [EXTRACTED]
+- [[Related_20]] - `contains` [EXTRACTED]
 - [[Responsibilities_15]] - `contains` [EXTRACTED]
 - [[mcp_inspector.py_1]] - `contains` [EXTRACTED]
 

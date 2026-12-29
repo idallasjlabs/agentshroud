@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "log_sanitizer.py"
+community: "AgentTarget"
 location: "L2872"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/log_sanitizerpy
+  - community/AgentTarget
 ---
 
 # Query GitHub releases API. Returns {"tag_name": ..., "html_url": ...} or {"error
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_fetch_latest_release()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/log_sanitizerpy
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

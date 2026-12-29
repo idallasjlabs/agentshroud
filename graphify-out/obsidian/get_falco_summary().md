@@ -24,5 +24,6 @@ tags:
 - [[generate_summary()_3]] - `calls` [EXTRACTED]
 - [[read_alerts()_1]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
+- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ControlCenter

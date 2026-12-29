@@ -1,17 +1,17 @@
 ---
-source_file: "docker/scripts/README.md"
+source_file: "docs/README.md"
 type: "document"
-community: "CredentialInjector"
+community: "lvgl_kawaii_face.c"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/CredentialInjector
+  - community/lvgl_kawaii_facec
 ---
 
 # README.md
 
 ## Connections
-- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
+- [[AgentShroud Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/CredentialInjector
+#graphify/document #graphify/EXTRACTED #community/lvgl_kawaii_facec

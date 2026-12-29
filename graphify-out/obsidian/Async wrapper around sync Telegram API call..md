@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_egress_notify.py"
 type: "rationale"
-community: "TestDockerEngine"
+community: "AgentShroud (system, C4 context)"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestDockerEngine
+  - community/AgentShroud_system_C4_context
 ---
 
 # Async wrapper around sync Telegram API call.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._async_send()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestDockerEngine
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_system_C4_context

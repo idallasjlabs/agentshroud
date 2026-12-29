@@ -16,6 +16,7 @@ tags:
 - [[synthesize()]] - `calls` [EXTRACTED]
 - [[test_resample_antialias_attenuates_above_nyquist()]] - `calls` [EXTRACTED]
 - [[test_resample_passband_preserved()]] - `calls` [EXTRACTED]
+- [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apply-patchesjs

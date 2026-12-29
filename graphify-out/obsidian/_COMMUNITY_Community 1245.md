@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 1245
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Collaborator approval-queue metadata probes should return safe guidance only.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[__init__.py_17]] - code - gateway/web/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +16,3 @@ members: 2
 TABLE source_file, type FROM #community/Community_1245
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
-
-## Top bridge nodes
-- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "AgentShroud -- USPTO Trademark Application"
+community: "AgentTarget"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_--_USPTO_Trademark_Application
+  - community/AgentTarget
 ---
 
 # auth_login()
@@ -19,4 +19,4 @@ tags:
 - [[issue_session_token()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

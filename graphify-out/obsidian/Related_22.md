@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md"
+source_file: "docs/vault/02 - Modules/Proxy Layer/mcp_proxy.py.md"
 type: "document"
-community: "AgentShroud Development Roadmap — 2026 Gantt Cha"
-location: "L79"
+community: "TestNoResponseGuarantee"
+location: "L77"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/AgentShroud_Development_Roadmap__2026_Gantt_Cha
+  - community/TestNoResponseGuarantee
 ---
 
 # Related
 
 ## Connections
-- [[mcp_permissions.py_2]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/AgentShroud_Development_Roadmap__2026_Gantt_Cha
+#graphify/document #graphify/EXTRACTED #community/TestNoResponseGuarantee

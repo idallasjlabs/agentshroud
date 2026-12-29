@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/resource_guard.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/session_security.py.md"
 type: "document"
-community: "test_adversarial_injection.py"
-location: "L90"
+community: "Per-Agent Container Isolation Architecture"
+location: "L82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_adversarial_injectionpy
+  - community/Per-Agent_Container_Isolation_Architecture
 ---
 
 # Related
 
 ## Connections
-- [[resource_guard.py_2]] - `contains` [EXTRACTED]
+- [[session_security.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_adversarial_injectionpy
+#graphify/document #graphify/EXTRACTED #community/Per-Agent_Container_Isolation_Architecture

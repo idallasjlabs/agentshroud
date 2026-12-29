@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Credential Management - 1Password Integration"
+community: "AgentTarget"
 location: "L2092"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Credential_Management_-_1Password_Integration
+  - community/AgentTarget
 ---
 
 # _deployment_state()
@@ -18,4 +18,4 @@ tags:
 - [[list_agents()_1]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration
+#graphify/code #graphify/EXTRACTED #community/AgentTarget

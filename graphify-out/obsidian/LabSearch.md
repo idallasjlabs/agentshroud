@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "_t()"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/_t
 ---
 
 # LabSearch
@@ -21,8 +21,11 @@ tags:
 - [[VendorProfile_3]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
+- [[test_edge_facades.py]] - `imports` [EXTRACTED]
+- [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
 - [[test_lab_search_queries_fixed_endpoint_and_trims()]] - `calls` [EXTRACTED]
 - [[test_lab_search_reaches_internal_searxng_without_the_connect_only_proxy()]] - `calls` [EXTRACTED]
 - [[test_shellish_input_never_executes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/_t

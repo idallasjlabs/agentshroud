@@ -18,7 +18,10 @@ tags:
 - [[datetime_4]] - `imports_from` [EXTRACTED]
 - [[generate_summary()_1]] - `contains` [EXTRACTED]
 - [[is_agentshroud_rule()]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 - [[parse_alert()]] - `contains` [EXTRACTED]
 - [[read_alerts()]] - `contains` [EXTRACTED]
+- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

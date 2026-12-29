@@ -16,7 +16,9 @@ tags:
 - [[Startup check against the manifest, signature and key committed under config.]] - `rationale_for` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[descriptors.py]] - `contains` [EXTRACTED]
+- [[edge_app.py]] - `imports` [EXTRACTED]
 - [[main()_10]] - `calls` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
 - [[verify_descriptors()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

@@ -20,6 +20,8 @@ tags:
 - [[Validates outbound responses against structural schemas.      Usage          e]] - `rationale_for` [EXTRACTED]
 - [[enforcer()_1]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[output_schema.py]] - `contains` [EXTRACTED]
+- [[test_output_schema.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ModuleStatsCollector

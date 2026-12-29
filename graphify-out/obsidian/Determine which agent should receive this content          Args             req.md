@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/router.py"
 type: "rationale"
-community: "Production Safety Checklist (SKILL)"
+community: "test_scorecard_integrity.py"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/test_scorecard_integritypy
 ---
 
 # Determine which agent should receive this content          Args:             req
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.resolve_target()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_integritypy

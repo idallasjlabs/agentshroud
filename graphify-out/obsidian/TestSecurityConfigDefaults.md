@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_all_modules_enforce.py"
 type: "code"
-community: "Canvas Skill"
+community: "soc.js"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/socjs
 ---
 
 # TestSecurityConfigDefaults
@@ -43,4 +43,4 @@ tags:
 - [[Verify SecurityConfig and SecurityModuleConfig default to enforce.]] - `rationale_for` [EXTRACTED]
 - [[test_all_modules_enforce.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/socjs

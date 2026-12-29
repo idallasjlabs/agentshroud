@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/group_config.py"
 type: "rationale"
-community: "Security Module Inventory"
+community: "TestPathIsolationManager"
 location: "L284"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Security_Module_Inventory
+  - community/TestPathIsolationManager
 ---
 
 # Persist a runtime collab mode change for a group.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[persist_group_collab_mode()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Security_Module_Inventory
+#graphify/rationale #graphify/EXTRACTED #community/TestPathIsolationManager

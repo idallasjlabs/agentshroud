@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services_coverage.py"
 type: "code"
-community: "wazuh_client.py"
+community: "GSDE&G Skills Reference Guide"
 location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wazuh_clientpy
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # TestCheckWazuhAgent
@@ -21,4 +21,4 @@ tags:
 - [[ServiceManager]] - `uses` [INFERRED]
 - [[test_soc_services_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wazuh_clientpy
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

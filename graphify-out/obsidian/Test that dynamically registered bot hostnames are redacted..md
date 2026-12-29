@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "MCP Proxy Errors"
+community: "plan_remediation()"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCP_Proxy_Errors
+  - community/plan_remediation
 ---
 
 # Test that dynamically registered bot hostnames are redacted.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dynamic_bot_hostname_redaction()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCP_Proxy_Errors
+#graphify/rationale #graphify/EXTRACTED #community/plan_remediation

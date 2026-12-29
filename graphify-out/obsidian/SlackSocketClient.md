@@ -24,5 +24,6 @@ tags:
 - [[TestSlackSocketClient]] - `uses` [INFERRED]
 - [[_make_client()]] - `calls` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
+- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

@@ -13,6 +13,9 @@ tags:
 
 ## Connections
 - [[FakeClock_1]] - `contains` [EXTRACTED]
+- [[RateLimitConfig]] - `imports` [EXTRACTED]
+- [[RateLimitGuard]] - `imports` [EXTRACTED]
+- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[_make_pipeline()_3]] - `contains` [EXTRACTED]
 - [[clock()]] - `contains` [EXTRACTED]
 - [[test_burst_clears_after_burst_window()]] - `contains` [EXTRACTED]

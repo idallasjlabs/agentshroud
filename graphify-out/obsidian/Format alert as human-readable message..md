@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Canvas Skill"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Canvas_Skill
 ---
 
 # Format alert as human-readable message.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._format_alert_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

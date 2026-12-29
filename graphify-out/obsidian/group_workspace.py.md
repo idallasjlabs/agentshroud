@@ -14,6 +14,9 @@ tags:
 ## Connections
 - [[GroupAccessDenied]] - `contains` [EXTRACTED]
 - [[GroupWorkspaceManager]] - `contains` [EXTRACTED]
+- [[RBACConfig_1]] - `imports` [EXTRACTED]
+- [[SharedMemoryManager]] - `imports` [EXTRACTED]
+- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[WorkspaceContext]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Enum

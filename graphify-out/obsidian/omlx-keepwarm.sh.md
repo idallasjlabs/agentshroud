@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/omlx-keepwarm.sh"
 type: "code"
-community: ".__init__()"
+community: "Features"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/__init__
+  - community/Features
 ---
 
 # omlx-keepwarm.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[omlx-keepwarm.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/__init__
+#graphify/code #graphify/EXTRACTED #community/Features

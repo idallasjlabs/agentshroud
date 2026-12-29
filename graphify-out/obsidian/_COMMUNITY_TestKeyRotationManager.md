@@ -19,7 +19,7 @@ members: 15
 - [[MCPAuditTrail.verify_chain()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 - [[Purpose_18]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 - [[Query Methods]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Related_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[Related_18]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 - [[Responsibilities_13]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 - [[mcp_audit.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
 - [[mcp_audit.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "generate_branding_assets.py"
+community: "SCLClient"
 location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/generate_branding_assetspy
+  - community/SCLClient
 ---
 
 # TestRegistrySecurity
@@ -19,4 +19,4 @@ tags:
 - [[.test_no_config_not_containerized_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/generate_branding_assetspy
+#graphify/code #graphify/EXTRACTED #community/SCLClient

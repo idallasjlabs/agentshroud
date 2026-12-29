@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "test_soc_router_coverage.py"
+community: "test_agent_cve_registry.py"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_soc_router_coveragepy
+  - community/test_agent_cve_registrypy
 ---
 
 # TrustConfig
@@ -103,8 +103,16 @@ tags:
 - [[hermes_tm()]] - `calls` [EXTRACTED]
 - [[openclaw_tm()]] - `calls` [EXTRACTED]
 - [[strict_config()_3]] - `calls` [EXTRACTED]
+- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
+- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
+- [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager()_2]] - `calls` [EXTRACTED]
 - [[trust_manager()_3]] - `calls` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

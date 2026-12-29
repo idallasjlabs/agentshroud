@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L23"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # PermissionResult
@@ -44,5 +44,6 @@ tags:
 - [[_FakeBus]] - `uses` [INFERRED]
 - [[_FakeRBAC_2]] - `uses` [INFERRED]
 - [[rbac.py]] - `contains` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/lifespanpy

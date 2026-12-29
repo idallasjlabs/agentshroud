@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[client()_3]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/outbound_filter.py"
 type: "code"
-community: "EgressApprovalQueue"
+community: "AgentShroud Security Architecture"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/AgentShroud_Security_Architecture
 ---
 
 # OutboundInfoFilter
@@ -45,6 +45,9 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[outbound_filter.py]] - `contains` [EXTRACTED]
+- [[test_outbound_filter.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

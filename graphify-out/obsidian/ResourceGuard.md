@@ -5,7 +5,7 @@ community: "ProxyDashboard"
 location: "L85"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/ProxyDashboard
 ---
 
@@ -93,11 +93,19 @@ tags:
 - [[_FakeStreamResponse_1]] - `uses` [INFERRED]
 - [[get_resource_guard()]] - `references` [EXTRACTED]
 - [[guard()_3]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[resource_guard.py]] - `contains` [EXTRACTED]
 - [[setup_resource_guard()]] - `references` [EXTRACTED]
+- [[test_llm_proxy_local_parity.py]] - `imports` [EXTRACTED]
+- [[test_resource_guard.py]] - `imports` [EXTRACTED]
+- [[test_resource_guard_limits.py]] - `imports` [EXTRACTED]
 - [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_allows_small_context()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - `calls` [EXTRACTED]
 - [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - `calls` [EXTRACTED]
+- [[test_resource_guard_wiring.py]] - `imports` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ProxyDashboard
+#graphify/code #graphify/EXTRACTED #community/ProxyDashboard

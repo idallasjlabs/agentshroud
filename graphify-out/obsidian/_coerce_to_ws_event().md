@@ -32,6 +32,9 @@ tags:
 - [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - `rationale_for` [EXTRACTED]
 - [[WSEvent]] - `calls` [EXTRACTED]
 - [[WSEvent_1]] - `references` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
+- [[test_soc_websocket.py]] - `imports` [EXTRACTED]
 - [[websocket.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentRegistry

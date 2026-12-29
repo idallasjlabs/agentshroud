@@ -12,6 +12,7 @@ tags:
 # test_collaborator_greeter.py
 
 ## Connections
+- [[CollaboratorGreeter]] - `imports` [EXTRACTED]
 - [[_err_response()]] - `contains` [EXTRACTED]
 - [[_make_greeter()]] - `contains` [EXTRACTED]
 - [[_ok_response()]] - `contains` [EXTRACTED]

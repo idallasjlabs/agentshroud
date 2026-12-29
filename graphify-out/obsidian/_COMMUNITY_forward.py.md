@@ -1,14 +1,17 @@
 ---
 type: community
-members: 33
+members: 37
 ---
 
 # forward.py
 
-**Members:** 33 nodes
+**Members:** 37 nodes
 
 ## Members
 - [[.__init__()_112]] - code - gateway/security/module_stats.py
+- [[.can_use_tool()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_from_origin()]] - code - gateway/security/tool_acl.py
+- [[.can_use_tool_in_group_context()]] - code - gateway/security/tool_acl.py
 - [[.record()_2]] - code - gateway/security/module_stats.py
 - [[.reset()_1]] - code - gateway/security/module_stats.py
 - [[.setup_method()_13]] - code - gateway/tests/test_module_stats.py
@@ -19,9 +22,11 @@ members: 33
 - [[.test_record_decision_helper()]] - code - gateway/tests/test_module_stats.py
 - [[.test_record_decision_never_raises()]] - code - gateway/tests/test_module_stats.py
 - [[.test_tool_acl_can_use_tool_records()]] - code - gateway/tests/test_module_stats.py
-- [[Decision_1]] - code - gateway/security/module_stats.py
+- [[Authorize a tool call, refusing owner elevation over an unverified origin.]] - rationale - gateway/security/tool_acl.py
+- [[Check whether user_id may invoke tool_name when acting inside a group workspace.]] - rationale - gateway/security/tool_acl.py
 - [[Ergonomic recorder for enforcement points — never raises.      ``sanitized=True`]] - rationale - gateway/security/module_stats.py
 - [[ModuleStatsCollector]] - code - gateway/security/module_stats.py
+- [[Public entry — records the decision for the SOC heat-map (SCRUM-80),         the_1]] - rationale - gateway/security/tool_acl.py
 - [[Record one enforcement decision for ``module``.          Never raises an unknow]] - rationale - gateway/security/module_stats.py
 - [[Return a per-module stats snapshot with totals and block rate.]] - rationale - gateway/security/module_stats.py
 - [[SCRUM-80 F1 regression — a DENIED egress attempt must count as blocked.      The]] - rationale - gateway/tests/test_module_stats.py
@@ -30,7 +35,6 @@ members: 33
 - [[TestEnforcementWiring]] - code - gateway/tests/test_module_stats.py
 - [[Thread-safe per-module allowblocksanitize counters.]] - rationale - gateway/security/module_stats.py
 - [[get_collector()]] - code - gateway/security/module_stats.py
-- [[module_stats.py]] - code - gateway/security/module_stats.py
 - [[record_decision()]] - code - gateway/security/module_stats.py
 - [[test_block_rate_computed()]] - code - gateway/tests/test_module_stats.py
 - [[test_empty_module_zero_rate_not_division_error()]] - code - gateway/tests/test_module_stats.py
@@ -50,19 +54,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 4 edges to [[_COMMUNITY_SSHProxy]]
-- 3 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 2 edges to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_ContainerEngine]]
-- 1 edge to [[_COMMUNITY_wakeword.c]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
-- 1 edge to [[_COMMUNITY__wrap_response()]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 7 edges to [[_COMMUNITY_ConsentFramework]]
+- 7 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 6 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 3 edges to [[_COMMUNITY_SSHProxy]]
+- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 2 edges to [[_COMMUNITY_wakeword.c]]
+- 2 edges to [[_COMMUNITY__wrap_response()]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
+- 1 edge to [[_COMMUNITY_SOCWebSocketHandler]]
+- 1 edge to [[_COMMUNITY_EgressTelegramNotifier]]
 
 ## Top bridge nodes
-- [[record_decision()]] - degree 11, connects to 5 communities
-- [[TestEnforcementWiring]] - degree 11, connects to 3 communities
-- [[TestEgressWiringEndToEnd]] - degree 10, connects to 3 communities
-- [[get_collector()]] - degree 9, connects to 1 community
-- [[Decision_1]] - degree 6, connects to 1 community
+- [[record_decision()]] - degree 17, connects to 7 communities
+- [[test_module_stats.py]] - degree 17, connects to 4 communities
+- [[TestEnforcementWiring]] - degree 11, connects to 4 communities
+- [[TestEgressWiringEndToEnd]] - degree 10, connects to 4 communities
+- [[get_collector()]] - degree 11, connects to 2 communities

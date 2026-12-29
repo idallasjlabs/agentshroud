@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECURITY_VERIFICATION.md"
+source_file: "docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md"
 type: "document"
-community: "Browser — Secure Browser Automation"
-location: "L120"
+community: "1Password op-proxy (POST /credentials/op-proxy; "
+location: "L312"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Browser__Secure_Browser_Automation
+  - community/1Password_op-proxy_POST_/credentials/op-proxy_
 ---
 
 # Related
 
 ## Connections
-- [[Security Verification Report]] - `contains` [EXTRACTED]
+- [[Security Implementation Verification]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation
+#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/sbom-verify.sh"
 type: "code"
-community: "Community 1999"
+community: "OpenClaw Control UI Pairing Instructions"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1999
+  - community/OpenClaw_Control_UI_Pairing_Instructions
 ---
 
 # sbom-verify.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sbom-verify.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1999
+#graphify/code #graphify/EXTRACTED #community/OpenClaw_Control_UI_Pairing_Instructions

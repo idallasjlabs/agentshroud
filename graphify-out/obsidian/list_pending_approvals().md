@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "code"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "SecurityConfig"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/SecurityConfig
 ---
 
 # list_pending_approvals()
@@ -17,4 +17,4 @@ tags:
 - [[Request_3]] - `references` [EXTRACTED]
 - [[approval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

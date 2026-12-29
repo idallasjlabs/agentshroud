@@ -12,6 +12,7 @@ tags:
 # slack_socket_client.py
 
 ## Connections
+- [[SlackAPIProxy]] - `imports` [EXTRACTED]
 - [[SlackSocketClient]] - `contains` [EXTRACTED]
 - [[compute_backoff()]] - `contains` [EXTRACTED]
 

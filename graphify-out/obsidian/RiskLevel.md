@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "AgentShroud Security Policy - Final Decision"
+community: "troubleshooting.md"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Security_Policy_-_Final_Decision
+  - community/troubleshootingmd
 ---
 
 # RiskLevel
@@ -18,5 +18,6 @@ tags:
 - [[TestEgressApprovalAPI]] - `uses` [INFERRED]
 - [[TestEgressApprovalQueue]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Policy_-_Final_Decision
+#graphify/code #graphify/EXTRACTED #community/troubleshootingmd

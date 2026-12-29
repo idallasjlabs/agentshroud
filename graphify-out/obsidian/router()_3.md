@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router_streaming.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # router()
@@ -16,4 +16,4 @@ tags:
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[test_router_streaming.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

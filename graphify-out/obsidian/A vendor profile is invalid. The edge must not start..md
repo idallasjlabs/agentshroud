@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "AgentShroud User Guide"
 location: "L48"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/AgentShroud_User_Guide
 ---
 
 # A vendor profile is invalid. The edge must not start.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ProfileError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_User_Guide

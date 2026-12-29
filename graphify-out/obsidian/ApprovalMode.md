@@ -38,5 +38,10 @@ tags:
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[_Svc]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
+- [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/TrustManager

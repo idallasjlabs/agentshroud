@@ -1,17 +1,23 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "code"
-community: "Core Security Principles"
+community: "TestNormalizeForSpeech"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Core_Security_Principles
+  - community/TestNormalizeForSpeech
 ---
 
 # test_router.py
 
 ## Connections
+- [[AgentTarget]] - `imports` [EXTRACTED]
+- [[ForwardError]] - `imports` [EXTRACTED]
+- [[ForwardRequest]] - `imports` [EXTRACTED]
+- [[GatewayConfig_1]] - `imports` [EXTRACTED]
+- [[MultiAgentRouter]] - `imports` [EXTRACTED]
+- [[RouterConfig]] - `imports` [EXTRACTED]
 - [[router()_1]] - `contains` [EXTRACTED]
 - [[router_config()]] - `contains` [EXTRACTED]
 - [[test_agent_target_custom_paths()]] - `contains` [EXTRACTED]
@@ -33,4 +39,4 @@ tags:
 - [[test_resolve_target_invalid_explicit()]] - `contains` [EXTRACTED]
 - [[test_resolves_hermes_target()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Core_Security_Principles
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

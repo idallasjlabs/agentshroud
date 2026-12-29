@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "KeyVault"
+community: "test_trust_manager.py"
 location: "L4467"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/test_trust_managerpy
 ---
 
 # Tests that _forward_to_telegram uses correct urlopen timeouts.      Regression g
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestForwardToTelegramTimeouts]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyVault
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

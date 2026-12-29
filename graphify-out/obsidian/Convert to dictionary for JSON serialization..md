@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "A2AMethod"
+community: "MCPAuditTrail"
 location: "L50"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/MCPAuditTrail
 ---
 
 # Convert to dictionary for JSON serialization.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.to_dict()_10]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/MCPAuditTrail

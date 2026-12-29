@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_voice_stt_model_ab.py"
+community: "test_trust_manager.py"
 location: "L82"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_voice_stt_model_abpy
+  - community/test_trust_managerpy
 ---
 
 # TestE2E01PromptGuardBlocking
@@ -29,4 +29,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_voice_stt_model_abpy
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

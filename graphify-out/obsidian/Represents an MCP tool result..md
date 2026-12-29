@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_proxy.py"
 type: "rationale"
-community: "Community 1256"
+community: "AgentShroud Gateway (holds 1Password service acc"
 location: "L56"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1256
+  - community/AgentShroud_Gateway_holds_1Password_service_acc
 ---
 
 # Represents an MCP tool result.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPToolResult]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1256
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Gateway_holds_1Password_service_acc

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "migrate-cve-registry-ghsa.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # FindingSeverity
@@ -17,6 +17,7 @@ tags:
 - [[TestDangerousXMLIsBlockedNotFlagged]] - `uses` [INFERRED]
 - [[TestTriageClassLevelCoverage]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

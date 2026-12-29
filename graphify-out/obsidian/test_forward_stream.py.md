@@ -12,15 +12,23 @@ tags:
 # test_forward_stream.py
 
 ## Connections
+- [[AgentTarget]] - `imports` [EXTRACTED]
+- [[ForwardError]] - `imports` [EXTRACTED]
+- [[ForwardRequest]] - `imports` [EXTRACTED]
 - [[_BlockingPipeline]] - `contains` [EXTRACTED]
 - [[_PassthroughPipeline]] - `contains` [EXTRACTED]
 - [[_aiter()]] - `contains` [EXTRACTED]
+- [[_filtered_sentence_stream()]] - `imports` [EXTRACTED]
 - [[_make_stream_app_state()]] - `contains` [EXTRACTED]
 - [[_parse_sse_events()]] - `contains` [EXTRACTED]
 - [[_post_forward()]] - `contains` [EXTRACTED]
 - [[_post_stream()]] - `contains` [EXTRACTED]
 - [[_request()]] - `contains` [EXTRACTED]
+- [[_resolve_user_trust_level()]] - `imports` [EXTRACTED]
+- [[_sentences_from_deltas()]] - `imports` [EXTRACTED]
 - [[_target()]] - `contains` [EXTRACTED]
+- [[auth_dep()]] - `imports` [EXTRACTED]
+- [[auth_dep()_3]] - `imports` [EXTRACTED]
 - [[test_filtered_stream_blocked_final_sentence_yields_nothing()]] - `contains` [EXTRACTED]
 - [[test_filtered_stream_blocked_window_releases_nothing_for_that_window()]] - `contains` [EXTRACTED]
 - [[test_filtered_stream_redaction_applies_to_released_sentence()]] - `contains` [EXTRACTED]

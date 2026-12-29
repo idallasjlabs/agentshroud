@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "TestScoreLoggingMonitoring"
+community: "Available MCP Servers"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestScoreLoggingMonitoring
+  - community/Available_MCP_Servers
 ---
 
 # TestListLocator
@@ -18,4 +18,4 @@ tags:
 - [[.test_non_list_value_raises()]] - `method` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestScoreLoggingMonitoring
+#graphify/code #graphify/EXTRACTED #community/Available_MCP_Servers

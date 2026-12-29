@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_enhanced_status.py"
 type: "rationale"
-community: "group_config.py"
+community: "SecurityConfig"
 location: "L8"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/group_configpy
+  - community/SecurityConfig
 ---
 
 # Test that StatusResponse model accepts new fields.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_status_response_model()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/group_configpy
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

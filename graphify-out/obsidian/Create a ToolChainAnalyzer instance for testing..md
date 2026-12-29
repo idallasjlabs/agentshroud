@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_chain_analyzer.py"
 type: "rationale"
-community: "Hermes Cron Jobs Reference & Recreation Guide"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # Create a ToolChainAnalyzer instance for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[tool_chain_analyzer()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Hermes_Cron_Jobs_Reference__Recreation_Guide
+#graphify/rationale #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

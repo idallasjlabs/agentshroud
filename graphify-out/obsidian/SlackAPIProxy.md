@@ -5,7 +5,7 @@ community: "EncryptedStore"
 location: "L54"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/EncryptedStore
 ---
 
@@ -44,6 +44,10 @@ tags:
 - [[_RaisingRedactionResult]] - `uses` [INFERRED]
 - [[_make_proxy()_3]] - `calls` [EXTRACTED]
 - [[_make_proxy()_2]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
 - [[slack_proxy.py]] - `contains` [EXTRACTED]
+- [[slack_socket_client.py]] - `imports` [EXTRACTED]
+- [[test_slack_proxy.py]] - `imports` [EXTRACTED]
+- [[test_slack_proxy_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/EncryptedStore
+#graphify/code #graphify/EXTRACTED #community/EncryptedStore

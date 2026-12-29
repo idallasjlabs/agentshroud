@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_proxy.py"
 type: "code"
-community: "DelegationManager"
+community: "KillSwitchMonitor"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DelegationManager
+  - community/KillSwitchMonitor
 ---
 
 # proxy()
@@ -16,4 +16,4 @@ tags:
 - [[SSHProxy_1]] - `references` [EXTRACTED]
 - [[test_ssh_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DelegationManager
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

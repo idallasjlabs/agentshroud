@@ -21,5 +21,6 @@ tags:
 - [[6. Approval Queue]] - `contains` [EXTRACTED]
 - [[7. Secrets Management]] - `contains` [EXTRACTED]
 - [[8. Bot Identity Separation]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Goal_Codex_is_a_secondary/tertiary_agent_used_f

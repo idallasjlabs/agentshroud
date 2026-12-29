@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "wazuh_client.py"
+community: "GSDE&G Skills Reference Guide"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/wazuh_clientpy
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # PermissionError
@@ -20,4 +20,4 @@ tags:
 - [[GroupAccessDenied]] - `inherits` [EXTRACTED]
 - [[test_approvals_mfa_required_is_403()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/wazuh_clientpy
+#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide

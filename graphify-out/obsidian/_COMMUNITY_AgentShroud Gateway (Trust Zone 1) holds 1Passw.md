@@ -21,7 +21,7 @@ members: 18
 - [[Module-Level Constants]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Operational Notes]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Purpose_37]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
-- [[Related_39]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
+- [[Related_38]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Responsibilities_32]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[Threat Model_3]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md
 - [[alert_dispatcher.py_2]] - document - docs/vault/02 - Modules/Security Modules/alert_dispatcher.py.md

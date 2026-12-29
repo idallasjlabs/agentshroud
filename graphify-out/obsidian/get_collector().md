@@ -21,5 +21,7 @@ tags:
 - [[ModuleStatsCollector]] - `references` [EXTRACTED]
 - [[_module_stats_snapshot()]] - `calls` [EXTRACTED]
 - [[module_stats.py]] - `contains` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
+- [[test_module_stats.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/forwardpy

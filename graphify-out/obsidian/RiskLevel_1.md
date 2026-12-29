@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "_w()"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/_w
 ---
 
 # RiskLevel
@@ -20,6 +20,7 @@ tags:
 - [[TestShellBleedPatterns]] - `uses` [INFERRED]
 - [[TestToolChainAnalyzer_1]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_tool_chain_analyzer.py]] - `imports` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/_w

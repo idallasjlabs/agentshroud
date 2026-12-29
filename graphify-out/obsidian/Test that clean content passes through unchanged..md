@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "iCloud Services"
+community: "GitGuard"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/GitGuard
 ---
 
 # Test that clean content passes through unchanged.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_clean_content_passes_through()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

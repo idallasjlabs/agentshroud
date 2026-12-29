@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_config.py"
 type: "rationale"
-community: "TestRunningImageResolution"
+community: "Path"
 location: "L86"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/Path
 ---
 
 # Top-level MCP proxy configuration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPProxyConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/rationale #graphify/EXTRACTED #community/Path

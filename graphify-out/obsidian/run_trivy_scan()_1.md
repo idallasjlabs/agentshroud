@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "Step-by-Step Installation"
+community: "Skill: UX Expert (UX)"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Step-by-Step_Installation
+  - community/Skill_UX_Expert_UX
 ---
 
 # run_trivy_scan()
@@ -23,8 +23,11 @@ tags:
 - [[.test_trivy_binary_not_found()]] - `calls` [EXTRACTED]
 - [[Any_70]] - `references` [EXTRACTED]
 - [[Run a Trivy scan and return parsed results.      Args         target Scan targ]] - `rationale_for` [EXTRACTED]
+- [[daily_cve_report.py]] - `imports` [EXTRACTED]
 - [[parse_trivy_output()]] - `calls` [EXTRACTED]
 - [[run_and_send_cve_report()]] - `calls` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 - [[trivy_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Step-by-Step_Installation
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

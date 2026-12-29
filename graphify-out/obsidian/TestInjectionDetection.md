@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "test_runtime_engines.py"
+community: "test_soc_bots.py"
 location: "L118"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_runtime_enginespy
+  - community/test_soc_botspy
 ---
 
 # TestInjectionDetection
@@ -35,4 +35,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_runtime_enginespy
+#graphify/code #graphify/INFERRED #community/test_soc_botspy

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "dashboard/README.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
-location: "L109"
+community: "Message Composition with MML (MIME Meta Language"
+location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/Message_Composition_with_MML_MIME_Meta_Language
 ---
 
 # Tech Stack
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language

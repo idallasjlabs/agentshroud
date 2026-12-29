@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "api.py"
+community: "test_daily_cve_report.py"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/test_daily_cve_reportpy
 ---
 
 # test_drift_detection_in_pipeline()
@@ -17,4 +17,4 @@ tags:
 - [[DriftDetector]] - `calls` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy

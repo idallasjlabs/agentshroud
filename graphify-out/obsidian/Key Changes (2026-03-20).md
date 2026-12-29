@@ -12,6 +12,6 @@ tags:
 # Key Changes (2026-03-20)
 
 ## Connections
-- [[Summary_5]] - `contains` [EXTRACTED]
+- [[Summary_4]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

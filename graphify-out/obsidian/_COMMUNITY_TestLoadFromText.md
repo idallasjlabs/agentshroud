@@ -27,15 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 4 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 18 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[TestStrangerRateLimit]] - degree 9, connects to 4 communities
-- [[.test_stranger_within_limit_triggers_approval_workflow()]] - degree 7, connects to 2 communities
-- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - degree 7, connects to 2 communities
-- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - degree 7, connects to 2 communities
+- [[TestStrangerRateLimit]] - degree 9, connects to 3 communities
+- [[.test_stranger_within_limit_triggers_approval_workflow()]] - degree 7, connects to 1 community
+- [[.test_stranger_exceeding_limit_gets_rate_limit_notice_not_owner_notice()]] - degree 7, connects to 1 community
+- [[.test_stranger_rate_limit_cooldown_suppresses_repeated_notices()]] - degree 7, connects to 1 community
 - [[.test_stranger_rate_limit_notice_includes_reset_time()]] - degree 5, connects to 1 community

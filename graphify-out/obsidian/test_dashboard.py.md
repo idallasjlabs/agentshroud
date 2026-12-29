@@ -12,7 +12,14 @@ tags:
 # test_dashboard.py
 
 ## Connections
+- [[_build_activity_entries_from_contributor_logs()]] - `imports` [EXTRACTED]
+- [[_build_activity_summary_from_contributor_logs()]] - `imports` [EXTRACTED]
+- [[_build_egress_live_snapshot()]] - `imports` [EXTRACTED]
+- [[_create_ws_token()]] - `imports` [EXTRACTED]
+- [[_load_contributor_logs()]] - `imports` [EXTRACTED]
+- [[_parse_collaborator_log_dirs()]] - `imports` [EXTRACTED]
 - [[client()_4]] - `contains` [EXTRACTED]
+- [[make_event()]] - `imports` [EXTRACTED]
 - [[sync_client()]] - `contains` [EXTRACTED]
 - [[test_build_activity_entries_from_contributor_logs()]] - `contains` [EXTRACTED]
 - [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - `contains` [EXTRACTED]

@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # browser_security.py
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_reanchor_contains_security_notice()]] - code - gateway/tests/test_session_manager.py
-- [[.test_reanchor_prepends_preamble()]] - code - gateway/tests/test_session_manager.py
-- [[.test_reanchor_preserves_original_content()]] - code - gateway/tests/test_session_manager.py
-- [[Original system prompt content is always preserved in the output.]] - rationale - gateway/tests/test_session_manager.py
-- [[Preamble contains a security notice keyword.]] - rationale - gateway/tests/test_session_manager.py
-- [[Re-anchoring prepends a security notice to the system prompt.]] - rationale - gateway/tests/test_session_manager.py
-- [[TestSystemPromptReanchoring]] - code - gateway/tests/test_session_manager.py
+- [[patch-telegram-sdk.sh]] - code - docker/scripts/patch-telegram-sdk.sh
+- [[patch-telegram-sdk.sh script]] - code - docker/scripts/patch-telegram-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +17,3 @@ members: 7
 TABLE source_file, type FROM #community/browser_securitypy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_DNSBlocklist]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
-
-## Top bridge nodes
-- [[TestSystemPromptReanchoring]] - degree 6, connects to 2 communities

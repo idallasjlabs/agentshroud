@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "api.py"
+community: "TestNewPatternsV080"
 location: "L257"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TestNewPatternsV080
 ---
 
 # Injection in another language.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_multilingual_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TestNewPatternsV080

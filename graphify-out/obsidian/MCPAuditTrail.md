@@ -91,9 +91,13 @@ tags:
 - [[TestStdioConnection]] - `uses` [INFERRED]
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
+- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[audit()]] - `calls` [EXTRACTED]
 - [[make_proxy()_1]] - `calls` [EXTRACTED]
 - [[mcp_audit.py]] - `contains` [EXTRACTED]
+- [[mcp_proxy.py]] - `imports` [EXTRACTED]
 - [[proxy()_1]] - `calls` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
+- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/CredentialValidator

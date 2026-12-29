@@ -19,5 +19,6 @@ tags:
 - [[Configuration for the Output Canary System.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputCanary]] - `uses` [INFERRED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
+- [[test_output_canary.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090

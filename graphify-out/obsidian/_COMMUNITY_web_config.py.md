@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[patch-telegram-sdk.sh]] - code - docker/scripts/patch-telegram-sdk.sh
-- [[patch-telegram-sdk.sh script]] - code - docker/scripts/patch-telegram-sdk.sh
+- [[.test_collaborator_name_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Known collaborator names should be redacted.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/web_configpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+
+## Top bridge nodes
+- [[.test_collaborator_name_filtering()]] - degree 2, connects to 1 community

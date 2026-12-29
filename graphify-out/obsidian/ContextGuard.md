@@ -86,8 +86,16 @@ tags:
 - [[_BrokenSanitizer]] - `uses` [INFERRED]
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[context_guard.py]] - `contains` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[get_context_guard()]] - `references` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_context_guard.py]] - `imports` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
+- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/apipy

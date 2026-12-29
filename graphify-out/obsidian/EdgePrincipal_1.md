@@ -41,6 +41,9 @@ tags:
 - [[_Denied]] - `uses` [INFERRED]
 - [[_Window]] - `uses` [INFERRED]
 - [[_principal()]] - `calls` [EXTRACTED]
+- [[approvals.py]] - `imports` [EXTRACTED]
+- [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[edge_jwt.py]] - `contains` [EXTRACTED]
+- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/_t

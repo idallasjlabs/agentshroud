@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "code"
-community: "AWS Cloud Management & FinOps Agent"
+community: "SecurityConfig"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/SecurityConfig
 ---
 
 # get_auth_dependency()
@@ -16,4 +16,4 @@ tags:
 - [[GatewayConfig]] - `references` [EXTRACTED]
 - [[auth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

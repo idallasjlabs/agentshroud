@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "code"
-community: "FileSandbox"
+community: "A2APolicyEngine"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/A2APolicyEngine
 ---
 
 # WebhookReceiver
@@ -40,7 +40,12 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[_PassInboundPipeline]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `uses` [INFERRED]
+- [[forward.py]] - `imports` [EXTRACTED]
 - [[telegram_webhook()]] - `calls` [EXTRACTED]
+- [[test_collaborator_tracker.py]] - `imports` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
+- [[test_session_isolation.py]] - `imports` [EXTRACTED]
+- [[test_slack_proxy.py]] - `imports` [EXTRACTED]
 - [[test_webhook_blocks_injection()]] - `calls` [EXTRACTED]
 - [[test_webhook_outbound_block_withheld()]] - `calls` [EXTRACTED]
 - [[test_webhook_outbound_pipeline_crash_fails_closed()]] - `calls` [EXTRACTED]
@@ -49,4 +54,4 @@ tags:
 - [[test_webhook_strips_pii()]] - `calls` [EXTRACTED]
 - [[webhook_receiver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/FileSandbox
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Skill: UI Expert (UI)"
+community: "trivy_report.py"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_UI_Expert_UI
+  - community/trivy_reportpy
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[security_review()]] - `references` [EXTRACTED]
 - [[upgrade()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

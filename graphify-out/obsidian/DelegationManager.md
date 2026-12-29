@@ -35,5 +35,7 @@ tags:
 - [[TestSerialization]] - `uses` [INFERRED]
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_delegation.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimiter

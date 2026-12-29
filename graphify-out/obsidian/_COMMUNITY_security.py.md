@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.remove_role()]] - code - gateway/security/group_rbac.py
-- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
+- [[eval-run.sh]] - code - scripts/testing/eval-run.sh
+- [[eval-run.sh script]] - code - scripts/testing/eval-run.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,9 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/securitypy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_setup-https-proxy.js]]
-
-## Top bridge nodes
-- [[.remove_role()]] - degree 2, connects to 1 community

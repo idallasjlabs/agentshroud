@@ -26,5 +26,6 @@ tags:
 - [[Check if command execution should be allowed.      Args         cmd Command to]] - `rationale_for` [EXTRACTED]
 - [[env_guard.py]] - `contains` [EXTRACTED]
 - [[get_env_guard()]] - `calls` [EXTRACTED]
+- [[test_env_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

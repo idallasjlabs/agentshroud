@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "iCloud Services"
+community: "GitGuard"
 location: "L21"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/iCloud_Services
+  - community/GitGuard
 ---
 
 # Test cases for ToolResultInjectionScanner.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestToolResultInjectionScanner]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services
+#graphify/rationale #graphify/EXTRACTED #community/GitGuard

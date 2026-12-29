@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "TrustConfig"
+community: "_fake_kokoro_pipeline()"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustConfig
+  - community/_fake_kokoro_pipeline
 ---
 
 # _HeaderTimeoutReader
@@ -21,4 +21,4 @@ tags:
 - [[test_header_read_timeout_returns_408()]] - `calls` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustConfig
+#graphify/code #graphify/EXTRACTED #community/_fake_kokoro_pipeline

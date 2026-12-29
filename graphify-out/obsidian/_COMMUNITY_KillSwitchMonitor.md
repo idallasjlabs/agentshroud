@@ -1,120 +1,224 @@
 ---
 type: community
-members: 107
+members: 211
 ---
 
 # KillSwitchMonitor
 
-**Members:** 107 nodes
+**Members:** 211 nodes
 
 ## Members
+- [[NOTE `timeout or host.max_session_seconds` treats 0 as falsy (same]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.__init__()_28]] - code - gateway/ingest_api/ledger.py
-- [[._hash_content()]] - code - gateway/ingest_api/ledger.py
 - [[.close()_4]] - code - gateway/ingest_api/ledger.py
 - [[.delete_entry()]] - code - gateway/ingest_api/ledger.py
+- [[.disabled_client()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.enforce_retention()]] - code - gateway/ingest_api/ledger.py
-- [[.get_entry()]] - code - gateway/ingest_api/ledger.py
+- [[.expand_key_path()]] - code - gateway/ingest_api/ssh_config.py
+- [[.expand_known_hosts()]] - code - gateway/ingest_api/ssh_config.py
 - [[.get_stats()_1]] - code - gateway/ingest_api/ledger.py
 - [[.initialize()_2]] - code - gateway/ingest_api/ledger.py
 - [[.ledger()]] - code - gateway/tests/test_performance.py
 - [[.ledger()_1]] - code - gateway/tests/test_performance.py
-- [[.record()]] - code - gateway/ingest_api/ledger.py
+- [[.no_approval_client()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_1000_entries_all_recorded()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_1000_entries_under_5s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_messages_under_10s()]] - code - gateway/tests/test_performance.py
-- [[.test_1000_messages_under_5s()]] - code - gateway/tests/test_performance.py
 - [[.test_50_concurrent_writes()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_concurrent_write_and_read()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_config_with_tool_result_pii()]] - code - gateway/tests/test_tool_result_pii.py
 - [[.test_content_hashes_are_unique()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_cookie_not_secure_on_http()]] - code - gateway/tests/test_security_fixes.py
 - [[.test_delete_entry_removes_it()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_delete_nonexistent_returns_false()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
 - [[.test_enforce_retention_deletes_expired()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_entry_retrieval_by_id()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_hash_is_sha256()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_hash_matches_content()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_json_api_has_cache_control()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_non_auto_approved_executes_directly()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_nonexistent_entry_returns_none()]] - code - gateway/tests/test_audit_chain.py
-- [[.test_pii_detection_accuracy_at_scale()]] - code - gateway/tests/test_performance.py
-- [[.test_query_after_1000_entries()]] - code - gateway/tests/test_performance.py
 - [[.test_query_filter_by_source()]] - code - gateway/tests/test_audit_chain.py
 - [[.test_query_pagination()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_ssh_approval_sanitizes_command_pii()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_command_uses_strict_checking()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ssh_disabled_config()]] - code - gateway/tests/test_ssh_proxy.py
+- [[.test_ssh_exec_auto_approved()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_command_not_in_allowlist()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_accepted_and_forwarded()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_invalid_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_none_forwards_none()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_cwd_relative_path_rejects_400()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_denied_command()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_disabled_returns_503()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_injection_attempt()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_no_auth()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_requires_approval()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_exec_unknown_host()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_history()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[.test_ssh_hosts_list()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_stats_correct()]] - code - gateway/tests/test_audit_chain.py
+- [[.test_status_has_security_headers()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_status_returns_current_version()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_strict_host_key_checking_in_source()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_bad_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_with_valid_cookie()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_token_without_cookie_returns_403()]] - code - gateway/tests/test_security_fixes.py
+- [[.validate_default_url()]] - code - gateway/ingest_api/config.py
+- [[.validate_targets()]] - code - gateway/ingest_api/config.py
 - [[50 concurrent write operations should all succeed.]] - rationale - gateway/tests/test_audit_chain.py
+- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[All API responses should include basic security headers.]] - rationale - gateway/tests/test_security_fixes.py
+- [[Any_17]] - code - gateway/ingest_api/ledger.py
+- [[AppState]] - code - gateway/ingest_api/state.py
+- [[Approval queue details must be PII-sanitized before storage]] - rationale - gateway/tests/test_security_fixes.py
 - [[Async SQLite-backed data ledger      Records all content forwarded through the g]] - rationale - gateway/ingest_api/ledger.py
-- [[Audit chain 1000 entries in  5s.]] - rationale - gateway/tests/test_performance.py
-- [[CI has no real agentshroud.yaml (gitignored, per-deployment secret     config) —]] - rationale - gateway/tests/conftest.py
+- [[Both bots must be reachable via the same router without conflict.]] - rationale - gateway/tests/test_router.py
 - [[Can retrieve specific entry by ID for verification.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Chain with many entries — verify integrity.]] - rationale - gateway/tests/test_audit_chain.py
+- [[ClientDisconnect mid-body-read must not crash the gateway process.]] - rationale - gateway/tests/test_security_fixes.py
 - [[Close database connection]] - rationale - gateway/ingest_api/ledger.py
-- [[Collect and write benchmark baselines to .benchmarksbaseline-v1.0.0.json.]] - rationale - gateway/tests/test_performance.py
+- [[Complete gateway configuration]] - rationale - gateway/ingest_api/config.py
 - [[Concurrent writes and reads don't conflict.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Concurrent writes to chain.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Config with all security modules enabled.]] - rationale - gateway/tests/test_security_integration.py
+- [[Configuration for a single SSH host]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Container for application-wide state]] - rationale - gateway/ingest_api/state.py
 - [[Content hash should be a valid SHA-256 hex digest.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Cookie secure=False on HTTP requests]] - rationale - gateway/tests/test_security_fixes.py
 - [[Create a FastAPI TestClient with test configuration      Note This doesn't init]] - rationale - gateway/tests/conftest.py
 - [[Create a PIISanitizer instance for testing]] - rationale - gateway/tests/conftest.py
-- [[Create a new ledger entry          Args             source Source identifier (]] - rationale - gateway/ingest_api/ledger.py
 - [[Create a test configuration      Uses regex fallback for PII (no spaCy model req]] - rationale - gateway/tests/conftest.py
 - [[Create an initialized in-memory ledger for testing      Yields the ledger, then]] - rationale - gateway/tests/conftest.py
 - [[Create database, tables, and run initial cleanup          Must be called before]] - rationale - gateway/ingest_api/ledger.py
+- [[Dashboard cookie secure flag is dynamic based on request scheme]] - rationale - gateway/tests/test_security_fixes.py
+- [[Dashboard ws-token endpoint returns token only for cookie-authed sessions]] - rationale - gateway/tests/test_security_fixes.py
 - [[Data ledger configuration]] - rationale - gateway/ingest_api/config.py
 - [[DataLedger]] - code - gateway/ingest_api/ledger.py
 - [[Delete entries older than retention_days          Returns             Number of]] - rationale - gateway/ingest_api/ledger.py
 - [[Deleted entry is gone (right to erasure).]] - rationale - gateway/tests/test_audit_chain.py
 - [[Deleting nonexistent entry returns False.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Different content should produce different hashes.]] - rationale - gateway/tests/test_audit_chain.py
-- [[End-to-end pipeline latency for a single message.]] - rationale - gateway/tests/test_performance.py
 - [[Export chain and re-verify.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Fetch a single ledger entry by ID          Args             entry_id Entry UUI]] - rationale - gateway/ingest_api/ledger.py
 - [[Filter entries by source.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Forget this' - permanently delete a ledger entry          Implements right to er]] - rationale - gateway/ingest_api/ledger.py
+- [[GET dashboardws-token with bad cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token with valid cookie returns token]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET dashboardws-token without cookie returns 403]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should include security headers]] - rationale - gateway/tests/test_security_fixes.py
+- [[GET status should return current version]] - rationale - gateway/tests/test_security_fixes.py
+- [[Gap coverage confirm a real audit-ledger row is created for BOTH a     successf]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Gap coverage prove the 'content is DATA, not a shell string' design     goal ac]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[GatewayConfig_1]] - code - gateway/ingest_api/config.py
 - [[GatewayConfig_2]] - code - gateway/tests/conftest.py
+- [[GatewayConfig_4]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[Get aggregate statistics          Returns             Dictionary with total ent]] - rationale - gateway/ingest_api/ledger.py
-- [[Injection attempts should be detected even under load.]] - rationale - gateway/tests/test_performance.py
+- [[JSON API responses should have Cache-Control no-store]] - rationale - gateway/tests/test_security_fixes.py
 - [[LedgerConfig]] - code - gateway/ingest_api/config.py
+- [[LedgerConfig_1]] - code - gateway/ingest_api/ledger.py
 - [[Looking up nonexistent entry returns None.]] - rationale - gateway/tests/test_audit_chain.py
-- [[PII sanitizer 1000 messages in  10s.]] - rationale - gateway/tests/test_performance.py
+- [[Multi-agent router configuration]] - rationale - gateway/ingest_api/config.py
+- [[MultiAgentRouter]] - code - gateway/ingest_api/router.py
+- [[Omitting cwd passes cwd=None to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[PIISanitizer_2]] - code - gateway/tests/conftest.py
 - [[Paginated queries return correct subsets.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Process 1000 mixed messages in under 10 seconds.]] - rationale - gateway/tests/test_performance.py
-- [[Prompt guard 1000 messages in  5s.]] - rationale - gateway/tests/test_performance.py
-- [[Query performance after 1000 entries.]] - rationale - gateway/tests/test_performance.py
 - [[Re-initializing must not orphan the first aiosqlite connection.      aiosqlite c_1]] - rationale - gateway/tests/test_ledger.py
+- [[Result of an SSH command execution]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Retention enforcement removes expired entries.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Retention enforcement.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Return Authorization headers with test token]] - rationale - gateway/tests/conftest.py
-- [[SHA-256 hash of content string          Args             content Text to hash]] - rationale - gateway/ingest_api/ledger.py
-- [[Scan 1000 messages in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[RouterConfig]] - code - gateway/ingest_api/config.py
+- [[Routes content to appropriate agent containers      Routing priority     1. Exp]] - rationale - gateway/ingest_api/router.py
+- [[SSH exec requiring approval sanitizes PII in command before storing]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSH execute builds command with StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
+- [[SSHConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHConfig_2]] - code - gateway/tests/test_ssh_proxy.py
+- [[SSHHostConfig]] - code - gateway/ingest_api/ssh_config.py
+- [[SSHResult]] - code - gateway/ssh_proxy/proxy.py
+- [[Set up app state and provide TestClient.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Set up app state and provide TestClient._1]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Source code uses StrictHostKeyChecking=yes]] - rationale - gateway/tests/test_security_fixes.py
 - [[Stats reflect actual data.]] - rationale - gateway/tests/test_audit_chain.py
 - [[Store configuration          Actual database connection created in initialize().]] - rationale - gateway/ingest_api/ledger.py
+- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_security_fixes.py
 - [[Tamper detection at various chain positions.]] - rationale - gateway/tests/test_audit_chain.py
+- [[Test SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_proxy.py
+- [[Test require_approval=false executes directly (Finding 5)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that SSH disabled returns 503 (Finding 12)]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[Test that configuration includes tool result PII settings]] - rationale - gateway/tests/test_tool_result_pii.py
+- [[TestApprovalQueuePIISanitization]] - code - gateway/tests/test_security_fixes.py
 - [[TestAuditChainIntegrity]] - code - gateway/tests/test_audit_chain.py
-- [[TestAuditChainPerformance]] - code - gateway/tests/test_performance.py
-- [[TestBenchmarkBaseline]] - code - gateway/tests/test_performance.py
 - [[TestChainExportAndVerification]] - code - gateway/tests/test_audit_chain.py
 - [[TestConcurrentWrites]] - code - gateway/tests/test_audit_chain.py
-- [[TestFullPipelineLatency]] - code - gateway/tests/test_performance.py
-- [[TestPIISanitizerPerformance]] - code - gateway/tests/test_performance.py
-- [[TestPromptGuardPerformance]] - code - gateway/tests/test_performance.py
+- [[TestDashboardSecureCookie]] - code - gateway/tests/test_security_fixes.py
+- [[TestDashboardWSToken]] - code - gateway/tests/test_security_fixes.py
+- [[TestGlobalSecurityHeaders]] - code - gateway/tests/test_security_fixes.py
+- [[TestMCPProxyConfigLoading]] - code - gateway/tests/test_mcp_result_endpoint.py
 - [[TestRetention]] - code - gateway/tests/test_audit_chain.py
+- [[TestSSHDisabled]] - code - gateway/tests/test_ssh_proxy.py
+- [[TestSSHDisabledEndpoint]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHExec]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHistory]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHHosts]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHRequireApprovalFalse]] - code - gateway/tests/test_ssh_endpoints.py
+- [[TestSSHStrictHostKeyChecking]] - code - gateway/tests/test_security_fixes.py
+- [[TestSSHWriteFileLedgerAudit]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[TestSSHWriteFileShellMetacharacterContentRoundTrip]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[TestTamperDetection]] - code - gateway/tests/test_audit_chain.py
-- [[TestTrustManagerPerformance]] - code - gateway/tests/test_performance.py
-- [[Trust check 10000 lookups in  1s.]] - rationale - gateway/tests/test_performance.py
-- [[Verify detection accuracy doesn't degrade at scale.]] - rationale - gateway/tests/test_performance.py
+- [[TestTelegramProxyClientDisconnect]] - code - gateway/tests/test_security_fixes.py
+- [[TestVersionConsistency]] - code - gateway/tests/test_security_fixes.py
+- [[Top-level SSH proxy configuration]] - rationale - gateway/ingest_api/ssh_config.py
+- [[Validate that default_url uses httphttps and targets an internal Docker host.]] - rationale - gateway/ingest_api/config.py
+- [[Validate that each target URL uses httphttps and targets an internal Docker hos]] - rationale - gateway/ingest_api/config.py
+- [[Verify SSH proxy uses StrictHostKeyChecking=yes, not accept-new]] - rationale - gateway/tests/test_security_fixes.py
 - [[Verify hash matches SHA-256 of the content.]] - rationale - gateway/tests/test_audit_chain.py
-- [[Write 1000 audit entries in under 5 seconds.]] - rationale - gateway/tests/test_performance.py
+- [[Version strings should be consistent across the codebase.]] - rationale - gateway/tests/test_security_fixes.py
+- [[When require_approval=false, non-auto-approved commands execute directly.]] - rationale - gateway/tests/test_ssh_endpoints.py
 - [[Write 1000 entries and verify they're all there.]] - rationale - gateway/tests/test_audit_chain.py
-- [[_ensure_agentshroud_config_resolvable()]] - code - gateway/tests/conftest.py
+- [[__init__.py_13]] - code - gateway/ssh_proxy/__init__.py
 - [[auth_headers()]] - code - gateway/tests/conftest.py
+- [[auth_headers()_2]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[auth_headers()_3]] - code - gateway/tests/test_ssh_endpoints.py
+- [[auth_headers()_4]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[client()_10]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[client()_13]] - code - gateway/tests/test_security_fixes.py
+- [[client()_17]] - code - gateway/tests/test_ssh_endpoints.py
+- [[client()_18]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 - [[conftest.py]] - code - gateway/tests/conftest.py
+- [[cwd is validated and passed to proxy.execute().]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd must be an absolute path.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[cwd with shell metacharacters is rejected before execution.]] - rationale - gateway/tests/test_ssh_endpoints.py
+- [[full_pipeline_config()]] - code - gateway/tests/test_security_integration.py
 - [[ledger()]] - code - gateway/tests/test_audit_chain.py
 - [[ledger()_2]] - code - gateway/tests/test_security_integration.py
+- [[ledger.py]] - code - gateway/ingest_api/ledger.py
+- [[proxy()_2]] - code - gateway/tests/test_ssh_proxy.py
+- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
+- [[route_to='hermes' must resolve to the Hermes AgentTarget.]] - rationale - gateway/tests/test_router.py
+- [[router()_2]] - code - gateway/tests/test_router_openai_translation.py
+- [[router()_3]] - code - gateway/tests/test_router_streaming.py
 - [[sanitizer()]] - code - gateway/tests/conftest.py
+- [[ssh_config()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[ssh_config()_1]] - code - gateway/tests/test_ssh_proxy.py
+- [[ssh_config()_2]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[ssh_config.py]] - code - gateway/ingest_api/ssh_config.py
+- [[state.py]] - code - gateway/ingest_api/state.py
+- [[sync_client()_1]] - code - gateway/tests/test_security_fixes.py
 - [[test_audit_chain.py]] - code - gateway/tests/test_audit_chain.py
 - [[test_client()]] - code - gateway/tests/conftest.py
 - [[test_config()]] - code - gateway/tests/conftest.py
+- [[test_config()_1]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_config_with_ssh()]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_config_with_ssh()_1]] - code - gateway/tests/test_ssh_write_file_endpoint.py
+- [[test_hermes_and_openclaw_coexist()]] - code - gateway/tests/test_router.py
 - [[test_initialize_is_idempotent()_1]] - code - gateway/tests/test_ledger.py
 - [[test_ledger()]] - code - gateway/tests/conftest.py
-- [[test_performance.py]] - code - gateway/tests/test_performance.py
+- [[test_mcp_result_endpoint.py]] - code - gateway/tests/test_mcp_result_endpoint.py
+- [[test_resolves_hermes_target()]] - code - gateway/tests/test_router.py
+- [[test_security_fixes.py]] - code - gateway/tests/test_security_fixes.py
+- [[test_ssh_endpoints.py]] - code - gateway/tests/test_ssh_endpoints.py
+- [[test_ssh_proxy.py]] - code - gateway/tests/test_ssh_proxy.py
+- [[test_ssh_write_file_endpoint.py]] - code - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -124,24 +228,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 15 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 11 edges to [[_COMMUNITY_TrustManager]]
-- 9 edges to [[_COMMUNITY__make_tm()]]
-- 8 edges to [[_COMMUNITY_test_redteam_probes.py]]
-- 7 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 6 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 3 edges to [[_COMMUNITY_TestProcScans]]
-- 3 edges to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
-- 1 edge to [[_COMMUNITY_Container Errors]]
-- 1 edge to [[_COMMUNITY_hermesskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
+- 73 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 64 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 40 edges to [[_COMMUNITY_TestProcScans]]
+- 32 edges to [[_COMMUNITY_FetchOutcome]]
+- 20 edges to [[_COMMUNITY_DelegationManager]]
+- 19 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 15 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 12 edges to [[_COMMUNITY_MiddlewareManager]]
+- 10 edges to [[_COMMUNITY_TrustManager]]
+- 9 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 8 edges to [[_COMMUNITY_DraftEntry]]
+- 8 edges to [[_COMMUNITY_soc.js]]
+- 7 edges to [[_COMMUNITY_SecurityConfig]]
+- 6 edges to [[_COMMUNITY_Kill Switch]]
+- 6 edges to [[_COMMUNITY_Browser — Secure Browser Automation (SKILL)]]
+- 5 edges to [[_COMMUNITY_ingest_apimain.py]]
+- 5 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 5 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
+- 5 edges to [[_COMMUNITY_hermesskillsi-bsREADME]]
+- 4 edges to [[_COMMUNITY_Container Errors]]
+- 4 edges to [[_COMMUNITY_Path]]
+- 3 edges to [[_COMMUNITY_hermesskillsi-crSKILL]]
+- 3 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
+- 3 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 3 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
+- 2 edges to [[_COMMUNITY_test_e2e.py]]
+- 2 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 2 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY__make_proxy()]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_TrustConfig]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[LedgerConfig]] - degree 52, connects to 7 communities
-- [[DataLedger]] - degree 55, connects to 5 communities
-- [[TestPIISanitizerPerformance]] - degree 12, connects to 5 communities
-- [[TestPromptGuardPerformance]] - degree 12, connects to 5 communities
-- [[TestAuditChainPerformance]] - degree 12, connects to 5 communities
+- [[state.py]] - degree 36, connects to 18 communities
+- [[GatewayConfig_1]] - degree 63, connects to 12 communities
+- [[RouterConfig]] - degree 66, connects to 11 communities
+- [[SSHConfig]] - degree 60, connects to 10 communities
+- [[DataLedger]] - degree 64, connects to 9 communities

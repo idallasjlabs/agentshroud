@@ -17,6 +17,7 @@ tags:
 - [[Convenience function to sanitize tool result content.      Args         content]] - `rationale_for` [EXTRACTED]
 - [[ToolResultSanitizer_1]] - `calls` [EXTRACTED]
 - [[ToolResultSanitizerConfig]] - `references` [EXTRACTED]
+- [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

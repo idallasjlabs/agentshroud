@@ -24,5 +24,6 @@ tags:
 - [[SkillsManifest]] - `references` [EXTRACTED]
 - [[deploy_manifest()]] - `calls` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
+- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_llm_proxypy

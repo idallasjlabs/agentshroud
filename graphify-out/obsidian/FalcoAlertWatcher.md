@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L182"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/mcpjson
+  - graphify/EXTRACTED
+  - community/TeamsConfig
 ---
 
 # FalcoAlertWatcher
@@ -36,12 +36,15 @@ tags:
 - [[TestTelegramProxyInjection]] - `uses` [INFERRED]
 - [[TestUnlockCommand]] - `uses` [INFERRED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_critical_alert_triggers_lockdown()]] - `calls` [EXTRACTED]
 - [[test_deduplication_same_alert_twice()]] - `calls` [EXTRACTED]
+- [[test_falco_watcher.py]] - `imports` [EXTRACTED]
 - [[test_missing_alert_dir_noop()]] - `calls` [EXTRACTED]
 - [[test_multiple_critical_alerts()]] - `calls` [EXTRACTED]
 - [[test_no_progressive_lockdown_configured()]] - `calls` [EXTRACTED]
+- [[test_progressive_lockdown.py]] - `imports` [EXTRACTED]
 - [[test_stop_halts_run_loop()]] - `calls` [EXTRACTED]
 - [[test_warning_alert_not_blocked()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/mcpjson
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

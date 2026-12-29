@@ -1,21 +1,14 @@
 ---
 type: community
-members: 67
+members: 76
 ---
 
 # ResourceGuard
 
-**Members:** 67 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_groups_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
-- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
-- [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[.__post_init__()_8]] - code - gateway/security/rbac_config.py
 - [[.matches_topic()]] - code - gateway/security/group_config.py
 - [[.normalise_topics()]] - code - gateway/security/group_config.py
 - [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
@@ -39,20 +32,22 @@ members: 67
 - [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
 - [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
 - [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
+- [[Append a collaborator UID to the persistent store (idempotent, file-locked).]] - rationale - gateway/security/rbac_config.py
 - [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Ensure the persistence store's parent directory exists. Returns False on failure]] - rationale - gateway/security/rbac_config.py
 - [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
 - [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
 - [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
-- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle groups — list groups this user belongs to.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access (owne]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Initialize user roles based on configuration.]] - rationale - gateway/security/rbac_config.py
+- [[Pause a collaborator's bot access without removing their record (file-locked).]] - rationale - gateway/security/rbac_config.py
 - [[ProjectConfig]] - code - gateway/security/group_config.py
+- [[Read dynamically approved collaborator IDs from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted collaborator-removal exclusions from disk (Bug 1 fix).      Appli]] - rationale - gateway/security/rbac_config.py
+- [[Read persisted paused-collaborator IDs from disk.      Owner-initiated manual pa]] - rationale - gateway/security/rbac_config.py
+- [[Read the full collaborator persistence store (all keys) from disk.]] - rationale - gateway/security/rbac_config.py
+- [[Remove a collaborator from effective access (file-locked).      Strips the UID f]] - rationale - gateway/security/rbac_config.py
+- [[Resume a paused collaborator's bot access (file-locked).      Removes the UID fr]] - rationale - gateway/security/rbac_config.py
 - [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
-- [[Send a rate-limited activity mirror to the owner chat for collaborator messages.]] - rationale - gateway/proxy/telegram_proxy.py
-- [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
 - [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
@@ -60,6 +55,11 @@ members: 67
 - [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
 - [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[Write the full collaborator persistence store (all keys) to disk.]] - rationale - gateway/security/rbac_config.py
+- [[_ensure_collab_dir()]] - code - gateway/security/rbac_config.py
+- [[_ipv4_first_getaddrinfo()]] - code - gateway/proxy/telegram_proxy.py
+- [[_load_collab_store()]] - code - gateway/security/rbac_config.py
+- [[_write_collab_store()]] - code - gateway/security/rbac_config.py
 - [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
 - [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
 - [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
@@ -72,9 +72,18 @@ members: 67
 - [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
 - [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
+- [[load_paused_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[load_persisted_collaborators()]] - code - gateway/security/rbac_config.py
+- [[load_removed_collaborator_ids()]] - code - gateway/security/rbac_config.py
+- [[pause_collaborator()]] - code - gateway/security/rbac_config.py
+- [[persist_approved_collaborator()]] - code - gateway/security/rbac_config.py
 - [[project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[rbac_config.py]] - code - gateway/security/rbac_config.py
+- [[revoke_approved_collaborator()]] - code - gateway/security/rbac_config.py
 - [[teams()]] - code - gateway/tests/test_collaborator_responses.py
+- [[telegram_proxy.py]] - code - gateway/proxy/telegram_proxy.py
 - [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
+- [[unpause_collaborator()]] - code - gateway/security/rbac_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,18 +93,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_scanner_integration.py]]
-- 9 edges to [[_COMMUNITY_TestPathIsolationManager]]
-- 8 edges to [[_COMMUNITY_Enum]]
-- 5 edges to [[_COMMUNITY_Security Module Inventory]]
+- 17 edges to [[_COMMUNITY_TestPathIsolationManager]]
+- 15 edges to [[_COMMUNITY_scanner_integration.py]]
+- 14 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 8 edges to [[_COMMUNITY_AgentTarget]]
+- 5 edges to [[_COMMUNITY__make_cve()]]
+- 4 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_.mcp.json]]
+- 2 edges to [[_COMMUNITY_🟢 INFO (nice to have)]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_._run_and_read()]]
-- 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
 - 1 edge to [[_COMMUNITY_DifferentialPIIDetector]]
+- 1 edge to [[_COMMUNITY_RateLimiter]]
+- 1 edge to [[_COMMUNITY_Enum]]
+- 1 edge to [[_COMMUNITY_GitGuard]]
+- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
 
 ## Top bridge nodes
-- [[ProjectConfig]] - degree 15, connects to 3 communities
-- [[._send_owner_admin_notice()]] - degree 12, connects to 3 communities
-- [[TestConstantMessages]] - degree 8, connects to 2 communities
-- [[TestMutationFormatters]] - degree 8, connects to 2 communities
-- [[TestErrorFormatters]] - degree 8, connects to 2 communities
+- [[telegram_proxy.py]] - degree 30, connects to 13 communities
+- [[rbac_config.py]] - degree 23, connects to 6 communities
+- [[test_collaborator_responses.py]] - degree 23, connects to 2 communities
+- [[ProjectConfig]] - degree 17, connects to 2 communities
+- [[collaborator_responses.py]] - degree 15, connects to 2 communities

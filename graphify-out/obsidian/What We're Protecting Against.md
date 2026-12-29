@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "75 Security Modules"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/75_Security_Modules
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # What We're Protecting Against
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Threat Model]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/75_Security_Modules
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "gen.py"
+community: "lifespan.py"
 location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/lifespanpy
 ---
 
 # RBACConfig
@@ -31,4 +31,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[ToolTier_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

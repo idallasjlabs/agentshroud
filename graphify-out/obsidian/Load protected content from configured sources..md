@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_protection.py"
 type: "rationale"
-community: "migrate-cve-registry-ghsa.py"
+community: "MCPInspector"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/migrate-cve-registry-ghsapy
+  - community/MCPInspector
 ---
 
 # Load protected content from configured sources.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._load_protected_content()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy
+#graphify/rationale #graphify/EXTRACTED #community/MCPInspector

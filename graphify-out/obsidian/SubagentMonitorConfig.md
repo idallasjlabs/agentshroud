@@ -36,8 +36,11 @@ tags:
 - [[TestTrustInheritance]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[default_config()_4]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()_2]] - `calls` [EXTRACTED]
 - [[strict_config()_2]] - `calls` [EXTRACTED]
 - [[subagent_monitor.py]] - `contains` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_subagent_monitor.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Canvas_Skill

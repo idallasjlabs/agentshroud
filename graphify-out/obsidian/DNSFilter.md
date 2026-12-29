@@ -5,7 +5,7 @@ community: "Canvas Skill"
 location: "L75"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Canvas_Skill
 ---
 
@@ -43,7 +43,10 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[dns_filter()]] - `calls` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_filter()]] - `calls` [EXTRACTED]
 - [[strict_filter()]] - `calls` [EXTRACTED]
+- [[test_dns_filter.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

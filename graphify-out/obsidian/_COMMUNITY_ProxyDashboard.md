@@ -1,15 +1,21 @@
 ---
 type: community
-members: 150
+members: 168
 ---
 
 # ProxyDashboard
 
-**Members:** 150 nodes
+**Members:** 168 nodes
 
 ## Members
+- [[.__aenter__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aenter__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aexit__()_5]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aexit__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[.__del__()]] - code - gateway/security/resource_guard.py
 - [[.__init__()_127]] - code - gateway/security/resource_guard.py
+- [[.__init__()_195]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_196]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[._alert_high_usage()]] - code - gateway/security/resource_guard.py
 - [[._build_bridge()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[._check_system_resources()_1]] - code - gateway/security/resource_guard.py
@@ -18,6 +24,8 @@ members: 150
 - [[._monitor_resources()]] - code - gateway/security/resource_guard.py
 - [[._start_monitoring_task()]] - code - gateway/security/resource_guard.py
 - [[.add_alert_callback()_1]] - code - gateway/security/resource_guard.py
+- [[.aiter_bytes()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.aread()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[.block_credentials()_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[.check_cpu_limit()]] - code - gateway/security/resource_guard.py
 - [[.check_disk_write_limit()]] - code - gateway/security/resource_guard.py
@@ -33,6 +41,7 @@ members: 150
 - [[.start_request_tracking()]] - code - gateway/security/resource_guard.py
 - [[.stop()_11]] - code - gateway/security/resource_guard.py
 - [[.stop_monitoring()]] - code - gateway/security/resource_guard.py
+- [[.stream()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[.teardown_method()_5]] - code - gateway/tests/test_resource_guard.py
 - [[.test_bridge_registered_via_add_alert_callback_fires_through()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_brief_spike_below_debounce_does_not_alert()]] - code - gateway/tests/test_resource_guard.py
@@ -66,12 +75,14 @@ members: 150
 - [[.test_multiple_agents_isolated()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_non_spike_alert_dispatched_with_medium_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_passes_with_sufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
+- [[.test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
 - [[.test_register_blocks_over_limit()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_register_under_limit()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_rejects_insufficient_headroom()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_request_count_limiting()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_resource_guard_config()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_resource_guard_init()]] - code - gateway/tests/test_security_audit.py
+- [[.test_session_rate_limit()]] - code - gateway/tests/test_security_audit.py
 - [[.test_setup_resource_guard_returns_real_guard_with_default_limits()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_setup_with_custom_limits_overrides_defaults()]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[.test_spike_alert_dispatched_with_high_severity()]] - code - gateway/tests/test_resource_guard_wiring.py
@@ -79,6 +90,7 @@ members: 150
 - [[.test_start_request_tracking_survives_psutil_error()]] - code - gateway/tests/test_resource_guard_limits.py
 - [[.test_stop_cancels_monitor_task()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_stop_cancels_monitor_task_and_idempotent()]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[.test_subagent_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
 - [[.test_system_resource_monitoring_alerts_after_debounce()]] - code - gateway/tests/test_resource_guard.py
 - [[.test_usage_stats()]] - code - gateway/tests/test_security_audit.py
 - [[.test_window_expiry_resets_usage()]] - code - gateway/tests/test_resource_guard.py
@@ -103,6 +115,7 @@ members: 150
 - [[Get current usage statistics.]] - rationale - gateway/security/resource_guard.py
 - [[Get the global resource guard instance, creating it lazily on first call.]] - rationale - gateway/security/resource_guard.py
 - [[LLMProxy_2]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Large inputs shouldn't crash prompt guard.]] - rationale - gateway/tests/test_security_audit.py
 - [[Monitor and limit resource usage per agentrequest.]] - rationale - gateway/security/resource_guard.py
 - [[Pre-flight VRAM headroom check before dispatching a long-context local-model cal]] - rationale - gateway/security/resource_guard.py
 - [[Raised when a local-model call is rejected because estimated VRAM usage     woul]] - rationale - gateway/security/resource_guard.py
@@ -114,6 +127,7 @@ members: 150
 - [[ResourceUsage]] - code - gateway/security/resource_guard.py
 - [[Setup resource guard with custom limits.]] - rationale - gateway/security/resource_guard.py
 - [[Small context request passes VRAM headroom check.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[Start background monitoring task.]] - rationale - gateway/security/resource_guard.py
 - [[Start tracking resources for a specific agentrequest.]] - rationale - gateway/security/resource_guard.py
 - [[Stop background monitoring task cleanly.]] - rationale - gateway/security/resource_guard.py
@@ -122,6 +136,7 @@ members: 150
 - [[Test ResourceGuardConfig dataclass.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test handling of invalid resource types.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test request count per minute limiting.]] - rationale - gateway/tests/test_resource_guard.py
+- [[Test resource limits and DoS prevention.]] - rationale - gateway/tests/test_security_audit.py
 - [[Test temp file count limiting.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that different agents have isolated resource tracking.]] - rationale - gateway/tests/test_resource_guard.py
 - [[Test that resource usage over limits is blocked.]] - rationale - gateway/tests/test_resource_guard.py
@@ -135,6 +150,7 @@ members: 150
 - [[TestResourceGuardFailClosed]] - code - gateway/tests/test_round2_hardening.py
 - [[TestResourceGuardLifecycle]] - code - gateway/tests/test_resource_guard_wiring.py
 - [[TestResourceGuardWiring]] - code - gateway/tests/test_resource_guard_wiring.py
+- [[TestResourceProtection]] - code - gateway/tests/test_security_audit.py
 - [[TestTempFiles]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestUsageStatsAndTracking]] - code - gateway/tests/test_resource_guard_limits.py
 - [[TestVramHeadroom]] - code - gateway/tests/test_resource_guard_limits.py
@@ -145,6 +161,8 @@ members: 150
 - [[VRAMHeadroomError]] - code - gateway/security/resource_guard.py
 - [[Verify resource check methods return False (deny) on exception.]] - rationale - gateway/tests/test_round2_hardening.py
 - [[_FakeSanitizer_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeStreamClient]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeStreamResponse_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
 - [[check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
 - [[get_resource_guard()]] - code - gateway/security/resource_guard.py
 - [[guard()_3]] - code - gateway/tests/test_resource_guard_limits.py
@@ -167,22 +185,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_api.py]]
-- 10 edges to [[_COMMUNITY_Canvas Skill]]
-- 5 edges to [[_COMMUNITY_test_voice_gateway.py]]
-- 3 edges to [[_COMMUNITY_test_scorecard_scoring.py]]
-- 3 edges to [[_COMMUNITY_gh-issues — Auto-fix GitHub Issues with Parallel]]
-- 2 edges to [[_COMMUNITY_WebProxyConfig]]
+- 42 edges to [[_COMMUNITY_api.py]]
+- 13 edges to [[_COMMUNITY_Canvas Skill]]
+- 10 edges to [[_COMMUNITY_test_voice_gateway.py]]
+- 5 edges to [[_COMMUNITY_TestNewPatternsV080]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 4 edges to [[_COMMUNITY_WebProxyConfig]]
+- 4 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 3 edges to [[_COMMUNITY_xurl — Agent Skill Reference]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 2 edges to [[_COMMUNITY__make_token()]]
 - 2 edges to [[_COMMUNITY_.proxy_messages()]]
 - 1 edge to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_gen.py]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_TestEgressApprovalQueue]]
+- 1 edge to [[_COMMUNITY_ReportStore]]
+- 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
 - 1 edge to [[_COMMUNITY_._is_local_oom()]]
+- 1 edge to [[_COMMUNITY_gh-issues — Auto-fix GitHub Issues with Parallel]]
 
 ## Top bridge nodes
-- [[ResourceGuard]] - degree 87, connects to 4 communities
-- [[VRAMHeadroomError]] - degree 15, connects to 4 communities
-- [[ResourceLimits]] - degree 45, connects to 3 communities
-- [[TestResourceGuardFailClosed]] - degree 11, connects to 3 communities
-- [[_FakeSanitizer_1]] - degree 9, connects to 3 communities
+- [[TestResourceProtection]] - degree 43, connects to 13 communities
+- [[ResourceGuard]] - degree 95, connects to 8 communities
+- [[ResourceLimits]] - degree 51, connects to 6 communities
+- [[TestResourceGuardFailClosed]] - degree 11, connects to 4 communities
+- [[VRAMHeadroomError]] - degree 17, connects to 3 communities

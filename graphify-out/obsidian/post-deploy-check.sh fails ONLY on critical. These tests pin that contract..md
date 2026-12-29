@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_network_validator_gate.py"
 type: "rationale"
-community: "Validation Runner Specialist"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L64"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Validation_Runner_Specialist
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # post-deploy-check.sh fails ONLY on critical. These tests pin that contract.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestGateScope]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Validation_Runner_Specialist
+#graphify/rationale #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

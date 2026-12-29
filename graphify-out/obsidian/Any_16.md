@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/event_bus.py"
 type: "code"
-community: "gen.py"
+community: "hermes/skills/i-bs/README.md"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[.to_dict()]] - `references` [EXTRACTED]
 - [[make_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

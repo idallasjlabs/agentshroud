@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Kill Switch"
+community: "load_config()"
 location: "L1968"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Kill_Switch
+  - community/load_config
 ---
 
 # list_bots()
@@ -25,5 +25,6 @@ tags:
 - [[SCLCaller_1]] - `references` [EXTRACTED]
 - [[_app_state()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Kill_Switch
+#graphify/code #graphify/EXTRACTED #community/load_config

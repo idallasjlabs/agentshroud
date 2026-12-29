@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # TestOutputCanary
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 ## Members
 - [[10-digit real UID must still be written to JSONL and markdown.]] - rationale - gateway/tests/test_collaborator_tracker.py
@@ -19,7 +19,6 @@ members: 52
 - [[get_activity_summary returns a by_bot breakdown keyed by bot_id.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[get_activity_summary returns empty by_bot when no log file exists.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[log_file()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[process_webhook passes agent_id as bot_id to record_activity.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[record_activity with bot_id='hermes' stores bot_id in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[record_activity without bot_id stores bot_id=None in the entry.]] - rationale - gateway/tests/test_collaborator_tracker.py
 - [[test_collaborator_entry_has_is_owner_false()]] - code - gateway/tests/test_collaborator_tracker.py
@@ -58,7 +57,6 @@ members: 52
 - [[test_unknown_user_is_skipped()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[test_unknown_user_recorded_when_dynamic_tracking_enabled()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[test_username_is_normalized_for_log_safety()]] - code - gateway/tests/test_collaborator_tracker.py
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - code - gateway/tests/test_collaborator_tracker.py
 - [[tracker()]] - code - gateway/tests/test_collaborator_tracker.py
 
 ## Live Query (requires Dataview plugin)
@@ -69,11 +67,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_FileSandbox]]
+- 7 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_A2APolicyEngine]]
 
 ## Top bridge nodes
-- [[test_webhook_receiver_passes_agent_id_as_bot_id()]] - degree 3, connects to 1 community
+- [[test_collaborator_tracker.py]] - degree 40, connects to 2 communities
 - [[test_fixture_uid_writes_blocked()]] - degree 3, connects to 1 community
 - [[test_real_uid_writes_unblocked()]] - degree 3, connects to 1 community
 - [[test_test_user_prefix_blocked()]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L420"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # Format an approval message with hardening measures applied.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.format_hardened_message()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/KeyRotationManager

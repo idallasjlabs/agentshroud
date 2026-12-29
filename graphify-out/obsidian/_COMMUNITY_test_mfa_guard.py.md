@@ -69,8 +69,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 4 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
 
 ## Top bridge nodes
+- [[test_edge_obsidian_vault.py]] - degree 48, connects to 2 communities
 - [[FakeVault]] - degree 34, connects to 1 community
 - [[_assert_wrapped()]] - degree 5, connects to 1 community

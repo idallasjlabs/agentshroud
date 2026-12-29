@@ -58,12 +58,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Canvas Skill]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
 - 10 edges to [[_COMMUNITY_api.py]]
 - 1 edge to [[_COMMUNITY__t()]]
 
 ## Top bridge nodes
-- [[ConsentFramework]] - degree 25, connects to 1 community
+- [[ConsentFramework]] - degree 26, connects to 1 community
 - [[TestServerConfigValidation]] - degree 13, connects to 1 community
 - [[TestEnvironmentValidation]] - degree 10, connects to 1 community
 - [[TestWhitelistBlacklist]] - degree 9, connects to 1 community

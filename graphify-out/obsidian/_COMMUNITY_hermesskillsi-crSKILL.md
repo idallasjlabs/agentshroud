@@ -36,7 +36,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 3 edges to [[_COMMUNITY_KillSwitchMonitor]]
 
 ## Top bridge nodes
-- [[test_ledger.py]] - degree 10, connects to 1 community
+- [[test_ledger.py]] - degree 12, connects to 1 community

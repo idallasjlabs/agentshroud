@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "1.4 Implementation Plan"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/14_Implementation_Plan
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[._validate_network_definitions()]] - `references` [EXTRACTED]
 - [[.get_security_report()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/14_Implementation_Plan
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

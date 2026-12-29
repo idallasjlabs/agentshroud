@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_proxy.py"
 type: "rationale"
-community: "CollaboratorActivityTracker"
+community: "test_trust_manager.py"
 location: "L422"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CollaboratorActivityTracker
+  - community/test_trust_managerpy
 ---
 
 # Pipeline stub: inbound passes through; outbound behavior injectable.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_PassInboundPipeline]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CollaboratorActivityTracker
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

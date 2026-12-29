@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Implement gateway-level outbound information fil"
+community: "AgentShroud Color Palette"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/AgentShroud_Color_Palette
 ---
 
 # classify()
@@ -19,5 +19,6 @@ tags:
 - [[Map a runner exit code to a HostStatus.]] - `rationale_for` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[run_multi_host()]] - `calls` [EXTRACTED]
+- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Color_Palette

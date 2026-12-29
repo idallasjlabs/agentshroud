@@ -16,5 +16,6 @@ tags:
 - [[Convenience function to scan a repository.]] - `rationale_for` [EXTRACTED]
 - [[GitGuard]] - `references` [EXTRACTED]
 - [[git_guard.py]] - `contains` [EXTRACTED]
+- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

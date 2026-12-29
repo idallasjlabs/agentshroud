@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "_build_image_targets"
+community: "Mode A — Single task"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_build_image_targets
+  - community/Mode_A__Single_task
 ---
 
 # additionalProperties
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[limits]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_build_image_targets
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

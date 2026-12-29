@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # sunday-upgrade-apply.sh
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.test_10_x_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_169_254_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_192_168_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_decimal_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_hex_ip_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_192_168_blocked()]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_web_proxy.py
-- [[.test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_localhost_blocked()_1]] - code - gateway/tests/test_web_proxy.py
-- [[.test_public_ip_allowed()_1]] - code - gateway/tests/test_web_proxy.py
-- [[TestSSRFBlocking]] - code - gateway/tests/test_web_proxy.py
+- [[Context]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Daily Brief backfill — in progress, not complete]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Fixes (all verified live)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Fixes applied (liveruntime, working as of 0550 EDT)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[For dev  prod sync]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[INCIDENT-2026-10-16-conduit-and-stability]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[OpenClaw rebuild (makes the sandbox stopgap durable) — and what it dragged in]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Other state]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Root cause (proven with live calls, not inferred)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Second half (0600–0735 EDT) the real cause of no replies in Telegram]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Still open (unchanged)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Telegram token findings (corrections included)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[Unresolved — flagged, not fixed tonight]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
+- [[What requires a code change (deferred, needs review — NOT done tonight)]] - document - INCIDENT-2026-10-16-conduit-and-stability.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +30,3 @@ members: 12
 TABLE source_file, type FROM #community/sunday-upgrade-applysh
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_EgressPolicy]]
-- 1 edge to [[_COMMUNITY_WebProxy]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
-
-## Top bridge nodes
-- [[TestSSRFBlocking]] - degree 18, connects to 3 communities

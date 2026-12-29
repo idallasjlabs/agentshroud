@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # kaizen Skill (stub)
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Form payload timeout rewrites should also map to protected unavailable notice fo]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[_hermes_cron_ids_names()]] - code - docker/bots/hermes/init-config.sh
+- [[_seed_cron()]] - code - docker/bots/hermes/init-config.sh
+- [[_write_soul()]] - code - docker/bots/hermes/init-config.sh
+- [[init-config.sh]] - code - docker/bots/hermes/init-config.sh
+- [[init-config.sh script]] - code - docker/bots/hermes/init-config.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +20,3 @@ members: 2
 TABLE source_file, type FROM #community/kaizen_Skill_stub
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_asyncio]]
-- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
-- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
-
-## Top bridge nodes
-- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - degree 4, connects to 3 communities

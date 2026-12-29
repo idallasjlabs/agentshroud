@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[esp_err.h_1]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/esp_err.h
+- [[__init__.py_5]] - code - gateway/inbound_edge/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,52 +1,45 @@
 ---
 type: community
-members: 39
+members: 32
 ---
 
 # system-requirements.md
 
-**Members:** 39 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[1. Clone]] - document - README.md
-- [[2. Store credentials]] - document - README.md
-- [[3. Start the stack]] - document - README.md
-- [[4. Verify]] - document - README.md
-- [[5. (Optional) Voice Terminal — ESP32-S3-BOX-3]] - document - README.md
-- [[75 Security Modules]] - document - README.md
-- [[Acknowledgments]] - document - README.md
-- [[Agent Containment]] - document - README.md
-- [[AgentShroud vs Unprotected Agent]] - document - README.md
-- [[Architecture]] - document - README.md
-- [[Content & Context Guards]] - document - README.md
-- [[Control Centers]] - document - README.md
-- [[Core Objectives]] - document - README.md
-- [[Core Security Pipeline]] - document - README.md
-- [[Development]] - document - README.md
-- [[Development Resources]] - document - README.md
-- [[Documentation]] - document - README.md
-- [[Example Configurations]] - document - README.md
-- [[Infrastructure & Monitoring]] - document - README.md
-- [[Media]] - document - README.md
-- [[Prerequisites]] - document - README.md
-- [[Proxy & Network Layer]] - document - README.md
-- [[Quick Start]] - document - README.md
-- [[Quickstart]] - document - README.md
-- [[README_2]] - document - README.md
-- [[Supporting Infrastructure]] - document - README.md
-- [[Technical Documentation]] - document - README.md
-- [[Terminal Control Center]] - document - README.md
-- [[Web Control Center]] - document - README.md
-- [[What's New — Local agents, hosted agents, or both the Inbound MCP Edge (in pilot, SCRUM-198)]] - document - README.md
-- [[What's New — v1.2.2 (June 2026)]] - document - README.md
-- [[What's New — v1.3.0 Reliability (July 2026)]] - document - README.md
-- [[Who It's For]] - document - README.md
-- [[Why AgentShroud]] - document - README.md
-- [[`asb` reference]] - document - README.md
-- [[v1.0.0 Fortress foundations (March 2026)]] - document - README.md
-- [[v1.1.x Hermes (May–June 2026)]] - document - README.md
-- [[v1.2.0 Voice (June 2026)]] - document - README.md
-- [[v1.2.1 (2026-06-27) — Quality sweep]] - document - README.md
+- [[.test_active_group_appears_first()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_append_to_user_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_clean_text_not_flagged()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_collaborator_gets_filtered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_api_key_pattern()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_bearer_token()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_detects_private_section_header()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_group_memory_empty_initially()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_get_user_memory_returns_string()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_multiple_appends_accumulate()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_gets_unfiltered_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_owner_sees_all_groups()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_content_redacts_api_key()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_strip_private_section()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_excludes_non_matching_project_scoped_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_includes_local_only_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_topic_scoped_returns_matching_group()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_unknown_user_sees_only_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_does_not_see_other_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_memory_isolated_between_users()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_own_private_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[.test_user_sees_their_group_memory()]] - code - gateway/tests/test_shared_memory.py
+- [[TestGroupMemoryReadWrite]] - code - gateway/tests/test_shared_memory.py
+- [[TestMergedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestPrivateContentDetection]] - code - gateway/tests/test_shared_memory.py
+- [[TestTopicScopedMemory]] - code - gateway/tests/test_shared_memory.py
+- [[TestUserPrivateMemory]] - code - gateway/tests/test_shared_memory.py
+- [[session_mgr()]] - code - gateway/tests/test_shared_memory.py
+- [[smm()_1]] - code - gateway/tests/test_shared_memory.py
+- [[test_shared_memory.py]] - code - gateway/tests/test_shared_memory.py
+- [[tmp_workspace()_2]] - code - gateway/tests/test_shared_memory.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,3 +47,15 @@ members: 39
 TABLE source_file, type FROM #community/system-requirementsmd
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 13 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 7 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 7 edges to [[_COMMUNITY_CronStateMonitor]]
+
+## Top bridge nodes
+- [[test_shared_memory.py]] - degree 13, connects to 3 communities
+- [[TestPrivateContentDetection]] - degree 13, connects to 3 communities
+- [[TestMergedMemory]] - degree 11, connects to 3 communities
+- [[TestGroupMemoryReadWrite]] - degree 8, connects to 3 communities
+- [[TestUserPrivateMemory]] - degree 8, connects to 3 communities

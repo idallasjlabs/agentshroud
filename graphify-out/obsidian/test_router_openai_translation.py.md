@@ -12,6 +12,10 @@ tags:
 # test_router_openai_translation.py
 
 ## Connections
+- [[AgentTarget]] - `imports` [EXTRACTED]
+- [[ForwardError]] - `imports` [EXTRACTED]
+- [[MultiAgentRouter]] - `imports` [EXTRACTED]
+- [[RouterConfig]] - `imports` [EXTRACTED]
 - [[_mock_response()]] - `contains` [EXTRACTED]
 - [[router()_2]] - `contains` [EXTRACTED]
 - [[test_generic_target_returns_json_as_is()]] - `contains` [EXTRACTED]

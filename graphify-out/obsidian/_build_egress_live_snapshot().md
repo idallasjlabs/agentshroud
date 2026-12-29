@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "check_command()"
+community: "test_e2e.py"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_command
+  - community/test_e2epy
 ---
 
 # _build_egress_live_snapshot()
@@ -18,7 +18,9 @@ tags:
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[dashboard_stats()]] - `calls` [EXTRACTED]
 - [[egress_websocket()]] - `calls` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_report()]] - `calls` [EXTRACTED]
 - [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - `calls` [EXTRACTED]
+- [[test_dashboard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/check_command
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Blue Team Security Assessment — AgentShroud v0.8
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.test_auto_detect_priority()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_apple()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_docker()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_explicit_podman()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_invalid_runtime()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_no_runtime_available()]] - code - gateway/tests/test_runtime_engines.py
-- [[ContainerEngine]] - code - gateway/runtime/__init__.py
-- [[Return an appropriate container engine instance.      Args         preference]] - rationale - gateway/runtime/__init__.py
-- [[TestGetEngine]] - code - gateway/tests/test_runtime_engines.py
-- [[get_engine()]] - code - gateway/runtime/__init__.py
+- [[.setup_method()_33]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_mapped_ipv6_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv4_private()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_loopback()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_ipv6_ula()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_link_local()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_block_localhost_variants()]] - code - gateway/tests/test_security_hardening.py
+- [[TestEgressSSRF]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for SSRF protection in egress filter.]] - rationale - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +28,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_ServiceManager]]
-- 2 edges to [[_COMMUNITY_PodmanEngine]]
-- 2 edges to [[_COMMUNITY_MCPAuditTrail]]
-- 2 edges to [[_COMMUNITY_run_test()]]
-- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_UserSession]]
-- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
-- 1 edge to [[_COMMUNITY_GSDE&G Skills Reference Guide]]
-- 1 edge to [[_COMMUNITY_PermissionLevel]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 3 edges to [[_COMMUNITY_chatbotmain.py]]
+- 3 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 2 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 2 edges to [[_COMMUNITY_PipelineAction]]
+- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 
 ## Top bridge nodes
-- [[TestGetEngine]] - degree 12, connects to 5 communities
-- [[get_engine()]] - degree 13, connects to 4 communities
-- [[ContainerEngine]] - degree 5, connects to 4 communities
+- [[TestEgressSSRF]] - degree 28, connects to 12 communities
+- [[.setup_method()_33]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/activate-lockdown.sh"
 type: "code"
-community: "ADR-003: Two-Network Container Isolation"
+community: "Socrates — Dialogue Architect"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ADR-003_Two-Network_Container_Isolation
+  - community/Socrates__Dialogue_Architect
 ---
 
 # activate-lockdown.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[activate-lockdown.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation
+#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

@@ -1,22 +1,17 @@
 ---
-source_file: "gateway/security/module_stats.py"
-type: "code"
-community: "forward.py"
-location: "L29"
+source_file: "docs/adr/ADR-001-proxy-layer-inversion.md"
+type: "document"
+community: ".test_collaborator_incremental_exfil_request_is_"
+location: "L8"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/forwardpy
+  - community/test_collaborator_incremental_exfil_request_is_
 ---
 
 # Decision
 
 ## Connections
-- [[.record()_2]] - `references` [EXTRACTED]
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[TestEgressWiringEndToEnd]] - `uses` [INFERRED]
-- [[TestEnforcementWiring]] - `uses` [INFERRED]
-- [[module_stats.py]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
+- [[ADR-001 Proxy-layer inversion model]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/forwardpy
+#graphify/document #graphify/EXTRACTED #community/test_collaborator_incremental_exfil_request_is_

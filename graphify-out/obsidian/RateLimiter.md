@@ -50,10 +50,14 @@ tags:
 - [[TestStrangerRateLimit]] - `uses` [INFERRED]
 - [[_OutboundScan]] - `uses` [INFERRED]
 - [[auth.py]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_auth.py]] - `imports` [EXTRACTED]
 - [[test_rate_limiter()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_allows_requests()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_blocks_excess_requests()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_separate_clients()]] - `calls` [EXTRACTED]
 - [[test_rate_limiter_window_cleanup()]] - `calls` [EXTRACTED]
+- [[test_security.py]] - `imports` [EXTRACTED]
+- [[test_telegram_proxy_inbound.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_dashboardpy

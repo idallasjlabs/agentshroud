@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/patch-slack-sdk.sh"
 type: "code"
-community: "forwarder.py"
+community: "DeniedRequest"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/forwarderpy
+  - community/DeniedRequest
 ---
 
 # patch-slack-sdk.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[patch-slack-sdk.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/forwarderpy
+#graphify/code #graphify/EXTRACTED #community/DeniedRequest

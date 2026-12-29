@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "_sync()"
+community: "Skill: UX Expert (UX)"
 location: "L429"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sync
+  - community/Skill_UX_Expert_UX
 ---
 
 # TestRuntimeConfig
@@ -25,4 +25,4 @@ tags:
 - [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sync
+#graphify/code #graphify/EXTRACTED #community/Skill_UX_Expert_UX

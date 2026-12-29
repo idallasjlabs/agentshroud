@@ -16,8 +16,8 @@ tags:
 - [[3. Remaining Work — Prioritized by Value_3]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps_3]] - `contains` [EXTRACTED]
 - [[5. Merge Readiness Assessment]] - `contains` [EXTRACTED]
-- [[Conclusion_2]] - `contains` [EXTRACTED]
-- [[Executive Summary_3]] - `contains` [EXTRACTED]
+- [[Conclusion_1]] - `contains` [EXTRACTED]
+- [[Executive Summary_2]] - `contains` [EXTRACTED]
 - [[Recommendation_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Audit_Ledger_SHA-256_hash_only

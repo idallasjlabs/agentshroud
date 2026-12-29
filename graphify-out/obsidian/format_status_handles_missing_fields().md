@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "TestEgressTargetExtraction"
+community: "TestAuth"
 location: "L1216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTargetExtraction
+  - community/TestAuth
 ---
 
 # format_status_handles_missing_fields()
@@ -15,4 +15,4 @@ tags:
 - [[format_status()]] - `calls` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction
+#graphify/code #graphify/EXTRACTED #community/TestAuth

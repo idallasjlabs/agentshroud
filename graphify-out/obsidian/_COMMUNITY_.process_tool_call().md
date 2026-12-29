@@ -1,13 +1,14 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # .process_tool_call()
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
+- [[AgentShroud Branded Report Template]] - code - docker/config/openclaw/cron/templates/report-template.html
 - [[AgentShroud Weekly Summary (Hermes Prompt)]] - document - docker/config/hermes/cron/prompts/agentshroud-weekly-summary.txt
 - [[Brand colors reference]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
 - [[Canonical storage]] - document - docker/config/openclaw/cron/templates/html-report-instructions.md
@@ -42,3 +43,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Report Delivery Format Instructions]] - degree 14, connects to 1 community
+- [[AgentShroud Branded Report Template]] - degree 2, connects to 1 community

@@ -1,13 +1,15 @@
 ---
 type: community
-members: 39
+members: 41
 ---
 
 # asyncio
 
-**Members:** 39 nodes
+**Members:** 41 nodes
 
 ## Members
+- [[.github_versions()_1]] - code - scripts/discover_upstream_versions.py
+- [[.hub_tags()_1]] - code - scripts/discover_upstream_versions.py
 - [[All published versions of an npm package (via the npm CLI).]] - rationale - scripts/discover_upstream_versions.py
 - [[Any_84]] - code - scripts/discover_upstream_versions.py
 - [[Apply each BEHIND row and commit it on its own (pathspec-scoped), so a     bump]] - rationale - scripts/discover_upstream_versions.py
@@ -24,12 +26,12 @@ members: 39
 - [[_apply_row()]] - code - scripts/discover_upstream_versions.py
 - [[_arg_rows()]] - code - scripts/discover_upstream_versions.py
 - [[_conduit_row()]] - code - scripts/discover_upstream_versions.py
-- [[_digest_for_tag()]] - code - scripts/discover_upstream_versions.py
 - [[_edit()]] - code - scripts/discover_upstream_versions.py
 - [[_image_rows()]] - code - scripts/discover_upstream_versions.py
 - [[_numeric()]] - code - scripts/discover_upstream_versions.py
 - [[_pin_files()]] - code - scripts/discover_upstream_versions.py
 - [[_read_env()_1]] - code - scripts/discover_upstream_versions.py
+- [[_report_rows()]] - code - scripts/discover_upstream_versions.py
 - [[_row()]] - code - scripts/discover_upstream_versions.py
 - [[_tag_pattern()]] - code - scripts/discover_upstream_versions.py
 - [[_vkey()]] - code - scripts/discover_upstream_versions.py
@@ -56,9 +58,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_vTaskDelay()]]
-- 5 edges to [[_COMMUNITY_Shutdown & Recovery]]
-- 5 edges to [[_COMMUNITY_Pre-Purge Secret Rotation Checklist]]
+- 13 edges to [[_COMMUNITY_vTaskDelay()]]
+- 6 edges to [[_COMMUNITY_Shutdown & Recovery]]
+- 6 edges to [[_COMMUNITY_Pre-Purge Secret Rotation Checklist]]
 - 3 edges to [[_COMMUNITY_test_security_toolchain.py]]
 - 2 edges to [[_COMMUNITY_Community 1602]]
 - 2 edges to [[_COMMUNITY_Phase 2 Development Tools]]
@@ -69,4 +71,4 @@ SORT file.name ASC
 - [[Any_84]] - degree 19, connects to 3 communities
 - [[_wazuh_row()]] - degree 13, connects to 3 communities
 - [[run_inventory()]] - degree 11, connects to 2 communities
-- [[_arg_rows()]] - degree 10, connects to 2 communities
+- [[_report_rows()]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Canvas Skill"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L49"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Canvas_Skill
+  - graphify/EXTRACTED
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # NetworkValidator
@@ -57,7 +57,13 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[Validate container network isolation and security.]] - `rationale_for` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
+- [[test_network_validator.py]] - `imports` [EXTRACTED]
+- [[test_network_validator_gate.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
 - [[validate_network_security()]] - `references` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

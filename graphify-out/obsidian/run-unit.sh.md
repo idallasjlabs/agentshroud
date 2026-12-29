@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/run-unit.sh"
 type: "code"
-community: ".agents/skills/i-icloud/scripts/calendar.js"
+community: "log_sanitizer.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agents/skills/i-icloud/scripts/calendarjs
+  - community/log_sanitizerpy
 ---
 
 # run-unit.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run-unit.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agents/skills/i-icloud/scripts/calendarjs
+#graphify/code #graphify/EXTRACTED #community/log_sanitizerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "TrustManager"
+community: "SOCWebSocketHandler"
 location: "L170"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SOCWebSocketHandler
 ---
 
 # Check if user is the owner (any platform).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_owner()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

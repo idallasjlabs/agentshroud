@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L326"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # Relative paths should be resolved properly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_relative_path_resolution()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

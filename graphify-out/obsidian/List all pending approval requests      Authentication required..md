@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/approval.py"
 type: "rationale"
-community: ".agents/skills/i-tw/SKILL.md"
+community: "SecurityConfig"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/agents/skills/i-tw/SKILLmd
+  - community/SecurityConfig
 ---
 
 # List all pending approval requests      Authentication required.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[list_pending_approvals()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/agents/skills/i-tw/SKILLmd
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

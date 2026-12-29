@@ -1,12 +1,12 @@
 ---
-source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
+source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
 type: "document"
-community: "Technical Specification"
-location: "L78"
+community: "init-openclaw-config.sh"
+location: "L62"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Technical_Specification
+  - community/init-openclaw-configsh
 ---
 
 # Mitigation Strategies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Consequences_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Technical_Specification
+#graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
 type: "document"
-community: "TestParseModeStrippedAfterPIIRedaction"
-location: "L73"
+community: "Error Index"
+location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestParseModeStrippedAfterPIIRedaction
+  - community/Error_Index
 ---
 
 # Related
 
 ## Connections
-- [[compose_generator.py_2]] - `contains` [EXTRACTED]
+- [[config.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction
+#graphify/document #graphify/EXTRACTED #community/Error_Index

@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "drift_detector.py"
+community: "TestAuth"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/drift_detectorpy
+  - community/TestAuth
 ---
 
 # OutputFormat
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Cli]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/drift_detectorpy
+#graphify/code #graphify/EXTRACTED #community/TestAuth

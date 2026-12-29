@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_e2e_sdk.py"
 type: "code"
-community: "A2APolicyEngine"
+community: "_t()"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/_t
 ---
 
 # _client()
@@ -17,4 +17,4 @@ tags:
 - [[test_full_oauth_and_tool_calls_with_sdk_client()]] - `calls` [EXTRACTED]
 - [[test_registration_refused_without_enrollment_window()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/code #graphify/EXTRACTED #community/_t

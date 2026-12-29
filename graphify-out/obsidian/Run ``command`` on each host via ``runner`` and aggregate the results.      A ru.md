@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "TestCollaboratorPersistence"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/TestCollaboratorPersistence
 ---
 
 # Run ``command`` on each host via ``runner`` and aggregate the results.      A ru
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_multi_host()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPersistence

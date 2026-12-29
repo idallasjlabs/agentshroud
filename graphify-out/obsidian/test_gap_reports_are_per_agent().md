@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "TestInspectorEdgeCases"
+community: "ToolResultSanitizer"
 location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestInspectorEdgeCases
+  - community/ToolResultSanitizer
 ---
 
 # test_gap_reports_are_per_agent()
@@ -16,4 +16,4 @@ tags:
 - [[_load_triage_module()]] - `calls` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestInspectorEdgeCases
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "rationale"
-community: "PHASE 4: CLEANUP & v0.4.0 RELEASE"
+community: "ProgressiveLockdown"
 location: "L1055"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PHASE_4_CLEANUP__v040_RELEASE
+  - community/ProgressiveLockdown
 ---
 
 # Forward POST /v1/images/generations to the local FLUX server.          Returns `
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.proxy_image_generation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PHASE_4_CLEANUP__v040_RELEASE
+#graphify/rationale #graphify/EXTRACTED #community/ProgressiveLockdown

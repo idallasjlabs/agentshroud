@@ -13,5 +13,6 @@ tags:
 
 ## Connections
 - [[UpdateReplayBuffer]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_scanner_integrationpy

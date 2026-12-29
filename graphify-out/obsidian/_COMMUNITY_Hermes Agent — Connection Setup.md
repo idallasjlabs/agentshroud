@@ -18,7 +18,7 @@ members: 13
 - [[FAQ]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Recommended Configuration (All 4 Options Combined)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Security Requirement]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
-- [[Summary_16]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
+- [[Summary_15]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[✅ What SHOULD Happen]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[❌ What Should NOT Happen (Blocked)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 

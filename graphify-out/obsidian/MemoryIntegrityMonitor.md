@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "code"
-community: "Canvas Skill"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # MemoryIntegrityMonitor
@@ -45,6 +45,9 @@ tags:
 - [[TestMemorySecurityIntegration]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[memory_integrity.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_memory_lifecycle.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

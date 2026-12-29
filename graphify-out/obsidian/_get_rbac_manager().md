@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # _get_rbac_manager()
@@ -18,5 +18,6 @@ tags:
 - [[RBACManager_2]] - `references` [EXTRACTED]
 - [[_resolve_caller()]] - `calls` [EXTRACTED]
 - [[auth.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_realtime_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TrustManager
+#graphify/code #graphify/EXTRACTED #community/lifespanpy

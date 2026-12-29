@@ -18,6 +18,7 @@ tags:
 - [[get_logs()_1]] - `calls` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_bot_service_names_uses_resolved_container_name()]] - `calls` [EXTRACTED]
+- [[test_config.py]] - `imports` [EXTRACTED]
 - [[ws_logs()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ServiceManager

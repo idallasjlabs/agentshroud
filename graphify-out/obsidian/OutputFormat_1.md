@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "TestEgressTargetExtraction"
+community: "TestAuth"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTargetExtraction
+  - community/TestAuth
 ---
 
 # OutputFormat
@@ -16,4 +16,4 @@ tags:
 - [[print_output()]] - `references` [EXTRACTED]
 - [[render_output_lines()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction
+#graphify/code #graphify/EXTRACTED #community/TestAuth

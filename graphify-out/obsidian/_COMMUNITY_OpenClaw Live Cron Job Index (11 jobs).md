@@ -54,8 +54,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
 
 ## Top bridge nodes
 - [[TestMultilingualInjection]] - degree 20, connects to 1 community
 - [[.setup_method()_15]] - degree 3, connects to 1 community
+- [[test_multilingual_injection.py]] - degree 2, connects to 1 community

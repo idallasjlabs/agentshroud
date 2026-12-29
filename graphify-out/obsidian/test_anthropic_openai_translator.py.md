@@ -13,6 +13,8 @@ tags:
 
 ## Connections
 - [[_collect_sse()]] - `contains` [EXTRACTED]
+- [[anthropic_to_openai_request()]] - `imports` [EXTRACTED]
+- [[openai_to_anthropic_response()]] - `imports` [EXTRACTED]
 - [[test_sse_translator_basic_text_stream()]] - `contains` [EXTRACTED]
 - [[test_sse_translator_empty_stream_emits_full_sequence()]] - `contains` [EXTRACTED]
 - [[test_sse_translator_model_preserved_in_message_start()]] - `contains` [EXTRACTED]
@@ -34,5 +36,6 @@ tags:
 - [[test_translator_tool_calls_to_tool_use()]] - `contains` [EXTRACTED]
 - [[test_translator_tool_result_becomes_tool_role_message()]] - `contains` [EXTRACTED]
 - [[test_translator_tool_use_blocks()]] - `contains` [EXTRACTED]
+- [[translate_openai_sse_to_anthropic()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

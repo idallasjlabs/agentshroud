@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy.py"
 type: "code"
-community: "SECTION 7: FILING CHECKLIST"
+community: "test_soc_bots.py"
 location: "L1117"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SECTION_7_FILING_CHECKLIST
+  - community/test_soc_botspy
 ---
 
 # TestInspectorEdgeCases
@@ -34,4 +34,4 @@ tags:
 - [[ThreatLevel]] - `uses` [INFERRED]
 - [[test_mcp_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SECTION_7_FILING_CHECKLIST
+#graphify/code #graphify/INFERRED #community/test_soc_botspy

@@ -18,5 +18,6 @@ tags:
 - [[.test_scan_response_no_block_when_block_disabled()]] - `calls` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
+- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MCPInspector

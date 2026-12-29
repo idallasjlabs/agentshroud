@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/oauth_service.py"
 type: "rationale"
-community: "A2APolicyEngine"
+community: "_t()"
 location: "L51"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2APolicyEngine
+  - community/_t
 ---
 
 # Maps onto an RFC 6749 / 7591 error code at the HTTP layer.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OAuthFailure]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine
+#graphify/rationale #graphify/EXTRACTED #community/_t

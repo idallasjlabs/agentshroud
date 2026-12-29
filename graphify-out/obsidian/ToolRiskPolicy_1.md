@@ -42,7 +42,10 @@ tags:
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
 - [[WebSocket]] - `uses` [INFERRED]
 - [[_HangingWebSocket_1]] - `uses` [INFERRED]
+- [[approvals.py]] - `imports` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
+- [[enhanced_queue.py]] - `imports` [EXTRACTED]
+- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[tool_risk_config()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/TestProcScans

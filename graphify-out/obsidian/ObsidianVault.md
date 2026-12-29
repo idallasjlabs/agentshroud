@@ -61,6 +61,9 @@ tags:
 - [[VendorProfile_3]] - `uses` [INFERRED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
+- [[test_edge_fuzz.py]] - `imports` [EXTRACTED]
+- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 - [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

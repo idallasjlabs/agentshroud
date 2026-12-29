@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "GroupRoleResolver"
+community: "test_apply_patches.js"
 location: "L738"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GroupRoleResolver
+  - community/test_apply_patchesjs
 ---
 
 # Raw model capability errors should be rewritten to actionable guidance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_ollama_tools_unsupported_error_is_sanitized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver
+#graphify/rationale #graphify/EXTRACTED #community/test_apply_patchesjs

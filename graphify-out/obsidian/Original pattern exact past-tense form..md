@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "_make_tm()"
 location: "L529"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/_make_tm
 ---
 
 # Original pattern: exact past-tense form.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_exact_past_tense()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/_make_tm

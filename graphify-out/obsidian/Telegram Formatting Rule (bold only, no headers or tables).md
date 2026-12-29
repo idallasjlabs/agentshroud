@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/agentshroud-daily-check-in.txt"
 type: "rationale"
-community: "TestSpawnAuthorization"
+community: "Skill: UI Expert (UI)"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestSpawnAuthorization
+  - community/Skill_UI_Expert_UI
 ---
 
 # Telegram Formatting Rule (bold only, no headers or tables)
@@ -18,4 +18,4 @@ tags:
 - [[Prompt Weekly Hermes Stability Report]] - `implements` [EXTRACTED]
 - [[Prompt Weekly Kaizen Review]] - `implements` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestSpawnAuthorization
+#graphify/rationale #graphify/EXTRACTED #community/Skill_UI_Expert_UI

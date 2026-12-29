@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[audio.h_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/audio.h
+- [[__init__.py_1]] - code - gateway/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

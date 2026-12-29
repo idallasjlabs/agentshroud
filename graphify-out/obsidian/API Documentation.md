@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Current Status_1]] - `contains` [EXTRACTED]
 - [[Planned Documents]] - `contains` [EXTRACTED]
-- [[README_8]] - `contains` [EXTRACTED]
+- [[README_7]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Obsidian_Vault_Export_opt-in_--obsidian

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gemini_via_openai_path.py"
 type: "rationale"
-community: "health_report.py"
+community: "WebProxyConfig"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/health_reportpy
+  - community/WebProxyConfig
 ---
 
 # The combined path: /v1/chat/completions with model=gemini-* must end     up POST
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_proxy_rewrites_gemini_via_openai_path()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/health_reportpy
+#graphify/rationale #graphify/EXTRACTED #community/WebProxyConfig

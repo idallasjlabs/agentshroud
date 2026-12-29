@@ -77,6 +77,11 @@ tags:
 - [[enforcer()]] - `calls` [EXTRACTED]
 - [[enforcer()_3]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_group_rbac.py]] - `imports` [EXTRACTED]
+- [[test_module_stats.py]] - `imports` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
+- [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

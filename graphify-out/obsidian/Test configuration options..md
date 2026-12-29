@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_trust_manager.py"
 type: "rationale"
-community: "test_soc_router_coverage.py"
+community: "test_agent_cve_registry.py"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_soc_router_coveragepy
+  - community/test_agent_cve_registrypy
 ---
 
 # Test configuration options.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestConfig]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy
+#graphify/rationale #graphify/EXTRACTED #community/test_agent_cve_registrypy

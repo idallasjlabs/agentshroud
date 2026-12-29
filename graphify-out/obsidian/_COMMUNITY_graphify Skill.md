@@ -39,10 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_KeyVault]]
+- 11 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 10 edges to [[_COMMUNITY_asyncio]]
 - 10 edges to [[_COMMUNITY_SlackAPIProxy]]
-- 1 edge to [[_COMMUNITY_voice_task]]
+- 1 edge to [[_COMMUNITY_test_dashboard.py]]
 
 ## Top bridge nodes
 - [[.test_multipart_pipeline_block_non_owner()]] - degree 6, connects to 4 communities

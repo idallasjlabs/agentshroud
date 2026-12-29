@@ -17,6 +17,7 @@ tags:
 - [[Result from XML leak filtering.]] - `rationale_for` [EXTRACTED]
 - [[TestCommandInjectionScan]] - `uses` [INFERRED]
 - [[TestXMLLeakFilter]] - `uses` [INFERRED]
+- [[test_xml_leak_filter.py]] - `imports` [EXTRACTED]
 - [[xml_leak_filter.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

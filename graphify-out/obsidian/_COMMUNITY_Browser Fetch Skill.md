@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[__init__.py]] - code - chatbot/__init__.py
+- [[audio.h_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/audio.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -24,7 +24,7 @@ members: 24
 - [[Middleware (applied to all requests, outermost first)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Overview_17]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[POST forward — 5-Step Security Pipeline]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
-- [[Related_9]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
+- [[Related_8]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[SOC Router — `gatewaysocrouter.py` (prefix `socv1`)]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Security Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md
 - [[Static Mounts]] - document - docs/vault/02 - Modules/Gateway Core/main.py.md

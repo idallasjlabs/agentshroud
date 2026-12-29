@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "TestRunningImageResolution"
+community: "Path"
 location: "L363"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestRunningImageResolution
+  - community/Path
 ---
 
 # Return configured admin-private data redaction patterns.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_private_data_patterns()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestRunningImageResolution
+#graphify/rationale #graphify/EXTRACTED #community/Path

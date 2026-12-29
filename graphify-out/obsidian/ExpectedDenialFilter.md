@@ -22,5 +22,6 @@ tags:
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

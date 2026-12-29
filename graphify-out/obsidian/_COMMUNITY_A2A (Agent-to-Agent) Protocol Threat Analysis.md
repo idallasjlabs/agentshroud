@@ -25,3 +25,9 @@ members: 10
 TABLE source_file, type FROM #community/A2A_Agent-to-Agent_Protocol_Threat_Analysis
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+
+## Top bridge nodes
+- [[test_llm_proxy_thinking_suppression.py]] - degree 10, connects to 1 community

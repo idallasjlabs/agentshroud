@@ -12,9 +12,12 @@ tags:
 # test_file_sandbox_message_gate.py
 
 ## Connections
+- [[MiddlewareManager]] - `imports` [EXTRACTED]
+- [[MiddlewareResult]] - `imports` [EXTRACTED]
 - [[TestFileSandboxSkippedForPlainMessages]] - `contains` [EXTRACTED]
 - [[TestIsToolCallRequest]] - `contains` [EXTRACTED]
 - [[TestOwnerBypassContentPatternChecks]] - `contains` [EXTRACTED]
+- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[_plain_msg()]] - `contains` [EXTRACTED]
 - [[_tool_call_msg()]] - `contains` [EXTRACTED]
 - [[_tool_result_msg()]] - `contains` [EXTRACTED]

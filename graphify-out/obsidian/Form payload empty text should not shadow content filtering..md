@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "VII. v0.8.0 Remediation"
+community: "GroupRoleResolver"
 location: "L1175"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/VII_v080_Remediation
+  - community/GroupRoleResolver
 ---
 
 # Form payload empty text should not shadow content filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_form_empty_text_with_content_payload_is_normalized()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/VII_v080_Remediation
+#graphify/rationale #graphify/EXTRACTED #community/GroupRoleResolver

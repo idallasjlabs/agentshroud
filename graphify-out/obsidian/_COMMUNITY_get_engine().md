@@ -18,7 +18,7 @@ members: 12
 - [[Negative Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
 - [[Policy Table]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
 - [[Positive Consequences_7]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
-- [[Related_5]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
+- [[Related_2]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
 - [[Status_8]] - document - docs/architecture/adr/ADR-009-enforce-by-default.md
 
 ## Live Query (requires Dataview plugin)

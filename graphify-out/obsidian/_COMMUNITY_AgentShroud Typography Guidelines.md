@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # AgentShroud Typography Guidelines
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Color Profiles]] - document - branding/guidelines/brand-guidelines.md
-- [[File Formats & Deliverables]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Files_2]] - document - branding/guidelines/brand-guidelines.md
+- [[sunday-upgrade-report.sh]] - code - scripts/hermes-cron/sunday-upgrade-report.sh
+- [[sunday-upgrade-report.sh script]] - code - scripts/hermes-cron/sunday-upgrade-report.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/AgentShroud_Typography_Guidelines
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect (SKILL)]]
-
-## Top bridge nodes
-- [[File Formats & Deliverables]] - degree 3, connects to 1 community

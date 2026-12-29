@@ -18,6 +18,7 @@ tags:
 - [[test_cosign_not_found()]] - `calls` [EXTRACTED]
 - [[test_cosign_success()]] - `calls` [EXTRACTED]
 - [[test_cosign_timeout()]] - `calls` [EXTRACTED]
+- [[test_image_verifier.py]] - `imports` [EXTRACTED]
 - [[verify_images()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Falco_Detection_Rules

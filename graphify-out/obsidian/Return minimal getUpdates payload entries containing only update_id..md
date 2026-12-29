@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "TestCheckCommandExecution"
+community: "DifferentialPIIDetector"
 location: "L3273"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestCheckCommandExecution
+  - community/DifferentialPIIDetector
 ---
 
 # Return minimal getUpdates payload entries containing only update_id.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._build_ack_only_updates()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestCheckCommandExecution
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

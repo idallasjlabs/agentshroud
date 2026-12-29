@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # FileSandbox in enforce mode with strict separation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[enforce_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

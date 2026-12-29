@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "egress_monitor.py"
+community: "DNSBlocklist"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/egress_monitorpy
+  - community/DNSBlocklist
 ---
 
 # TestAccessControl
@@ -22,4 +22,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/egress_monitorpy
+#graphify/code #graphify/EXTRACTED #community/DNSBlocklist

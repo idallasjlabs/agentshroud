@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: ".proxy_messages()"
+community: "Oracle — Feedback Analyst"
 location: "L1359"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/proxy_messages
+  - community/Oracle__Feedback_Analyst
 ---
 
 # proxy_messages applies the shim only on the Fieldflare route, before forwarding.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_fieldflare_route_strips_unsupported_fields_non_streaming()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/proxy_messages
+#graphify/rationale #graphify/EXTRACTED #community/Oracle__Feedback_Analyst

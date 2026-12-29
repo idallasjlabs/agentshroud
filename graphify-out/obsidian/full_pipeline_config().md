@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_integration.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # full_pipeline_config()
@@ -20,4 +20,4 @@ tags:
 - [[RouterConfig]] - `calls` [EXTRACTED]
 - [[test_security_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

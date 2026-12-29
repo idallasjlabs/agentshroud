@@ -16,6 +16,7 @@ tags:
 - [[Return text suitable for TTS synthesis on the ESP32 voice interface.      Two]] - `rationale_for` [EXTRACTED]
 - [[split_for_speech()]] - `calls` [EXTRACTED]
 - [[synthesize()]] - `calls` [EXTRACTED]
+- [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[tts.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/apply-patchesjs

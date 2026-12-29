@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "TestCollaboratorPersistence"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/TestCollaboratorPersistence
 ---
 
 # Return a runner that looks up (exit_code, output) by host name.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_fake_runner()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/TestCollaboratorPersistence

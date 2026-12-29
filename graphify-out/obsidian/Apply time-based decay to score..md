@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "rationale"
-community: "_make_tm()"
+community: "test_soc_router_coverage.py"
 location: "L197"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_make_tm
+  - community/test_soc_router_coveragepy
 ---
 
 # Apply time-based decay to score.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._apply_decay()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_make_tm
+#graphify/rationale #graphify/EXTRACTED #community/test_soc_router_coveragepy

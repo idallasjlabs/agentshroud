@@ -38,11 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
+- 4 edges to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
 - 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
 - 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
 
 ## Top bridge nodes
+- [[is_quota_exhausted()]] - degree 20, connects to 2 communities
 - [[llm_quota_detector.py]] - degree 6, connects to 2 communities
-- [[is_quota_exhausted()]] - degree 18, connects to 1 community
-- [[test_llm_quota_detector.py]] - degree 14, connects to 1 community
+- [[test_llm_quota_detector.py]] - degree 16, connects to 1 community

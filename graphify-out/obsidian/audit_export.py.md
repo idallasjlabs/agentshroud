@@ -12,8 +12,10 @@ tags:
 # audit_export.py
 
 ## Connections
+- [[AuditEvent_1]] - `imports` [EXTRACTED]
 - [[AuditExportConfig_1]] - `contains` [EXTRACTED]
 - [[AuditExporter]] - `contains` [EXTRACTED]
+- [[AuditStore_1]] - `imports` [EXTRACTED]
 - [[audit_store.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -53,7 +53,13 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[default_config()_1]] - `calls` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()]] - `calls` [EXTRACTED]
 - [[strict_config()]] - `calls` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[test_dns_filter.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Canvas_Skill

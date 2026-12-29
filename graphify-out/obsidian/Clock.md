@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "code"
-community: "_w()"
+community: "_t()"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_w
+  - community/_t
 ---
 
 # Clock
@@ -18,4 +18,4 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[test_edge_jwt.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_w
+#graphify/code #graphify/EXTRACTED #community/_t

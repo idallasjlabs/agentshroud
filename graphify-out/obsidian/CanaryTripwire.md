@@ -60,9 +60,16 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
+- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
+- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/MCPInspector

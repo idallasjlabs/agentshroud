@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "code"
-community: "main.rs"
+community: "_t()"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mainrs
+  - community/_t
 ---
 
 # GatewayError
@@ -19,5 +19,6 @@ tags:
 - [[Raises]] - `uses` [INFERRED]
 - [[TokenRejected]] - `uses` [INFERRED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mainrs
+#graphify/code #graphify/EXTRACTED #community/_t

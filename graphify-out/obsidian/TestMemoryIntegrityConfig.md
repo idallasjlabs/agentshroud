@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_memory_lifecycle.py"
 type: "code"
-community: "A2AMethod"
+community: "app_main.c"
 location: "L32"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/A2AMethod
+  - community/app_mainc
 ---
 
 # TestMemoryIntegrityConfig
@@ -25,4 +25,4 @@ tags:
 - [[Test memory integrity configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_memory_lifecycle.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/A2AMethod
+#graphify/code #graphify/INFERRED #community/app_mainc

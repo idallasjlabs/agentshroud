@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config.py"
 type: "rationale"
-community: "AgentShroud Device Pairing Management"
+community: "FetchOutcome"
 location: "L17"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Device_Pairing_Management
+  - community/FetchOutcome
 ---
 
 # Load the real agentshroud.yaml when present (deployment host), else the     comm
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_load_config()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management
+#graphify/rationale #graphify/EXTRACTED #community/FetchOutcome

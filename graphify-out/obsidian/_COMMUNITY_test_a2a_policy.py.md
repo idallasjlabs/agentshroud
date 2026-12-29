@@ -1,14 +1,15 @@
 ---
 type: community
-members: 58
+members: 64
 ---
 
 # test_a2a_policy.py
 
-**Members:** 58 nodes
+**Members:** 64 nodes
 
 ## Members
 - [[.__init__()_20]] - code - gateway/inbound_edge/facades.py
+- [[._age_hours()]] - code - gateway/inbound_edge/facades.py
 - [[._append()]] - code - gateway/inbound_edge/facades.py
 - [[._check()]] - code - gateway/inbound_edge/facades.py
 - [[._client()]] - code - gateway/inbound_edge/facades.py
@@ -21,6 +22,7 @@ members: 58
 - [[._note_create()]] - code - gateway/inbound_edge/facades.py
 - [[._note_delete()]] - code - gateway/inbound_edge/facades.py
 - [[._note_path()]] - code - gateway/inbound_edge/facades.py
+- [[._parse()]] - code - gateway/inbound_edge/facades.py
 - [[._project()]] - code - gateway/inbound_edge/facades.py
 - [[._project_add_task()]] - code - gateway/inbound_edge/facades.py
 - [[._project_append()]] - code - gateway/inbound_edge/facades.py
@@ -34,10 +36,14 @@ members: 58
 - [[._walk()]] - code - gateway/inbound_edge/facades.py
 - [[._wrap()]] - code - gateway/inbound_edge/facades.py
 - [[.facades()]] - code - gateway/inbound_edge/facades.py
+- [[.run()_1]] - code - gateway/inbound_edge/facades.py
+- [[.run()_2]] - code - gateway/inbound_edge/facades.py
+- [[.run()_3]] - code - gateway/inbound_edge/facades.py
 - [[.run()_4]] - code - gateway/inbound_edge/facades.py
 - [[.run_tool()]] - code - gateway/inbound_edge/facades.py
 - [[A vault path failed a guardrail. It never reaches the REST API.]] - rationale - gateway/inbound_edge/facades.py
 - [[Any_10]] - code - gateway/inbound_edge/facades.py
+- [[AsyncClient]] - code - gateway/inbound_edge/facades.py
 - [[Insert ``block`` at the end of the ``heading`` section; add `` heading`` if]] - rationale - gateway/inbound_edge/facades.py
 - [[Move ``baseslug`` to ``99 Archiveslug`` one file at a time.          T]] - rationale - gateway/inbound_edge/facades.py
 - [[Neutralise Obsidian active content in caller text before it is stored.      Back]] - rationale - gateway/inbound_edge/facades.py
@@ -75,19 +81,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 8 edges to [[_COMMUNITY_server.py]]
-- 3 edges to [[_COMMUNITY__t()]]
-- 2 edges to [[_COMMUNITY_TestProcScans]]
+- 17 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 17 edges to [[_COMMUNITY__t()]]
+- 7 edges to [[_COMMUNITY_server.py]]
+- 2 edges to [[_COMMUNITY_main.rs]]
 - 1 edge to [[_COMMUNITY_ServiceManager]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
-- 1 edge to [[_COMMUNITY_WebhookReceiver]]
+- 1 edge to [[_COMMUNITY_test_mfa_guard.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud User Guide]]
+- 1 edge to [[_COMMUNITY_Path]]
 - 1 edge to [[_COMMUNITY_Community 1256]]
 
 ## Top bridge nodes
-- [[ObsidianVault]] - degree 50, connects to 5 communities
+- [[ObsidianVault]] - degree 53, connects to 4 communities
+- [[facades.py]] - degree 21, connects to 3 communities
 - [[VaultPathError]] - degree 14, connects to 2 communities
 - [[VaultError]] - degree 8, connects to 2 communities
 - [[._walk()]] - degree 7, connects to 2 communities
-- [[Any_10]] - degree 28, connects to 1 community

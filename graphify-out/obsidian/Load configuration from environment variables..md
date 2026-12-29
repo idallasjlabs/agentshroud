@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/runtime/config.py"
 type: "rationale"
-community: "_sync()"
+community: "Community 1662"
 location: "L37"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_sync
+  - community/Community_1662
 ---
 
 # Load configuration from environment variables.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.from_env()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_sync
+#graphify/rationale #graphify/EXTRACTED #community/Community_1662

@@ -1,17 +1,18 @@
 ---
-source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
+source_file: "docs/architecture/adr/ADR-001-transparent-proxy-vs-agent-modification.md"
 type: "document"
-community: "Error Index.md"
-location: "L8"
+community: "Technical Specification"
+location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Error_Indexmd
+  - community/Technical_Specification
 ---
 
 # Context
 
 ## Connections
-- [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - `contains` [EXTRACTED]
+- [[ADR-001 Transparent Proxy vs Agent Modification]] - `contains` [EXTRACTED]
+- [[Key Considerations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Error_Indexmd
+#graphify/document #graphify/EXTRACTED #community/Technical_Specification

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "rationale"
-community: "TrustManager"
+community: "SOCWebSocketHandler"
 location: "L179"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SOCWebSocketHandler
 ---
 
 # Check if user has collaborator privileges or higher.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.is_collaborator_or_higher()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

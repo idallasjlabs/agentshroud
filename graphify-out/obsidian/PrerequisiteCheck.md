@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/installer.py"
 type: "code"
-community: "TestBuildCollaboratorSafeInfoResponse"
+community: "AgentShroud v0.9.0 — Human Interface Testing Gui"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestBuildCollaboratorSafeInfoResponse
+  - community/AgentShroud_v090__Human_Interface_Testing_Gui
 ---
 
 # PrerequisiteCheck
@@ -16,4 +16,4 @@ tags:
 - [[check_prerequisites()]] - `calls` [EXTRACTED]
 - [[installer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v090__Human_Interface_Testing_Gui

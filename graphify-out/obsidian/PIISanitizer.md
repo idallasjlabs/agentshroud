@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "test_trust_manager.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/The_8D_Investigation_Process
+  - community/test_trust_managerpy
 ---
 
 # PIISanitizer
@@ -176,17 +176,40 @@ tags:
 - [[canary_pipeline()]] - `calls` [EXTRACTED]
 - [[client()_17]] - `calls` [EXTRACTED]
 - [[client()_18]] - `calls` [EXTRACTED]
+- [[conftest.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[sanitizer()_1]] - `calls` [EXTRACTED]
 - [[sanitizer()_2]] - `calls` [EXTRACTED]
 - [[sanitizer()_3]] - `calls` [EXTRACTED]
 - [[sanitizer()_4]] - `calls` [EXTRACTED]
 - [[sanitizer.py]] - `contains` [EXTRACTED]
+- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
+- [[state.py]] - `imports` [EXTRACTED]
+- [[test_canary.py]] - `imports` [EXTRACTED]
 - [[test_disabled_config_not_blocked()]] - `calls` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
+- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
+- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
+- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
+- [[test_filter_xml_blocks.py]] - `imports` [EXTRACTED]
+- [[test_performance.py]] - `imports` [EXTRACTED]
 - [[test_pipeline_all_modules_disabled()]] - `calls` [EXTRACTED]
 - [[test_pipeline_selective_modules()]] - `calls` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
+- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
+- [[test_sanitizer.py]] - `imports` [EXTRACTED]
+- [[test_security_audit.py]] - `imports` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
+- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
+- [[test_telegram_proxy_outbound.py]] - `imports` [EXTRACTED]
+- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
+- [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "FileSandbox"
+community: "ContainerEngine"
 location: "L428"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/ContainerEngine
 ---
 
 # Test that owner can perform cross-session actions.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_middleware_owner_bypass()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/ContainerEngine

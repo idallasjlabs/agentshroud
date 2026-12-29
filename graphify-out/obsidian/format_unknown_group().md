@@ -17,5 +17,7 @@ tags:
 - [[._handle_rmfromgroup_command()]] - `calls` [EXTRACTED]
 - [[.test_unknown_group()]] - `calls` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ResourceGuard

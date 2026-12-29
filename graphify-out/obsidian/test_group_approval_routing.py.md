@@ -12,6 +12,8 @@ tags:
 # test_group_approval_routing.py
 
 ## Connections
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
+- [[GroupApprovalRouter]] - `imports` [EXTRACTED]
 - [[TestDMApprovalOwnerOnly]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalOwnerDM]] - `contains` [EXTRACTED]
 - [[TestGroupApprovalRouterContextDetection]] - `contains` [EXTRACTED]

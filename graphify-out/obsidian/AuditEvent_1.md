@@ -35,6 +35,8 @@ tags:
 - [[TestAuditStoreBotId]] - `uses` [INFERRED]
 - [[TestAuditStoreConcurrentAppend]] - `uses` [INFERRED]
 - [[TextIO]] - `uses` [INFERRED]
+- [[audit_export.py]] - `imports` [EXTRACTED]
 - [[audit_store.py]] - `contains` [EXTRACTED]
+- [[test_audit_export.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SessionManager

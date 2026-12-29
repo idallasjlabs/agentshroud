@@ -18,11 +18,14 @@ tags:
 - [[GatewayBackedProvider]] - `contains` [EXTRACTED]
 - [[GatewayClient_1]] - `contains` [EXTRACTED]
 - [[GatewayError]] - `contains` [EXTRACTED]
+- [[TokenRejected]] - `imports` [EXTRACTED]
 - [[_build_server()]] - `contains` [EXTRACTED]
 - [[_consent_routes()]] - `contains` [EXTRACTED]
 - [[_request_token()]] - `contains` [EXTRACTED]
 - [[create_app()]] - `contains` [EXTRACTED]
 - [[main()_10]] - `contains` [EXTRACTED]
 - [[settings_from_env()]] - `contains` [EXTRACTED]
+- [[verify_shipped_descriptors()]] - `imports` [EXTRACTED]
+- [[verify_signature_only()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

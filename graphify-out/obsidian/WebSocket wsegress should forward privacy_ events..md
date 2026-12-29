@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "rationale"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "test_e2e.py"
 location: "L223"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/test_e2epy
 ---
 
 # WebSocket /ws/egress should forward privacy_* events.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_egress_receives_privacy_event()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/rationale #graphify/EXTRACTED #community/test_e2epy

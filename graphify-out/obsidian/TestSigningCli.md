@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_descriptors.py"
 type: "code"
-community: "make_event()"
+community: "Skill: Mindmap Architect (MM)"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/make_event
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # TestSigningCli
@@ -17,4 +17,4 @@ tags:
 - [[Owner workflow keygen  keychain; keychain  sign — key never in argv or on]] - `rationale_for` [EXTRACTED]
 - [[test_edge_descriptors.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/make_event
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

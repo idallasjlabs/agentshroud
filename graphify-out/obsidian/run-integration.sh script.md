@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/run-integration.sh"
 type: "code"
-community: "Technical Illustrator (i-ti)"
+community: "canary.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Technical_Illustrator_i-ti
+  - community/canarypy
 ---
 
 # run-integration.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run-integration.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Technical_Illustrator_i-ti
+#graphify/code #graphify/EXTRACTED #community/canarypy

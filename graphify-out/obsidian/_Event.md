@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_a2a_proxy.py"
 type: "code"
-community: "AgentShroud™ README"
+community: "MCPToolCall"
 location: "L445"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_README
+  - community/MCPToolCall
 ---
 
 # _Event
@@ -23,4 +23,4 @@ tags:
 - [[DifferentialPIIDetector]] - `uses` [INFERRED]
 - [[test_a2a_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_README
+#graphify/code #graphify/INFERRED #community/MCPToolCall

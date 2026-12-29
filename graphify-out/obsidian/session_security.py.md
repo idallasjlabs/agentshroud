@@ -19,5 +19,6 @@ tags:
 - [[SessionError]] - `contains` [EXTRACTED]
 - [[SessionExpired]] - `contains` [EXTRACTED]
 - [[SessionManager]] - `contains` [EXTRACTED]
+- [[test_session_security.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestObservatoryMode

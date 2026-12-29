@@ -12,6 +12,7 @@ tags:
 # group_router.py
 
 ## Connections
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
 - [[GroupApprovalRouter]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/authpy

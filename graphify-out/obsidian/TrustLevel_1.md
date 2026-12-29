@@ -65,6 +65,14 @@ tags:
 - [[TrustLevel_2]] - `uses` [INFERRED]
 - [[TrustManager_4]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_e2e.py]] - `imports` [EXTRACTED]
+- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
+- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
+- [[test_security_integration.py]] - `imports` [EXTRACTED]
+- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
+- [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "WebhookReceiver"
+community: "Path"
 location: "L165"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/WebhookReceiver
+  - community/Path
 ---
 
 # PrivateRedactionEvent
@@ -20,4 +20,4 @@ tags:
 - [[RBACConfig_1]] - `uses` [INFERRED]
 - [[mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/WebhookReceiver
+#graphify/code #graphify/INFERRED #community/Path

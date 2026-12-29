@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "DelegationManager"
+community: "KillSwitchMonitor"
 location: "L210"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/DelegationManager
+  - community/KillSwitchMonitor
 ---
 
 # TestApprovalQueuePIISanitization
@@ -19,4 +19,4 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/DelegationManager
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

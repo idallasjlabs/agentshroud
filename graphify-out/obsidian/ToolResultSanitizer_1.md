@@ -39,7 +39,9 @@ tags:
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `calls` [EXTRACTED]
+- [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

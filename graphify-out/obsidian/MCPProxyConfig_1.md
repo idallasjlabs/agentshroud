@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "code"
-community: "1Password Vault Sharing Instructions"
+community: "Path"
 location: "L183"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/1Password_Vault_Sharing_Instructions
+  - community/Path
 ---
 
 # MCPProxyConfig
@@ -18,4 +18,4 @@ tags:
 - [[PermissionLevel]] - `uses` [INFERRED]
 - [[RBACConfig_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/1Password_Vault_Sharing_Instructions
+#graphify/code #graphify/INFERRED #community/Path

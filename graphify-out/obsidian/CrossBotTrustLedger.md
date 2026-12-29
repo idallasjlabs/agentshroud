@@ -47,5 +47,8 @@ tags:
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
 - [[cross_bot_trust_ledger.py]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

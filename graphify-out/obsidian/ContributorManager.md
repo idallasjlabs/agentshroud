@@ -69,5 +69,7 @@ tags:
 - [[contributors.py]] - `contains` [EXTRACTED]
 - [[get_user()]] - `calls` [EXTRACTED]
 - [[list_users()]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
+- [[test_soc_contributors.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/ingest_api/mainpy

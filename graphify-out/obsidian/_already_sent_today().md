@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "triage-cve-mitigations.py"
+community: "TestLogSanitizer"
 location: "L491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/triage-cve-mitigationspy
+  - community/TestLogSanitizer
 ---
 
 # _already_sent_today()
@@ -17,5 +17,6 @@ tags:
 - [[cve_report_scheduler()]] - `calls` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[datetime_3]] - `references` [EXTRACTED]
+- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/triage-cve-mitigationspy
+#graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

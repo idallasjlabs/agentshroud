@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_revoked_user_messages_require_owner_reapproval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Revoked users should be routed into owner re-approval workflow.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_telegram_user_id_filtering()]] - code - gateway/tests/test_outbound_filter.py
+- [[Test that Telegram user IDs are filtered.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,8 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
 
 ## Top bridge nodes
-- [[.test_revoked_user_messages_require_owner_reapproval()]] - degree 7, connects to 2 communities
+- [[.test_telegram_user_id_filtering()]] - degree 2, connects to 1 community

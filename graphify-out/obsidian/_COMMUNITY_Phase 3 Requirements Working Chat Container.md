@@ -41,12 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_MCPAuditTrail]]
-- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
+- 3 edges to [[_COMMUNITY_PermissionLevel]]
+- 2 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
 - 1 edge to [[_COMMUNITY_PodmanEngine]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
 - 1 edge to [[_COMMUNITY_run_test()]]
 
 ## Top bridge nodes
-- [[TestDockerEngine]] - degree 29, connects to 5 communities
+- [[TestDockerEngine]] - degree 29, connects to 4 communities
 - [[.setup_method()_23]] - degree 2, connects to 1 community

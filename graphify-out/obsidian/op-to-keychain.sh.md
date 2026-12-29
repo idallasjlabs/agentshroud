@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/op-to-keychain.sh"
 type: "code"
-community: ".test_short_text_passes_through_unchanged()"
+community: "_build_image_targets()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_short_text_passes_through_unchanged
+  - community/_build_image_targets
 ---
 
 # op-to-keychain.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[op-to-keychain.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_short_text_passes_through_unchanged
+#graphify/code #graphify/EXTRACTED #community/_build_image_targets

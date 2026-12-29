@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "code"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # TestPatternMatching
@@ -20,4 +20,4 @@ tags:
 - [[Test file path pattern matching logic.]] - `rationale_for` [EXTRACTED]
 - [[test_privilege_separation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

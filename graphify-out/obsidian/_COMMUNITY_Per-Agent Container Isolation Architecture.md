@@ -12,7 +12,7 @@ members: 17
 - [[Function Details_47]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 - [[Key Classes  Functions_50]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 - [[Purpose_57]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
-- [[Related_59]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
+- [[Related_58]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 - [[Responsibilities_52]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 - [[SessionManager.__init__(max_session_age, max_sessions_per_ip, rate_limit_window)]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md
 - [[SessionManager.cleanup_expired()]] - document - docs/vault/02 - Modules/Security Modules/session_security.py.md

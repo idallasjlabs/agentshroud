@@ -1,28 +1,37 @@
 ---
 type: community
-members: 15
+members: 24
 ---
 
 # AlertTelegramRelay
 
-**Members:** 15 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[._validate_dns_configuration()]] - code - gateway/security/network_validator.py
-- [[._validate_network_modes()]] - code - gateway/security/network_validator.py
-- [[._validate_port_exposure()]] - code - gateway/security/network_validator.py
-- [[._validate_privileged_containers()]] - code - gateway/security/network_validator.py
-- [[._validate_service_network_isolation()]] - code - gateway/security/network_validator.py
-- [[.validate_docker_compose_config()]] - code - gateway/security/network_validator.py
-- [[Container network configuration.]] - rationale - gateway/security/network_validator.py
-- [[NetworkConfiguration]] - code - gateway/security/network_validator.py
-- [[Validate DNS configuration for security.]] - rationale - gateway/security/network_validator.py
-- [[Validate docker-compose network configuration.          Args             compos]] - rationale - gateway/security/network_validator.py
-- [[Validate network mode configurations.]] - rationale - gateway/security/network_validator.py
-- [[Validate port exposure configuration.]] - rationale - gateway/security/network_validator.py
-- [[Validate service network isolation.]] - rationale - gateway/security/network_validator.py
-- [[Validate that no containers are running in privileged mode.]] - rationale - gateway/security/network_validator.py
-- [[network_validator.py]] - code - gateway/security/network_validator.py
+- [[.session_manager()]] - code - gateway/tests/test_session_isolation.py
+- [[.temp_workspace()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_conversation_history_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_memory_file_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_owner_access_control()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_context_generation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_creation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_isolation_directories()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_listing_authorization()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_session_prompt_isolation()]] - code - gateway/tests/test_session_isolation.py
+- [[.test_trust_level_per_user()]] - code - gateway/tests/test_session_isolation.py
+- [[Create a session manager with temporary workspace.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Create a temporary workspace for testing.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that conversation histories are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that each user gets isolated directories.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that memory files are isolated per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that owner can access all sessions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session context is properly generated.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session listing respects authorization.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that session prompts include isolation instructions.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that trust levels are tracked per user.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test that user sessions are created properly.]] - rationale - gateway/tests/test_session_isolation.py
+- [[Test the UserSessionManager for per-user isolation.]] - rationale - gateway/tests/test_session_isolation.py
+- [[TestUserSessionManager]] - code - gateway/tests/test_session_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Security Verification Report]]
-- 7 edges to [[_COMMUNITY_Canvas Skill]]
-- 3 edges to [[_COMMUNITY_1.4 Implementation Plan]]
-- 2 edges to [[_COMMUNITY_Validation Runner Specialist]]
-- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 3 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_A2APolicyEngine]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
 
 ## Top bridge nodes
-- [[.validate_docker_compose_config()]] - degree 11, connects to 4 communities
-- [[network_validator.py]] - degree 5, connects to 4 communities
-- [[._validate_service_network_isolation()]] - degree 5, connects to 2 communities
-- [[._validate_port_exposure()]] - degree 5, connects to 2 communities
-- [[._validate_dns_configuration()]] - degree 5, connects to 2 communities
+- [[TestUserSessionManager]] - degree 17, connects to 4 communities
+- [[.session_manager()]] - degree 3, connects to 1 community

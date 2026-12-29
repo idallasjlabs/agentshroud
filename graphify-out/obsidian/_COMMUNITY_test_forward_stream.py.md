@@ -1,29 +1,25 @@
 ---
 type: community
-members: 16
+members: 12
 ---
 
 # test_forward_stream.py
 
-**Members:** 16 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.get_segment_provenance()]] - code - gateway/security/context_guard.py
-- [[.guard()]] - code - gateway/tests/test_context_guard.py
-- [[.record_segment()]] - code - gateway/security/context_guard.py
-- [[.tag_segment()]] - code - gateway/security/context_guard.py
-- [[.test_empty_provenance_for_unknown_session()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_hash_integrity()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_provenance_ordering()]] - code - gateway/tests/test_context_guard.py
-- [[.test_segment_tagging_basic()]] - code - gateway/tests/test_context_guard.py
-- [[.test_separate_sessions_isolated()]] - code - gateway/tests/test_context_guard.py
-- [[ContextSegment]] - code - gateway/security/context_guard.py
-- [[Create a provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[Return ordered list of provenance records for the session.]] - rationale - gateway/security/context_guard.py
-- [[Tag a segment and append it to the session's provenance log.]] - rationale - gateway/security/context_guard.py
-- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
-- [[TestSourceTagging]] - code - gateway/tests/test_context_guard.py
-- [[test_context_guard.py]] - code - gateway/tests/test_context_guard.py
+- [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_duckduckgo_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_failover_search_engines_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hc_ping_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_nousresearch_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[AI-security researchcompetitive-intel domains must be allowlisted.          The]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes base image is from nousresearch.com — must be in egress allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes ddgs-based web search requires duckduckgo.com.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes heartbeat uses hc-ping.com for dead-man's switch.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[PR190 failover search engines must be allowlisted.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesEgressAllowlist]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_api.py]]
-- 3 edges to [[_COMMUNITY_02-infrastructure]]
-- 3 edges to [[_COMMUNITY_session-prompt-setup.sh]]
-- 2 edges to [[_COMMUNITY_compute_scorecard()]]
+- 2 edges to [[_COMMUNITY_CronStateMonitor]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
 
 ## Top bridge nodes
-- [[ContextSegment]] - degree 12, connects to 3 communities
-- [[TestSourceTagging]] - degree 9, connects to 1 community
-- [[.tag_segment()]] - degree 4, connects to 1 community
-- [[.record_segment()]] - degree 4, connects to 1 community
-- [[.get_segment_provenance()]] - degree 3, connects to 1 community
+- [[TestHermesEgressAllowlist]] - degree 11, connects to 4 communities

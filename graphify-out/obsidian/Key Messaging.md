@@ -1,12 +1,12 @@
 ---
 source_file: "BRAND.md"
 type: "document"
-community: "TrustLevel"
+community: "Security Module Inventory"
 location: "L59"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TrustLevel
+  - community/Security_Module_Inventory
 ---
 
 # Key Messaging
@@ -17,4 +17,4 @@ tags:
 - [[One-liner]] - `contains` [EXTRACTED]
 - [[What it is NOT]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TrustLevel
+#graphify/document #graphify/EXTRACTED #community/Security_Module_Inventory

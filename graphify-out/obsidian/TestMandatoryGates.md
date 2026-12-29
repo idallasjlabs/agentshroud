@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "SCLClient"
+community: "alert_dispatcher.py"
 location: "L1034"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/alert_dispatcherpy
 ---
 
 # TestMandatoryGates
@@ -16,4 +16,4 @@ tags:
 - [[.test_gates_zero_affected_domains()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/alert_dispatcherpy

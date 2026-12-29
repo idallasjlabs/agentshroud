@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "SCLClient"
+community: "session-prompt-setup.sh"
 location: "L639"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SCLClient
+  - community/session-prompt-setupsh
 ---
 
 # TestDaemonConfigReader
@@ -16,4 +16,4 @@ tags:
 - [[.test_reads_daemon_json()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SCLClient
+#graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh

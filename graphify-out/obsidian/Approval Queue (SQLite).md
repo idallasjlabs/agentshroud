@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "concept"
-community: ".analyze_message()"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/SessionContext
 ---
 
 # Approval Queue (SQLite)
@@ -16,4 +16,4 @@ tags:
 - [[Kill Switch (MonitorBlockIsolate)]] - `calls` [EXTRACTED]
 - [[TrustManager_5]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/analyze_message
+#graphify/concept #graphify/EXTRACTED #community/SessionContext

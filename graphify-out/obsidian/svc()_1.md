@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_oauth.py"
 type: "code"
-community: "AgentShroud v1.2.0 Master Plan"
+community: "_t()"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_v120_Master_Plan
+  - community/_t
 ---
 
 # svc()
@@ -20,4 +20,4 @@ tags:
 - [[generate_signing_key_pem()]] - `calls` [EXTRACTED]
 - [[test_edge_oauth.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_v120_Master_Plan
+#graphify/code #graphify/EXTRACTED #community/_t

@@ -51,8 +51,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_WebProxyConfig]]
+- 3 edges to [[_COMMUNITY_WebProxyConfig]]
 
 ## Top bridge nodes
+- [[test_llm_proxy_failover.py]] - degree 24, connects to 1 community
 - [[make_proxy()]] - degree 24, connects to 1 community
 - [[LLMProxy_1]] - degree 2, connects to 1 community

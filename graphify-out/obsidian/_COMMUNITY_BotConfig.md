@@ -1,11 +1,11 @@
 ---
 type: community
-members: 44
+members: 40
 ---
 
 # BotConfig
 
-**Members:** 44 nodes
+**Members:** 40 nodes
 
 ## Members
 - [[.test_alert_callbacks()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -14,8 +14,6 @@ members: 44
 - [[.test_chain_length_limits()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_config_file_to_outbound()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_credential_to_outbound_blocking()]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_custom_patterns()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
-- [[.test_disabled_analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_edge_cases()_3]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_exec_to_network_pattern()]] - code - gateway/tests/test_tool_chain_analyzer.py
 - [[.test_global_stats()_1]] - code - gateway/tests/test_tool_chain_analyzer.py
@@ -42,12 +40,10 @@ members: 44
 - [[Test edge cases and error conditions._2]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test getting global statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test getting session statistics._1]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test loading custom patterns from configuration.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test proper initialization of ToolChainAnalyzer.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test risk score calculation for detected chains.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that chain length limits are respected.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that credential access → outbound tools are blocked.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
-- [[Test that disabled analyzer allows all calls.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that normal tool sequences pass through.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns are properly configured.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
 - [[Test that patterns don't match outside time windows.]] - rationale - gateway/tests/test_tool_chain_analyzer.py
@@ -61,11 +57,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
-- 3 edges to [[_COMMUNITY_Canvas Skill]]
-- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 5 edges to [[_COMMUNITY__w()]]
+- 3 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 1 edge to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
 
 ## Top bridge nodes
 - [[TestToolChainAnalyzer_1]] - degree 29, connects to 3 communities
-- [[.test_disabled_analyzer()]] - degree 3, connects to 1 community
-- [[.test_custom_patterns()_1]] - degree 3, connects to 1 community

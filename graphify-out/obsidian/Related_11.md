@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Gateway Core/models.py.md"
+source_file: "docs/vault/02 - Modules/Gateway Core/router.py.md"
 type: "document"
-community: "jira_dev_ticket run()"
-location: "L95"
+community: "TestGroupMemoryWriteACL"
+location: "L86"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/jira_dev_ticket_run
+  - community/TestGroupMemoryWriteACL
 ---
 
 # Related
 
 ## Connections
-- [[models.py_3]] - `contains` [EXTRACTED]
+- [[router.py_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/jira_dev_ticket_run
+#graphify/document #graphify/EXTRACTED #community/TestGroupMemoryWriteACL

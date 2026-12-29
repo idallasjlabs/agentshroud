@@ -46,6 +46,8 @@ tags:
 - [[TestViewerAccess]] - `uses` [INFERRED]
 - [[acl_config()]] - `calls` [EXTRACTED]
 - [[enforcer()_3]] - `calls` [EXTRACTED]
+- [[test_group_rbac.py]] - `imports` [EXTRACTED]
+- [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

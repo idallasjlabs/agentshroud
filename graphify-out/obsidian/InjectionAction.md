@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "code"
-community: "AgentShroud Security Architecture"
+community: "GitGuard"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/AgentShroud_Security_Architecture
+  - community/GitGuard
 ---
 
 # InjectionAction
@@ -40,7 +40,12 @@ tags:
 - [[TestUnicodeObfuscation]] - `uses` [INFERRED]
 - [[_FakeAttack]] - `uses` [INFERRED]
 - [[_FakeIntegrityScore]] - `uses` [INFERRED]
+- [[pipeline.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
+- [[test_tool_injection_scan.py]] - `imports` [EXTRACTED]
+- [[test_tool_result_injection.py]] - `imports` [EXTRACTED]
+- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 - [[tool_result_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture
+#graphify/code #graphify/INFERRED #community/GitGuard

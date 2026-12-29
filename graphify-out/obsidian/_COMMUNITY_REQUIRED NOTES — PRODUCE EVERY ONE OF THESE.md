@@ -22,7 +22,7 @@ members: 16
 - [[IEC 62443 Compliance Matrix — AgentShroud]] - document - docs/compliance/iec-62443-matrix.md
 - [[Key Components Referenced (v1.0.0)]] - document - docs/compliance/iec-62443-matrix.md
 - [[Overview_4]] - document - docs/compliance/iec-62443-matrix.md
-- [[Summary_3]] - document - docs/compliance/iec-62443-matrix.md
+- [[Summary_2]] - document - docs/compliance/iec-62443-matrix.md
 - [[iec-62443-matrix]] - document - docs/compliance/iec-62443-matrix.md
 
 ## Live Query (requires Dataview plugin)

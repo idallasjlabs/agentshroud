@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_observatory_mode.py"
 type: "rationale"
-community: "URLAnalyzer"
+community: "wazuh_client.py"
 location: "L293"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/URLAnalyzer
+  - community/wazuh_clientpy
 ---
 
 # dry_run=True must never trigger actual kill switch execution.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dry_run_true_does_not_kill()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/URLAnalyzer
+#graphify/rationale #graphify/EXTRACTED #community/wazuh_clientpy

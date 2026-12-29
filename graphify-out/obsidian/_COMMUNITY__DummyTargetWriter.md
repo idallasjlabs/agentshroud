@@ -17,7 +17,7 @@ members: 14
 - [[Key Classes  Functions_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Known Issues  Notes_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Purpose_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Related_7]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[Related_6]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[Responsibilities_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
 - [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "SSHProxy"
+community: "MCPInspector"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SSHProxy
+  - community/MCPInspector
 ---
 
 # EgressFilterConfig
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[.__init__()_88]] - `references` [EXTRACTED]
 - [[EgressFilterConfig]] - `uses` [INFERRED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SSHProxy
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

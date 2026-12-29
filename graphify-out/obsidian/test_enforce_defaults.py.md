@@ -1,18 +1,24 @@
 ---
 source_file: "gateway/tests/test_enforce_defaults.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "test_trust_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/test_trust_managerpy
 ---
 
 # test_enforce_defaults.py
 
 ## Connections
+- [[PIIConfig]] - `imports` [EXTRACTED]
+- [[PIISanitizer]] - `imports` [EXTRACTED]
+- [[SecurityConfig]] - `imports` [EXTRACTED]
+- [[SecurityModuleConfig]] - `imports` [EXTRACTED]
 - [[TestEnforceDefaults]] - `contains` [EXTRACTED]
 - [[TestModuleEnforcement]] - `contains` [EXTRACTED]
+- [[check_monitor_mode_warnings()]] - `imports` [EXTRACTED]
+- [[get_module_mode()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

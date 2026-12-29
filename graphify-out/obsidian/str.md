@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "ConsentFramework"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/ConsentFramework
 ---
 
 # str
@@ -18,7 +18,7 @@ tags:
 - [[AuditResult]] - `inherits` [EXTRACTED]
 - [[ChainAction]] - `inherits` [EXTRACTED]
 - [[Coverage]] - `inherits` [EXTRACTED]
-- [[Decision_1]] - `inherits` [EXTRACTED]
+- [[Decision]] - `inherits` [EXTRACTED]
 - [[DelegationPrivilege]] - `inherits` [EXTRACTED]
 - [[DisclosureCategory]] - `inherits` [EXTRACTED]
 - [[EgressAction]] - `inherits` [EXTRACTED]
@@ -55,4 +55,4 @@ tags:
 - [[VulnClass]] - `inherits` [EXTRACTED]
 - [[WSEventType]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

@@ -36,6 +36,8 @@ tags:
 - [[TestSecretAccess]] - `uses` [INFERRED]
 - [[TestSyncScriptPreflight]] - `uses` [INFERRED]
 - [[What the caller should do with the scanned skill.]] - `rationale_for` [EXTRACTED]
+- [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
+- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

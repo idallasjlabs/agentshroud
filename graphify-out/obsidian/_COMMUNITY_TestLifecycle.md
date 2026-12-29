@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # TestLifecycle
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[.test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[web_fetch approvals should not queue for non-standard destination ports.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_hermes_snapshot_zero_new()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_live_registry_is_idempotent_no_new_backlog()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[Re-running against the LIVE registry adds nothing (backlog already synced).]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestSnapshotSmoke]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[The committed snapshot yields a real backlog, all honest under_review.]] - rationale - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_asyncio]]
-- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
-- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+- 3 edges to [[_COMMUNITY_Seccomp Profiles]]
+- 1 edge to [[_COMMUNITY_Available MCP Servers]]
 
 ## Top bridge nodes
-- [[.test_raw_web_fetch_json_non_standard_port_does_not_queue_approval()]] - degree 4, connects to 3 communities
+- [[TestSnapshotSmoke]] - degree 4, connects to 1 community
+- [[.test_openclaw_snapshot_registers_backlog_as_under_review()]] - degree 3, connects to 1 community
+- [[.test_live_registry_is_idempotent_no_new_backlog()]] - degree 3, connects to 1 community
+- [[.test_hermes_snapshot_zero_new()]] - degree 2, connects to 1 community

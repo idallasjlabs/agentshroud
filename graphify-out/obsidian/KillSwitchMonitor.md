@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "test_security_integration.py"
+community: "test_voice_stt_model_ab.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_security_integrationpy
+  - community/test_voice_stt_model_abpy
 ---
 
 # KillSwitchMonitor
@@ -87,5 +87,10 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[killswitch_monitor.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_killswitch_monitor.py]] - `imports` [EXTRACTED]
+- [[test_killswitch_monitor_behavior.py]] - `imports` [EXTRACTED]
+- [[test_observatory_mode.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_security_integrationpy
+#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy

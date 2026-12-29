@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "Path"
+community: "trivy_report.py"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/trivy_reportpy
 ---
 
 # TestRollback
@@ -17,4 +17,4 @@ tags:
 - [[.test_successful_rollback()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/trivy_reportpy

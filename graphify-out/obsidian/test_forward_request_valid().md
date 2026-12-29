@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_simple.py"
 type: "code"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "test_scorecard_integrity.py"
 location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/test_scorecard_integritypy
 ---
 
 # test_forward_request_valid()
@@ -16,4 +16,4 @@ tags:
 - [[Test ForwardRequest with valid data]] - `rationale_for` [EXTRACTED]
 - [[test_main_simple.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_integritypy

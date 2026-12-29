@@ -19,11 +19,11 @@ tags:
 - [[CREDENTIAL-SECURITY-POLICY]] - `contains` [EXTRACTED]
 - [[Emergency Override]] - `contains` [EXTRACTED]
 - [[FAQ]] - `contains` [EXTRACTED]
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Implementation Steps]] - `contains` [EXTRACTED]
 - [[Implementation Strategy_1]] - `contains` [EXTRACTED]
 - [[Recommended Configuration (All 4 Options Combined)]] - `contains` [EXTRACTED]
 - [[Security Requirement]] - `contains` [EXTRACTED]
-- [[Summary_16]] - `contains` [EXTRACTED]
+- [[Summary_15]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Hermes_Agent__Connection_Setup

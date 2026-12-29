@@ -12,6 +12,9 @@ tags:
 # test_middleware_coverage.py
 
 ## Connections
+- [[MiddlewareManager]] - `imports` [EXTRACTED]
+- [[MiddlewareResult]] - `imports` [EXTRACTED]
+- [[PIIConfig]] - `imports` [EXTRACTED]
 - [[TestAnalyzeRequestForRBAC]] - `contains` [EXTRACTED]
 - [[TestBrowserSecurity]] - `contains` [EXTRACTED]
 - [[TestClose]] - `contains` [EXTRACTED]
@@ -38,6 +41,7 @@ tags:
 - [[TestScanToolResult]] - `contains` [EXTRACTED]
 - [[TestSetConfig]] - `contains` [EXTRACTED]
 - [[TestToolChainAnalyzer]] - `contains` [EXTRACTED]
+- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[_FakeRBAC]] - `contains` [EXTRACTED]
 - [[_bot()]] - `contains` [EXTRACTED]
 - [[_req()_1]] - `contains` [EXTRACTED]

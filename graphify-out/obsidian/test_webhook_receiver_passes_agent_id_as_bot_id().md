@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_collaborator_tracker.py"
 type: "code"
-community: "TestOutputCanary"
+community: "A2APolicyEngine"
 location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestOutputCanary
+  - community/A2APolicyEngine
 ---
 
 # test_webhook_receiver_passes_agent_id_as_bot_id()
@@ -16,4 +16,4 @@ tags:
 - [[process_webhook passes agent_id as bot_id to record_activity.]] - `rationale_for` [EXTRACTED]
 - [[test_collaborator_tracker.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestOutputCanary
+#graphify/code #graphify/EXTRACTED #community/A2APolicyEngine

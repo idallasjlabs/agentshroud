@@ -12,6 +12,8 @@ tags:
 # test_proxy_dashboard.py
 
 ## Connections
+- [[ProxyDashboard]] - `imports` [EXTRACTED]
+- [[ProxyStatusReport]] - `imports` [EXTRACTED]
 - [[test_dashboard_audit_broken()]] - `contains` [EXTRACTED]
 - [[test_dashboard_audit_status()]] - `contains` [EXTRACTED]
 - [[test_dashboard_canary_failed()]] - `contains` [EXTRACTED]

@@ -44,10 +44,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_detect_runtime()]]
+- 4 edges to [[_COMMUNITY_detect_runtime()]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
 - 1 edge to [[_COMMUNITY_OutboundInfoFilter]]
 
 ## Top bridge nodes
-- [[is_overloaded()]] - degree 25, connects to 2 communities
+- [[is_overloaded()]] - degree 27, connects to 3 communities
 - [[TestOverloadedMultiProvider]] - degree 16, connects to 1 community
 - [[TestIsOverloaded]] - degree 9, connects to 1 community

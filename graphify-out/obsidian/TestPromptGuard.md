@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "api.py"
+community: "TestNewPatternsV080"
 location: "L215"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/TestNewPatternsV080
 ---
 
 # TestPromptGuard
@@ -64,4 +64,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

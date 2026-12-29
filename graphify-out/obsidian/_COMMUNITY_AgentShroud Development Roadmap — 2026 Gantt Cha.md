@@ -19,7 +19,7 @@ members: 16
 - [[MCPPermissionManager.infer_permission_level(tool_name, server_config)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 - [[MCPPermissionManager.set_trust_level(agent_id, level)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 - [[Purpose_21]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
-- [[Related_22]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
+- [[Related_21]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 - [[Responsibilities_16]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 - [[Trust Level Reference]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md
 - [[mcp_permissions.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_permissions.py.md

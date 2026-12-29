@@ -1,12 +1,12 @@
 ---
 source_file: "cli/src/main.rs"
 type: "code"
-community: "TestEgressTargetExtraction"
+community: "TestAuth"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestEgressTargetExtraction
+  - community/TestAuth
 ---
 
 # HttpTransport
@@ -16,4 +16,4 @@ tags:
 - [[ReqwestTransport]] - `implements` [EXTRACTED]
 - [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestEgressTargetExtraction
+#graphify/code #graphify/EXTRACTED #community/TestAuth

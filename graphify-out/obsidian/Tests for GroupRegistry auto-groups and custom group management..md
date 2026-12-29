@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "gen.py"
+community: "_make_cve()"
 location: "L469"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_make_cve
 ---
 
 # Tests for GroupRegistry auto-groups and custom group management.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestGroupRegistry]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/genpy
+#graphify/rationale #graphify/EXTRACTED #community/_make_cve

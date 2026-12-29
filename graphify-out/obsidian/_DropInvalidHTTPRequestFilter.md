@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "gen.py"
+community: "DraftEntry"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/genpy
+  - community/DraftEntry
 ---
 
 # _DropInvalidHTTPRequestFilter
@@ -26,5 +26,6 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[_install_uvicorn_warning_filter()]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `contains` [EXTRACTED]
+- [[test_config_validation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/genpy
+#graphify/code #graphify/INFERRED #community/DraftEntry

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer.py"
 type: "code"
-community: "Canvas Skill"
+community: "Production Safety Checklist (SKILL)"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # ToolResultSanitizer
@@ -43,6 +43,8 @@ tags:
 - [[TestToolResultSanitizer]] - `uses` [INFERRED]
 - [[Tool result PII sanitizer with per-tool configuration]] - `rationale_for` [EXTRACTED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

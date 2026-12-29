@@ -55,9 +55,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_SecurityConfig]]
 - 1 edge to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
+- [[GatewayEmailService]] - degree 15, connects to 1 community
+- [[test_gateway_email_service.py]] - degree 8, connects to 1 community
 - [[email_service.py]] - degree 3, connects to 1 community
 - [[Protocol]] - degree 2, connects to 1 community

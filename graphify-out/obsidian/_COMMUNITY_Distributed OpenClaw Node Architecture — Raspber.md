@@ -31,15 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 3 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 13 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[TestFileDownload]] - degree 12, connects to 5 communities
-- [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 2 communities
-- [[.test_within_limit_document_update_passes()]] - degree 6, connects to 2 communities
+- [[TestFileDownload]] - degree 12, connects to 4 communities
+- [[.test_oversized_document_update_is_dropped()]] - degree 6, connects to 1 community
+- [[.test_within_limit_document_update_passes()]] - degree 6, connects to 1 community
 - [[.test_forward_file_download_returns_raw_body_sentinel()]] - degree 3, connects to 1 community
 - [[.test_proxy_request_file_prefix_returns_binary_sentinel()]] - degree 3, connects to 1 community

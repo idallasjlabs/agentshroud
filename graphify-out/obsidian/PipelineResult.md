@@ -35,5 +35,6 @@ tags:
 - [[ViolationType]] - `uses` [INFERRED]
 - [[_make_pipeline_result()]] - `calls` [EXTRACTED]
 - [[pipeline.py]] - `contains` [EXTRACTED]
+- [[test_telegram_pipeline.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/SSHProxy

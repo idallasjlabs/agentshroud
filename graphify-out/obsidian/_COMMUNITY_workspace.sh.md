@@ -12,9 +12,9 @@ members: 8
 - [[Browser Support]] - document - browser-extension/README.md
 - [[Gateway wiring]] - document - browser-extension/README.md
 - [[Privacy Features]] - document - browser-extension/README.md
-- [[README_3]] - document - browser-extension/README.md
+- [[README_2]] - document - browser-extension/README.md
 - [[Safari]] - document - browser-extension/README.md
-- [[Structure_1]] - document - browser-extension/README.md
+- [[Structure]] - document - browser-extension/README.md
 - [[Tests_1]] - document - browser-extension/README.md
 
 ## Live Query (requires Dataview plugin)

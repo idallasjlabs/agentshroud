@@ -12,9 +12,13 @@ tags:
 # citation_verifier.py
 
 ## Connections
+- [[Citation_1]] - `imports` [EXTRACTED]
 - [[CitationVerifier]] - `contains` [EXTRACTED]
+- [[CompetitiveIntelReport_1]] - `imports` [EXTRACTED]
+- [[CompetitorEntry_1]] - `imports` [EXTRACTED]
 - [[DraftEntry]] - `contains` [EXTRACTED]
 - [[FetchOutcome]] - `contains` [EXTRACTED]
+- [[domain_matches()]] - `imports` [EXTRACTED]
 - [[egress_config.py]] - `imports_from` [EXTRACTED]
 - [[intel_report.py]] - `imports_from` [EXTRACTED]
 - [[make_httpx_fetcher()]] - `contains` [EXTRACTED]

@@ -12,6 +12,8 @@ tags:
 # test_adversarial_injection.py
 
 ## Connections
+- [[HeuristicClassifier]] - `imports` [EXTRACTED]
+- [[PromptGuard]] - `imports` [EXTRACTED]
 - [[TestClassicOverride]] - `contains` [EXTRACTED]
 - [[TestContextInjection]] - `contains` [EXTRACTED]
 - [[TestEncodingBypass]] - `contains` [EXTRACTED]
@@ -25,5 +27,6 @@ tags:
 - [[_heuristic_detects()]] - `contains` [EXTRACTED]
 - [[_normalizer_transforms()]] - `contains` [EXTRACTED]
 - [[_prompt_guard_detects()]] - `contains` [EXTRACTED]
+- [[normalize_input()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

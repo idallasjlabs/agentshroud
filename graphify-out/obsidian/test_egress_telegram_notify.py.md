@@ -12,6 +12,7 @@ tags:
 # test_egress_telegram_notify.py
 
 ## Connections
+- [[EgressTelegramNotifier]] - `imports` [EXTRACTED]
 - [[TestEgressTelegramNotify]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/RateLimitGuard

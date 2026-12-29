@@ -1,17 +1,17 @@
 ---
-source_file: "docs/integrations/README.md"
+source_file: "docs/planning/README.md"
 type: "document"
-community: "PromptGuard.reanchor_delimiters() (C8)"
+community: ".agents/skills/i-kanban/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/PromptGuardreanchor_delimiters_C8
+  - community/agents/skills/i-kanban/SKILLmd
 ---
 
 # README.md
 
 ## Connections
-- [[Integrations Documentation]] - `contains` [EXTRACTED]
+- [[`docsplanning` — Index]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/PromptGuardreanchor_delimiters_C8
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-kanban/SKILLmd

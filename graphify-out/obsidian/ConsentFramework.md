@@ -5,7 +5,7 @@ community: "archive_old_events()"
 location: "L70"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/archive_old_events
 ---
 
@@ -37,5 +37,6 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[consent_framework.py]] - `contains` [EXTRACTED]
 - [[framework()]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/archive_old_events
+#graphify/code #graphify/EXTRACTED #community/archive_old_events

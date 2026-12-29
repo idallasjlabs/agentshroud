@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/intel_report.py"
 type: "code"
-community: "Release Notes - AgentShroud v0.9.0"
+community: "test_playback_state.c"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Release_Notes_-_AgentShroud_v090
+  - community/test_playback_statec
 ---
 
 # Citation
@@ -21,6 +21,7 @@ tags:
 - [[DraftEntry]] - `uses` [INFERRED]
 - [[FetchOutcome]] - `uses` [INFERRED]
 - [[Fetcher]] - `uses` [INFERRED]
+- [[citation_verifier.py]] - `imports` [EXTRACTED]
 - [[intel_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090
+#graphify/code #graphify/INFERRED #community/test_playback_statec

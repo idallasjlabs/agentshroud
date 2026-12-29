@@ -1,31 +1,37 @@
 ---
 type: community
-members: 19
+members: 25
 ---
 
 # Community 1662
 
-**Members:** 19 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[.do_request()]] - code - docker/bots/hermes/patch_telegram_do_request.py
-- [[.from_dict()_2]] - code - gateway/security/a2a_policy.py
-- [[.from_env()_1]] - code - gateway/security/killswitch_config.py
+- [[.effective_rootless()]] - code - gateway/runtime/config.py
+- [[.from_dict()_1]] - code - gateway/runtime/config.py
+- [[.from_env()]] - code - gateway/runtime/config.py
 - [[.from_env()_2]] - code - gateway/security/memory_config.py
 - [[.from_environment()]] - code - gateway/security/egress_config.py
 - [[.from_file()]] - code - gateway/skills/manifest.py
 - [[.from_source()]] - code - gateway/skills/manifest.py
-- [[Any_39]] - code - gateway/security/a2a_policy.py
+- [[.test_effective_rootless_docker()]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_effective_rootless_override()]] - code - gateway/tests/test_runtime_engines.py
 - [[Build a ManifestEntry by reading path from disk.]] - rationale - gateway/skills/manifest.py
 - [[Build a manifest by walking source (``~.llm_settings``).          Raises]] - rationale - gateway/skills/manifest.py
+- [[Configuration for container runtime selection and behavior.      Loaded from env]] - rationale - gateway/runtime/config.py
 - [[Create config from environment variables and AGENTSHROUD_MODE.]] - rationale - gateway/security/egress_config.py
 - [[Create configuration from environment variables.]] - rationale - gateway/security/memory_config.py
-- [[Load configuration from environment variables._1]] - rationale - gateway/security/killswitch_config.py
-- [[Parse a policy config from a plain dict (e.g. loaded from YAML).]] - rationale - gateway/security/a2a_policy.py
+- [[Load configuration from environment variables.]] - rationale - gateway/runtime/config.py
+- [[Load from a config dictionary (e.g. from YAML).]] - rationale - gateway/runtime/config.py
 - [[Path_24]] - code - gateway/skills/manifest.py
+- [[Resolve rootless setting based on runtime.]] - rationale - gateway/runtime/config.py
+- [[RuntimeConfig]] - code - gateway/runtime/config.py
 - [[_Instr]] - code - docker/bots/hermes/patch_telegram_do_request.py
 - [[_wrapped()]] - code - docker/bots/hermes/patch_telegram_do_request.py
 - [[cls]] - code
+- [[config.py_1]] - code - gateway/runtime/config.py
 - [[patch_telegram_do_request.py]] - code - docker/bots/hermes/patch_telegram_do_request.py
 
 ## Live Query (requires Dataview plugin)
@@ -36,29 +42,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_llm_proxy.py]]
-- 2 edges to [[_COMMUNITY__sync()]]
+- 4 edges to [[_COMMUNITY_Skill UX Expert (UX)]]
 - 2 edges to [[_COMMUNITY_EgressFilterConfig]]
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
+- 2 edges to [[_COMMUNITY_ServiceManager]]
+- 2 edges to [[_COMMUNITY_apple_engine.py]]
+- 2 edges to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
+- 1 edge to [[_COMMUNITY_Path]]
+- 1 edge to [[_COMMUNITY_wakeword.c]]
 - 1 edge to [[_COMMUNITY_chatbotmain.py]]
 - 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
 - 1 edge to [[_COMMUNITY_RateLimiter]]
-- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_test_daily_cve_report.py]]
 - 1 edge to [[_COMMUNITY_dns_filter.py]]
-- 1 edge to [[_COMMUNITY__wrap_response()]]
-- 1 edge to [[_COMMUNITY_A2AMethod]]
-- 1 edge to [[_COMMUNITY_climain.py]]
-- 1 edge to [[_COMMUNITY_Function Details]]
-- 1 edge to [[_COMMUNITY_TestNormalizeForSpeech]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ README]]
-- 1 edge to [[_COMMUNITY_SSHProxy]]
 - 1 edge to [[_COMMUNITY_URLAnalyzer]]
+- 1 edge to [[_COMMUNITY__wrap_response()]]
+- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
+- 1 edge to [[_COMMUNITY_climain.py]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
+- 1 edge to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy.py]]
 
 ## Top bridge nodes
-- [[cls]] - degree 22, connects to 13 communities
-- [[.from_dict()_2]] - degree 5, connects to 2 communities
+- [[cls]] - degree 22, connects to 14 communities
+- [[RuntimeConfig]] - degree 10, connects to 2 communities
+- [[Path_24]] - degree 5, connects to 2 communities
 - [[.from_file()]] - degree 5, connects to 1 community
-- [[Path_24]] - degree 5, connects to 1 community
 - [[.from_source()]] - degree 5, connects to 1 community

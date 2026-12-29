@@ -5,7 +5,7 @@ community: "Pre-Deployment Checklist"
 location: "L119"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Pre-Deployment_Checklist
 ---
 
@@ -61,7 +61,11 @@ tags:
 - [[credentials_health()]] - `calls` [EXTRACTED]
 - [[credentials_status()]] - `calls` [EXTRACTED]
 - [[key_rotation.py]] - `contains` [EXTRACTED]
+- [[management.py]] - `imports` [EXTRACTED]
 - [[manager()_2]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[rotate_credential()]] - `calls` [EXTRACTED]
+- [[test_key_rotation.py]] - `imports` [EXTRACTED]
+- [[test_key_rotation_internals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Pre-Deployment_Checklist
+#graphify/code #graphify/EXTRACTED #community/Pre-Deployment_Checklist

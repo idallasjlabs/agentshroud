@@ -12,6 +12,7 @@ tags:
 # test_config_integrity_monitor.py
 
 ## Connections
+- [[ConfigIntegrityMonitor]] - `imports` [EXTRACTED]
 - [[_write_openclaw()]] - `contains` [EXTRACTED]
 - [[dirs()]] - `contains` [EXTRACTED]
 - [[test_added_file_is_detected()]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "INCIDENT-2026-10-16-conduit-and-stability.md"
 type: "document"
-community: "Error Index.md"
+community: "sunday-upgrade-apply.sh"
 location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Error_Indexmd
+  - community/sunday-upgrade-applysh
 ---
 
 # For dev / prod sync
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Incident Log — Conduit connectivity + prod stability, 2026-10-1516]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Error_Indexmd
+#graphify/document #graphify/EXTRACTED #community/sunday-upgrade-applysh

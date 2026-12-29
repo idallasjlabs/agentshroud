@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[ADR-001-transparent-proxy-vs-agent-modification]] - `contains` [EXTRACTED]
-- [[Consequences_1]] - `contains` [EXTRACTED]
-- [[Context_2]] - `contains` [EXTRACTED]
-- [[Decision_3]] - `contains` [EXTRACTED]
-- [[Status_1]] - `contains` [EXTRACTED]
+- [[Consequences]] - `contains` [EXTRACTED]
+- [[Context_1]] - `contains` [EXTRACTED]
+- [[Decision_2]] - `contains` [EXTRACTED]
+- [[Status]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Technical_Specification

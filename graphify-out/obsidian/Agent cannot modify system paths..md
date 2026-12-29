@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_privilege_separation.py"
 type: "rationale"
-community: "api.py"
+community: "TelegramAPIProxy"
 location: "L161"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TelegramAPIProxy
 ---
 
 # Agent cannot modify system paths.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestSystemPathProtection]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/apipy
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/pre-commit-hook.sh"
 type: "code"
-community: "test_key_rotation.py"
+community: "TestDNSForwarderProtocol"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_key_rotationpy
+  - community/TestDNSForwarderProtocol
 ---
 
 # pre-commit-hook.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[pre-commit-hook.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_key_rotationpy
+#graphify/code #graphify/EXTRACTED #community/TestDNSForwarderProtocol

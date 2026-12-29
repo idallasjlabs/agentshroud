@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auth.py"
 type: "rationale"
-community: "AWS Cloud Management & FinOps Agent"
+community: "SecurityConfig"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/SecurityConfig
 ---
 
 # Test auth dependency with missing Authorization header
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_auth_dependency_missing_header()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

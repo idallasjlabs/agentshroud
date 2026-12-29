@@ -23,6 +23,7 @@ tags:
 - [[Response_1]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
+- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `calls` [EXTRACTED]

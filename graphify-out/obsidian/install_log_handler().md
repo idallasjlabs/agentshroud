@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "alert_dispatcher.py"
+community: "MiddlewareManager"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/alert_dispatcherpy
+  - community/MiddlewareManager
 ---
 
 # install_log_handler()
@@ -16,5 +16,6 @@ tags:
 - [[BufferHandler]] - `calls` [EXTRACTED]
 - [[dashboard_endpoints.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/alert_dispatcherpy
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "wakeword.c"
+community: "test_voice_gateway.py"
 location: "L144"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/wakewordc
+  - community/test_voice_gatewaypy
 ---
 
 # The result of evaluating a single A2A request against the policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[A2APolicyDecision]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/wakewordc
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy

@@ -1,18 +1,23 @@
 ---
-source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
-type: "document"
-community: "init-openclaw-config.sh"
-location: "L22"
+source_file: "gateway/security/module_stats.py"
+type: "code"
+community: "ConsentFramework"
+location: "L29"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/init-openclaw-configsh
+  - community/ConsentFramework
 ---
 
 # Decision
 
 ## Connections
-- [[ADR-002 Default-Allow Security Philosophy]] - `contains` [EXTRACTED]
-- [[Implementation Approach]] - `contains` [EXTRACTED]
+- [[.record()_2]] - `references` [EXTRACTED]
+- [[Enum]] - `inherits` [EXTRACTED]
+- [[TestEgressWiringEndToEnd]] - `uses` [INFERRED]
+- [[TestEnforcementWiring]] - `uses` [INFERRED]
+- [[module_stats.py]] - `contains` [EXTRACTED]
+- [[str]] - `inherits` [EXTRACTED]
+- [[test_module_stats.py]] - `imports` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh
+#graphify/code #graphify/EXTRACTED #community/ConsentFramework

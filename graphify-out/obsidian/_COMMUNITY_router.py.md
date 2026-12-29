@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
 - 1 edge to [[_COMMUNITY_Goal Codex is a secondarytertiary agent used f]]
 - 1 edge to [[_COMMUNITY_AgentShroud Branding Assets Index]]
+- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
 
 ## Top bridge nodes
 - [[2. Network Isolation]] - degree 6, connects to 2 communities

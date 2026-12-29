@@ -23,7 +23,7 @@ members: 32
 - [[4. Risks & Gaps_2]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[5. Test Results]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[AgentShroud Phase Review — 2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Summary_9]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[Summary_8]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[phase-review-2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[⚠️ Areas Requiring Vigilance]] - document - docs/planning/reviews/phase-review-2026-02-24.md
 - [[✅ Genuine Security Value_1]] - document - docs/planning/reviews/phase-review-2026-02-24.md

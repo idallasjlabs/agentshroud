@@ -12,6 +12,9 @@ tags:
 # test_telegram_pipeline.py
 
 ## Connections
+- [[PipelineAction]] - `imports` [EXTRACTED]
+- [[PipelineResult]] - `imports` [EXTRACTED]
+- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestInboundFallbackToDirectSanitizer]] - `contains` [EXTRACTED]
 - [[TestInboundPipelineBlockedNonOwner]] - `contains` [EXTRACTED]
 - [[TestInboundPipelineBlockedOwner]] - `contains` [EXTRACTED]

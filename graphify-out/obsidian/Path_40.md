@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Implement gateway-level outbound information fil"
+community: "Quick Reference Commands"
 location: "L324"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/Quick_Reference_Commands
 ---
 
 # Path
@@ -18,4 +18,4 @@ tags:
 - [[_run_wrapper()]] - `references` [EXTRACTED]
 - [[_write_exec()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Implement_gateway-level_outbound_information_fil
+#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands

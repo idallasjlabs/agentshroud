@@ -15,7 +15,7 @@ members: 17
 - [[Key Classes  Functions_33]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 - [[Mode Enforce vs Monitor_3]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 - [[Purpose_40]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
-- [[Related_42]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
+- [[Related_41]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 - [[Responsibilities_35]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 - [[Threat Model_6]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md
 - [[clamav_scanner.py_2]] - document - docs/vault/02 - Modules/Security Modules/clamav_scanner.py.md

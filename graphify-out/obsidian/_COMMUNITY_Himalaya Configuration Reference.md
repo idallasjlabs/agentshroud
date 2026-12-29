@@ -35,15 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 4 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_test_dashboard.py]]
+- 22 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 2 edges to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[TestFullAccessMiddlewareBypass]] - degree 13, connects to 4 communities
-- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - degree 6, connects to 2 communities
-- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 6, connects to 2 communities
-- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - degree 6, connects to 2 communities
+- [[TestFullAccessMiddlewareBypass]] - degree 13, connects to 3 communities
+- [[.test_full_access_collaborator_passes_despite_middleware_block()]] - degree 6, connects to 1 community
+- [[.test_full_access_collaborator_passes_despite_multi_turn_middleware_block_without_interrogative()]] - degree 6, connects to 1 community
+- [[.test_project_scoped_collaborator_still_blocked_by_middleware()]] - degree 6, connects to 1 community
 - [[.test_full_access_outbound_not_blocked_by_leakage_filter()]] - degree 4, connects to 1 community

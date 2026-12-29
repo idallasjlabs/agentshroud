@@ -28,5 +28,6 @@ tags:
 - [[Format a Telegram alert for newly detected upstream CVEs.      The alert is titl]] - `rationale_for` [EXTRACTED]
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
+- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/telegram_proxypy

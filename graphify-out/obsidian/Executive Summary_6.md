@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/v0.8/security-assessment-v0.8.0.md"
+source_file: "docs/planning/v0.8/v0.8.0-execution-summary-draft.md"
 type: "document"
-community: "TestRewriteRequestHeaders"
-location: "L10"
+community: ".get_or_create_session()"
+location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestRewriteRequestHeaders
+  - community/get_or_create_session
 ---
 
 # Executive Summary
 
 ## Connections
-- [[AgentShroud Security Assessment — v0.8.0]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 Watchtower — Execution Summary (Draft)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestRewriteRequestHeaders
+#graphify/document #graphify/EXTRACTED #community/get_or_create_session

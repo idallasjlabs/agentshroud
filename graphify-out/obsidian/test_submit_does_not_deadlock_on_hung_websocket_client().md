@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "code"
-community: "PipelineAction"
+community: "TestProcScans"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PipelineAction
+  - community/TestProcScans
 ---
 
 # test_submit_does_not_deadlock_on_hung_websocket_client()
@@ -17,4 +17,4 @@ tags:
 - [[_HangingWebSocket]] - `calls` [EXTRACTED]
 - [[test_approval_queue.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PipelineAction
+#graphify/code #graphify/EXTRACTED #community/TestProcScans

@@ -12,6 +12,10 @@ tags:
 # test_http_proxy.py
 
 ## Connections
+- [[EgressAction]] - `imports` [EXTRACTED]
+- [[HTTPConnectProxy]] - `imports` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
+- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[_DummyTargetWriter]] - `contains` [EXTRACTED]
 - [[_MockWriter]] - `contains` [EXTRACTED]
 - [[_make_stream()]] - `contains` [EXTRACTED]

@@ -16,7 +16,7 @@ members: 18
 - [[Key Classes  Functions_53]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 - [[Mode Enforce vs Monitor_11]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 - [[Purpose_60]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
-- [[Related_62]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
+- [[Related_61]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 - [[Responsibilities_55]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 - [[Threat Model_26]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md
 - [[TrustManager._apply_decay(score, last_action_time)]] - document - docs/vault/02 - Modules/Security Modules/trust_manager.py.md

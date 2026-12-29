@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/auth.py"
 type: "rationale"
-community: "AWS Cloud Management & FinOps Agent"
+community: "SecurityConfig"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/SecurityConfig
 ---
 
 # Create authentication dependency callable      This is a synchronous wrapper tha
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[create_auth_dependency()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/rationale #graphify/EXTRACTED #community/SecurityConfig

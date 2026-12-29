@@ -14,5 +14,7 @@ tags:
 ## Connections
 - [[TestCheckCommand]] - `contains` [EXTRACTED]
 - [[TestScrubOutput]] - `contains` [EXTRACTED]
+- [[check_command()]] - `imports` [EXTRACTED]
+- [[scrub_output()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/SecureBrowser

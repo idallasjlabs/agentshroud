@@ -16,6 +16,7 @@ tags:
 - [[TestScreenshotAnalysis]] - `contains` [EXTRACTED]
 - [[TestSocialEngineeringDetection]] - `contains` [EXTRACTED]
 - [[TestURLReputation]] - `contains` [EXTRACTED]
+- [[browser_security.py]] - `imports_from` [EXTRACTED]
 - [[guard()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

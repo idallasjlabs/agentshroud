@@ -1,13 +1,14 @@
 ---
 type: community
-members: 48
+members: 62
 ---
 
 # ProgressiveLockdown
 
-**Members:** 48 nodes
+**Members:** 62 nodes
 
 ## Members
+- [[.proxy_image_generation()]] - code - gateway/proxy/llm_proxy.py
 - [[Anthropic v1messages response → OpenAI v1chatcompletions envelope.]] - rationale - gateway/proxy/anthropic_openai_translator.py
 - [[Convert an Anthropic message content field to OpenAI format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
 - [[Failover reply with choices (e.g. rate-limit stub) must not return content]] - rationale - gateway/tests/test_anthropic_openai_translator.py
@@ -16,18 +17,30 @@ members: 48
 - [[Failover to a qwen-family model must disable thinking mode Qwen3's     think]] - rationale - gateway/tests/test_anthropic_openai_translator.py
 - [[Feed raw SSE bytes into the translator and collect Anthropic events.]] - rationale - gateway/tests/test_anthropic_openai_translator.py
 - [[Flatten Anthropic system prompt (string or content-block list) to plain text.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Forward POST v1imagesgenerations to the local FLUX server.          Returns `]] - rationale - gateway/proxy/llm_proxy.py
+- [[Map an OpenAI ``size`` to one FLUX accepts (multiples of 64, max side 1024).]] - rationale - gateway/proxy/llm_proxy.py
+- [[Rewrite an OpenAI image request for FLUX; raise ValueError when unusable.      F]] - rationale - gateway/proxy/llm_proxy.py
 - [[The combined path v1chatcompletions with model=claude- must     end up POST]] - rationale - gateway/tests/test_claude_via_openai_path.py
 - [[Tool-call-only SSE stream must produce tool_use at index 0 (no text gap).]] - rationale - gateway/tests/test_anthropic_openai_translator.py
 - [[Translate an Anthropic Messages request body to OpenAI chat completions format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
 - [[Translate an Ollama OpenAI-compat response to Anthropic Messages API format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
 - [[Translate an OpenAI v1chatcompletions request body to Anthropic v1messages.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Translate an OpenAI-compat SSE byte stream to Anthropic SSE byte events.      Yi]] - rationale - gateway/proxy/anthropic_openai_sse_translator.py
 - [[_anthropic_content_to_openai()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[_anthropic_system_to_openai()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[_collect_sse()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[_openai_error()]] - code - gateway/proxy/llm_proxy.py
+- [[_random_msg_id()]] - code - gateway/proxy/anthropic_openai_sse_translator.py
 - [[_random_msg_id()_1]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[_retry_after_seconds()]] - code - gateway/proxy/llm_proxy.py
+- [[_sse()]] - code - gateway/proxy/anthropic_openai_sse_translator.py
+- [[anthropic_openai_sse_translator.py]] - code - gateway/proxy/anthropic_openai_sse_translator.py
 - [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[build_flux_request()]] - code - gateway/proxy/llm_proxy.py
+- [[clamp_flux_size()]] - code - gateway/proxy/llm_proxy.py
+- [[llm_proxy.py]] - code - gateway/proxy/llm_proxy.py
 - [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
 - [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
@@ -56,6 +69,7 @@ members: 48
 - [[test_translator_tool_calls_to_tool_use()]] - code - gateway/tests/test_anthropic_openai_translator.py
 - [[test_translator_tool_result_becomes_tool_role_message()]] - code - gateway/tests/test_anthropic_openai_translator.py
 - [[test_translator_tool_use_blocks()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[translate_openai_sse_to_anthropic()]] - code - gateway/proxy/anthropic_openai_sse_translator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,14 +79,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_OutboundInfoFilter]]
-- 1 edge to [[_COMMUNITY_TestAuth]]
-- 1 edge to [[_COMMUNITY_Skill MCP Auth Reset (MCPM-AUTH-RESET)]]
-- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+- 6 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 5 edges to [[_COMMUNITY__call_agent_stream()]]
+- 5 edges to [[_COMMUNITY_WebProxyConfig]]
+- 2 edges to [[_COMMUNITY_TestAuth]]
+- 1 edge to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.8.0 Watchtower — Execution Summ]]
+- 1 edge to [[_COMMUNITY_detect_runtime()]]
+- 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[anthropic_to_openai_request()]] - degree 16, connects to 1 community
-- [[openai_to_anthropic_response()]] - degree 11, connects to 1 community
+- [[llm_proxy.py]] - degree 21, connects to 7 communities
+- [[.proxy_image_generation()]] - degree 6, connects to 2 communities
+- [[anthropic_to_openai_request()]] - degree 18, connects to 1 community
+- [[openai_to_anthropic_response()]] - degree 13, connects to 1 community
 - [[anthropic_openai_translator.py]] - degree 8, connects to 1 community
-- [[_collect_sse()]] - degree 8, connects to 1 community
-- [[anthropic_to_openai_response()]] - degree 5, connects to 1 community

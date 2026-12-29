@@ -58,3 +58,10 @@ members: 43
 TABLE source_file, type FROM #community/test_scanner_integrationpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_TrustManager]]
+
+## Top bridge nodes
+- [[UpdateReplayBuffer]] - degree 14, connects to 1 community
+- [[telegram_replay.py]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "session-prompt-setup.sh"
+community: "MiddlewareManager"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/session-prompt-setupsh
+  - community/MiddlewareManager
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SystemPromptFingerprint]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/session-prompt-setupsh
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "rationale"
-community: "1.4 Implementation Plan"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L534"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/14_Implementation_Plan
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # Get comprehensive network security report.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_security_report()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/14_Implementation_Plan
+#graphify/rationale #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

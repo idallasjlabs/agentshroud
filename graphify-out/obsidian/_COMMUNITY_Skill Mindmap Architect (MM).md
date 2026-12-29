@@ -8,7 +8,7 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Implementation Status_1]] - document - browser-extension/README.md
+- [[Implementation Status]] - document - browser-extension/README.md
 - [[Implementation Steps]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Implementation Strategy_1]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
 - [[Option 1 Gateway-Level Filtering (Recommended)]] - document - docs/security/CREDENTIAL-SECURITY-POLICY.md
@@ -34,6 +34,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Technical Specification]]
 
 ## Top bridge nodes
-- [[Implementation Status_1]] - degree 11, connects to 3 communities
+- [[Implementation Status]] - degree 11, connects to 3 communities
 - [[Implementation Strategy_1]] - degree 6, connects to 1 community
 - [[Implementation Steps]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_regressions_v1_2.py"
 type: "rationale"
-community: "CronStateMonitor"
+community: "test_forward_stream.py"
 location: "L480"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/CronStateMonitor
+  - community/test_forward_streampy
 ---
 
 # Hermes heartbeat uses hc-ping.com for dead-man's switch.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_hc_ping_in_permanent_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/CronStateMonitor
+#graphify/rationale #graphify/EXTRACTED #community/test_forward_streampy

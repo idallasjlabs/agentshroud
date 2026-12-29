@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "rationale"
-community: "The 8D Investigation Process"
+community: "ToolResultSanitizer"
 location: "L19348"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/ToolResultSanitizer
 ---
 
 # Return a summary of the advisory registry for the specified agent.      Counts a
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_agent_cve_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

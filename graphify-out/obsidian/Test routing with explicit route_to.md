@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "TestEgressTelegramNotify"
+community: "TestNormalizeForSpeech"
 location: "L45"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestEgressTelegramNotify
+  - community/TestNormalizeForSpeech
 ---
 
 # Test routing with explicit route_to
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_resolve_target_explicit()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestEgressTelegramNotify
+#graphify/rationale #graphify/EXTRACTED #community/TestNormalizeForSpeech

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/lifespan.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "hermes/skills/i-bs/README.md"
 location: "L65"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/The_8D_Investigation_Process
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # LogRecord
@@ -23,4 +23,4 @@ tags:
 - [[RBACConfig_1]] - `uses` [INFERRED]
 - [[UserSessionManager]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process
+#graphify/code #graphify/INFERRED #community/hermes/skills/i-bs/READMEmd

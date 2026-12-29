@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_permissions.py"
 type: "rationale"
-community: "WebhookReceiver"
+community: "Path"
 location: "L500"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/WebhookReceiver
+  - community/Path
 ---
 
 # Block non-owner tool calls that reference admin-private data paths/content.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.check_tool_parameters()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/WebhookReceiver
+#graphify/rationale #graphify/EXTRACTED #community/Path

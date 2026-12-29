@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "WebProxy"
+community: "test_trust_manager.py"
 location: "L280"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/WebProxy
+  - community/test_trust_managerpy
 ---
 
 # TestE2E08AuditChainIntegrity
@@ -29,4 +29,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/WebProxy
+#graphify/code #graphify/INFERRED #community/test_trust_managerpy

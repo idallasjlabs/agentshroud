@@ -24,5 +24,6 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[get_agent_ghsa_repo()]] - `calls` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
+- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

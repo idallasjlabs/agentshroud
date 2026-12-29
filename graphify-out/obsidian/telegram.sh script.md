@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/telegram.sh"
 type: "code"
-community: "AgentShroud v0.8.0 — 25-Domain Prompt Injection "
+community: "._process_connect()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_v080__25-Domain_Prompt_Injection_
+  - community/_process_connect
 ---
 
 # telegram.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[telegram.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_v080__25-Domain_Prompt_Injection_
+#graphify/code #graphify/EXTRACTED #community/_process_connect

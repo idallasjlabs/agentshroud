@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L726"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # Any
@@ -20,4 +20,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/lifespanpy

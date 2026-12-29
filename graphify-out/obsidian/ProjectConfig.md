@@ -24,8 +24,10 @@ tags:
 - [[TestFormatGroupsList]] - `uses` [INFERRED]
 - [[TestFormatProjectsList]] - `uses` [INFERRED]
 - [[TestMutationFormatters]] - `uses` [INFERRED]
+- [[collaborator_responses.py]] - `imports` [EXTRACTED]
 - [[group_config.py]] - `contains` [EXTRACTED]
 - [[project()]] - `calls` [EXTRACTED]
 - [[teams()]] - `calls` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ResourceGuard

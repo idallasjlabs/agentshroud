@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Coding Agent (bash-first)"
+community: "3. Brutally Honest Self-Assessment"
 location: "L713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Coding_Agent_bash-first
+  - community/3_Brutally_Honest_Self-Assessment
 ---
 
 # _call_llm_stream()
@@ -20,6 +20,7 @@ tags:
 - [[test_call_llm_stream_sends_full_history()]] - `calls` [EXTRACTED]
 - [[test_call_llm_stream_skips_malformed_chunks()]] - `calls` [EXTRACTED]
 - [[test_call_llm_stream_yields_sentences()]] - `calls` [EXTRACTED]
+- [[test_voice_gateway.py]] - `imports` [EXTRACTED]
 - [[voice_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Coding_Agent_bash-first
+#graphify/code #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

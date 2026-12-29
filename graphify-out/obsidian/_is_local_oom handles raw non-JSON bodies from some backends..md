@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "rationale"
-community: "test_voice_gateway.py"
+community: "Telegram Channel Setup"
 location: "L819"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_voice_gatewaypy
+  - community/Telegram_Channel_Setup
 ---
 
 # _is_local_oom handles raw non-JSON bodies from some backends.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_is_local_oom_handles_non_json_body()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_voice_gatewaypy
+#graphify/rationale #graphify/EXTRACTED #community/Telegram_Channel_Setup

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_integrity.py"
 type: "rationale"
-community: "A2AMethod"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L299"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/A2AMethod
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # Scan all configured monitored files and directories.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.scan_all_monitored_files()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/A2AMethod
+#graphify/rationale #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

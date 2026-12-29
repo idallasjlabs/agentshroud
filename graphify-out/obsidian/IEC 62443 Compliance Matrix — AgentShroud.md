@@ -22,7 +22,7 @@ tags:
 - [[FR 7 Resource Availability (RA)]] - `contains` [EXTRACTED]
 - [[FR4 Data Confidentiality]] - `contains` [EXTRACTED]
 - [[Overview_4]] - `contains` [EXTRACTED]
-- [[Summary_3]] - `contains` [EXTRACTED]
+- [[Summary_2]] - `contains` [EXTRACTED]
 - [[iec-62443-matrix]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/REQUIRED_NOTES__PRODUCE_EVERY_ONE_OF_THESE

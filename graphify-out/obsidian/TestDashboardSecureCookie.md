@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "HTTPConnectProxy"
+community: "KillSwitchMonitor"
 location: "L299"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/HTTPConnectProxy
+  - community/KillSwitchMonitor
 ---
 
 # TestDashboardSecureCookie
@@ -19,4 +19,4 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/HTTPConnectProxy
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

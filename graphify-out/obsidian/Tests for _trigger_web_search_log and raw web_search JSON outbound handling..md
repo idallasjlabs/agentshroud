@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "KeyVault"
+community: "test_trust_manager.py"
 location: "L3690"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/KeyVault
+  - community/test_trust_managerpy
 ---
 
 # Tests for _trigger_web_search_log and raw web_search JSON outbound handling.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestWebSearchLog]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/KeyVault
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

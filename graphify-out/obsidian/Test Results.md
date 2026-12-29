@@ -12,6 +12,6 @@ tags:
 # Test Results
 
 ## Connections
-- [[Summary_10]] - `contains` [EXTRACTED]
+- [[Summary_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/TestScanParameterAllowlists

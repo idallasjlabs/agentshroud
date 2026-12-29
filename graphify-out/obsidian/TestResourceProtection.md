@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "code"
-community: "api.py"
+community: "ProxyDashboard"
 location: "L1030"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/ProxyDashboard
 ---
 
 # TestResourceProtection
@@ -56,4 +56,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_audit.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/ProxyDashboard

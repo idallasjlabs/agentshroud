@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_xml_dtd_control.py"
 type: "rationale"
-community: "EgressAction"
+community: "migrate-cve-registry-ghsa.py"
 location: "L178"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressAction
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # The new rule runs first, so prove it does not swallow neighbours.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unrelated_classes_unchanged()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressAction
+#graphify/rationale #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

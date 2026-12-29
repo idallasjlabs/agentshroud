@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/skills/manifest.py"
 type: "code"
-community: "test_llm_proxy.py"
+community: "TestBuildCollaboratorSafeInfoResponse"
 location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_llm_proxypy
+  - community/TestBuildCollaboratorSafeInfoResponse
 ---
 
 # deploy_manifest()
@@ -33,7 +33,9 @@ tags:
 - [[PlannedAction]] - `references` [EXTRACTED]
 - [[SkillsManifest]] - `references` [EXTRACTED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[manifest.py]] - `contains` [EXTRACTED]
 - [[plan_deploy()]] - `calls` [EXTRACTED]
+- [[test_skills_manifest_sync.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_llm_proxypy
+#graphify/code #graphify/EXTRACTED #community/TestBuildCollaboratorSafeInfoResponse

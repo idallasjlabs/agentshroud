@@ -12,13 +12,13 @@ members: 11
 - [[AgentShroud Dashboard]] - document - dashboard/README.md
 - [[Components (to be implemented in Week 2)]] - document - dashboard/README.md
 - [[Data Ledger Viewer]] - document - dashboard/README.md
-- [[Features_2]] - document - dashboard/README.md
-- [[Implementation Status_2]] - document - dashboard/README.md
+- [[Features_1]] - document - dashboard/README.md
+- [[Implementation Status_1]] - document - dashboard/README.md
 - [[Kill Switch]] - document - dashboard/README.md
 - [[Memory Browser]] - document - dashboard/README.md
 - [[Network Inspector]] - document - dashboard/README.md
-- [[README_4]] - document - dashboard/README.md
-- [[Tech Stack_1]] - document - dashboard/README.md
+- [[README_3]] - document - dashboard/README.md
+- [[Tech Stack]] - document - dashboard/README.md
 
 ## Live Query (requires Dataview plugin)
 

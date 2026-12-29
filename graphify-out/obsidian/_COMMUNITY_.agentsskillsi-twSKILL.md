@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # .agents/skills/i-tw/SKILL.md
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[ApprovalDecision_1]] - code - gateway/ingest_api/routes/approval.py
-- [[ApprovalRequest_4]] - code - gateway/ingest_api/routes/approval.py
-- [[Approve or reject a pending action      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Auth dependency that uses the app state config.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[AuthRequired_1]] - code - gateway/ingest_api/routes/approval.py
-- [[List all pending approval requests      Authentication required.]] - rationale - gateway/ingest_api/routes/approval.py
-- [[Request_3]] - code - gateway/ingest_api/routes/approval.py
-- [[Submit an action for human approval      Called by agents when attempting sensit]] - rationale - gateway/ingest_api/routes/approval.py
-- [[approval.py]] - code - gateway/ingest_api/routes/approval.py
-- [[auth_dep()_1]] - code - gateway/ingest_api/routes/approval.py
-- [[decide_approval()]] - code - gateway/ingest_api/routes/approval.py
-- [[list_pending_approvals()]] - code - gateway/ingest_api/routes/approval.py
-- [[submit_approval_request()]] - code - gateway/ingest_api/routes/approval.py
+- [[.test_default_revert_minutes_is_30()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_invalid_mode_returns_400()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_response_includes_previous_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_response_includes_revert_minutes()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_revert_minutes_clamped_max()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_revert_minutes_clamped_min()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_enforce_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_monitor_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[.test_set_observatory_mode()]] - code - gateway/tests/test_observatory_mode.py
+- [[TestSetMode]] - code - gateway/tests/test_observatory_mode.py
+- [[revert_after_minutes above 480 is clamped to 480.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[revert_after_minutes below 1 is clamped to 1.]] - rationale - gateway/tests/test_observatory_mode.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
-- 2 edges to [[_COMMUNITY_TrustManager]]
-- 2 edges to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_check_command()]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_URLAnalyzer]]
+- 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[approval.py]] - degree 8, connects to 4 communities
-- [[decide_approval()]] - degree 7, connects to 2 communities
-- [[auth_dep()_1]] - degree 5, connects to 2 communities
-- [[submit_approval_request()]] - degree 6, connects to 1 community
+- [[TestSetMode]] - degree 14, connects to 5 communities

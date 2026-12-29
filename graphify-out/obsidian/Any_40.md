@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "The 8D Investigation Process"
+community: "ToolResultSanitizer"
 location: "L19347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/The_8D_Investigation_Process
+  - community/ToolResultSanitizer
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_agent_cve_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

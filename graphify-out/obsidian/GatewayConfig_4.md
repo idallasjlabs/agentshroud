@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_result_endpoint.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "KillSwitchMonitor"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Production_Safety_Checklist_SKILL
+  - community/KillSwitchMonitor
 ---
 
 # GatewayConfig
@@ -20,4 +20,4 @@ tags:
 - [[RouterConfig]] - `uses` [INFERRED]
 - [[test_config()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

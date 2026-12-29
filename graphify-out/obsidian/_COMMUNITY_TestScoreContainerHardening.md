@@ -24,8 +24,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_mcp_config.py]]
-- 1 edge to [[_COMMUNITY_test_claude_via_openai_path.py]]
 - 1 edge to [[_COMMUNITY_web_proxy.py]]
+- 1 edge to [[_COMMUNITY_test_v1_models_synthetic.py]]
 
 ## Top bridge nodes
 - [[TestScoreVulnerabilityManagement_1]] - degree 7, connects to 2 communities

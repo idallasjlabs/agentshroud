@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "02-infrastructure.md"
+community: "main()"
 location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/02-infrastructuremd
+  - community/main
 ---
 
 # check_message()
@@ -22,5 +22,6 @@ tags:
 - [[Check if message should be allowed, with detailed findings.      Args         t]] - `rationale_for` [EXTRACTED]
 - [[context_guard.py]] - `contains` [EXTRACTED]
 - [[get_context_guard()]] - `calls` [EXTRACTED]
+- [[test_context_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/02-infrastructuremd
+#graphify/code #graphify/EXTRACTED #community/main

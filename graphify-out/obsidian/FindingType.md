@@ -36,6 +36,8 @@ tags:
 - [[TestSuspiciousEncoding]] - `uses` [INFERRED]
 - [[TestThreatLevelCalc]] - `uses` [INFERRED]
 - [[Type of security finding.]] - `rationale_for` [EXTRACTED]
+- [[__init__.py_8]] - `imports` [EXTRACTED]
 - [[mcp_inspector.py]] - `contains` [EXTRACTED]
+- [[test_mcp_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_soc_botspy

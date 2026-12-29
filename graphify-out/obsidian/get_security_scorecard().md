@@ -20,5 +20,6 @@ tags:
 - [[compute_bot_scorecard()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[router.py_1]] - `contains` [EXTRACTED]
+- [[test_soc_bots.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/load_config

@@ -12,6 +12,10 @@ tags:
 # test_agent_isolation.py
 
 ## Connections
+- [[AgentRegistry]] - `imports` [EXTRACTED]
+- [[ContainerConfig]] - `imports` [EXTRACTED]
+- [[IsolationStatus]] - `imports` [EXTRACTED]
+- [[IsolationVerifier]] - `imports` [EXTRACTED]
 - [[TestAgentRegistry]] - `contains` [EXTRACTED]
 - [[TestGenerateCompose]] - `contains` [EXTRACTED]
 - [[TestNetworkIsolation]] - `contains` [EXTRACTED]

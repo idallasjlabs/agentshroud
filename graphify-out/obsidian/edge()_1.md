@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "TestProcScans"
+community: "_t()"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestProcScans
+  - community/_t
 ---
 
 # edge()
@@ -33,6 +33,7 @@ tags:
 - [[ToolRiskConfig_1]] - `calls` [EXTRACTED]
 - [[_profile()_1]] - `calls` [EXTRACTED]
 - [[generate_signing_key_pem()]] - `calls` [EXTRACTED]
+- [[test_edge_benchmark.py]] - `imports` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestProcScans
+#graphify/code #graphify/EXTRACTED #community/_t

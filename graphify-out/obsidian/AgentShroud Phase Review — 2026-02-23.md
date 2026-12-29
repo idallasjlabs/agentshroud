@@ -16,7 +16,7 @@ tags:
 - [[2. Security Value Audit]] - `contains` [EXTRACTED]
 - [[3. Remaining Work — Prioritized by Value]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps]] - `contains` [EXTRACTED]
-- [[Summary_7]] - `contains` [EXTRACTED]
+- [[Summary_6]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-23]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AgentShroud_Semgrep_SAST_Configuration

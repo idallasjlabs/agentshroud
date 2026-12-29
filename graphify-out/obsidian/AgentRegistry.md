@@ -78,5 +78,10 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
+- [[test_group_isolation.py]] - `imports` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/chatbot/mainpy

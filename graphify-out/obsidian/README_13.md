@@ -1,17 +1,17 @@
 ---
-source_file: "docs/planning/README.md"
+source_file: "docs/project/README.md"
 type: "document"
-community: ".agents/skills/i-kanban/SKILL.md"
+community: "Community 1660"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/agents/skills/i-kanban/SKILLmd
+  - community/Community_1660
 ---
 
 # README.md
 
 ## Connections
-- [[`docsplanning` — Index]] - `contains` [EXTRACTED]
+- [[Project Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/agents/skills/i-kanban/SKILLmd
+#graphify/document #graphify/EXTRACTED #community/Community_1660

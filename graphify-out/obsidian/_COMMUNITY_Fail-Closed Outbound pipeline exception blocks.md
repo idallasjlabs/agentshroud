@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_listen_offset_resumes_partial_upload()]]
+- 1 edge to [[_COMMUNITY_Known Log Messages]]
 
 ## Top bridge nodes
 - [[Troubleshooting_21]] - degree 7, connects to 1 community

@@ -18,7 +18,7 @@ tags:
 - [[File Permissions]] - `contains` [EXTRACTED]
 - [[Integration with Bot]] - `contains` [EXTRACTED]
 - [[Quick Reference_1]] - `contains` [EXTRACTED]
-- [[Summary_2]] - `contains` [EXTRACTED]
+- [[Summary_1]] - `contains` [EXTRACTED]
 - [[Troubleshooting_4]] - `contains` [EXTRACTED]
 - [[WORKSPACE_USAGE]] - `contains` [EXTRACTED]
 - [[What is the Workspace]] - `contains` [EXTRACTED]

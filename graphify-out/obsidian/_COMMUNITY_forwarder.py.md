@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[patch-slack-sdk.sh]] - code - docker/scripts/patch-slack-sdk.sh
-- [[patch-slack-sdk.sh script]] - code - docker/scripts/patch-slack-sdk.sh
+- [[.setup_method()_17]] - code - gateway/tests/test_outbound_filter.py
+- [[Set up test fixtures.]] - rationale - gateway/tests/test_outbound_filter.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,10 @@ members: 2
 TABLE source_file, type FROM #community/forwarderpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+
+## Top bridge nodes
+- [[.setup_method()_17]] - degree 3, connects to 2 communities

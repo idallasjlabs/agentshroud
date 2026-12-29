@@ -1,17 +1,17 @@
 ---
-source_file: "docs/security/SECURITY-IMPLEMENTATION-VERIFICATION.md"
+source_file: "docs/architecture/adr/ADR-009-enforce-by-default.md"
 type: "document"
-community: "1Password op-proxy (POST /credentials/op-proxy; "
-location: "L312"
+community: "get_engine()"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/1Password_op-proxy_POST_/credentials/op-proxy_
+  - community/get_engine
 ---
 
 # Related
 
 ## Connections
-- [[Security Implementation Verification]] - `contains` [EXTRACTED]
+- [[ADR-009 Enforce-by-Default Security Philosophy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/1Password_op-proxy_POST_/credentials/op-proxy_
+#graphify/document #graphify/EXTRACTED #community/get_engine

@@ -1,17 +1,17 @@
 ---
-source_file: "gateway/README.md"
+source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: ".test_gives_up_and_marks_sent_after_max_retries("
-location: "L131"
+community: "Browser — Secure Browser Automation"
+location: "L120"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/test_gives_up_and_marks_sent_after_max_retries
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # Related
 
 ## Connections
-- [[Gateway Layer]] - `contains` [EXTRACTED]
+- [[Security Verification Report]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

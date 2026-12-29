@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "SSHProxy"
+community: "test_llm_proxy_failover.py"
 location: "L656"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SSHProxy
+  - community/test_llm_proxy_failoverpy
 ---
 
 # TestOpenClawResearchDomainsAllowlisted
@@ -24,4 +24,4 @@ tags:
 - [[Verify that OpenClaw's web_searchresearch destinations are pre-approved.      T]] - `rationale_for` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SSHProxy
+#graphify/code #graphify/INFERRED #community/test_llm_proxy_failoverpy

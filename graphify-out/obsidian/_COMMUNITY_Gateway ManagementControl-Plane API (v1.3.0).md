@@ -1,11 +1,11 @@
 ---
 type: community
-members: 89
+members: 75
 ---
 
 # Gateway Management/Control-Plane API (v1.3.0)
 
-**Members:** 89 nodes
+**Members:** 75 nodes
 
 ## Members
 - [[._gen()]] - code - gateway/tests/test_main_endpoints.py
@@ -18,35 +18,25 @@ members: 89
 - [[.test_alerts_rejected_from_non_localhost()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_approval_decision()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_approval_queue_list()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_backslash_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_bots_inventory_matches_the_real_container_name()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_browser_accept_encoding_is_not_forwarded_upstream()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_clamav_default_target_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_clamav_invalid_target_returns_400()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_decoded_body_drops_upstream_encoding_and_recomputes_length()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_discard_blocked_message_not_found_returns_error()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_or_backslash_in_query_still_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_dotdot_path_rejected()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_slash_in_query_value_is_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_encoded_traversal_rejected()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_forward_middleware_allowed()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_forward_middleware_blocking()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_forward_middleware_error_handling()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_google_proxy_json_body_passthrough()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_google_proxy_non_json_body_passthrough()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_login_redirect_query_is_forwarded()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_mcp_proxy_endpoint()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_method_not_allowed()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_mixed_case_encoded_rejected()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_multiple_set_cookie_headers_are_not_folded()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_openscap_default_profile_passes_regex()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_openscap_invalid_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_openscap_semicolon_profile_returns_400()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_proxy_returns_400_on_traversal_in_query()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_quarantine_summary_counts_inbound_and_outbound()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_release_blocked_outbound_marks_item_released()]] - code - gateway/tests/test_main_endpoints.py
-- [[.test_safe_path_passes()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_status_endpoint()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_trivy_default_scan_type_passes_allowlist()]] - code - gateway/tests/test_main_endpoints.py
 - [[.test_trivy_invalid_scan_type_returns_400()]] - code - gateway/tests/test_main_endpoints.py
@@ -84,7 +74,6 @@ members: 89
 - [[TestForwardEndpoint]] - code - gateway/tests/test_main_endpoints.py
 - [[TestGoogleAPIProxy]] - code - gateway/tests/test_main_endpoints.py
 - [[TestHealthCheckDetailBotsInventory]] - code - gateway/tests/test_main_endpoints.py
-- [[TestHermesDashboardPathTraversal]] - code - gateway/tests/test_main_endpoints.py
 - [[TestHermesDashboardProxyHeaders]] - code - gateway/tests/test_main_endpoints.py
 - [[TestMCPProxyEndpoint]] - code - gateway/tests/test_main_endpoints.py
 - [[TestQuarantineEndpoints]] - code - gateway/tests/test_main_endpoints.py
@@ -92,10 +81,7 @@ members: 89
 - [[TestStatusEndpoint]] - code - gateway/tests/test_main_endpoints.py
 - [[TestStreamingProxyStatusPropagation]] - code - gateway/tests/test_main_endpoints.py
 - [[health_check_detail's per-bot inventory must key the Docker lookup by     each b]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy must reject traversal sequences before forwarding.]] - rationale - gateway/tests/test_main_endpoints.py
 - [[hermes_dashboard_proxy must relay upstream headers header-by-header.      Found]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in path.]] - rationale - gateway/tests/test_main_endpoints.py
-- [[hermes_dashboard_proxy raises HTTPException(400) for traversal in query string.]] - rationale - gateway/tests/test_main_endpoints.py
 - [[test_main_endpoints.py]] - code - gateway/tests/test_main_endpoints.py
 
 ## Live Query (requires Dataview plugin)
@@ -107,18 +93,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Canvas Skill]]
-- 12 edges to [[_COMMUNITY_EncryptedStore]]
-- 4 edges to [[_COMMUNITY_TrustManager]]
-- 3 edges to [[_COMMUNITY_WebProxyConfig]]
-- 2 edges to [[_COMMUNITY_TestNetworkValidator]]
-- 1 edge to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
+- 12 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 6 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_WebProxyConfig]]
+- 3 edges to [[_COMMUNITY_TestNetworkValidator]]
+- 2 edges to [[_COMMUNITY_TrustLevel]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
 - 1 edge to [[_COMMUNITY_ledger.py]]
 - 1 edge to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
 - 1 edge to [[_COMMUNITY_.send()]]
 
 ## Top bridge nodes
-- [[StreamHead]] - degree 23, connects to 5 communities
+- [[StreamHead]] - degree 25, connects to 6 communities
+- [[test_main_endpoints.py]] - degree 22, connects to 5 communities
 - [[.test_forward_middleware_blocking()]] - degree 4, connects to 2 communities
 - [[.test_forward_middleware_error_handling()]] - degree 4, connects to 2 communities
 - [[.test_alerts_accepted_from_localhost()]] - degree 4, connects to 2 communities
-- [[test_main_endpoints.py]] - degree 14, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Production Safety Checklist (SKILL)"
+community: "FetchOutcome"
 location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Production_Safety_Checklist_SKILL
+  - community/FetchOutcome
 ---
 
 # _entity_type_mapping()
@@ -15,6 +15,7 @@ tags:
 - [[Map agentshroud.yaml entity names to Presidiointernal entity names]] - `rationale_for` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
+- [[test_config.py]] - `imports` [EXTRACTED]
 - [[test_entity_type_mapping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL
+#graphify/code #graphify/EXTRACTED #community/FetchOutcome

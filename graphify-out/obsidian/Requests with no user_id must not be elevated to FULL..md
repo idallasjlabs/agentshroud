@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "rationale"
-community: "Skills by Category"
+community: "TestNormalizeForSpeech"
 location: "L532"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Skills_by_Category
+  - community/TestNormalizeForSpeech
 ---
 
 # Requests with no user_id must not be elevated to FULL.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_no_user_id_does_not_elevate_trust()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Skills_by_Category
+#graphify/rationale #graphify/EXTRACTED #community/TestNormalizeForSpeech

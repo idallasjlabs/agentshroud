@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "hermes/SOUL.md"
+community: "TestKillSwitchScript"
 location: "L243"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/hermes/SOULmd
+  - community/TestKillSwitchScript
 ---
 
 # Alert counts by severity.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[alerts_summary()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/hermes/SOULmd
+#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchScript

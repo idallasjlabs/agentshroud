@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "AgentTarget"
+community: "TrustManager"
 location: "L4482"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AgentTarget
+  - community/TrustManager
 ---
 
 # Proxy Google Gemini API calls through security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[google_api_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AgentTarget
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

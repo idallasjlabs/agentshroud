@@ -10,6 +10,7 @@ members: 81
 ## Members
 - [[..' escaping the allowed root is rejected — never reaches proxy.write_file().]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[.__init__()_145]] - code - gateway/ssh_proxy/proxy.py
+- [[.execute()]] - code - gateway/ssh_proxy/proxy.py
 - [[.is_auto_approved()]] - code - gateway/ssh_proxy/proxy.py
 - [[.test_absolute_path_accepted()]] - code - gateway/tests/test_ssh_endpoints.py
 - [[.test_absolute_path_outside_root_rejected()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
@@ -64,6 +65,7 @@ members: 81
 - [[Decoded content exceeding the ~500KB cap is rejected with 413, and         proxy]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Denied write attempts are logged to the ledger for audit (no raw         content]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Direct unit coverage of validate_write_file()'s own empty-path guard         (th]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
+- [[Execute a command on a remote host via SSH.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[If the remote script exits 0 but its stdout isn't a parseable         integer, b]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Malformed base64 is rejected at the Pydantic model layer (422),         never si]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 - [[Mirrors sshexec a nonzero remote exit code is surfaced in the 200         res]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
@@ -85,9 +87,7 @@ members: 81
 - [[Validate a remote working-directory path.  Must be absolute and shell-safe.]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Validate a structured sshwrite_file request (host, path, content).          Re]] - rationale - gateway/ssh_proxy/proxy.py
 - [[Write file content to a remote host via structured (non-shell-string) transport.]] - rationale - gateway/ssh_proxy/proxy.py
-- [[__init__.py_13]] - code - gateway/ssh_proxy/__init__.py
 - [[_b64()]] - code - gateway/tests/test_ssh_write_file_endpoint.py
-- [[proxy.py]] - code - gateway/ssh_proxy/proxy.py
 - [[ssh binary missing  spawn failure surfaces as exit_code=-1 with         the OSE]] - rationale - gateway/tests/test_ssh_write_file_endpoint.py
 
 ## Live Query (requires Dataview plugin)
@@ -98,17 +98,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 18 edges to [[_COMMUNITY_DelegationManager]]
-- 8 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 8 edges to [[_COMMUNITY_HTTPConnectProxy]]
-- 4 edges to [[_COMMUNITY_TestProcScans]]
-- 4 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 1 edge to [[_COMMUNITY_gen.py]]
+- 73 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 8 edges to [[_COMMUNITY_TestProcScans]]
+- 8 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 5 edges to [[_COMMUNITY_DelegationManager]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_Skill UI Expert (UI)]]
+- 1 edge to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
 
 ## Top bridge nodes
-- [[TestSSHProxyValidateWriteFile]] - degree 28, connects to 5 communities
-- [[TestSSHWriteFileEndpoint]] - degree 26, connects to 5 communities
-- [[TestSSHValidateCwd]] - degree 21, connects to 5 communities
-- [[TestSSHProxyWriteFileTransport]] - degree 21, connects to 5 communities
-- [[SSHProxy]] - degree 70, connects to 4 communities
+- [[SSHProxy]] - degree 78, connects to 7 communities
+- [[TestSSHProxyValidateWriteFile]] - degree 28, connects to 3 communities
+- [[TestSSHWriteFileEndpoint]] - degree 26, connects to 3 communities
+- [[TestSSHValidateCwd]] - degree 21, connects to 3 communities
+- [[TestSSHProxyWriteFileTransport]] - degree 21, connects to 3 communities

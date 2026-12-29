@@ -39,7 +39,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_TestRunningImageResolution]]
+- 2 edges to [[_COMMUNITY_Path]]
 
 ## Top bridge nodes
 - [[TestMCPProxyEndpoint_1]] - degree 12, connects to 1 community
+- [[test_mcp_proxy_endpoint.py]] - degree 3, connects to 1 community

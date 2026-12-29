@@ -67,7 +67,9 @@ tags:
 - [[cli()]] - `calls` [EXTRACTED]
 - [[client.py]] - `contains` [EXTRACTED]
 - [[client_from_env()]] - `references` [EXTRACTED]
+- [[main.py_1]] - `imports` [EXTRACTED]
 - [[tail()]] - `calls` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 - [[test_convenience_methods_hit_expected_endpoints()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/A2AMessage

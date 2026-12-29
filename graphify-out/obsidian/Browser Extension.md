@@ -13,10 +13,10 @@ tags:
 
 ## Connections
 - [[Browser Support]] - `contains` [EXTRACTED]
-- [[Features_1]] - `contains` [EXTRACTED]
-- [[Implementation Status_1]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
+- [[Implementation Status]] - `contains` [EXTRACTED]
 - [[Privacy Features]] - `contains` [EXTRACTED]
-- [[README_3]] - `contains` [EXTRACTED]
-- [[Structure_1]] - `contains` [EXTRACTED]
+- [[README_2]] - `contains` [EXTRACTED]
+- [[Structure]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/workspacesh

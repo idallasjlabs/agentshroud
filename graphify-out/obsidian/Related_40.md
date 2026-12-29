@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Security Modules/browser_security.py.md"
+source_file: "docs/vault/02 - Modules/Security Modules/canary.py.md"
 type: "document"
-community: "TestParseHosts"
-location: "L86"
+community: "TestKillSwitchVerification"
+location: "L75"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/TestParseHosts
+  - community/TestKillSwitchVerification
 ---
 
 # Related
 
 ## Connections
-- [[browser_security.py_2]] - `contains` [EXTRACTED]
+- [[canary.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/TestParseHosts
+#graphify/document #graphify/EXTRACTED #community/TestKillSwitchVerification

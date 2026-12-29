@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: ".mcp.json"
+community: "TeamsConfig"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcpjson
+  - community/TeamsConfig
 ---
 
 # test_progressive_lockdown.py
@@ -15,7 +15,11 @@ tags:
 - [[FakeClock]] - `contains` [EXTRACTED]
 - [[FakePipelineResult]] - `contains` [EXTRACTED]
 - [[FakeRBAC]] - `contains` [EXTRACTED]
+- [[FalcoAlertWatcher]] - `imports` [EXTRACTED]
+- [[LockdownLevel_1]] - `imports` [EXTRACTED]
 - [[PassthroughPipeline]] - `contains` [EXTRACTED]
+- [[ProgressiveLockdown]] - `imports` [EXTRACTED]
+- [[TelegramAPIProxy]] - `imports` [EXTRACTED]
 - [[TestCollabLockdownNotifications]] - `contains` [EXTRACTED]
 - [[TestConcurrency]] - `contains` [EXTRACTED]
 - [[TestDecay]] - `contains` [EXTRACTED]
@@ -30,5 +34,6 @@ tags:
 - [[_make_proxy()_1]] - `contains` [EXTRACTED]
 - [[_make_update()]] - `contains` [EXTRACTED]
 - [[_wrap()]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcpjson
+#graphify/code #graphify/EXTRACTED #community/TeamsConfig

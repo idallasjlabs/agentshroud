@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "DeceptionDetection"
+community: ".proxy_messages()"
 location: "L664"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DeceptionDetection
+  - community/proxy_messages
 ---
 
 # test_hermes_openai_path_local_model_routed_correctly()
@@ -16,4 +16,4 @@ tags:
 - [[_make_proxy()]] - `calls` [EXTRACTED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DeceptionDetection
+#graphify/code #graphify/EXTRACTED #community/proxy_messages

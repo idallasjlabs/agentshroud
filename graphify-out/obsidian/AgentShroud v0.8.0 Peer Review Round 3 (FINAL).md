@@ -15,6 +15,6 @@ tags:
 - [[Prior Findings — Verification]] - `contains` [EXTRACTED]
 - [[R3 Findings (NEW — this round)]] - `contains` [EXTRACTED]
 - [[Release Recommendation]] - `contains` [EXTRACTED]
-- [[Summary_10]] - `contains` [EXTRACTED]
+- [[Summary_9]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/TestScanParameterAllowlists

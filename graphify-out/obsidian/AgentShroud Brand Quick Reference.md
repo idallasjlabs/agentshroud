@@ -21,6 +21,6 @@ tags:
 - [[Primary Brand Color]] - `contains` [EXTRACTED]
 - [[QUICK-REFERENCE]] - `contains` [EXTRACTED]
 - [[Quick Color Palette]] - `contains` [EXTRACTED]
-- [[Typography_1]] - `contains` [EXTRACTED]
+- [[Typography]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConne

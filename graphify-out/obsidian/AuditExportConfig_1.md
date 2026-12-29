@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "SessionManager"
+community: "TrustManager"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/SessionManager
+  - community/TrustManager
 ---
 
 # AuditExportConfig
@@ -35,6 +35,8 @@ tags:
 - [[TestAuditStoreConcurrentAppend]] - `uses` [INFERRED]
 - [[WebSocket_2]] - `uses` [INFERRED]
 - [[audit_export.py]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_export()]] - `calls` [EXTRACTED]
+- [[test_audit_export.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SessionManager
+#graphify/code #graphify/INFERRED #community/TrustManager

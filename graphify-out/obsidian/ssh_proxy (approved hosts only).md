@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-03-gateway-components.svg"
 type: "image"
-community: ".analyze_message()"
+community: "STPA-Sec Analysis of AgentShroud"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/analyze_message
+  - community/STPA-Sec_Analysis_of_AgentShroud
 ---
 
 # ssh_proxy (approved hosts only)
@@ -14,4 +14,4 @@ tags:
 - [[Proxy Layer_1]] - `shares_data_with` [EXTRACTED]
 - [[SSH Proxy]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/analyze_message
+#graphify/image #graphify/EXTRACTED #community/STPA-Sec_Analysis_of_AgentShroud

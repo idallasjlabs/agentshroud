@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 23
 ---
 
 # Browser — Secure Browser Automation (SKILL)
 
-**Members:** 28 nodes
+**Members:** 23 nodes
 
 ## Members
 - [[Agent with low trust cannot perform elevated actions.]] - rationale - gateway/tests/test_security_integration.py
@@ -14,11 +14,8 @@ members: 28
 - [[Message with PII gets sanitized and logged correctly.]] - rationale - gateway/tests/test_security_integration.py
 - [[Multiple messages through pipeline concurrently — thread safety.]] - rationale - gateway/tests/test_security_integration.py
 - [[Outbound responses have credentials blocked for untrusted sources.]] - rationale - gateway/tests/test_security_integration.py
-- [[Pipeline with all modules disabled acts as passthrough.]] - rationale - gateway/tests/test_security_integration.py
-- [[Pipeline with only PII enabled, prompt guard disabled.]] - rationale - gateway/tests/test_security_integration.py
 - [[Sensitive audit data can be encrypted at rest.]] - rationale - gateway/tests/test_security_integration.py
 - [[When both PII sanitizer and prompt guard detect issues.]] - rationale - gateway/tests/test_security_integration.py
-- [[approval_queue()_1]] - code - gateway/tests/test_security_integration.py
 - [[encrypted_store()]] - code - gateway/tests/test_security_integration.py
 - [[prompt_guard()_2]] - code - gateway/tests/test_security_integration.py
 - [[sanitizer()_4]] - code - gateway/tests/test_security_integration.py
@@ -29,9 +26,7 @@ members: 28
 - [[test_full_pipeline_pii_message()]] - code - gateway/tests/test_security_integration.py
 - [[test_hyphenated_sk_keys_are_blocked()]] - code - gateway/tests/test_security_integration.py
 - [[test_pii_and_prompt_guard_both_trigger()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_all_modules_disabled()]] - code - gateway/tests/test_security_integration.py
 - [[test_pipeline_concurrent_messages()]] - code - gateway/tests/test_security_integration.py
-- [[test_pipeline_selective_modules()]] - code - gateway/tests/test_security_integration.py
 - [[test_response_credential_blocking()]] - code - gateway/tests/test_security_integration.py
 - [[test_security_integration.py]] - code - gateway/tests/test_security_integration.py
 - [[test_trust_insufficient_action_blocked()]] - code - gateway/tests/test_security_integration.py
@@ -45,18 +40,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 2 edges to [[_COMMUNITY_api.py]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY_TestProcScans]]
-- 1 edge to [[_COMMUNITY__make_tm()]]
-- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 1 edge to [[_COMMUNITY_KillSwitchMonitor]]
+- 9 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 6 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 3 edges to [[_COMMUNITY_TestProcScans]]
+- 3 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 1 edge to [[_COMMUNITY_SSHProxy]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[test_security_integration.py]] - degree 20, connects to 4 communities
-- [[test_pipeline_all_modules_disabled()]] - degree 5, connects to 3 communities
-- [[test_pipeline_selective_modules()]] - degree 4, connects to 2 communities
-- [[approval_queue()_1]] - degree 3, connects to 2 communities
+- [[test_security_integration.py]] - degree 38, connects to 9 communities
 - [[sanitizer()_4]] - degree 2, connects to 1 community
+- [[prompt_guard()_2]] - degree 2, connects to 1 community
+- [[trust_manager()_4]] - degree 2, connects to 1 community
+- [[encrypted_store()]] - degree 2, connects to 1 community

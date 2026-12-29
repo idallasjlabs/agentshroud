@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_contributors.py"
 type: "rationale"
-community: "Development Workflow: Read-Only Filesystem Strat"
+community: ".mcp.json"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Development_Workflow_Read-Only_Filesystem_Strat
+  - community/mcpjson
 ---
 
 # Bug 2: contributors.py must call get_status(), not the nonexistent get_level().
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestLockdownLevelWiring]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Development_Workflow_Read-Only_Filesystem_Strat
+#graphify/rationale #graphify/EXTRACTED #community/mcpjson

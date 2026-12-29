@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # ApprovalHardening
@@ -45,6 +45,9 @@ tags:
 - [[TestDeniedRequest]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[approval_hardening.py]] - `contains` [EXTRACTED]
+- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
+- [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

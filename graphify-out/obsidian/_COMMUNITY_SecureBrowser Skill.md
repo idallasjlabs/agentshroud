@@ -68,12 +68,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ModeRequest]]
-- 4 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+- 9 edges to [[_COMMUNITY_ModeRequest]]
+- 5 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
 
 ## Top bridge nodes
-- [[_call_agent_stream()]] - degree 16, connects to 1 community
-- [[_record_turn_latency()]] - degree 9, connects to 1 community
+- [[_call_agent_stream()]] - degree 18, connects to 2 communities
+- [[test_voice_latency_guard.py]] - degree 19, connects to 1 community
+- [[_record_turn_latency()]] - degree 10, connects to 1 community
+- [[_voice_forward_metadata()]] - degree 6, connects to 1 community
 - [[_sse_body()]] - degree 5, connects to 1 community
-- [[_voice_forward_metadata()]] - degree 5, connects to 1 community
-- [[test_call_agent_stream_yields_sentences_in_order()]] - degree 4, connects to 1 community

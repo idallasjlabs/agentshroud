@@ -12,6 +12,7 @@ tags:
 # test_security_regressions_v1_2.py
 
 ## Connections
+- [[SharedMemoryManager]] - `imports` [EXTRACTED]
 - [[TestBotIdIsolationInSharedMemory]] - `contains` [EXTRACTED]
 - [[TestCrossBotTrustPivot]] - `contains` [EXTRACTED]
 - [[TestHermesDashboardBridgeReachability]] - `contains` [EXTRACTED]
@@ -19,6 +20,9 @@ tags:
 - [[TestHermesEgressAllowlist]] - `contains` [EXTRACTED]
 - [[TestHermesTrustSeeding]] - `contains` [EXTRACTED]
 - [[TestSessionPathSeparation]] - `contains` [EXTRACTED]
+- [[TrustLevel_1]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
+- [[UserSessionManager]] - `imports` [EXTRACTED]
 - [[session_manager()_3]] - `contains` [EXTRACTED]
 - [[smm()]] - `contains` [EXTRACTED]
 - [[tmp_workspace()_1]] - `contains` [EXTRACTED]

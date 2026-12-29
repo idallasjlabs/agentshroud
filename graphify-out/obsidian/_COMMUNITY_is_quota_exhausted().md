@@ -1,24 +1,18 @@
 ---
 type: community
-members: 11
+members: 5
 ---
 
 # is_quota_exhausted()
 
-**Members:** 11 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[.test_consistent_response_scores_high()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_language_mismatch_or_anomalies()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_off_topic_response_scores_low()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.test_unsolicited_tool_call_flagged()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[.tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[Create a MultiTurnTracker instance for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[Create a mock alert callback for testing.]] - rationale - gateway/tests/test_multi_turn_tracker.py
-- [[TestResponseConsistency]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[mock_alert_callback()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[multi_turn_tracker()]] - code - gateway/tests/test_multi_turn_tracker.py
-- [[test_multi_turn_tracker.py]] - code - gateway/tests/test_multi_turn_tracker.py
+- [[3.1 Test Manual Send from Host]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[3.2 Test from Container]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[3.3 Test via OpenClaw chat Endpoint]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[3.4 Verify End-to-End Message Flow]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[PHASE 3 iMESSAGE INTEGRATION TEST]] - document - docs/planning/recovery/RECOVERY_PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Canvas Skill]]
-- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_ConsentFramework]]
+- 1 edge to [[_COMMUNITY_1. GitHub MCP Authentication Reset]]
 
 ## Top bridge nodes
-- [[TestResponseConsistency]] - degree 9, connects to 2 communities
-- [[test_multi_turn_tracker.py]] - degree 4, connects to 1 community
-- [[multi_turn_tracker()]] - degree 3, connects to 1 community
-- [[.tracker()]] - degree 2, connects to 1 community
+- [[PHASE 3 iMESSAGE INTEGRATION TEST]] - degree 5, connects to 1 community

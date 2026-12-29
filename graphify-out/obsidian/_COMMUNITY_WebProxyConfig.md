@@ -1,11 +1,11 @@
 ---
 type: community
-members: 89
+members: 94
 ---
 
 # WebProxyConfig
 
-**Members:** 89 nodes
+**Members:** 94 nodes
 
 ## Members
 - [[.__init__()_39]] - code - gateway/proxy/llm_proxy.py
@@ -27,6 +27,7 @@ members: 89
 - [[Events from 'unknown' user_id must not be blocked (not authenticated).]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Existing callers (with_head=False) keep getting bytes only — no StreamHead.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Fake CredentialInjector that records inject_headers calls and applies Anthropic]] - rationale - gateway/tests/test_llm_proxy.py
+- [[If openai_to_gemini_request raises, the request must still be     forwarded (unm]] - rationale - gateway/tests/test_gemini_via_openai_path.py
 - [[LLMProxy]] - code - gateway/proxy/llm_proxy.py
 - [[LM Studio down → 503 backend_unavailable with LM Studio hint.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Localnon-Anthropic destination injector must NOT be called.]] - rationale - gateway/tests/test_llm_proxy.py
@@ -42,6 +43,7 @@ members: 89
 - [[Return a monkeypatched urlopen that captures the Request headers.]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Same regression as test_proxy_messages_strips_openai_local_prefix_and_routes_to_]] - rationale - gateway/tests/test_llm_proxy.py
 - [[Streaming Anthropic request triggers inject_headers before httpx connects.]] - rationale - gateway/tests/test_llm_proxy.py
+- [[The combined path v1chatcompletions with model=gemini- must end     up POST]] - rationale - gateway/tests/test_gemini_via_openai_path.py
 - [[_FakeSanitizer]] - code - gateway/tests/test_llm_proxy.py
 - [[_FakeToolACL]] - code - gateway/tests/test_llm_proxy.py
 - [[_TrackingInjector]] - code - gateway/tests/test_llm_proxy.py
@@ -65,12 +67,14 @@ members: 89
 - [[test_credential_injector_not_applied_for_non_anthropic_dest()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_filter_outbound_streaming_filters_anthropic_content_text()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_filter_outbound_streaming_filters_openai_delta_content()]] - code - gateway/tests/test_llm_proxy.py
+- [[test_gemini_via_openai_path.py]] - code - gateway/tests/test_gemini_via_openai_path.py
 - [[test_is_connect_error_classification()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_llm_connect_timeout_clears_observed_dns_latency()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_llm_proxy.py]] - code - gateway/tests/test_llm_proxy.py
 - [[test_lmstudio_connect_failure_returns_structured_503()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_mlxlm_connect_failure_returns_structured_503()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_ollama_connect_failure_returns_structured_503()]] - code - gateway/tests/test_llm_proxy.py
+- [[test_proxy_gemini_translation_failure_falls_through_gracefully()]] - code - gateway/tests/test_gemini_via_openai_path.py
 - [[test_proxy_image_generation_audits_without_prompt_text()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_image_generation_bad_body_returns_400_without_upstream_call()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_image_generation_does_not_retry_400()]] - code - gateway/tests/test_llm_proxy.py
@@ -86,6 +90,7 @@ members: 89
 - [[test_proxy_messages_strips_openai_local_prefix_and_routes_to_backend()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_messages_timeout_returns_anthropic_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_proxy_messages_timeout_returns_openai_compatible_fallback()]] - code - gateway/tests/test_llm_proxy.py
+- [[test_proxy_rewrites_gemini_via_openai_path()]] - code - gateway/tests/test_gemini_via_openai_path.py
 - [[test_rapid_mlx_default_model_id_is_served_name_not_weights_path()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_scan_request_data_scans_messages_without_name_error()]] - code - gateway/tests/test_llm_proxy.py
 - [[test_streaming_cloud_non_quota_400_also_propagates()]] - code - gateway/tests/test_llm_proxy.py
@@ -106,26 +111,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_OutboundInfoFilter]]
-- 8 edges to [[_COMMUNITY_EncryptedStore]]
-- 6 edges to [[_COMMUNITY_PHASE 4 CLEANUP & v0.4.0 RELEASE]]
-- 3 edges to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
+- 26 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 8 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 5 edges to [[_COMMUNITY_ProgressiveLockdown]]
+- 4 edges to [[_COMMUNITY_Gateway ManagementControl-Plane API (v1.3.0)]]
+- 4 edges to [[_COMMUNITY_ProxyDashboard]]
+- 3 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
 - 3 edges to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
-- 2 edges to [[_COMMUNITY_DataExfilVolumeGuard]]
-- 2 edges to [[_COMMUNITY_ProxyDashboard]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 2 edges to [[_COMMUNITY_TestHandleEvent]]
-- 2 edges to [[_COMMUNITY_health_report.py]]
 - 2 edges to [[_COMMUNITY_ledger.py]]
-- 1 edge to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_ProgressiveLockdown]]
-- 1 edge to [[_COMMUNITY_test_scorecard_scoring.py]]
-- 1 edge to [[_COMMUNITY_gh-issues — Auto-fix GitHub Issues with Parallel]]
+- 2 edges to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 - 1 edge to [[_COMMUNITY_.proxy_messages()]]
-- 1 edge to [[_COMMUNITY_DELIVERABLE 1 — Domain-by-Domain Assessment]]
+- 1 edge to [[_COMMUNITY_A2A (Agent-to-Agent) Protocol Threat Analysis]]
 
 ## Top bridge nodes
-- [[LLMProxy]] - degree 74, connects to 14 communities
-- [[test_llm_proxy.py]] - degree 52, connects to 2 communities
+- [[LLMProxy]] - degree 82, connects to 12 communities
+- [[test_llm_proxy.py]] - degree 55, connects to 4 communities
 - [[_FakeSanitizer]] - degree 25, connects to 1 community
 - [[_TrackingInjector]] - degree 10, connects to 1 community
 - [[_FakeToolACL]] - degree 9, connects to 1 community

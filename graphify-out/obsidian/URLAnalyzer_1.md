@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/web_proxy.py"
 type: "code"
-community: "Skill: UX Expert (UX)"
+community: "ReportStore"
 location: "L155"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Skill_UX_Expert_UX
+  - community/ReportStore
 ---
 
 # URLAnalyzer
@@ -17,4 +17,4 @@ tags:
 - [[WebContentScanner]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Skill_UX_Expert_UX
+#graphify/code #graphify/INFERRED #community/ReportStore

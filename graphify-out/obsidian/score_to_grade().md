@@ -20,5 +20,6 @@ tags:
 - [[Convert score to letter grade.      Args         score Numeric score (0-100).]] - `rationale_for` [EXTRACTED]
 - [[generate_report()]] - `calls` [EXTRACTED]
 - [[health_report.py]] - `contains` [EXTRACTED]
+- [[test_security_toolchain.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

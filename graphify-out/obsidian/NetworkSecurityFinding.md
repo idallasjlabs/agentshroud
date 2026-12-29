@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/network_validator.py"
 type: "code"
-community: "Security Verification Report"
+community: "PHASE_3A_3B_IMPLEMENTATION.md"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Security_Verification_Report
+  - community/PHASE_3A_3B_IMPLEMENTATIONmd
 ---
 
 # NetworkSecurityFinding
@@ -25,5 +25,6 @@ tags:
 - [[A network security finding.]] - `rationale_for` [EXTRACTED]
 - [[TestNetworkValidator]] - `uses` [INFERRED]
 - [[network_validator.py]] - `contains` [EXTRACTED]
+- [[test_network_validator.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Security_Verification_Report
+#graphify/code #graphify/EXTRACTED #community/PHASE_3A_3B_IMPLEMENTATIONmd

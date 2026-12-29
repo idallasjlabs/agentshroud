@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_prompt_protection.py"
 type: "rationale"
-community: "test_apply_patches.js"
+community: "plan_remediation()"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_apply_patchesjs
+  - community/plan_remediation
 ---
 
 # Test redaction of targeted infrastructure details.          Generic hostnames (e
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_infrastructure_redaction()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_apply_patchesjs
+#graphify/rationale #graphify/EXTRACTED #community/plan_remediation

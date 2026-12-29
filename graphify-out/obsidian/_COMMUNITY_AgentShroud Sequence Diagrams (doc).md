@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[patch_telegram_edit_message_date.py]] - code - docker/bots/hermes/patch_telegram_edit_message_date.py
+- [[audio.h_2]] - code - firmware/voice-terminal/test/test_wakeword_state/stubs/audio.h
 
 ## Live Query (requires Dataview plugin)
 

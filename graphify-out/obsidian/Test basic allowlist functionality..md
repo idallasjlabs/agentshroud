@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_enforce.py"
 type: "rationale"
-community: "One Shroud Over Every Wire (founding mantra)"
+community: "SSHProxy"
 location: "L69"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/One_Shroud_Over_Every_Wire_founding_mantra
+  - community/SSHProxy
 ---
 
 # Test basic allowlist functionality.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_effective_allowlist_basic()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/One_Shroud_Over_Every_Wire_founding_mantra
+#graphify/rationale #graphify/EXTRACTED #community/SSHProxy

@@ -12,6 +12,11 @@ tags:
 # test_gemini_openai_translator.py
 
 ## Connections
+- [[gemini_failover_unsupported_reason()]] - `imports` [EXTRACTED]
+- [[gemini_to_openai_request()]] - `imports` [EXTRACTED]
+- [[gemini_to_openai_response()]] - `imports` [EXTRACTED]
+- [[openai_to_gemini_request()]] - `imports` [EXTRACTED]
+- [[openai_to_gemini_response()]] - `imports` [EXTRACTED]
 - [[test_gemini_basic_text_request()]] - `contains` [EXTRACTED]
 - [[test_gemini_generation_config_top_p_and_stop_sequences()]] - `contains` [EXTRACTED]
 - [[test_gemini_missing_role_defaults_to_user()]] - `contains` [EXTRACTED]

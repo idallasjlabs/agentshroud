@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "TestFullAccessMiddlewareBypass"
+community: "ToolResultSanitizer"
 location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TestFullAccessMiddlewareBypass
+  - community/ToolResultSanitizer
 ---
 
 # test_hermes_all_defense_layers_are_lists()
@@ -15,4 +15,4 @@ tags:
 - [[_defense_layer_violations()]] - `calls` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TestFullAccessMiddlewareBypass
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

@@ -12,6 +12,9 @@ tags:
 # test_approval_store.py
 
 ## Connections
+- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
+- [[ApprovalStore_1]] - `imports` [EXTRACTED]
+- [[AuditStore_1]] - `imports` [EXTRACTED]
 - [[_make_item()]] - `contains` [EXTRACTED]
 - [[store()]] - `contains` [EXTRACTED]
 - [[test_audit_store_initialize_is_idempotent()]] - `contains` [EXTRACTED]

@@ -66,6 +66,10 @@ tags:
 - [[_FakeUpstreamWS]] - `uses` [INFERRED]
 - [[_FakeWSConnect]] - `uses` [INFERRED]
 - [[dns_blocklist.py]] - `contains` [EXTRACTED]
+- [[dns_forwarder.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_dns_blocklist.py]] - `imports` [EXTRACTED]
+- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_Review__2026-02-23

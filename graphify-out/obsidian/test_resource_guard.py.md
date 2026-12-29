@@ -12,6 +12,8 @@ tags:
 # test_resource_guard.py
 
 ## Connections
+- [[ResourceGuard]] - `imports` [EXTRACTED]
+- [[ResourceLimits]] - `imports` [EXTRACTED]
 - [[TestResourceGuard]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ProxyDashboard

@@ -45,10 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Canvas Skill]]
-- 4 edges to [[_COMMUNITY_FileSandbox]]
+- 8 edges to [[_COMMUNITY_Canvas Skill]]
+- 5 edges to [[_COMMUNITY_KeyVaultConfig]]
 
 ## Top bridge nodes
+- [[test_file_sandbox_message_gate.py]] - degree 12, connects to 2 communities
 - [[TestIsToolCallRequest]] - degree 12, connects to 2 communities
 - [[TestFileSandboxSkippedForPlainMessages]] - degree 9, connects to 2 communities
 - [[TestOwnerBypassContentPatternChecks]] - degree 8, connects to 2 communities

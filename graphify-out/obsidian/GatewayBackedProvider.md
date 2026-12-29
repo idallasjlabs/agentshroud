@@ -32,5 +32,6 @@ tags:
 - [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - `rationale_for` [EXTRACTED]
 - [[create_app()]] - `calls` [EXTRACTED]
 - [[edge_app.py]] - `contains` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mainrs

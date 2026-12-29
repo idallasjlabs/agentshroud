@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_router.py"
 type: "rationale"
-community: "Core Security Principles"
+community: "TestNormalizeForSpeech"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Core_Security_Principles
+  - community/TestNormalizeForSpeech
 ---
 
 # Test listing all configured targets
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_list_targets()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Core_Security_Principles
+#graphify/rationale #graphify/EXTRACTED #community/TestNormalizeForSpeech

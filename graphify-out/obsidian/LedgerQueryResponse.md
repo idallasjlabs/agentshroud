@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "TrustManager"
+community: "Kill Switch"
 location: "L206"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/Kill_Switch
 ---
 
 # LedgerQueryResponse
@@ -17,4 +17,4 @@ tags:
 - [[LedgerEntry_1]] - `uses` [INFERRED]
 - [[LedgerQueryResponse_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/Kill_Switch

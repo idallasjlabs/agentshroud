@@ -40,7 +40,10 @@ tags:
 - [[TestSecretAccess]] - `uses` [INFERRED]
 - [[TestSyncScriptPreflight]] - `uses` [INFERRED]
 - [[_skills_reload_impl()]] - `calls` [EXTRACTED]
+- [[api.py]] - `imports` [EXTRACTED]
 - [[main()_12]] - `calls` [EXTRACTED]
+- [[scan.py]] - `imports` [EXTRACTED]
 - [[skill_guard.py]] - `contains` [EXTRACTED]
+- [[test_skill_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/IEC_62443_Compliance_Matrix__AgentShroud

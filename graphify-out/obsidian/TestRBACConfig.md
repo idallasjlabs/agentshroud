@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "code"
-community: "TrustManager"
+community: "lifespan.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/lifespanpy
 ---
 
 # TestRBACConfig
@@ -28,4 +28,4 @@ tags:
 - [[ToolTier_1]] - `uses` [INFERRED]
 - [[test_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/lifespanpy

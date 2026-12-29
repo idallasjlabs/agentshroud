@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "voice_task"
+community: "test_dashboard.py"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/voice_task
+  - community/test_dashboardpy
 ---
 
 # EncodingDetectingPipeline
@@ -20,4 +20,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/voice_task
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

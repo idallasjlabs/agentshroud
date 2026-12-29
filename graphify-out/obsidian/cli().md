@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Test-Driven Development README"
+community: "AgentShroud v0.7.0 Blue Team Security Audit Repo"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Test-Driven_Development_README
+  - community/AgentShroud_v070_Blue_Team_Security_Audit_Repo
 ---
 
 # cli()
@@ -18,5 +18,6 @@ tags:
 - [[get()]] - `calls` [EXTRACTED]
 - [[main()_8]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Test-Driven_Development_README
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v070_Blue_Team_Security_Audit_Repo

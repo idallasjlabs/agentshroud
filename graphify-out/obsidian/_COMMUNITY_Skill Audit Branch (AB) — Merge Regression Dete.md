@@ -13,7 +13,7 @@ members: 16
 - [[Key Classes  Functions_54]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 - [[Key Rule ID Sets]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 - [[Purpose_61]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
-- [[Related_63]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
+- [[Related_62]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 - [[Responsibilities_56]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 - [[Threat Model_27]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md
 - [[Wazuh Level to Severity Mapping]] - document - docs/vault/02 - Modules/Security Modules/wazuh_client.py.md

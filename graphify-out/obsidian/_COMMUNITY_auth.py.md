@@ -68,11 +68,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_TestProcScans]]
+- 14 edges to [[_COMMUNITY_TestProcScans]]
 
 ## Top bridge nodes
-- [[GroupApprovalRouter]] - degree 22, connects to 1 community
+- [[GroupApprovalRouter]] - degree 23, connects to 1 community
 - [[TestGroupApprovalRouterContextDetection]] - degree 10, connects to 1 community
-- [[test_group_approval_routing.py]] - degree 7, connects to 1 community
+- [[test_group_approval_routing.py]] - degree 9, connects to 1 community
 - [[TestDMApprovalOwnerOnly]] - degree 6, connects to 1 community
 - [[TestGroupApprovalRouterDefaultSend]] - degree 6, connects to 1 community

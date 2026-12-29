@@ -113,13 +113,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_TelegramAPIProxy]]
-- 2 edges to [[_COMMUNITY_test_dashboard.py]]
+- 3 edges to [[_COMMUNITY_test_dashboard.py]]
 - 1 edge to [[_COMMUNITY_Canvas Skill]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
 
 ## Top bridge nodes
-- [[TestCollaboratorPromptClassifiers]] - degree 91, connects to 4 communities
+- [[TestCollaboratorPromptClassifiers]] - degree 91, connects to 3 communities
 - [[.test_safe_info_response_exception_sends_unavailable_fallback()]] - degree 4, connects to 1 community
 - [[.test_collaborator_safe_info_response_retries_with_unavailable_notice_on_send_failure()]] - degree 3, connects to 1 community
 - [[.test_notify_collaborator_command_blocked_retries_with_unavailable_notice_on_send_failure()]] - degree 3, connects to 1 community

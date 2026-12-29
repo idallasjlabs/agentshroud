@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 41
 ---
 
 # gateway service (prod, sole egress point, 75-mod
 
-**Members:** 45 nodes
+**Members:** 41 nodes
 
 ## Members
 - [[_apply_agent_cb()]] - code - firmware/voice-terminal/main/ui_face.c
@@ -21,7 +21,6 @@ members: 45
 - [[app_main()]] - code - firmware/voice-terminal/main/app_main.c
 - [[app_main.c]] - code - firmware/voice-terminal/main/app_main.c
 - [[audio.c]] - code - firmware/voice-terminal/main/audio.c
-- [[audio.h]] - code - firmware/voice-terminal/main/audio.h
 - [[audio_capture_frame()]] - code - firmware/voice-terminal/main/audio.c
 - [[audio_get_saved_volume()]] - code - firmware/voice-terminal/main/audio.c
 - [[audio_init()]] - code - firmware/voice-terminal/main/audio.c
@@ -37,7 +36,6 @@ members: 45
 - [[lv_obj_t]] - code - firmware/voice-terminal/main/ui_face.c
 - [[remote_log.h]] - code - firmware/voice-terminal/main/remote_log.h
 - [[ui_face.c]] - code - firmware/voice-terminal/main/ui_face.c
-- [[ui_face.h]] - code - firmware/voice-terminal/main/ui_face.h
 - [[ui_face_init()]] - code - firmware/voice-terminal/main/ui_face.c
 - [[ui_face_set_agent()]] - code - firmware/voice-terminal/main/ui_face.c
 - [[ui_face_set_state()]] - code - firmware/voice-terminal/main/ui_face.c
@@ -46,11 +44,9 @@ members: 45
 - [[ui_update()]] - code - firmware/voice-terminal/main/app_main.c
 - [[vt_agent_count()]] - code - firmware/voice-terminal/main/app_main.c
 - [[vt_remote_log()]] - code - firmware/voice-terminal/main/app_main.c
-- [[wakeword.h]] - code - firmware/voice-terminal/main/wakeword.h
 - [[wakeword_init()]] - code - firmware/voice-terminal/main/wakeword.c
 - [[wifi_event_handler()]] - code - firmware/voice-terminal/main/app_main.c
 - [[wifi_init()]] - code - firmware/voice-terminal/main/app_main.c
-- [[ws_client.h]] - code - firmware/voice-terminal/main/ws_client.h
 - [[ws_vg_state_t]] - code - firmware/voice-terminal/main/app_main.c
 - [[ws_vg_state_t_1]] - code - firmware/voice-terminal/main/ui_face.c
 
@@ -62,16 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_test_jira_dev_ticket.py]]
+- 12 edges to [[_COMMUNITY_test_jira_dev_ticket.py]]
 - 8 edges to [[_COMMUNITY_OpenClaw Management Scripts]]
-- 6 edges to [[_COMMUNITY_Step-by-Step Deployment]]
+- 5 edges to [[_COMMUNITY_Step-by-Step Deployment]]
 - 3 edges to [[_COMMUNITY_TestAuth]]
-- 2 edges to [[_COMMUNITY_12. OTA Wireless Firmware Updates]]
 - 1 edge to [[_COMMUNITY_GroupApprovalRouter]]
+- 1 edge to [[_COMMUNITY_12. OTA Wireless Firmware Updates]]
 
 ## Top bridge nodes
-- [[app_main.c]] - degree 26, connects to 6 communities
-- [[ui_face.c]] - degree 15, connects to 2 communities
+- [[app_main.c]] - degree 21, connects to 5 communities
+- [[ui_face.c]] - degree 14, connects to 2 communities
 - [[app_main()]] - degree 13, connects to 2 communities
 - [[_on_vg_state()]] - degree 6, connects to 2 communities
 - [[ui_face_set_state()]] - degree 6, connects to 2 communities

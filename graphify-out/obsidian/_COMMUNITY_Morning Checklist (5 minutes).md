@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_EncryptedStore]]
-- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_A2APolicyEngine]]
 - 2 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
 
 ## Top bridge nodes

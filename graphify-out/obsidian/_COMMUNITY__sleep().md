@@ -55,13 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_EncryptedStore]]
-- 2 edges to [[_COMMUNITY_gen.py]]
-- 2 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 4 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 
 ## Top bridge nodes
 - [[_make_pipeline()_1]] - degree 6, connects to 2 communities
 - [[test_pipeline_no_guard_is_unchanged()]] - degree 3, connects to 2 communities
-- [[DataExfilVolumeGuard]] - degree 23, connects to 1 community
-- [[DataExfilVolumeConfig]] - degree 19, connects to 1 community
-- [[test_pipeline_allows_small_response()]] - degree 5, connects to 1 community
+- [[DataExfilVolumeGuard]] - degree 25, connects to 1 community
+- [[DataExfilVolumeConfig]] - degree 21, connects to 1 community
+- [[test_data_exfil_volume_guard.py]] - degree 21, connects to 1 community

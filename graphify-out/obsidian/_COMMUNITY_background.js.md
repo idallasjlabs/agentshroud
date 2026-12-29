@@ -8,11 +8,11 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
-- [[.recent()]] - code - gateway/web/dashboard_endpoints.py
-- [[.tail()]] - code - gateway/web/dashboard_endpoints.py
-- [[Any_82]] - code - gateway/web/dashboard_endpoints.py
-- [[Recent securityaudit log entries.      Optional ``bot=`` query parameter restr]] - rationale - gateway/web/dashboard_endpoints.py
-- [[logs_recent()]] - code - gateway/web/dashboard_endpoints.py
+- [[.test_at_least_one()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_three_when_semgrep_and_precommit_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[Score domain 11 Secure Development (0-5).      1=Trivy in build, 2=semgrep conf]] - rationale - gateway/security/scanner_integration.py
+- [[TestScoreSecureDevelopment]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_secure_development()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,13 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_alert_dispatcher.py]]
-- 1 edge to [[_COMMUNITY_hermesSOUL]]
-- 1 edge to [[_COMMUNITY_gateway.security.agent_cve_registry]]
-- 1 edge to [[_COMMUNITY_postmortem]]
+- 2 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 2 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 1 edge to [[_COMMUNITY_Community 2069]]
 
 ## Top bridge nodes
-- [[logs_recent()]] - degree 4, connects to 2 communities
-- [[Any_82]] - degree 3, connects to 1 community
-- [[.tail()]] - degree 3, connects to 1 community
-- [[.recent()]] - degree 2, connects to 1 community
+- [[_score_secure_development()]] - degree 7, connects to 3 communities
+- [[TestScoreSecureDevelopment]] - degree 3, connects to 1 community

@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # AuditExporter
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[.setup_method()_26]] - code - gateway/tests/test_security_hardening.py
-- [[.test_b64_roundtrip()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_custom_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_different_encryptions_differ()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_bytes()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_dict()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_encrypt_decrypt_string()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_env_var_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_file_secret()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_get_blob_key_id()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_too_short()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_invalid_blob_version()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation()_1]] - code - gateway/tests/test_security_hardening.py
-- [[.test_key_rotation_auto_increment()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_large_data()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_no_secret_raises()]] - code - gateway/tests/test_security_hardening.py
-- [[.test_wrong_key_fails()_1]] - code - gateway/tests/test_security_hardening.py
-- [[Same plaintext should produce different blobs (random saltnonce).]] - rationale - gateway/tests/test_security_hardening.py
-- [[TestEncryptedStore]] - code - gateway/tests/test_security_hardening.py
+- [[._contains_env_access_patterns()]] - code - gateway/security/env_guard.py
+- [[._looks_like_credential()]] - code - gateway/security/env_guard.py
+- [[._record_leakage()]] - code - gateway/security/env_guard.py
+- [[.check_command_execution()]] - code - gateway/security/env_guard.py
+- [[.check_file_access()]] - code - gateway/security/env_guard.py
+- [[.scrub_command_output()]] - code - gateway/security/env_guard.py
+- [[Check if a value looks like a credential.]] - rationale - gateway/security/env_guard.py
+- [[Check if command contains patterns that could access environment.]] - rationale - gateway/security/env_guard.py
+- [[Check if command execution should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Check if file access should be blocked to prevent environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Record a detected environment leakage.]] - rationale - gateway/security/env_guard.py
+- [[Scrub environment variables and API keys from command output.          Args]] - rationale - gateway/security/env_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,20 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_api.py]]
-- 4 edges to [[_COMMUNITY_chatbotmain.py]]
-- 2 edges to [[_COMMUNITY_SSHProxy]]
-- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
-- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY__make_tm()]]
+- 6 edges to [[_COMMUNITY_api.py]]
+- 2 edges to [[_COMMUNITY_SecureBrowser]]
 
 ## Top bridge nodes
-- [[TestEncryptedStore]] - degree 35, connects to 10 communities
-- [[.setup_method()_26]] - degree 2, connects to 1 community
-- [[.test_wrong_key_fails()_1]] - degree 2, connects to 1 community
-- [[.test_custom_key_id()]] - degree 2, connects to 1 community
-- [[.test_key_rotation_auto_increment()]] - degree 2, connects to 1 community
+- [[._record_leakage()]] - degree 6, connects to 2 communities
+- [[.check_command_execution()]] - degree 5, connects to 2 communities
+- [[.scrub_command_output()]] - degree 4, connects to 1 community
+- [[.check_file_access()]] - degree 3, connects to 1 community
+- [[._contains_env_access_patterns()]] - degree 3, connects to 1 community

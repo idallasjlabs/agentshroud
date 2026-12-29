@@ -13,6 +13,7 @@ tags:
 
 ## Connections
 - [[client()_15]] - `contains` [EXTRACTED]
+- [[make_event()]] - `imports` [EXTRACTED]
 - [[test_manage_egress_add_remove_rule_and_risk()]] - `contains` [EXTRACTED]
 - [[test_manage_egress_emergency_toggle()]] - `contains` [EXTRACTED]
 - [[test_manage_egress_log_endpoint()]] - `contains` [EXTRACTED]

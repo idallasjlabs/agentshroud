@@ -12,6 +12,10 @@ tags:
 # test_web_proxy.py
 
 ## Connections
+- [[AuditChain]] - `imports` [EXTRACTED]
+- [[DomainSettings]] - `imports` [EXTRACTED]
+- [[ProxyAction]] - `imports` [EXTRACTED]
+- [[RateLimiter_1]] - `imports` [EXTRACTED]
 - [[TestAllowlistMode]] - `contains` [EXTRACTED]
 - [[TestAuditChain_1]] - `contains` [EXTRACTED]
 - [[TestContentTypeFiltering]] - `contains` [EXTRACTED]
@@ -29,6 +33,8 @@ tags:
 - [[TestStats_1]] - `contains` [EXTRACTED]
 - [[TestWebProxyConfig]] - `contains` [EXTRACTED]
 - [[TestZeroWidthAttacks]] - `contains` [EXTRACTED]
+- [[WebProxy_1]] - `imports` [EXTRACTED]
+- [[WebProxyConfig]] - `imports` [EXTRACTED]
 - [[audit_chain()]] - `contains` [EXTRACTED]
 - [[config()_4]] - `contains` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `contains` [EXTRACTED]

@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # test_ptt_state.c
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[A real CVE always came from a GHSA advisory, so cve_id implies ghsa_id.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[CRITICAL GUARD no entry `id` may look like a real CVE id.      This is the load]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[Every `id` must be a zero-padded ASH-OCLAW-NNN  ASH-HERMES-NNN ref.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[_all_entries()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[cve_id must be either None or a real-looking CVE id — never junk.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[ghsa_id must be either None or a real-looking GHSA id.]] - rationale - gateway/tests/test_agent_cve_registry.py
-- [[test_cve_id_field_only_holds_real_looking_cve_ids()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_entry_with_cve_id_also_has_ghsa_id()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_every_entry_id_is_synthetic_ash_ref()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_ghsa_id_field_only_holds_real_looking_ghsa_ids()]] - code - gateway/tests/test_agent_cve_registry.py
-- [[test_no_entry_id_looks_like_a_cve()]] - code - gateway/tests/test_agent_cve_registry.py
+- [[._results()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_is_idempotent()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_never_touches_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_sets_status_and_layers()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_untargeted_id_unchanged()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestRewrite]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +23,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_ToolResultSanitizer]]
+- 5 edges to [[_COMMUNITY_openclawskillsi-crSKILL]]
+- 3 edges to [[_COMMUNITY_Error Index]]
+- 1 edge to [[_COMMUNITY_EgressAction]]
 
 ## Top bridge nodes
-- [[_all_entries()]] - degree 6, connects to 1 community
-- [[test_no_entry_id_looks_like_a_cve()]] - degree 3, connects to 1 community
-- [[test_every_entry_id_is_synthetic_ash_ref()]] - degree 3, connects to 1 community
-- [[test_cve_id_field_only_holds_real_looking_cve_ids()]] - degree 3, connects to 1 community
-- [[test_ghsa_id_field_only_holds_real_looking_ghsa_ids()]] - degree 3, connects to 1 community
+- [[._results()]] - degree 8, connects to 2 communities
+- [[TestRewrite]] - degree 7, connects to 2 communities
+- [[.test_rewrite_sets_status_and_layers()]] - degree 3, connects to 1 community
+- [[.test_rewrite_is_idempotent()]] - degree 3, connects to 1 community
+- [[.test_rewrite_never_touches_hermes()]] - degree 3, connects to 1 community

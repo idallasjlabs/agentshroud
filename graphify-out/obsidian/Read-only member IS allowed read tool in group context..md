@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "GatewayEmailService"
+community: "SOCWebSocketHandler"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/GatewayEmailService
+  - community/SOCWebSocketHandler
 ---
 
 # Read-only member IS allowed read tool in group context.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_readonly_allowed_read_in_group()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/GatewayEmailService
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

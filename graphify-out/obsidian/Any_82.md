@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "code"
-community: "background.js"
+community: "TestKillSwitchScript"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backgroundjs
+  - community/TestKillSwitchScript
 ---
 
 # Any
@@ -16,4 +16,4 @@ tags:
 - [[.tail()]] - `references` [EXTRACTED]
 - [[_check_host()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backgroundjs
+#graphify/code #graphify/EXTRACTED #community/TestKillSwitchScript

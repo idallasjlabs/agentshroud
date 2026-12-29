@@ -32,3 +32,11 @@ members: 17
 TABLE source_file, type FROM #community/_Detailed_Step-by-Step
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
+- 1 edge to [[_COMMUNITY_lifespan.py]]
+- 1 edge to [[_COMMUNITY_test_soc_router_coverage.py]]
+
+## Top bridge nodes
+- [[test_e2e.py]] - degree 11, connects to 3 communities

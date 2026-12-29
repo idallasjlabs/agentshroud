@@ -1,55 +1,59 @@
 ---
 type: community
-members: 42
+members: 46
 ---
 
 # MCPServerConfig
 
-**Members:** 42 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[AgentShroud's stance on one vulnerability class.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Any_88]] - code - scripts/triage-cve-mitigations.py
-- [[Best-effort repo-relative path string for display (falls back to str).]] - rationale - scripts/triage-cve-mitigations.py
-- [[CLI entry point.      Args         argv Optional argv override (for tests).]] - rationale - scripts/triage-cve-mitigations.py
-- [[ClassProfile]] - code - scripts/triage-cve-mitigations.py
-- [[Classify an advisory into its vulnerability class from title+description.      D]] - rationale - scripts/triage-cve-mitigations.py
-- [[Compute resulting-status counts and gap themes from triage results.      Args]] - rationale - scripts/triage-cve-mitigations.py
-- [[Parse a dotted numeric version (e.g. ``2026.4.11`` or ``2026.7.1-2``)     to]] - rationale - scripts/triage-cve-mitigations.py
-- [[Path_62]] - code - scripts/triage-cve-mitigations.py
-- [[Per-agent gap report path.      This used to be the single constant ``_GAP_REPOR]] - rationale - scripts/triage-cve-mitigations.py
-- [[Produce an honest mitigation verdict for a single advisory entry.      Combines]] - rationale - scripts/triage-cve-mitigations.py
-- [[Re-derive a verdict for EVERY entry in agent_id's registry.      ``triage_agen]] - rationale - scripts/triage-cve-mitigations.py
-- [[Read the raw pinned ``OPENCLAW_VERSION`` string from dockerversions.env.      R]] - rationale - scripts/triage-cve-mitigations.py
-- [[Render a Python list-of-strings literal matching the file's style.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Render the gap report markdown (development plan).      Args         agent_id]] - rationale - scripts/triage-cve-mitigations.py
-- [[Return the index just past a field value that may span multiple lines.      Trac]] - rationale - scripts/triage-cve-mitigations.py
-- [[Rewrite ``status``  ``mitigation``  ``defense_layers`` in place.      For each]] - rationale - scripts/triage-cve-mitigations.py
-- [[The status that will actually be written for a result.      Unapplied verdicts f]] - rationale - scripts/triage-cve-mitigations.py
-- [[The verdict for one advisory.]] - rationale - scripts/triage-cve-mitigations.py
-- [[Triage every ``under_review`` entry for agent_id (per-agent isolated).      Re]] - rationale - scripts/triage-cve-mitigations.py
-- [[TriageResult]] - code - scripts/triage-cve-mitigations.py
-- [[True when ``fixed_in`` version is = the running image (already patched).      A]] - rationale - scripts/triage-cve-mitigations.py
-- [[Why agent_id cannot be triaged, or None if it can.]] - rationale - scripts/triage-cve-mitigations.py
-- [[_consume_field]] - code - scripts/triage-cve-mitigations.py
-- [[_consume_field()]] - code - scripts/triage-cve-mitigations.py
-- [[_py_list_literal()]] - code - scripts/triage-cve-mitigations.py
-- [[_read_running_version_str()]] - code - scripts/triage-cve-mitigations.py
-- [[_rel()]] - code - scripts/triage-cve-mitigations.py
-- [[classify()_2]] - code - scripts/triage-cve-mitigations.py
-- [[final_status()]] - code - scripts/triage-cve-mitigations.py
-- [[gap_report_path()]] - code - scripts/triage-cve-mitigations.py
-- [[is_source_fixed()]] - code - scripts/triage-cve-mitigations.py
-- [[main()_27]] - code - scripts/triage-cve-mitigations.py
-- [[parse_version()_1]] - code - scripts/triage-cve-mitigations.py
-- [[render_gap_report()]] - code - scripts/triage-cve-mitigations.py
-- [[rewrite_registry_text()_1]] - code - scripts/triage-cve-mitigations.py
-- [[summarize()]] - code - scripts/triage-cve-mitigations.py
-- [[triage-cve-mitigations.py]] - code - scripts/triage-cve-mitigations.py
-- [[triage_agent()]] - code - scripts/triage-cve-mitigations.py
-- [[triage_agent_full()]] - code - scripts/triage-cve-mitigations.py
-- [[triage_entry()]] - code - scripts/triage-cve-mitigations.py
-- [[untriageable_reason()]] - code - scripts/triage-cve-mitigations.py
+- [[.config()]] - code - gateway/tests/test_approval_hardening.py
+- [[.hardening()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cleanup_old_denied_requests()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cooldown_disabled_when_feature_disabled()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_cooldown_period_enforcement()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_authority_claims()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_destructive_command_not_indicated()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_disabled()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_downplaying_language()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_deception_detection_misleading_description()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_different_requests_not_in_cooldown()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_format_parameters_with_highlighting()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_get_stats()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_initialization()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_handles_empty()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_normalize_description_removes_misleading_phrases()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_consistency()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_fingerprinting_different_params()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_base64()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_hex()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_parameter_obfuscation_detection_url()]] - code - gateway/tests/test_approval_hardening.py
+- [[.test_repeat_request_pattern_detection()]] - code - gateway/tests/test_approval_hardening.py
+- [[Create approval hardening instance for testing.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Create test configuration.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test approval hardening functionality.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cleanup of old denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cooldown is disabled when feature is disabled.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test cooldown period enforcement for denied requests.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test description normalization removes misleading language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of URL-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of authoritylegitimacy claims.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of base64-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of destructive commands not indicated in description.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of downplaying language.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of hex-encoded parameters.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of misleading descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test detection of repeat request patterns.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test getting hardening statistics.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test hardening initialization.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test normalization handles empty descriptions.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test parameter formatting with risk highlighting.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that deception detection can be disabled.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different parameters create different fingerprints.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that different requests are not affected by cooldown.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[Test that parameter fingerprinting is consistent.]] - rationale - gateway/tests/test_approval_hardening.py
+- [[TestApprovalHardening]] - code - gateway/tests/test_approval_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,12 +63,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
-- 1 edge to [[_COMMUNITY_StdioConnection]]
-- 1 edge to [[_COMMUNITY_export-bot-conversations.py]]
+- 6 edges to [[_COMMUNITY_test_a2a_proxy.py]]
+- 4 edges to [[_COMMUNITY_Canvas Skill]]
+- 4 edges to [[_COMMUNITY_KeyRotationManager]]
+- 1 edge to [[_COMMUNITY__make_stream_app_state()]]
 
 ## Top bridge nodes
-- [[triage-cve-mitigations.py]] - degree 22, connects to 1 community
-- [[triage_entry()]] - degree 9, connects to 1 community
-- [[triage_agent()]] - degree 6, connects to 1 community
-- [[classify()_2]] - degree 4, connects to 1 community
+- [[TestApprovalHardening]] - degree 32, connects to 4 communities
+- [[.test_cooldown_disabled_when_feature_disabled()]] - degree 4, connects to 2 communities
+- [[.test_deception_detection_disabled()]] - degree 4, connects to 2 communities
+- [[.config()]] - degree 3, connects to 1 community
+- [[.hardening()]] - degree 3, connects to 1 community

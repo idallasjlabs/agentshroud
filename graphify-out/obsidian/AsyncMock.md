@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "EncryptedStore"
+community: ".agents/skills/i-cr/SKILL.md"
 location: "L8630"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/EncryptedStore
+  - community/agents/skills/i-cr/SKILLmd
 ---
 
 # AsyncMock
@@ -262,4 +262,4 @@ tags:
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - `calls` [INFERRED]
 - [[test_ws_stop_during_speaking_aborts_tts()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/EncryptedStore
+#graphify/code #graphify/INFERRED #community/agents/skills/i-cr/SKILLmd

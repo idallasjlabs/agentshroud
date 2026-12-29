@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/test-system.sh"
 type: "code"
-community: "Weather Skill"
+community: "75 Security Modules"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Weather_Skill
+  - community/75_Security_Modules
 ---
 
 # test-system.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test-system.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Weather_Skill
+#graphify/code #graphify/EXTRACTED #community/75_Security_Modules

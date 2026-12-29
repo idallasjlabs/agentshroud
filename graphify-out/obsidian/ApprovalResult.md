@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "test_llm_proxy_failover.py"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ToolACLEnforcer
+  - community/test_llm_proxy_failoverpy
 ---
 
 # ApprovalResult
@@ -32,5 +32,7 @@ tags:
 - [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
 - [[TestURLParsing]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
+- [[test_egress_approval.py]] - `imports` [EXTRACTED]
+- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ToolACLEnforcer
+#graphify/code #graphify/INFERRED #community/test_llm_proxy_failoverpy

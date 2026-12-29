@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "gen.py"
+community: "_make_cve()"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/genpy
+  - community/_make_cve
 ---
 
 # GroupRegistry
@@ -43,6 +43,8 @@ tags:
 - [[TestRBACManager]] - `uses` [INFERRED]
 - [[_DropInvalidHTTPRequestFilter]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
+- [[test_rbac.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/genpy
+#graphify/code #graphify/EXTRACTED #community/_make_cve

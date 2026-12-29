@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "test_soc_realtime_coverage.py"
+community: "AgentShroud v0.7.0 Blue Team Security Audit Repo"
 location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_soc_realtime_coveragepy
+  - community/AgentShroud_v070_Blue_Team_Security_Audit_Repo
 ---
 
 # _tail_ws()
@@ -18,5 +18,6 @@ tags:
 - [[get()]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
 - [[tail()]] - `calls` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_v070_Blue_Team_Security_Audit_Repo

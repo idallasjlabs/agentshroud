@@ -12,6 +12,6 @@ tags:
 # Tests
 
 ## Connections
-- [[Structure_1]] - `contains` [EXTRACTED]
+- [[Structure]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/workspacesh

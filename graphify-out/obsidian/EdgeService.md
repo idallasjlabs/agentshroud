@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "_t()"
 location: "L66"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Quick_Reference_Commands
+  - community/_t
 ---
 
 # EdgeService
@@ -45,6 +45,8 @@ tags:
 - [[build_edge_service()]] - `references` [EXTRACTED]
 - [[service.py]] - `contains` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
+- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
 - [[test_edge_service_exposes_enforced_profiles()]] - `calls` [EXTRACTED]
+- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Quick_Reference_Commands
+#graphify/code #graphify/INFERRED #community/_t

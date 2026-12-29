@@ -12,7 +12,15 @@ tags:
 # enhanced_queue.py
 
 ## Connections
+- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
+- [[ApprovalQueueItem_3]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
+- [[ApprovalStore_1]] - `imports` [EXTRACTED]
 - [[EnhancedApprovalQueue]] - `contains` [EXTRACTED]
+- [[MFAGuard_2]] - `imports` [EXTRACTED]
+- [[ToolRiskConfig_1]] - `imports` [EXTRACTED]
+- [[ToolRiskPolicy_1]] - `imports` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[mcp_proxy.py]] - `imports_from` [EXTRACTED]
 - [[state.py]] - `imports_from` [EXTRACTED]
 

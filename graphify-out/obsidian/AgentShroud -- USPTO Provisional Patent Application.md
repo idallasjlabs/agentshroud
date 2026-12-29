@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "render_md_email.py"
+community: "8. Governance Model"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/render_md_emailpy
+  - community/8_Governance_Model
 ---
 
 # AgentShroud -- USPTO Provisional Patent Application
@@ -22,4 +22,4 @@ tags:
 - [[SECTION 7 FILING CHECKLIST]] - `contains` [EXTRACTED]
 - [[USPTO_PROVISIONAL_PATENT_APPLICATION]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/render_md_emailpy
+#graphify/document #graphify/EXTRACTED #community/8_Governance_Model

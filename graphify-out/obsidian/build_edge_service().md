@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/service.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "_t()"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/_t
 ---
 
 # build_edge_service()
@@ -38,10 +38,11 @@ tags:
 - [[_searxng_proxy()]] - `calls` [EXTRACTED]
 - [[derive_seal_key()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[load_profiles()]] - `calls` [EXTRACTED]
 - [[make_event()]] - `calls` [EXTRACTED]
 - [[service.py]] - `contains` [EXTRACTED]
 - [[store_canaries()]] - `calls` [EXTRACTED]
 - [[verify_shipped_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/_t

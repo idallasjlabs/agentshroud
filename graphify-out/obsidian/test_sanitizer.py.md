@@ -12,6 +12,8 @@ tags:
 # test_sanitizer.py
 
 ## Connections
+- [[PIIConfig]] - `imports` [EXTRACTED]
+- [[PIISanitizer]] - `imports` [EXTRACTED]
 - [[_FakeAnalyzer]] - `contains` [EXTRACTED]
 - [[_FakeAnonymizer]] - `contains` [EXTRACTED]
 - [[_FakeRecognizerResult_1]] - `contains` [EXTRACTED]

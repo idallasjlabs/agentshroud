@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[String]] - `imports` [EXTRACTED]
-- [[audio.h]] - `imports` [EXTRACTED]
+- [[audio.c]] - `imports` [EXTRACTED]
 - [[audio_capture_frame()]] - `contains` [EXTRACTED]
 - [[audio_get_saved_volume()]] - `contains` [EXTRACTED]
 - [[audio_init()]] - `contains` [EXTRACTED]

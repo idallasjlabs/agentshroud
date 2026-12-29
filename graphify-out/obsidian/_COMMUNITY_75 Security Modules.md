@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # 75 Security Modules
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Threat Model]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[What AgentShroud Does]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[What We're Protecting Against]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[test-system.sh]] - code - docker/scripts/test-system.sh
+- [[test-system.sh script]] - code - docker/scripts/test-system.sh
 
 ## Live Query (requires Dataview plugin)
 

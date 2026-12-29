@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_bots.py"
 type: "rationale"
-community: "Kill Switch"
+community: "load_config()"
 location: "L130"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Kill_Switch
+  - community/load_config
 ---
 
 # Backward-compat: config attr absent → return single OpenClaw default.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_returns_default_when_config_is_none()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Kill_Switch
+#graphify/rationale #graphify/EXTRACTED #community/load_config

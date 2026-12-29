@@ -19,6 +19,7 @@ tags:
 - [[_PassInboundPipeline]] - `uses` [INFERRED]
 - [[_StubForwarder_2]] - `uses` [INFERRED]
 - [[sidecar.py]] - `contains` [EXTRACTED]
+- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
 - [[test_sidecar_scanner()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/CollaboratorActivityTracker

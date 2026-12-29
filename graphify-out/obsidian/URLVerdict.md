@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "Telegram Formatting Rule (bold only, no headers "
+community: "ConsentFramework"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Telegram_Formatting_Rule_bold_only_no_headers_
+  - community/ConsentFramework
 ---
 
 # URLVerdict
@@ -20,6 +20,7 @@ tags:
 - [[TestPIIInURLs]] - `uses` [INFERRED]
 - [[TestSSRFDetection]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Telegram_Formatting_Rule_bold_only_no_headers_
+#graphify/code #graphify/INFERRED #community/ConsentFramework

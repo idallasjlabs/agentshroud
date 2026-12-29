@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "rationale"
-community: "Canvas Skill"
+community: "Production Safety Checklist (SKILL)"
 location: "L269"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # Track every MiddlewareManager instantiated in this class and         close its s
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._close_middleware_after()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/rationale #graphify/EXTRACTED #community/Production_Safety_Checklist_SKILL

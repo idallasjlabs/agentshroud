@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/02 - Modules/Runtime/apple_engine.py.md"
+source_file: "docs/vault/02 - Modules/Runtime/compose_generator.py.md"
 type: "document"
-community: "Himalaya Email CLI"
-location: "L71"
+community: "TestParseModeStrippedAfterPIIRedaction"
+location: "L73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Himalaya_Email_CLI
+  - community/TestParseModeStrippedAfterPIIRedaction
 ---
 
 # Related
 
 ## Connections
-- [[apple_engine.py_2]] - `contains` [EXTRACTED]
+- [[compose_generator.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Himalaya_Email_CLI
+#graphify/document #graphify/EXTRACTED #community/TestParseModeStrippedAfterPIIRedaction

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "EgressApprovalQueue"
+community: "_make_tm()"
 location: "L565"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/EgressApprovalQueue
+  - community/_make_tm
 ---
 
 # blocking suspicious code execution' variant.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_blocking_suspicious_code_execution()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue
+#graphify/rationale #graphify/EXTRACTED #community/_make_tm

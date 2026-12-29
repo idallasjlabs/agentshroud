@@ -42,6 +42,9 @@ tags:
 - [[WebProxy_1]] - `uses` [INFERRED]
 - [[WebProxyConfig_1]] - `uses` [INFERRED]
 - [[WebProxyResult]] - `uses` [INFERRED]
+- [[test_triage_cve_mitigations.py]] - `imports` [EXTRACTED]
+- [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/EgressAction

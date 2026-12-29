@@ -81,18 +81,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 3 edges to [[_COMMUNITY_ConsentFramework]]
+- 3 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_DifferentialPIIDetector]]
 - 2 edges to [[_COMMUNITY_scanner_integration.py]]
-- 2 edges to [[_COMMUNITY_AgentTarget]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
-- 1 edge to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_TrustManager]]
-- 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
+- 1 edge to [[_COMMUNITY_AgentShroud User Guide]]
+- 1 edge to [[_COMMUNITY_ResourceGuard]]
 
 ## Top bridge nodes
-- [[DelegationPrivilege]] - degree 22, connects to 5 communities
-- [[DelegationManager]] - degree 23, connects to 1 community
-- [[DelegationError]] - degree 13, connects to 1 community
+- [[DelegationPrivilege]] - degree 25, connects to 5 communities
+- [[DelegationManager]] - degree 25, connects to 1 community
+- [[DelegationError]] - degree 14, connects to 1 community
 - [[delegation.py]] - degree 5, connects to 1 community
 - [[.from_dict()_4]] - degree 3, connects to 1 community

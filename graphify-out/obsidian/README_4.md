@@ -1,17 +1,17 @@
 ---
-source_file: "dashboard/README.md"
+source_file: "docker/README.md"
 type: "document"
-community: "Message Composition with MML (MIME Meta Language"
+community: "Mode A — Single task"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Message_Composition_with_MML_MIME_Meta_Language
+  - community/Mode_A__Single_task
 ---
 
 # README.md
 
 ## Connections
-- [[AgentShroud Dashboard]] - `contains` [EXTRACTED]
+- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Message_Composition_with_MML_MIME_Meta_Language
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

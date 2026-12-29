@@ -12,8 +12,15 @@ tags:
 # test_config_hot_reload.py
 
 ## Connections
+- [[GatewayConfig_1]] - `imports` [EXTRACTED]
+- [[_default_mtime()]] - `imports` [EXTRACTED]
 - [[_load()]] - `contains` [EXTRACTED]
 - [[_write()]] - `contains` [EXTRACTED]
+- [[apply_reloadable_config()]] - `imports` [EXTRACTED]
+- [[config_watcher()]] - `imports` [EXTRACTED]
+- [[load_config()]] - `imports` [EXTRACTED]
+- [[reload_config()]] - `imports` [EXTRACTED]
+- [[resolve_config_path()]] - `imports` [EXTRACTED]
 - [[test_apply_swaps_only_reloadable_fields()]] - `contains` [EXTRACTED]
 - [[test_default_mtime_reads_real_file_and_handles_missing()]] - `contains` [EXTRACTED]
 - [[test_field_partition_is_disjoint_and_covers_model()]] - `contains` [EXTRACTED]

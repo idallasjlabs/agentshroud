@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_acl.py"
 type: "rationale"
-community: "TrustManager"
+community: "SOCWebSocketHandler"
 location: "L277"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TrustManager
+  - community/SOCWebSocketHandler
 ---
 
 # Exceeding per-minute limit should return False.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_per_minute_limit_exceeded_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TrustManager
+#graphify/rationale #graphify/EXTRACTED #community/SOCWebSocketHandler

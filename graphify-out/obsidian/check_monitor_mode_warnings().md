@@ -19,5 +19,7 @@ tags:
 - [[config.py]] - `contains` [EXTRACTED]
 - [[get_module_mode()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/MiddlewareManager

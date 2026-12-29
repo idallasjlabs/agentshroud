@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_permissions.py"
 type: "code"
-community: "Path"
+community: "Restart Procedure"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Path
+  - community/Restart_Procedure
 ---
 
 # TestServerAccess
@@ -26,4 +26,4 @@ tags:
 - [[PermissionLevel]] - `uses` [INFERRED]
 - [[test_mcp_permissions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Path
+#graphify/code #graphify/EXTRACTED #community/Restart_Procedure

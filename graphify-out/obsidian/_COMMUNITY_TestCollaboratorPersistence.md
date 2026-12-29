@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # TestCollaboratorPersistence
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[.setup_method()_25]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_compose_not_supported()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_health_check()_1]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_inspect_non_json()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_network_graceful_fail()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_pause_fallback()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_ps_text_parse()]] - code - gateway/tests/test_runtime_engines.py
-- [[.test_run_ignores_seccomp()]] - code - gateway/tests/test_runtime_engines.py
-- [[TestAppleContainerEngine]] - code - gateway/tests/test_runtime_engines.py
+- [[.test_all_pass()_1]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_empty_host_list_is_not_ok()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_mixed_pass_fail_unreachable()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_on_host_callback_invoked_per_host()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_output_tail_is_truncated()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_runner_exception_marks_unreachable()]] - code - gateway/tests/test_multi_host_test.py
+- [[Return a runner that looks up (exit_code, output) by host name.]] - rationale - gateway/tests/test_multi_host_test.py
+- [[Run ``command`` on each host via ``runner`` and aggregate the results.      A ru]] - rationale - gateway/tools/multi_host_test.py
+- [[TestRunMultiHost]] - code - gateway/tests/test_multi_host_test.py
+- [[_fake_runner()]] - code - gateway/tests/test_multi_host_test.py
+- [[run_multi_host()]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_PodmanEngine]]
-- 2 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
-- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
-- 1 edge to [[_COMMUNITY_run_test()]]
+- 4 edges to [[_COMMUNITY_TestOutboundClassifierHelpers]]
+- 4 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 3 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_AgentShroud Color Palette]]
+- 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_agentshroud-ieee-paper]]
+- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
 
 ## Top bridge nodes
-- [[TestAppleContainerEngine]] - degree 14, connects to 5 communities
-- [[.setup_method()_25]] - degree 2, connects to 1 community
+- [[run_multi_host()]] - degree 15, connects to 7 communities
+- [[TestRunMultiHost]] - degree 10, connects to 3 communities
+- [[_fake_runner()]] - degree 10, connects to 2 communities

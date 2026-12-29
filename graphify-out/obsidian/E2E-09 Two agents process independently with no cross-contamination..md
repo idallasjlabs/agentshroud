@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "rationale"
-community: "test_voice_stt_model_ab.py"
+community: "test_trust_manager.py"
 location: "L318"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/test_voice_stt_model_abpy
+  - community/test_trust_managerpy
 ---
 
 # E2E-09: Two agents process independently with no cross-contamination.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestE2E09SessionIsolation]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/test_voice_stt_model_abpy
+#graphify/rationale #graphify/EXTRACTED #community/test_trust_managerpy

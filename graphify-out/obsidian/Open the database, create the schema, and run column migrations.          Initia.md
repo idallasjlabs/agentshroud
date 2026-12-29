@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "SessionManager"
+community: "_t()"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/_t
 ---
 
 # Open the database, create the schema, and run column migrations.          Initia
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.initialize()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/SessionManager
+#graphify/rationale #graphify/EXTRACTED #community/_t

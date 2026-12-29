@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/prompt_guard.py"
 type: "code"
-community: "test_telegram_proxy_outbound.py"
+community: "PipelineAction"
 location: "L45"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_telegram_proxy_outboundpy
+  - community/PipelineAction
 ---
 
 # PatternRule
@@ -26,5 +26,6 @@ tags:
 - [[TestTrustManager]] - `uses` [INFERRED]
 - [[TestTrustManagerHardened]] - `uses` [INFERRED]
 - [[prompt_guard.py]] - `contains` [EXTRACTED]
+- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_telegram_proxy_outboundpy
+#graphify/code #graphify/INFERRED #community/PipelineAction

@@ -17,7 +17,7 @@ tags:
 - [[_nvs_get_etag()]] - `contains` [EXTRACTED]
 - [[_nvs_set_etag()]] - `contains` [EXTRACTED]
 - [[_ws_to_https_base()]] - `contains` [EXTRACTED]
-- [[ota.h]] - `imports` [EXTRACTED]
+- [[ota.c]] - `imports` [EXTRACTED]
 - [[ota_check()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/12_OTA_Wireless_Firmware_Updates

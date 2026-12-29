@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "code"
-community: "Implement gateway-level outbound information fil"
+community: "AgentShroud Color Palette"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/AgentShroud_Color_Palette
 ---
 
 # HostStatus
@@ -29,5 +29,6 @@ tags:
 - [[classify()]] - `references` [EXTRACTED]
 - [[multi_host_test.py]] - `contains` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
+- [[test_multi_host_test.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Implement_gateway-level_outbound_information_fil
+#graphify/code #graphify/INFERRED #community/AgentShroud_Color_Palette

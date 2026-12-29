@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Skill: MCP Doctor (MCPM-DOCTOR)"
+community: "Skill: Project Management (PM)"
 location: "L225"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Skill_MCP_Doctor_MCPM-DOCTOR
+  - community/Skill_Project_Management_PM
 ---
 
 # CVE Mitigation Details
@@ -16,4 +16,4 @@ tags:
 - [[CVE-2026-22708 AI Agent Container Escape via Prompt Injection]] - `contains` [EXTRACTED]
 - [[CVE-2026-25253 PII Exfiltration via DNS Tunneling]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

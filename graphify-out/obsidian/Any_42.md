@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Canvas Skill"
+community: "KeyRotationManager"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Canvas_Skill
+  - community/KeyRotationManager
 ---
 
 # Any
@@ -23,4 +23,4 @@ tags:
 - [[.is_request_in_cooldown()]] - `references` [EXTRACTED]
 - [[.record_denied_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Canvas_Skill
+#graphify/code #graphify/EXTRACTED #community/KeyRotationManager

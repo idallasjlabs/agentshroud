@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_monitor.py"
 type: "code"
-community: "Canvas Skill"
+community: "ReportStore"
 location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/ReportStore
 ---
 
 # EgressMonitor
@@ -35,6 +35,9 @@ tags:
 - [[TestSlowDripDetection]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
 - [[egress_monitor.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor()]] - `calls` [EXTRACTED]
+- [[test_egress_monitor.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/ReportStore

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_turn_tracker.py"
 type: "rationale"
-community: "is_quota_exhausted()"
+community: "ConsentFramework"
 location: "L38"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/is_quota_exhausted
+  - community/ConsentFramework
 ---
 
 # Create a mock alert callback for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[mock_alert_callback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/is_quota_exhausted
+#graphify/rationale #graphify/EXTRACTED #community/ConsentFramework

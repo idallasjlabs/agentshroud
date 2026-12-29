@@ -24,5 +24,6 @@ tags:
 - [[Return True if the op reference matches an allowed path pattern.]] - `rationale_for` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 - [[op_proxy()]] - `calls` [EXTRACTED]
+- [[test_op_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

@@ -12,6 +12,7 @@ tags:
 # test_edge_profiles.py
 
 ## Connections
+- [[PIIConfig]] - `imports` [EXTRACTED]
 - [[TestDlpFloor]] - `contains` [EXTRACTED]
 - [[TestEnableFromEnvironment]] - `contains` [EXTRACTED]
 - [[TestFailClosed]] - `contains` [EXTRACTED]
@@ -21,5 +22,6 @@ tags:
 - [[_no_enable_env()]] - `contains` [EXTRACTED]
 - [[_variant()]] - `contains` [EXTRACTED]
 - [[_write()_1]] - `contains` [EXTRACTED]
+- [[profiles.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_seed_cron

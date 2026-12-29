@@ -12,7 +12,7 @@ members: 6
 - [[2. Multi-Host Deployment Orchestration]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 - [[3. ARM32  Low-Resource Support]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 - [[AgentShroud v0.9.0 — Release Plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[Features_4]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
+- [[Features_3]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 - [[v0.9.0-release-plan]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
 
 ## Live Query (requires Dataview plugin)
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_installer.py]]
 
 ## Top bridge nodes
-- [[Features_4]] - degree 6, connects to 2 communities
+- [[Features_3]] - degree 6, connects to 2 communities

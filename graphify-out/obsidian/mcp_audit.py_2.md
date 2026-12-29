@@ -17,7 +17,7 @@ tags:
 - [[Hash Chain Structure_2]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_11]] - `contains` [EXTRACTED]
 - [[Purpose_18]] - `contains` [EXTRACTED]
-- [[Related_19]] - `contains` [EXTRACTED]
+- [[Related_18]] - `contains` [EXTRACTED]
 - [[Responsibilities_13]] - `contains` [EXTRACTED]
 - [[mcp_audit.py_1]] - `contains` [EXTRACTED]
 

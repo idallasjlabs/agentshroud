@@ -1,40 +1,32 @@
 ---
 type: community
-members: 27
+members: 19
 ---
 
 # AgentShroud™ CVE Mitigation Matrix
 
-**Members:** 27 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[.__call__()]] - code - gateway/inbound_edge/edge_app.py
-- [[.__init__()_13]] - code - gateway/inbound_edge/edge_app.py
-- [[._send_plain()]] - code - gateway/inbound_edge/edge_app.py
-- [[ASGI guard in front of the SDK route allowlist, size cap, no JSON-RPC batches.]] - rationale - gateway/inbound_edge/edge_app.py
-- [[EdgeGuard]] - code - gateway/inbound_edge/edge_app.py
-- [[The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK]] - rationale - gateway/tests/test_edge_fuzz.py
-- [[Whatever passes the schema also passes the facade's own re-check, and never]] - rationale - gateway/tests/test_edge_fuzz.py
-- [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
-- [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_fuzz.py]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_edge_guard_never_500s_or_passes_batches()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_enums_and_types()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_gateway_rpc_parser_rejects_junk_without_500()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_lab_search_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_max_results_enum()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_ticket_format()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_unknown_keys_always_rejected()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_body_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_dates()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_enums_closed()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_single_line_fields_reject_control_chars()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_title_never_carries_shell_or_paths()]] - code - gateway/tests/test_edge_fuzz.py
-- [[test_vault_title_schema_and_facade_agree()]] - code - gateway/tests/test_edge_fuzz.py
+- [[.test_is_valid_domain_name_accepts_hyphenated_inner_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_accepts_mixed_case_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_accepts_numeric_inner_labels()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_accepts_standard_host()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_accepts_uppercase_input_via_normalization()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_enforces_tld_rules()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_handles_none_input()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_empty_or_whitespace()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_leading_or_trailing_dot()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_malformed_hosts()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_overlong_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_overlong_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_punycode_and_non_ascii_labels()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_single_label_host()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_underscore_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_rejects_whitespace_inside_label()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[.test_is_valid_domain_name_strips_surrounding_whitespace()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[TestDomainValidationHelper]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Unit tests for domain validator used by egress approval flow.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,13 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_main.rs]]
-- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
-- 1 edge to [[_COMMUNITY__t()]]
-- 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
 
 ## Top bridge nodes
-- [[EdgeGuard]] - degree 10, connects to 2 communities
-- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - degree 3, connects to 2 communities
-- [[test_edge_fuzz.py]] - degree 20, connects to 1 community
-- [[.__init__()_13]] - degree 2, connects to 1 community
+- [[TestDomainValidationHelper]] - degree 23, connects to 2 communities

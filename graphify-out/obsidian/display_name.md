@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Socrates — Dialogue Architect"
+community: "Production Testing Procedures  ⚠️  NO SEPARATE D"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Socrates__Dialogue_Architect
+  - community/Production_Testing_Procedures____NO_SEPARATE_D
 ---
 
 # display_name
@@ -17,4 +17,4 @@ tags:
 - [[properties]] - `contains` [EXTRACTED]
 - [[type_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Socrates__Dialogue_Architect
+#graphify/code #graphify/EXTRACTED #community/Production_Testing_Procedures____NO_SEPARATE_D

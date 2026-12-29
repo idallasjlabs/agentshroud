@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "code"
-community: "SessionManager"
+community: "_t()"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SessionManager
+  - community/_t
 ---
 
 # Path
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.__init__()_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SessionManager
+#graphify/code #graphify/EXTRACTED #community/_t

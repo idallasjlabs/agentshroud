@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "server.py"
+community: "_t()"
 location: "L374"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/serverpy
+  - community/_t
 ---
 
 # TestT4AuthN
@@ -36,4 +36,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/serverpy
+#graphify/code #graphify/INFERRED #community/_t

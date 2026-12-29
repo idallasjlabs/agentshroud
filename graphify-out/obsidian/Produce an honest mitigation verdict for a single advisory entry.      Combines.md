@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "MCPServerConfig"
+community: "ConsentFramework"
 location: "L836"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/MCPServerConfig
+  - community/ConsentFramework
 ---
 
 # Produce an honest mitigation verdict for a single advisory entry.      Combines
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[triage_entry()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/MCPServerConfig
+#graphify/rationale #graphify/EXTRACTED #community/ConsentFramework

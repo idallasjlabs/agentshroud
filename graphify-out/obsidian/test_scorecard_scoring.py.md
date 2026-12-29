@@ -38,5 +38,6 @@ tags:
 - [[not_run_falco()]] - `contains` [EXTRACTED]
 - [[not_run_openscap()]] - `contains` [EXTRACTED]
 - [[not_run_trivy()]] - `contains` [EXTRACTED]
+- [[scanner_integration.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp_configpy

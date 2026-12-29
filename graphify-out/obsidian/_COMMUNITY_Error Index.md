@@ -13,7 +13,7 @@ members: 13
 - [[Function Details_21]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Purpose_31]] - document - docs/vault/02 - Modules/Runtime/config.py.md
-- [[Related_33]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Related_32]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Responsibilities_26]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 - [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md

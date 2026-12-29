@@ -5,7 +5,7 @@ community: "TestCollaboratorPromptClassifiers"
 location: "L299"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/TestCollaboratorPromptClassifiers
 ---
 
@@ -42,7 +42,10 @@ tags:
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[differential_pii_detector.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
+- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
+- [[test_differential_pii_detector.py]] - `imports` [EXTRACTED]
 - [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - `calls` [EXTRACTED]
 - [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TestCollaboratorPromptClassifiers
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "GSDE&G Skills Reference Guide"
+community: "ingest_api/main.py"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/GSDEG_Skills_Reference_Guide
+  - community/ingest_api/mainpy
 ---
 
 # ServiceManager
@@ -113,10 +113,13 @@ tags:
 - [[get_service_logs()]] - `calls` [EXTRACTED]
 - [[list_services()]] - `calls` [EXTRACTED]
 - [[restart_service()_1]] - `calls` [EXTRACTED]
+- [[router.py_1]] - `imports` [EXTRACTED]
 - [[services.py]] - `contains` [EXTRACTED]
 - [[start_service()]] - `calls` [EXTRACTED]
 - [[stop_service()_1]] - `calls` [EXTRACTED]
+- [[test_soc_services.py]] - `imports` [EXTRACTED]
+- [[test_soc_services_coverage.py]] - `imports` [EXTRACTED]
 - [[update_service()]] - `calls` [EXTRACTED]
 - [[upgrade_hermes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide
+#graphify/code #graphify/EXTRACTED #community/ingest_api/mainpy

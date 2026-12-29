@@ -12,7 +12,9 @@ tags:
 # test_xml_leak_filter.py
 
 ## Connections
+- [[FilterResult_1]] - `imports` [EXTRACTED]
 - [[TestCommandInjectionScan]] - `contains` [EXTRACTED]
 - [[TestXMLLeakFilter]] - `contains` [EXTRACTED]
+- [[XMLLeakFilter]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/What_You_Must_Do_When_Invoked

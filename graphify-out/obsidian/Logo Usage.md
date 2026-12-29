@@ -1,17 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "BRAND.md"
 type: "document"
-community: "Dockerfile — Gateway"
-location: "L31"
+community: "Security Module Inventory"
+location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Dockerfile__Gateway
+  - community/Security_Module_Inventory
 ---
 
 # Logo Usage
 
 ## Connections
-- [[Logos]] - `contains` [EXTRACTED]
+- [[AgentShroud™ Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway
+#graphify/document #graphify/EXTRACTED #community/Security_Module_Inventory

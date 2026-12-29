@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_facades.py"
 type: "code"
-community: "Quick Reference Commands"
+community: "AgentShroud Security Architecture"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Quick_Reference_Commands
+  - community/AgentShroud_Security_Architecture
 ---
 
 # test_pke_status_reports_broken_feed_without_raising()
@@ -15,4 +15,4 @@ tags:
 - [[PkeStatus]] - `calls` [EXTRACTED]
 - [[test_edge_facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Quick_Reference_Commands
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Architecture

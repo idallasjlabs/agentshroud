@@ -16,5 +16,6 @@ tags:
 - [[.test_contains_group_and_project()]] - `calls` [EXTRACTED]
 - [[Build the system-prompt injection for project_scoped mode.]] - `rationale_for` [EXTRACTED]
 - [[collaborator_responses.py]] - `contains` [EXTRACTED]
+- [[test_collaborator_responses.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ResourceGuard

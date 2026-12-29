@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "AgentShroud Phase 3 - Quick Start Guide"
+community: "test_e2e.py"
 location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
+  - community/test_e2epy
 ---
 
 # Request
@@ -18,4 +18,4 @@ tags:
 - [[get_collaborators()]] - `references` [EXTRACTED]
 - [[serve_dashboard()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

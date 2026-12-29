@@ -12,6 +12,14 @@ tags:
 # test_mfa_guard.py
 
 ## Connections
+- [[ApprovalQueue]] - `imports` [EXTRACTED]
+- [[ApprovalQueueConfig_2]] - `imports` [EXTRACTED]
+- [[ApprovalRequest_3]] - `imports` [EXTRACTED]
+- [[ApprovalStore_1]] - `imports` [EXTRACTED]
+- [[EnhancedApprovalQueue]] - `imports` [EXTRACTED]
+- [[MFAGuard_2]] - `imports` [EXTRACTED]
+- [[MFAResult]] - `imports` [EXTRACTED]
+- [[ToolRiskConfig_1]] - `imports` [EXTRACTED]
 - [[_queue()]] - `contains` [EXTRACTED]
 - [[_ref_totp()]] - `contains` [EXTRACTED]
 - [[_submit_enhanced_high_risk()]] - `contains` [EXTRACTED]

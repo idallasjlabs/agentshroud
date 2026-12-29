@@ -1,20 +1,14 @@
 ---
 source_file: "firmware/voice-terminal/main/ws_client.h"
 type: "code"
-community: "gateway service (prod, sole egress point, 75-mod"
+community: "<description of what this does>"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway_service_prod_sole_egress_point_75-mod
+  - community/description_of_what_this_does
 ---
 
 # ws_client.h
 
-## Connections
-- [[app_main.c]] - `imports` [EXTRACTED]
-- [[ui_face.c]] - `imports` [EXTRACTED]
-- [[ui_face.h]] - `imports` [EXTRACTED]
-- [[ws_client.c]] - `imports` [EXTRACTED]
-
-#graphify/code #graphify/EXTRACTED #community/gateway_service_prod_sole_egress_point_75-mod
+#graphify/code #graphify/EXTRACTED #community/description_of_what_this_does

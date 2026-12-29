@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/testing/eval-run.sh"
 type: "code"
-community: "AGENTS.md — Codex CLI Guidance"
+community: "security.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/AGENTSmd__Codex_CLI_Guidance
+  - community/securitypy
 ---
 
 # eval-run.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[eval-run.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/AGENTSmd__Codex_CLI_Guidance
+#graphify/code #graphify/EXTRACTED #community/securitypy

@@ -40,5 +40,8 @@ tags:
 - [[ToolTier]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 - [[guard()]] - `calls` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Canvas_Skill

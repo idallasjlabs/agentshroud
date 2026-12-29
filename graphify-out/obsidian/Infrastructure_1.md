@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Hermes Service"
+community: "MCP AWS Profile Configuration README"
 location: "L395"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Hermes_Service
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # Infrastructure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Hermes_Service
+#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

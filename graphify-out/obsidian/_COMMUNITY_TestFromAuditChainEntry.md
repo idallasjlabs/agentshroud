@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # TestFromAuditChainEntry
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[6 CI Workflows, 14 Jobs]] - document - docs/architecture/agentic-os.md
-- [[7. CICD Quality Gates]] - document - docs/architecture/agentic-os.md
-- [[Pipeline Overview]] - document - docs/architecture/agentic-os.md
-- [[Pre-commit Hook Chain]] - document - docs/architecture/agentic-os.md
-- [[Semgrep SAST Rules]] - document - docs/architecture/agentic-os.md
+- [[find-ports.sh]] - code - scripts/find-ports.sh
+- [[find-ports.sh script]] - code - scripts/find-ports.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +17,3 @@ members: 5
 TABLE source_file, type FROM #community/TestFromAuditChainEntry
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0]]
-
-## Top bridge nodes
-- [[7. CICD Quality Gates]] - degree 5, connects to 1 community

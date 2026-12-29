@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_alert_dispatcher_retry.py"
 type: "code"
-community: "api.py"
+community: "Canvas Skill"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/Canvas_Skill
 ---
 
 # Path
@@ -15,4 +15,4 @@ tags:
 - [[AlertDispatcher]] - `uses` [INFERRED]
 - [[dispatcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

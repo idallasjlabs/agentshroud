@@ -1,13 +1,14 @@
 ---
 type: community
-members: 72
+members: 74
 ---
 
 # TestOpProxyEndpoint
 
-**Members:** 72 nodes
+**Members:** 74 nodes
 
 ## Members
+- [[.test_baseline_at_least_two()]] - code - gateway/tests/test_scanner_integration.py
 - [[.test_baseline_three_without_daemon_config()]] - code - gateway/tests/test_scanner_integration.py
 - [[Apply mandatory gate overrides to domain scores.      Returns updated scores dic]] - rationale - gateway/security/scanner_integration.py
 - [[Path_20]] - code - gateway/security/scanner_integration.py
@@ -45,6 +46,7 @@ members: 72
 - [[Score domain 7 Network Segmentation (0-5).      3=Docker network architecture b]] - rationale - gateway/security/scanner_integration.py
 - [[Score domain 8 Secrets Management (0-5).      2=Docker secrets + key_vault base]] - rationale - gateway/security/scanner_integration.py
 - [[TestScoreNetworkSegmentation]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreSecretsManagement]] - code - gateway/tests/test_scanner_integration.py
 - [[_app_state_has()]] - code - gateway/security/scanner_integration.py
 - [[_evaluate_mandatory_gates()]] - code - gateway/security/scanner_integration.py
 - [[_is_container_running()]] - code - gateway/security/scanner_integration.py
@@ -89,21 +91,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 2069]]
-- 11 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
-- 7 edges to [[_COMMUNITY_app_main.c]]
-- 6 edges to [[_COMMUNITY_ControlCenter]]
-- 4 edges to [[_COMMUNITY_.scan()]]
+- 28 edges to [[_COMMUNITY_Community 2069]]
+- 22 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 8 edges to [[_COMMUNITY_ControlCenter]]
+- 4 edges to [[_COMMUNITY_Mac App Discovery Skill]]
+- 4 edges to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
 - 4 edges to [[_COMMUNITY_TestPromptProtection]]
-- 3 edges to [[_COMMUNITY_.agentsskillsi-incident-responseSKILL]]
-- 3 edges to [[_COMMUNITY_AgentShroud User Guide]]
-- 2 edges to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
+- 3 edges to [[_COMMUNITY_.scan()]]
+- 2 edges to [[_COMMUNITY_DNSFilterConfig]]
+- 2 edges to [[_COMMUNITY_background.js]]
+- 1 edge to [[_COMMUNITY_Function Details]]
 - 1 edge to [[_COMMUNITY_load_config()]]
-- 1 edge to [[_COMMUNITY_Mac App Discovery Skill]]
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+- 1 edge to [[_COMMUNITY_mcp_config.py]]
 
 ## Top bridge nodes
-- [[scanner_integration.py]] - degree 60, connects to 11 communities
-- [[Path_20]] - degree 34, connects to 6 communities
-- [[_is_fresh()]] - degree 8, connects to 3 communities
-- [[_evaluate_mandatory_gates()]] - degree 7, connects to 2 communities
-- [[_score_secrets_management()]] - degree 6, connects to 2 communities
+- [[scanner_integration.py]] - degree 67, connects to 13 communities
+- [[Path_20]] - degree 34, connects to 5 communities
+- [[_score_network_segmentation()]] - degree 9, connects to 2 communities
+- [[_is_fresh()]] - degree 8, connects to 2 communities
+- [[_score_secrets_management()]] - degree 7, connects to 2 communities

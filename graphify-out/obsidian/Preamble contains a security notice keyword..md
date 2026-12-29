@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "rationale"
-community: "browser_security.py"
+community: "DNSBlocklist"
 location: "L442"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/browser_securitypy
+  - community/DNSBlocklist
 ---
 
 # Preamble contains a security notice keyword.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_reanchor_contains_security_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/browser_securitypy
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

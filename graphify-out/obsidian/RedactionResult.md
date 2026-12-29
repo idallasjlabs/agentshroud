@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Canvas Skill"
+community: "Production Safety Checklist (SKILL)"
 location: "L207"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Canvas_Skill
+  - community/Production_Safety_Checklist_SKILL
 ---
 
 # RedactionResult
@@ -36,5 +36,8 @@ tags:
 - [[ToolResultPIIConfig]] - `uses` [INFERRED]
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[models.py]] - `contains` [EXTRACTED]
+- [[sanitizer.py]] - `imports` [EXTRACTED]
+- [[test_tool_result_pii.py]] - `imports` [EXTRACTED]
+- [[tool_result_sanitizer.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Canvas_Skill
+#graphify/code #graphify/INFERRED #community/Production_Safety_Checklist_SKILL

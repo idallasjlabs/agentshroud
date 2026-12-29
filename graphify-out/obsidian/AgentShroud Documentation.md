@@ -12,7 +12,7 @@ tags:
 # AgentShroud Documentation
 
 ## Connections
-- [[README_7]] - `contains` [EXTRACTED]
+- [[README_6]] - `contains` [EXTRACTED]
 - [[🎯 Use Cases]] - `contains` [EXTRACTED]
 - [[📋 Current Status]] - `contains` [EXTRACTED]
 - [[📚 Documentation Structure]] - `contains` [EXTRACTED]

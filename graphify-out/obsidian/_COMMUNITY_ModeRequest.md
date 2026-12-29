@@ -1,11 +1,11 @@
 ---
 type: community
-members: 89
+members: 95
 ---
 
 # ModeRequest
 
-**Members:** 89 nodes
+**Members:** 95 nodes
 
 ## Members
 - [[usetellasktalk toswitch to... modelagent - ('model', gateway     mo]] - rationale - gateway/tests/test_voice_gateway.py
@@ -18,8 +18,11 @@ members: 89
 - [[Connection with correct token= query param is accepted and gets idle state.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Connection with no token is rejected when auth is configured.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Connection with wrong token= is closed (server returns no state frame).]] - rationale - gateway/tests/test_voice_gateway.py
+- [[ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device]] - rationale - gateway/tests/test_voice_gateway.py
+- [[ConnectionClosedOK (WS code 10001001 — clean websockets-library close path)]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Default _MODEL_SIZE is 'small.en' when WHISPER_MODEL_SIZE is not set.]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Digit, percent, word-number and compound forms; clamping; non-commands.]] - rationale - gateway/tests/test_voice_gateway.py
+- [[Directly invoke ``voice_endpoint`` with a mocked WebSocket whose second     ``re]] - rationale - gateway/tests/test_voice_gateway.py
 - [[Each synthesized sentence must ramp inout over ~5 ms so per-sentence     Kokoro]] - rationale - gateway/tests/test_voice_gateway.py
 - [[External uptime monitors (e.g. UptimeRobot) probe with HEAD; a 405     makes a h]] - rationale - gateway/tests/test_voice_gateway.py
 - [[GATEWAY_OWNER_USER_ID is sent as X-AgentShroud-User-Id header (not a body field)]] - rationale - gateway/tests/test_voice_gateway.py
@@ -50,6 +53,7 @@ members: 89
 - [[_mock_llm_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
 - [[_mock_stream_resp()]] - code - gateway/tests/test_voice_gateway.py
 - [[_reset_reply_resume()]] - code - gateway/tests/test_voice_gateway.py
+- [[_run_disconnect_test()]] - code - gateway/tests/test_voice_gateway.py
 - [[pcm_chunks must stop growing once _PCM_MAX_BYTES is reached.      A device that]] - rationale - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_returns_tracked_level()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_answer_volume_query_unknown_before_any_set()]] - code - gateway/tests/test_voice_gateway.py
@@ -89,6 +93,8 @@ members: 89
 - [[test_ws_accepts_when_auth_not_configured()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_agent_query_param_absent_uses_default()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_connect_sends_idle_first()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
+- [[test_ws_connectionclosed_ok_logs_info_no_traceback()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_default_agent_is_direct()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - code - gateway/tests/test_voice_gateway.py
 - [[test_ws_dirty_close_before_initial_state_is_handled_cleanly()]] - code - gateway/tests/test_voice_gateway.py
@@ -107,19 +113,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 31 edges to [[_COMMUNITY_LLMProxy]]
-- 8 edges to [[_COMMUNITY_SecureBrowser Skill]]
+- 9 edges to [[_COMMUNITY_SecureBrowser Skill]]
+- 8 edges to [[_COMMUNITY_3. Brutally Honest Self-Assessment]]
+- 6 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
 - 6 edges to [[_COMMUNITY_AgentShroud Data Flow Diagrams (doc)]]
-- 6 edges to [[_COMMUNITY_Coding Agent (bash-first)]]
-- 5 edges to [[_COMMUNITY_EncryptedStore]]
+- 6 edges to [[_COMMUNITY_apply-patches.js]]
 - 4 edges to [[_COMMUNITY_Socrates — Dialogue Architect]]
-- 3 edges to [[_COMMUNITY_TestVersionRoutes]]
-- 2 edges to [[_COMMUNITY_apply-patches.js]]
 - 1 edge to [[_COMMUNITY_test_approval_queue.py]]
 - 1 edge to [[_COMMUNITY_._filter_streaming_event()]]
+- 1 edge to [[_COMMUNITY_SecureBrowser]]
 
 ## Top bridge nodes
-- [[test_voice_gateway.py]] - degree 110, connects to 9 communities
+- [[test_voice_gateway.py]] - degree 118, connects to 9 communities
+- [[_run_disconnect_test()]] - degree 5, connects to 1 community
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - degree 3, connects to 1 community
 - [[test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fails()]] - degree 3, connects to 1 community
 - [[test_ws_dirty_close_before_initial_state_is_handled_cleanly()]] - degree 3, connects to 1 community
-- [[test_listen_without_end_times_out()]] - degree 3, connects to 1 community

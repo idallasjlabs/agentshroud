@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # AgentShroud Security Verification (13-check driv
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Emergency Procedures_1]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Quick Reference_3]] - document - docs/security/SECURITY_ARCHITECTURE.md
-- [[Security Checklist]] - document - docs/security/SECURITY_ARCHITECTURE.md
+- [[scan.sh]] - code - docker/scripts/scan.sh
+- [[scan.sh script]] - code - docker/scripts/scan.sh
 
 ## Live Query (requires Dataview plugin)
 

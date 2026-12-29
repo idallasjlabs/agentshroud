@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Implement gateway-level outbound information fil"
+community: "Credential Management - 1Password Integration"
 location: "L213"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Implement_gateway-level_outbound_information_fil
+  - community/Credential_Management_-_1Password_Integration
 ---
 
 # Build the ssh argv for a host. Non-interactive, fail-fast on connect.      ``Bat
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_ssh_argv()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil
+#graphify/rationale #graphify/EXTRACTED #community/Credential_Management_-_1Password_Integration

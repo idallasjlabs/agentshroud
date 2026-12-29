@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # agentshroud-ieee-paper.md
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[._calculate_similarity()]] - code - gateway/security/prompt_protection.py
-- [[._redact_fuzzy_match()]] - code - gateway/security/prompt_protection.py
-- [[.scan_response()_2]] - code - gateway/security/prompt_protection.py
-- [[A piece of content that should be protected from disclosure.]] - rationale - gateway/security/prompt_protection.py
-- [[Calculate similarity between text and protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[ProtectedContent]] - code - gateway/security/prompt_protection.py
-- [[Redact text that fuzzy matches protected content.]] - rationale - gateway/security/prompt_protection.py
-- [[RedactionResult_2]] - code - gateway/security/prompt_protection.py
-- [[Result of scanning and redacting content.]] - rationale - gateway/security/prompt_protection.py
-- [[Scan text for protected content and return redacted version.          Args]] - rationale - gateway/security/prompt_protection.py
-- [[prompt_protection.py]] - code - gateway/security/prompt_protection.py
+- [[.test_empty()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_keeps_last_n_lines()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_only_newlines()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_shorter_than_n()]] - code - gateway/tests/test_multi_host_test.py
+- [[.test_strips_trailing_newline()_1]] - code - gateway/tests/test_multi_host_test.py
+- [[Return the last ``lines`` non-trailing-empty lines of ``text``.]] - rationale - gateway/tools/multi_host_test.py
+- [[TestTail]] - code - gateway/tests/test_multi_host_test.py
+- [[tail()_1]] - code - gateway/tools/multi_host_test.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_Implement gateway-level outbound information fil]]
+- 1 edge to [[_COMMUNITY_AgentShroud Color Palette]]
+- 1 edge to [[_COMMUNITY_Credential Management - 1Password Integration]]
+- 1 edge to [[_COMMUNITY_TestCollaboratorPersistence]]
 
 ## Top bridge nodes
-- [[ProtectedContent]] - degree 5, connects to 1 community
-- [[.scan_response()_2]] - degree 5, connects to 1 community
-- [[._calculate_similarity()]] - degree 4, connects to 1 community
-- [[._redact_fuzzy_match()]] - degree 4, connects to 1 community
-- [[prompt_protection.py]] - degree 3, connects to 1 community
+- [[TestTail]] - degree 9, connects to 3 communities
+- [[tail()_1]] - degree 9, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "OpenSCAP"
+community: "StdioConnection"
 location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/OpenSCAP
+  - community/StdioConnection
 ---
 
 # append_to_hermes_registry()
@@ -16,4 +16,4 @@ tags:
 - [[_append_nvd_entries()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/OpenSCAP
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

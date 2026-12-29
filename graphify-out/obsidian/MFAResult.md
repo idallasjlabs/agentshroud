@@ -17,5 +17,6 @@ tags:
 - [[EnhancedApprovalQueue_3]] - `uses` [INFERRED]
 - [[Outcome of an MFA verification.      Attributes         allowed True if the ac]] - `rationale_for` [EXTRACTED]
 - [[mfa_guard.py]] - `contains` [EXTRACTED]
+- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestProcScans

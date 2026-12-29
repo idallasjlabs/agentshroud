@@ -1,34 +1,28 @@
 ---
 type: community
-members: 21
+members: 15
 ---
 
 # Development Workflow: Read-Only Filesystem Strat
 
-**Members:** 21 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[.__init__()_209]] - code - gateway/tests/test_soc_contributors.py
-- [[.get_user_role()_3]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_build_record_defaults_to_normal_when_no_lockdown_state()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_build_record_does_not_crash_if_lockdown_missing()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_build_record_reports_real_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_build_record_reports_suspended_level()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_list_contributors_populates_paused_per_user()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_load_paused_ids_defaults_to_empty_set_on_error()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_non_paused_user_reports_paused_false()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_paused_is_independent_of_lockdown_level()]] - code - gateway/tests/test_soc_contributors.py
-- [[.test_paused_user_reports_paused_true()]] - code - gateway/tests/test_soc_contributors.py
-- [[Bug 2 contributors.py must call get_status(), not the nonexistent get_level().]] - rationale - gateway/tests/test_soc_contributors.py
-- [[Constraint check paused (owner-initiated) and lockdown_level         (auto-esca]] - rationale - gateway/tests/test_soc_contributors.py
-- [[SCRUM-203 the app-wide instance on app_state.progressive_lockdown wins.]] - rationale - gateway/tests/test_soc_contributors.py
-- [[TestLockdownLevelWiring]] - code - gateway/tests/test_soc_contributors.py
-- [[TestPausedFieldWiring]] - code - gateway/tests/test_soc_contributors.py
-- [[_FakeRBAC_1]] - code - gateway/tests/test_soc_contributors.py
-- [[_load_paused_ids must never crash record-building if the persisted         store]] - rationale - gateway/tests/test_soc_contributors.py
-- [[paused feature ContributorRecord.paused reflects the persisted paused set.]] - rationale - gateway/tests/test_soc_contributors.py
-- [[test_soc_contributors.py]] - code - gateway/tests/test_soc_contributors.py
+- [[.test_collects_and_converts()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_conversion_error_path()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_full_context_summary_from_details()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_missing_timestamp_uses_now()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_none_store_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_severity_filter_drops_lower()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_summary_falls_back_to_block_reason()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_summary_falls_back_to_event_type()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_summary_falls_back_to_message()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_summary_from_agent_id()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_summary_from_non_allowed_action()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_user_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestCollectRecentEvents]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestFromAuditChainEntry]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[_audit_entry()]] - code - gateway/tests/test_soc_realtime_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,13 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 8 edges to [[_COMMUNITY_.mcp.json]]
-- 3 edges to [[_COMMUNITY_TrustManager]]
+- 9 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_AgentShroud -- USPTO Trademark Application]]
+- 3 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 2 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 2 edges to [[_COMMUNITY_AgentRegistry]]
 
 ## Top bridge nodes
-- [[_FakeRBAC_1]] - degree 15, connects to 3 communities
-- [[TestLockdownLevelWiring]] - degree 10, connects to 3 communities
-- [[TestPausedFieldWiring]] - degree 10, connects to 3 communities
-- [[.test_build_record_prefers_app_wide_progressive_lockdown()]] - degree 5, connects to 2 communities
-- [[.test_paused_is_independent_of_lockdown_level()]] - degree 5, connects to 2 communities
+- [[TestCollectRecentEvents]] - degree 11, connects to 5 communities
+- [[TestFromAuditChainEntry]] - degree 16, connects to 4 communities
+- [[_audit_entry()]] - degree 12, connects to 2 communities
+- [[.test_collects_and_converts()]] - degree 3, connects to 1 community
+- [[.test_severity_filter_drops_lower()]] - degree 3, connects to 1 community

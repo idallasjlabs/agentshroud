@@ -12,6 +12,11 @@ tags:
 # test_key_rotation_internals.py
 
 ## Connections
+- [[CredentialInfo]] - `imports` [EXTRACTED]
+- [[CredentialValidator]] - `imports` [EXTRACTED]
+- [[KeyRotationConfig_1]] - `imports` [EXTRACTED]
+- [[KeyRotationManager]] - `imports` [EXTRACTED]
+- [[RotationStatus]] - `imports` [EXTRACTED]
 - [[TestCheckAndRotateDisabled]] - `contains` [EXTRACTED]
 - [[TestEmergencyAndRetire]] - `contains` [EXTRACTED]
 - [[TestGenerateAndValidate]] - `contains` [EXTRACTED]

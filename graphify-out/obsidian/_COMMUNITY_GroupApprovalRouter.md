@@ -100,10 +100,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
 - 1 edge to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
 - 1 edge to [[_COMMUNITY_test_jira_dev_ticket.py]]
-- 1 edge to [[_COMMUNITY_gen.py]]
 
 ## Top bridge nodes
 - [[Task]] - degree 3, connects to 2 communities
-- [[CronStateMonitor]] - degree 45, connects to 1 community
+- [[CronStateMonitor]] - degree 47, connects to 1 community

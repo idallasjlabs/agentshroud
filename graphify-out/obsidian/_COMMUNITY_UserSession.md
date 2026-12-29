@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # UserSession
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[ABC]] - code
-- [[__init__.py_9]] - code - gateway/runtime/__init__.py
-- [[apple_engine.py]] - code - gateway/runtime/apple_engine.py
-- [[docker_engine.py]] - code - gateway/runtime/docker_engine.py
-- [[engine.py]] - code - gateway/runtime/engine.py
-- [[podman_engine.py]] - code - gateway/runtime/podman_engine.py
+- [[.test_bots_resolution_error_swallowed()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_default_bot_and_sanitizer_configured()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_no_bots_keeps_fallback_workspace()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_non_default_bot_fallback()]] - code - gateway/tests/test_middleware_coverage.py
+- [[.test_sanitizer_construction_error_sets_none()]] - code - gateway/tests/test_middleware_coverage.py
+- [[TestSetConfig]] - code - gateway/tests/test_middleware_coverage.py
+- [[_bot()]] - code - gateway/tests/test_middleware_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,17 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_PermissionLevel]]
-- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
-- 1 edge to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
-- 1 edge to [[_COMMUNITY_PodmanEngine]]
-- 1 edge to [[_COMMUNITY_MCPAuditTrail]]
-- 1 edge to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 1 edge to [[_COMMUNITY_run_test()]]
+- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
+- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 1 edge to [[_COMMUNITY_KeyVaultConfig]]
 
 ## Top bridge nodes
-- [[engine.py]] - degree 7, connects to 2 communities
-- [[__init__.py_9]] - degree 6, connects to 2 communities
-- [[apple_engine.py]] - degree 3, connects to 1 community
-- [[docker_engine.py]] - degree 3, connects to 1 community
-- [[podman_engine.py]] - degree 3, connects to 1 community
+- [[TestSetConfig]] - degree 10, connects to 4 communities
+- [[_bot()]] - degree 3, connects to 1 community
+- [[.test_default_bot_and_sanitizer_configured()]] - degree 3, connects to 1 community

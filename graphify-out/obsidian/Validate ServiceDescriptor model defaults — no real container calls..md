@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_services.py"
 type: "rationale"
-community: "AWS Cloud Management & FinOps Agent"
+community: "EgressFilterConfig"
 location: "L14"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/AWS_Cloud_Management__FinOps_Agent
+  - community/EgressFilterConfig
 ---
 
 # Validate ServiceDescriptor model defaults — no real container calls.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestServiceDescriptorDefaults]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent
+#graphify/rationale #graphify/EXTRACTED #community/EgressFilterConfig

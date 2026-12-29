@@ -22,9 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 2 edges to [[_COMMUNITY_OpenClaw Setup Guide - agentshroud.ai Bot]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
 - 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_auto_remediate_cves.py]]
 - 1 edge to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "TestVersionRoutes"
+community: "ModeRequest"
 location: "L1729"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestVersionRoutes
+  - community/ModeRequest
 ---
 
 # ConnectionClosedError (WS code 1006 — ungraceful ESP disconnect, e.g. device
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_connectionclosed_error_logs_info_no_traceback()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestVersionRoutes
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

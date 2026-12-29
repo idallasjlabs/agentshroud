@@ -1,12 +1,12 @@
 ---
 source_file: "docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md"
 type: "document"
-community: "render_md_email.py"
+community: "8. Governance Model"
 location: "L858"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/render_md_emailpy
+  - community/8_Governance_Model
 ---
 
 # Combined Filing Costs (Patent + Trademark)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SECTION 6 ESTIMATED COSTS]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/render_md_emailpy
+#graphify/document #graphify/EXTRACTED #community/8_Governance_Model

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "test_security_integration.py"
+community: "test_claude_via_openai_path.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_security_integrationpy
+  - community/test_claude_via_openai_pathpy
 ---
 
 # KillSwitchConfig
@@ -15,4 +15,4 @@ tags:
 - [[.__init__()_105]] - `references` [EXTRACTED]
 - [[KillSwitchConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/test_security_integrationpy
+#graphify/code #graphify/INFERRED #community/test_claude_via_openai_pathpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/input_normalizer.py"
 type: "code"
-community: "DifferentialPIIDetector"
+community: "GitGuard"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/DifferentialPIIDetector
+  - community/GitGuard
 ---
 
 # detect_base64_payloads()
@@ -15,5 +15,6 @@ tags:
 - [[.scan()_4]] - `calls` [EXTRACTED]
 - [[Detect potential base64-encoded payloads in text.     Returns list of decoded st]] - `rationale_for` [EXTRACTED]
 - [[input_normalizer.py]] - `contains` [EXTRACTED]
+- [[prompt_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/DifferentialPIIDetector
+#graphify/code #graphify/EXTRACTED #community/GitGuard

@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
-- [[Any outbound info-filter redaction should be blocked for collaborators.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
+- [[codex-review.sh]] - code - scripts/codex-review.sh
+- [[codex-review.sh script]] - code - scripts/codex-review.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,11 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/middlewarepy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_asyncio]]
-- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
-- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
-
-## Top bridge nodes
-- [[.test_info_filter_redaction_escalates_to_block_for_non_owner()]] - degree 4, connects to 3 communities

@@ -1,34 +1,21 @@
 ---
 type: community
-members: 21
+members: 8
 ---
 
 # TestHeuristicClassifier
 
-**Members:** 21 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[._append_audit_event()]] - code - gateway/approval_queue/queue.py
-- [[._expire_stale()]] - code - gateway/approval_queue/queue.py
-- [[._persist_pending_store()]] - code - gateway/approval_queue/queue.py
-- [[.broadcast()_1]] - code - gateway/approval_queue/queue.py
-- [[.cleanup_decided()]] - code - gateway/approval_queue/queue.py
-- [[.decide()_1]] - code - gateway/approval_queue/queue.py
-- [[.get_item()_1]] - code - gateway/approval_queue/queue.py
-- [[.get_pending()_1]] - code - gateway/approval_queue/queue.py
-- [[.submit()_1]] - code - gateway/approval_queue/queue.py
-- [[Add an action to the approval queue          Args             request Approval]] - rationale - gateway/approval_queue/queue.py
-- [[Any_2]] - code - gateway/approval_queue/queue.py
-- [[ApprovalQueueItem_1]] - code - gateway/approval_queue/queue.py
-- [[ApprovalRequest_2]] - code - gateway/approval_queue/queue.py
-- [[Best-effort JSONL persistence for queue lifecycle events.]] - rationale - gateway/approval_queue/queue.py
-- [[Check all pending items and expire those past timeout          Returns]] - rationale - gateway/approval_queue/queue.py
-- [[Fetch a single queue item by ID          Args             request_id Request U]] - rationale - gateway/approval_queue/queue.py
-- [[Get all pending (not expired, not decided) items          First expires any stal]] - rationale - gateway/approval_queue/queue.py
-- [[Persist queue items to disk for restart durability (best effort).          Uses]] - rationale - gateway/approval_queue/queue.py
-- [[Process an approval decision          Args             request_id Request UUID]] - rationale - gateway/approval_queue/queue.py
-- [[Remove decided (approvedrejectedexpired) items older than max_age_seconds.]] - rationale - gateway/approval_queue/queue.py
-- [[Send a JSON message to all connected WebSocket clients          Silently removes]] - rationale - gateway/approval_queue/queue.py
+- [[.analyzer()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_clean_params_pass()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_multiple_params_scanned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_path_traversal_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_sql_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_param_template_injection_blocked()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[.test_sanitization_returns_cleaned()]] - code - gateway/tests/test_tool_chain_analyzer.py
+- [[TestParamSanitization]] - code - gateway/tests/test_tool_chain_analyzer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_wazuh_client.py]]
+- 5 edges to [[_COMMUNITY__w()]]
+- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 1 edge to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
 
 ## Top bridge nodes
-- [[.decide()_1]] - degree 7, connects to 2 communities
-- [[.submit()_1]] - degree 7, connects to 1 community
-- [[._expire_stale()]] - degree 6, connects to 1 community
-- [[.broadcast()_1]] - degree 6, connects to 1 community
-- [[._append_audit_event()]] - degree 6, connects to 1 community
+- [[TestParamSanitization]] - degree 14, connects to 3 communities
+- [[.analyzer()]] - degree 2, connects to 1 community

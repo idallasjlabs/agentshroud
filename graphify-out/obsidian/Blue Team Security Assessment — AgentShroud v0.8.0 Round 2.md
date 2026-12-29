@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[CRITICAL Findings]] - `contains` [EXTRACTED]
-- [[Executive Summary_4]] - `contains` [EXTRACTED]
+- [[Executive Summary_3]] - `contains` [EXTRACTED]
 - [[HIGH Findings]] - `contains` [EXTRACTED]
 - [[LOW Findings]] - `contains` [EXTRACTED]
 - [[MEDIUM Findings]] - `contains` [EXTRACTED]

@@ -13,9 +13,11 @@ tags:
 
 ## Connections
 - [[AgentShroud DNS Forwarder — Lightweight DNS proxy for gateway container.  Routes]] - `rationale_for` [EXTRACTED]
+- [[DNSBlocklist]] - `imports` [EXTRACTED]
 - [[DNSForwarderProtocol]] - `contains` [EXTRACTED]
 - [[dns_blocklist.py]] - `imports_from` [EXTRACTED]
 - [[forward_query()]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[main()_11]] - `contains` [EXTRACTED]
 - [[parse_domain_name()]] - `contains` [EXTRACTED]
 - [[parse_query()]] - `contains` [EXTRACTED]

@@ -24,9 +24,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_TestScoreLoggingMonitoring]]
-- 1 edge to [[_COMMUNITY_Available MCP Servers]]
-- 1 edge to [[_COMMUNITY_agentshroud-gateway]]
+- 4 edges to [[_COMMUNITY_Seccomp Profiles]]
+- 2 edges to [[_COMMUNITY_Available MCP Servers]]
 
 ## Top bridge nodes
 - [[.test_openclaw_and_hermes_lists_each_get_their_own_entry()]] - degree 4, connects to 2 communities

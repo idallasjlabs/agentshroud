@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "test_ptt_state.c"
+community: "ToolResultSanitizer"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/ToolResultSanitizer
 ---
 
 # test_cve_id_field_only_holds_real_looking_cve_ids()
@@ -16,4 +16,4 @@ tags:
 - [[cve_id must be either None or a real-looking CVE id — never junk.]] - `rationale_for` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

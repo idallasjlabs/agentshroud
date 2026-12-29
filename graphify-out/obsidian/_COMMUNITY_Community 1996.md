@@ -1,13 +1,14 @@
 ---
 type: community
-members: 105
+members: 117
 ---
 
 # Community 1996
 
-**Members:** 105 nodes
+**Members:** 117 nodes
 
 ## Members
+- [[.test_auto_revert_restores_enforce()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_check_bot_updates_npm_failure_and_exec_failure()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_check_bot_updates_npm_missing_binary()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_check_bot_updates_update_available()]] - code - gateway/tests/test_web_api_coverage.py
@@ -49,10 +50,12 @@ members: 105
 - [[.test_requires_confirmation()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_restart_service_success()_1]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_revert_task_created_on_put()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_rollback_agentshroud_failure_returns_500()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_agentshroud_success()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_bot()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_rollback_openclaw_alias()]] - code - gateway/tests/test_web_api_coverage.py
+- [[.test_second_put_cancels_previous_task()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_set_mode_cancels_previous_revert_task()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_set_mode_clamps_high_revert()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_set_mode_enforce_revert_task_is_noop()]] - code - gateway/tests/test_web_api_coverage.py
@@ -83,12 +86,19 @@ members: 105
 - [[.test_validate_rejects_empty_and_unprefixed()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_validate_rejects_expired_token()]] - code - gateway/tests/test_web_api_coverage.py
 - [[.test_validate_rejects_unknown_token()]] - code - gateway/tests/test_web_api_coverage.py
+- [[A revert task is created (and is an asyncio.Task).]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Auto-revert task sets mode back to enforce after delay.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Build a subprocess.run double that simulates the upgrade git flow.]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[HTTPAuthorizationCredentials_1]] - code - gateway/web/api.py
 - [[KillSwitchAction]] - code - gateway/web/api.py
 - [[ModeRequest]] - code - gateway/web/api.py
+- [[Require valid Bearer token for all management endpoints.]] - rationale - gateway/web/api.py
 - [[Restore AGENTSHROUD_MODE, revert task, and WS token registry per test.]] - rationale - gateway/tests/test_web_api_coverage.py
+- [[Second PUT cancels the first revert task.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Set AGENTSHROUD_MODE at runtime with automatic revert to 'enforce'.]] - rationale - gateway/web/api.py
 - [[SimpleNamespace_1]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestAgentshroudUpdates]] - code - gateway/tests/test_web_api_coverage.py
+- [[TestAutoRevert]] - code - gateway/tests/test_observatory_mode.py
 - [[TestBotUpdates]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestDefaultBotDockerfile]] - code - gateway/tests/test_web_api_coverage.py
 - [[TestGetEngineHelper]] - code - gateway/tests/test_web_api_coverage.py
@@ -112,6 +122,8 @@ members: 105
 - [[_gitless_run()]] - code - gateway/tests/test_web_api_coverage.py
 - [[_module_state_guard()]] - code - gateway/tests/test_web_api_coverage.py
 - [[client()_21]] - code - gateway/tests/test_web_api_coverage.py
+- [[require_auth()_1]] - code - gateway/web/api.py
+- [[set_mode()_1]] - code - gateway/web/api.py
 - [[test_web_api_coverage.py]] - code - gateway/tests/test_web_api_coverage.py
 
 ## Live Query (requires Dataview plugin)
@@ -122,21 +134,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 1406]]
-- 11 edges to [[_COMMUNITY_ServiceManager]]
+- 14 edges to [[_COMMUNITY_ServiceManager]]
+- 10 edges to [[_COMMUNITY_Community 1406]]
 - 8 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 5 edges to [[_COMMUNITY_EncryptedStore]]
+- 5 edges to [[_COMMUNITY_.agentsskillsi-crSKILL]]
+- 4 edges to [[_COMMUNITY_test_playback_state.c]]
 - 4 edges to [[_COMMUNITY_TestMetadataGuard]]
 - 3 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_test_playback_state.c]]
-- 3 edges to [[_COMMUNITY_URLAnalyzer]]
-- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
-- 1 edge to [[_COMMUNITY_test_security_integration.py]]
+- 2 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 2 edges to [[_COMMUNITY_URLAnalyzer]]
+- 2 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_wazuh_client.py]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
+- 1 edge to [[_COMMUNITY_GitHub Copilot CLI Setup Guide]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ Security Policy]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
 - 1 edge to [[_COMMUNITY_brand-guidelines]]
+- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
+- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
+- 1 edge to [[_COMMUNITY_apple_engine.py]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
+- 1 edge to [[_COMMUNITY_discover_upstream_versions.py]]
 
 ## Top bridge nodes
-- [[ModeRequest]] - degree 45, connects to 8 communities
-- [[UpdateRequest]] - degree 28, connects to 5 communities
-- [[KillSwitchAction]] - degree 26, connects to 5 communities
-- [[TestModeRequestModel]] - degree 8, connects to 4 communities
-- [[test_web_api_coverage.py]] - degree 24, connects to 2 communities
+- [[require_auth()_1]] - degree 17, connects to 12 communities
+- [[ModeRequest]] - degree 47, connects to 9 communities
+- [[UpdateRequest]] - degree 29, connects to 5 communities
+- [[KillSwitchAction]] - degree 27, connects to 5 communities
+- [[TestAutoRevert]] - degree 8, connects to 4 communities

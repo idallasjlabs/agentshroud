@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "ToolACLEnforcer"
+community: "test_llm_proxy_failover.py"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolACLEnforcer
+  - community/test_llm_proxy_failoverpy
 ---
 
 # test_egress_filter_notifies_on_deny()
@@ -18,4 +18,4 @@ tags:
 - [[EgressPolicy]] - `calls` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer
+#graphify/code #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

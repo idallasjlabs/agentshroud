@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "rationale"
-community: "ToolResultSanitizer"
+community: "AgentShroud User Guide"
 location: "L199"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/AgentShroud_User_Guide
 ---
 
 # Load and validate every ``*.yaml``/``*.yml`` profile in ``directory``.      Rais
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[load_profiles()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_User_Guide

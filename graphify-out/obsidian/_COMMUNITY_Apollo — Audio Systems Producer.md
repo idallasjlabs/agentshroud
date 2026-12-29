@@ -25,13 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_KeyVault]]
-- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 4 edges to [[_COMMUNITY_test_trust_manager.py]]
 - 1 edge to [[_COMMUNITY_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_asyncio]]
 - 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[TestReplayBufferOffsetParsing]] - degree 10, connects to 4 communities
+- [[TestReplayBufferOffsetParsing]] - degree 10, connects to 2 communities
 - [[._make_proxy_with_mock_buffer()]] - degree 5, connects to 2 communities

@@ -23,7 +23,7 @@ members: 24
 - [[Owner Exemption]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Owner Exemption — Logging Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Pipeline Stages]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
-- [[Related_24]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
+- [[Related_23]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[Stats Counter]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[`AuditChain.append_block()` — Guaranteed Persistence Guarantee]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md
 - [[`AuditChain`]] - document - docs/vault/02 - Modules/Proxy Layer/pipeline.py.md

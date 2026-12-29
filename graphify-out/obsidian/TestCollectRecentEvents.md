@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "TrustManager"
+community: "Development Workflow: Read-Only Filesystem Strat"
 location: "L503"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TrustManager
+  - community/Development_Workflow_Read-Only_Filesystem_Strat
 ---
 
 # TestCollectRecentEvents
@@ -24,4 +24,4 @@ tags:
 - [[SOCWebSocketHandler]] - `uses` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/TrustManager
+#graphify/code #graphify/INFERRED #community/Development_Workflow_Read-Only_Filesystem_Strat

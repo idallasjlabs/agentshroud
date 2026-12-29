@@ -12,6 +12,8 @@ tags:
 # test_encoding_detector.py
 
 ## Connections
+- [[EncodingConfig]] - `imports` [EXTRACTED]
+- [[EncodingDetector]] - `imports` [EXTRACTED]
 - [[TestEncodingDetector]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

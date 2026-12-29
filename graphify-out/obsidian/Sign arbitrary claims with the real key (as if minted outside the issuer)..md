@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_jwt.py"
 type: "rationale"
-community: "_w()"
+community: "_t()"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_w
+  - community/_t
 ---
 
 # Sign arbitrary claims with the real key (as if minted outside the issuer).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_forge()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_w
+#graphify/rationale #graphify/EXTRACTED #community/_t

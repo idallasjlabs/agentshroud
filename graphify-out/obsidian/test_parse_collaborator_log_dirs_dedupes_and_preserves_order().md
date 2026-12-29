@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dashboard.py"
 type: "code"
-community: "Skill: Project Management (PM)"
+community: "test_e2e.py"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Skill_Project_Management_PM
+  - community/test_e2epy
 ---
 
 # test_parse_collaborator_log_dirs_dedupes_and_preserves_order()
@@ -15,4 +15,4 @@ tags:
 - [[_parse_collaborator_log_dirs()]] - `calls` [EXTRACTED]
 - [[test_dashboard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Skill_Project_Management_PM
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

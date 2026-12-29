@@ -12,7 +12,7 @@ members: 7
 - [[Historic  archive]] - document - docs/planning/README.md
 - [[How to add a plan]] - document - docs/planning/README.md
 - [[Layout]] - document - docs/planning/README.md
-- [[README_13]] - document - docs/planning/README.md
+- [[README_12]] - document - docs/planning/README.md
 - [[What does NOT live here]] - document - docs/planning/README.md
 - [[`docsplanning` — Index]] - document - docs/planning/README.md
 

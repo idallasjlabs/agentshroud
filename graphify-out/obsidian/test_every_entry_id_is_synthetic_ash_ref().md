@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "code"
-community: "test_ptt_state.c"
+community: "ToolResultSanitizer"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ptt_statec
+  - community/ToolResultSanitizer
 ---
 
 # test_every_entry_id_is_synthetic_ash_ref()
@@ -16,4 +16,4 @@ tags:
 - [[_all_entries()]] - `calls` [EXTRACTED]
 - [[test_agent_cve_registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ptt_statec
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

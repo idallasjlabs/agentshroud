@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[.consume_enrollment()]] - code - gateway/inbound_edge/store.py
-- [[True exactly once for an unexpired code bound to ``vendor``; else None.]] - rationale - gateway/inbound_edge/store.py
+- [[multi-host-test.sh]] - code - scripts/multi-host-test.sh
+- [[multi-host-test.sh script]] - code - scripts/multi-host-test.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,10 +17,3 @@ members: 2
 TABLE source_file, type FROM #community/Backup__Restore_Runbook__AgentShroud
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Any]]
-- 1 edge to [[_COMMUNITY_Community 2909]]
-
-## Top bridge nodes
-- [[.consume_enrollment()]] - degree 3, connects to 2 communities

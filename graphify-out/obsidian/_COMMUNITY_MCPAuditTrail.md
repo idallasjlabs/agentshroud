@@ -1,39 +1,31 @@
 ---
 type: community
-members: 26
+members: 18
 ---
 
 # MCPAuditTrail
 
-**Members:** 26 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[.__init__()_61]] - code - gateway/runtime/docker_engine.py
-- [[._cmd()_1]] - code - gateway/runtime/docker_engine.py
-- [[.build()_1]] - code - gateway/runtime/docker_engine.py
-- [[.compose_down()_1]] - code - gateway/runtime/docker_engine.py
-- [[.compose_up()_1]] - code - gateway/runtime/docker_engine.py
-- [[.exec()_1]] - code - gateway/runtime/docker_engine.py
-- [[.health_check()_3]] - code - gateway/runtime/docker_engine.py
-- [[.inspect()_1]] - code - gateway/runtime/docker_engine.py
-- [[.logs()_1]] - code - gateway/runtime/docker_engine.py
-- [[.network_create()_1]] - code - gateway/runtime/docker_engine.py
-- [[.network_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[.pause()_1]] - code - gateway/runtime/docker_engine.py
-- [[.ps()_1]] - code - gateway/runtime/docker_engine.py
-- [[.pull()_1]] - code - gateway/runtime/docker_engine.py
-- [[.push()_1]] - code - gateway/runtime/docker_engine.py
-- [[.rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[.run()_7]] - code - gateway/runtime/docker_engine.py
-- [[.stop()_6]] - code - gateway/runtime/docker_engine.py
-- [[.unpause()_1]] - code - gateway/runtime/docker_engine.py
-- [[.volume_create()_1]] - code - gateway/runtime/docker_engine.py
-- [[.volume_rm()_1]] - code - gateway/runtime/docker_engine.py
-- [[Any_36]] - code - gateway/runtime/docker_engine.py
-- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
-- [[ContainerEngine_1]] - code
-- [[ContainerInfo_1]] - code - gateway/runtime/docker_engine.py
-- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
+- [[.from_dict()_8]] - code - gateway/security/memory_integrity.py
+- [[.get_integrity_status()]] - code - gateway/security/memory_integrity.py
+- [[.get_recent_alerts()]] - code - gateway/security/memory_integrity.py
+- [[.test_default_config()_4]] - code - gateway/tests/test_memory_lifecycle.py
+- [[.to_dict()_10]] - code - gateway/security/memory_integrity.py
+- [[Any_54]] - code - gateway/security/memory_integrity.py
+- [[Configuration for memory file integrity monitoring.]] - rationale - gateway/security/memory_config.py
+- [[Convert to dictionary for JSON serialization.]] - rationale - gateway/security/memory_integrity.py
+- [[Create from dictionary for JSON deserialization.]] - rationale - gateway/security/memory_integrity.py
+- [[FileIntegrityRecord]] - code - gateway/security/memory_integrity.py
+- [[Get alerts from the last N hours.]] - rationale - gateway/security/memory_integrity.py
+- [[Get current integrity monitoring status.]] - rationale - gateway/security/memory_integrity.py
+- [[MemoryIntegrityConfig]] - code - gateway/security/memory_config.py
+- [[MemoryIntegrityConfig_1]] - code - gateway/security/memory_integrity.py
+- [[Record of a file's integrity state.]] - rationale - gateway/security/memory_integrity.py
+- [[Test default configuration values._3]] - rationale - gateway/tests/test_memory_lifecycle.py
+- [[memory_config.py]] - code - gateway/security/memory_config.py
+- [[memory_integrity.py]] - code - gateway/security/memory_integrity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,22 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_ConfigIntegrityMonitor]]
-- 3 edges to [[_COMMUNITY_PermissionLevel]]
-- 2 edges to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
-- 2 edges to [[_COMMUNITY_Phase 3 Requirements Working Chat Container]]
-- 1 edge to [[_COMMUNITY_PodmanEngine]]
-- 1 edge to [[_COMMUNITY_run_test()]]
-- 1 edge to [[_COMMUNITY_UserSession]]
-- 1 edge to [[_COMMUNITY_TestCollaboratorPersistence]]
-- 1 edge to [[_COMMUNITY_Skill UX Expert (UX)]]
-- 1 edge to [[_COMMUNITY_TestBuildCollaboratorSafeInfoResponse]]
-- 1 edge to [[_COMMUNITY__sync()]]
-- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0 — Human Interface Testing Gui]]
-- 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
+- 9 edges to [[_COMMUNITY_hermesworkspacejira_dev_ticket.py]]
+- 7 edges to [[_COMMUNITY_app_main.c]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_One Shroud Over Every Wire (founding mantra)]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_ConsentFramework]]
+- 1 edge to [[_COMMUNITY_A2AMethod]]
+- 1 edge to [[_COMMUNITY_Canvas Skill]]
+- 1 edge to [[_COMMUNITY_WebhookReceiver]]
 
 ## Top bridge nodes
-- [[DockerEngine]] - degree 41, connects to 11 communities
-- [[ContainerEngine_1]] - degree 3, connects to 2 communities
-- [[ContainerInfo_1]] - degree 3, connects to 2 communities
-- [[Any_36]] - degree 3, connects to 2 communities
+- [[MemoryIntegrityConfig]] - degree 18, connects to 5 communities
+- [[.from_dict()_8]] - degree 6, connects to 3 communities
+- [[memory_integrity.py]] - degree 5, connects to 3 communities
+- [[memory_config.py]] - degree 3, connects to 2 communities
+- [[FileIntegrityRecord]] - degree 6, connects to 1 community

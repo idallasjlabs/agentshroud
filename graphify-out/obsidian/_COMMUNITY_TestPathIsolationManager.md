@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 74
 ---
 
 # TestPathIsolationManager
 
-**Members:** 59 nodes
+**Members:** 74 nodes
 
 ## Members
 - [[.coerce_members()]] - code - gateway/security/group_config.py
@@ -50,6 +50,12 @@ members: 59
 - [[GroupConfig]] - code - gateway/security/group_config.py
 - [[Per-user collab_mode override persists to group_overrides.json and takes     pr]] - rationale - gateway/tests/test_group_config.py
 - [[Per-user override beats group-derived collab_mode.]] - rationale - gateway/tests/test_group_config.py
+- [[Persist a per-user collab mode override set via the SOC dashboard.      Stored u]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime collab mode change for a group.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group creation so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group deletion so it survives container restarts.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership addition.]] - rationale - gateway/security/group_config.py
+- [[Persist a runtime group membership removal.]] - rationale - gateway/security/group_config.py
 - [[Return all groups the user belongs to.]] - rationale - gateway/security/group_config.py
 - [[Return all projects accessible to the user via group membership.]] - rationale - gateway/security/group_config.py
 - [[Return the effective collab_mode for a user.          Resolution order]] - rationale - gateway/security/group_config.py
@@ -64,7 +70,16 @@ members: 59
 - [[TestUserCollabModeOverride]] - code - gateway/tests/test_group_config.py
 - [[Without a per-user override, group-derived mode is returned.]] - rationale - gateway/tests/test_group_config.py
 - [[__user_overrides__ key must not be treated as a group_id.]] - rationale - gateway/tests/test_group_config.py
+- [[_load_overrides()]] - code - gateway/security/group_config.py
+- [[_save_overrides()]] - code - gateway/security/group_config.py
+- [[group_config.py]] - code - gateway/security/group_config.py
+- [[persist_group_collab_mode()]] - code - gateway/security/group_config.py
+- [[persist_group_create()]] - code - gateway/security/group_config.py
+- [[persist_group_delete()]] - code - gateway/security/group_config.py
+- [[persist_group_member_add()]] - code - gateway/security/group_config.py
+- [[persist_group_member_remove()]] - code - gateway/security/group_config.py
 - [[persist_user_collab_mode writes under __user_overrides__ key.]] - rationale - gateway/tests/test_group_config.py
+- [[persist_user_collab_mode()]] - code - gateway/security/group_config.py
 - [[teams()_1]] - code - gateway/tests/test_group_config.py
 - [[test_group_config.py]] - code - gateway/tests/test_group_config.py
 
@@ -76,15 +91,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Enum]]
-- 9 edges to [[_COMMUNITY_ResourceGuard]]
-- 3 edges to [[_COMMUNITY_Security Module Inventory]]
+- 17 edges to [[_COMMUNITY_ResourceGuard]]
+- 17 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 14 edges to [[_COMMUNITY_AgentTarget]]
+- 3 edges to [[_COMMUNITY_scanner_integration.py]]
 - 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 1 edge to [[_COMMUNITY_FetchOutcome]]
 
 ## Top bridge nodes
-- [[GroupConfig]] - degree 28, connects to 5 communities
-- [[.get_user_projects()]] - degree 4, connects to 2 communities
-- [[TestGroupSafeResponsePrefix]] - degree 10, connects to 1 community
-- [[TestUserCollabModeOverride]] - degree 9, connects to 1 community
-- [[TeamsConfig_1]] - degree 7, connects to 1 community
+- [[GroupConfig]] - degree 32, connects to 4 communities
+- [[group_config.py]] - degree 15, connects to 3 communities
+- [[persist_group_member_add()]] - degree 8, connects to 3 communities
+- [[persist_group_member_remove()]] - degree 8, connects to 3 communities
+- [[persist_group_collab_mode()]] - degree 8, connects to 3 communities

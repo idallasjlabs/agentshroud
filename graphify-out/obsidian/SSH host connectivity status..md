@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/dashboard_endpoints.py"
 type: "rationale"
-community: "alert_dispatcher.py"
+community: "TestKillSwitchScript"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/alert_dispatcherpy
+  - community/TestKillSwitchScript
 ---
 
 # SSH host connectivity status.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ssh_hosts()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/alert_dispatcherpy
+#graphify/rationale #graphify/EXTRACTED #community/TestKillSwitchScript

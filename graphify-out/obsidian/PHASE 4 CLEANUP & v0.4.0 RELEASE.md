@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/recovery/RECOVERY_PLAN.md"
 type: "document"
-community: "graphify reference: extra exports and benchmark"
+community: "1. GitHub MCP Authentication Reset"
 location: "L339"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/graphify_reference_extra_exports_and_benchmark
+  - community/1_GitHub_MCP_Authentication_Reset
 ---
 
 # PHASE 4: CLEANUP & v0.4.0 RELEASE
@@ -19,4 +19,4 @@ tags:
 - [[4.5 Deploy to Production]] - `contains` [EXTRACTED]
 - [[AgentShroud Recovery Plan v0.4.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark
+#graphify/document #graphify/EXTRACTED #community/1_GitHub_MCP_Authentication_Reset

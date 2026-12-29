@@ -16,7 +16,7 @@ members: 33
 - [[For New Users]] - document - docs/README.md
 - [[Naming Conventions]] - document - docs/README.md
 - [[Personal AI Assistant]] - document - docs/README.md
-- [[README_7]] - document - docs/README.md
+- [[README_6]] - document - docs/README.md
 - [[Secure Development]] - document - docs/README.md
 - [[Security Tools]] - document - docs/README.md
 - [[Service Status]] - document - docs/README.md

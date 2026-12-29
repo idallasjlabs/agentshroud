@@ -12,6 +12,10 @@ tags:
 # test_intel_pipeline.py
 
 ## Connections
+- [[CompetitiveIntelReport_1]] - `imports` [EXTRACTED]
+- [[CompetitorEntry_1]] - `imports` [EXTRACTED]
+- [[IntelReportStore]] - `imports` [EXTRACTED]
+- [[ReportIntegrityError]] - `imports` [EXTRACTED]
 - [[TestCompetitiveIntelReportSchema]] - `contains` [EXTRACTED]
 - [[TestIntelReportHashIntegrity]] - `contains` [EXTRACTED]
 - [[TestIntelReportStore]] - `contains` [EXTRACTED]

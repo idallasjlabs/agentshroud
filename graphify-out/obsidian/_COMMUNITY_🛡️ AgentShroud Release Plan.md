@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # 🛡️ AgentShroud Release Plan
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.get_private_access_events()]] - code - gateway/proxy/mcp_permissions.py
-- [[.get_private_access_summary()]] - code - gateway/proxy/mcp_permissions.py
-- [[Aggregate recent private-tool violations for SOC reporting.]] - rationale - gateway/proxy/mcp_permissions.py
-- [[Return recent blocked private-tool attempts for auditing.]] - rationale - gateway/proxy/mcp_permissions.py
+- [[op-wrapper.sh]] - code - docker/scripts/op-wrapper.sh
+- [[op-wrapper.sh script]] - code - docker/scripts/op-wrapper.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +17,3 @@ members: 4
 TABLE source_file, type FROM #community/_AgentShroud_Release_Plan
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_TestRunningImageResolution]]
-
-## Top bridge nodes
-- [[.get_private_access_events()]] - degree 3, connects to 1 community
-- [[.get_private_access_summary()]] - degree 3, connects to 1 community

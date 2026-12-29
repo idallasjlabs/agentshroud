@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "session-prompt-setup.sh"
+community: "MiddlewareManager"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/session-prompt-setupsh
+  - community/MiddlewareManager
 ---
 
 # ContextIntegrityScorer
@@ -21,6 +21,8 @@ tags:
 - [[TestContextIntegrityScorer]] - `uses` [INFERRED]
 - [[context_integrity.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[scorer()]] - `calls` [EXTRACTED]
+- [[test_context_integrity.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/session-prompt-setupsh
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

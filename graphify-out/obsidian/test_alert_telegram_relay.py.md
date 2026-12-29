@@ -12,8 +12,12 @@ tags:
 # test_alert_telegram_relay.py
 
 ## Connections
+- [[AlertTelegramRelay]] - `imports` [EXTRACTED]
+- [[EventBus]] - `imports` [EXTRACTED]
 - [[_SendSpy]] - `contains` [EXTRACTED]
 - [[_alert_event()]] - `contains` [EXTRACTED]
+- [[main.py_2]] - `imports_from` [EXTRACTED]
+- [[make_event()]] - `imports` [EXTRACTED]
 - [[test_api_alerts_endpoint_emits_bus_event()]] - `contains` [EXTRACTED]
 - [[test_async_sanitizer_supported()]] - `contains` [EXTRACTED]
 - [[test_critical_alert_relayed_to_owner()]] - `contains` [EXTRACTED]

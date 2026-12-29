@@ -25,6 +25,8 @@ tags:
 - [[descriptor_hash()]] - `contains` [EXTRACTED]
 - [[main()_9]] - `contains` [EXTRACTED]
 - [[mcp_tool()]] - `contains` [EXTRACTED]
+- [[test_edge_descriptors.py]] - `imports_from` [EXTRACTED]
+- [[test_edge_service_routes.py]] - `imports_from` [EXTRACTED]
 - [[verify_descriptors()]] - `contains` [EXTRACTED]
 - [[verify_shipped_descriptors()]] - `contains` [EXTRACTED]
 

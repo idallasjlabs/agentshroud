@@ -18,7 +18,9 @@ tags:
 - [[generate_report()]] - `contains` [EXTRACTED]
 - [[get_trend()]] - `contains` [EXTRACTED]
 - [[init_db()]] - `contains` [EXTRACTED]
+- [[lifespan.py]] - `imports_from` [EXTRACTED]
 - [[save_to_history()]] - `contains` [EXTRACTED]
 - [[score_to_grade()]] - `contains` [EXTRACTED]
+- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_config_hot_reloadpy

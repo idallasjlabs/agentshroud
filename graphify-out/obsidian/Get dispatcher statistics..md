@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "rationale"
-community: "TestOutboundClassifierHelpers"
+community: "Canvas Skill"
 location: "L221"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TestOutboundClassifierHelpers
+  - community/Canvas_Skill
 ---
 
 # Get dispatcher statistics.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.get_stats()_12]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TestOutboundClassifierHelpers
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

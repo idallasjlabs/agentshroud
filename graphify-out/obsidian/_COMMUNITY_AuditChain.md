@@ -55,3 +55,10 @@ members: 40
 TABLE source_file, type FROM #community/AuditChain
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_TrustManager]]
+
+## Top bridge nodes
+- [[CollaboratorGreeter]] - degree 21, connects to 1 community
+- [[collaborator_greeter.py]] - degree 2, connects to 1 community

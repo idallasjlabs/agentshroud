@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/oauth_security.py"
 type: "code"
-community: "api.py"
+community: "TestNewPatternsV080"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/TestNewPatternsV080
 ---
 
 # OAuthError
@@ -25,4 +25,4 @@ tags:
 - [[TestStateValidation]] - `uses` [INFERRED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/TestNewPatternsV080

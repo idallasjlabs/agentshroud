@@ -12,6 +12,12 @@ tags:
 # test_a2a_trust_scoring.py
 
 ## Connections
+- [[A2APolicyConfig]] - `imports` [EXTRACTED]
+- [[A2APolicyEngine_1]] - `imports` [EXTRACTED]
+- [[A2AProxy]] - `imports` [EXTRACTED]
+- [[ProgressiveTrustConfig]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
+- [[ViolationType]] - `imports` [EXTRACTED]
 - [[_StubForwarder_1]] - `contains` [EXTRACTED]
 - [[_jsonrpc()_2]] - `contains` [EXTRACTED]
 - [[test_a2a_ssrf_callback_is_a_severe_violation_by_default()]] - `contains` [EXTRACTED]

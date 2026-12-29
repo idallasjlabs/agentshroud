@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[.test_no_history()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_no_previous_version()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[.test_successful_rollback()]] - code - gateway/tests/test_agentshroud_manager.py
-- [[Rollback to the previous version.]] - rationale - gateway/tools/agentshroud_manager.py
-- [[TestRollback]] - code - gateway/tests/test_agentshroud_manager.py
-- [[rollback()]] - code - gateway/tools/agentshroud_manager.py
+- [[.get_next_trust_level()]] - code - gateway/security/progressive_trust_config.py
+- [[.get_previous_trust_level()]] - code - gateway/security/progressive_trust_config.py
+- [[.get_trust_level_order()]] - code - gateway/security/progressive_trust_config.py
+- [[Get the next trust level for promotion, or None if already at max.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Get the previous trust level for demotion, or None if already at min.]] - rationale - gateway/security/progressive_trust_config.py
+- [[Get trust levels in ascending order.]] - rationale - gateway/security/progressive_trust_config.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,14 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Skill UI Expert (UI)]]
-- 2 edges to [[_COMMUNITY_trivy_report.py]]
-- 1 edge to [[_COMMUNITY__process_inbound()]]
-- 1 edge to [[_COMMUNITY_graphify reference extra exports and benchmark]]
-- 1 edge to [[_COMMUNITY_A2AGovernanceProxy]]
+- 3 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 3 edges to [[_COMMUNITY_AgentShroud™ README]]
 
 ## Top bridge nodes
-- [[rollback()]] - degree 9, connects to 4 communities
-- [[TestRollback]] - degree 4, connects to 1 community
-- [[.test_successful_rollback()]] - degree 3, connects to 1 community
-- [[.test_no_previous_version()]] - degree 3, connects to 1 community
+- [[.get_trust_level_order()]] - degree 5, connects to 2 communities
+- [[.get_next_trust_level()]] - degree 4, connects to 2 communities
+- [[.get_previous_trust_level()]] - degree 4, connects to 2 communities

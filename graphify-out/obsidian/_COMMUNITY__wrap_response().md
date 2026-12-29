@@ -1,11 +1,11 @@
 ---
 type: community
-members: 100
+members: 99
 ---
 
 # _wrap_response()
 
-**Members:** 100 nodes
+**Members:** 99 nodes
 
 ## Members
 - [[.__init__()_107]] - code - gateway/security/mcp_policy.py
@@ -57,7 +57,6 @@ members: 100
 - [[MCPPolicyEngine]] - code - gateway/security/mcp_policy.py
 - [[MCPPolicyEngine_1]] - code - gateway/tests/test_mcp_policy.py
 - [[Minimal stand-in for EnhancedApprovalQueue.      Records submissions and returns]] - rationale - gateway/tests/test_mcp_policy.py
-- [[MonkeyPatch]] - code - gateway/tests/test_mcp_policy.py
 - [[Normalize a servertool reference for robust, evasion-resistant matching.      A]] - rationale - gateway/security/mcp_policy.py
 - [[Owner skips the approval gate for high-risk tools, but a denylisted     tool is]] - rationale - gateway/tests/test_mcp_policy.py
 - [[Parse a policy config from a plain dict (e.g. loaded from YAML)._1]] - rationale - gateway/security/mcp_policy.py
@@ -117,19 +116,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_TestProcScans]]
+- 22 edges to [[_COMMUNITY_TestProcScans]]
 - 14 edges to [[_COMMUNITY_test_soc_bots.py]]
-- 11 edges to [[_COMMUNITY_TrustManager]]
-- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 5 edges to [[_COMMUNITY_Community 1256]]
-- 3 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 12 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 8 edges to [[_COMMUNITY_FetchOutcome]]
+- 5 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 3 edges to [[_COMMUNITY_MiddlewareManager]]
+- 3 edges to [[_COMMUNITY_ConsentFramework]]
+- 2 edges to [[_COMMUNITY_forward.py]]
 - 1 edge to [[_COMMUNITY_Community 1662]]
-- 1 edge to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_forward.py]]
 
 ## Top bridge nodes
+- [[test_mcp_policy.py]] - degree 44, connects to 4 communities
 - [[MCPPolicyEngine_1]] - degree 39, connects to 4 communities
 - [[_FakeApprovalQueue]] - degree 20, connects to 4 communities
 - [[MCPPolicyConfig_1]] - degree 14, connects to 4 communities
-- [[MonkeyPatch]] - degree 13, connects to 4 communities
-- [[MCPPolicyEngine]] - degree 41, connects to 2 communities
+- [[MCPPolicyEngine]] - degree 44, connects to 3 communities

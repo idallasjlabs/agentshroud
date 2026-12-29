@@ -18,5 +18,6 @@ tags:
 - [[Definition for a named output schema.]] - `rationale_for` [EXTRACTED]
 - [[TestOutputSchemaEnforcer]] - `uses` [INFERRED]
 - [[output_schema.py]] - `contains` [EXTRACTED]
+- [[test_output_schema.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/ModuleStatsCollector

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "api.py"
+community: "test_daily_cve_report.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/apipy
+  - community/test_daily_cve_reportpy
 ---
 
 # drift_detector.py
@@ -16,4 +16,4 @@ tags:
 - [[DriftAlert]] - `contains` [EXTRACTED]
 - [[DriftDetector]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/apipy
+#graphify/code #graphify/EXTRACTED #community/test_daily_cve_reportpy

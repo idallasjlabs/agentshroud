@@ -45,7 +45,9 @@ tags:
 - [[TestSaveAndGet]] - `uses` [INFERRED]
 - [[TestSecurity]] - `uses` [INFERRED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
+- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[report_store.py]] - `contains` [EXTRACTED]
 - [[store()_3]] - `calls` [EXTRACTED]
+- [[test_report_store.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_FakeHTTPResponse

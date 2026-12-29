@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "docker/scripts/README.md"
 type: "document"
-community: "Mode A — Single task"
+community: "CredentialInjector"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Mode_A__Single_task
+  - community/CredentialInjector
 ---
 
 # README.md
 
 ## Connections
-- [[AgentShroud Docker Configuration]] - `contains` [EXTRACTED]
+- [[OpenClaw Management Scripts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task
+#graphify/document #graphify/EXTRACTED #community/CredentialInjector

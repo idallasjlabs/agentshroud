@@ -47,5 +47,6 @@ tags:
 - [[TestSanitizeAdminPrivateData]] - `uses` [INFERRED]
 - [[TestStdioConnection]] - `uses` [INFERRED]
 - [[mcp_proxy.py]] - `contains` [EXTRACTED]
+- [[test_mcp_proxy_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/TestRunningImageResolution

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_round2_hardening.py"
 type: "code"
-community: "api.py"
+community: "xurl — Agent Skill Reference"
 location: "L194"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/apipy
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # TestNotifyUserBlockedSanitization
@@ -23,4 +23,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_round2_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/apipy
+#graphify/code #graphify/INFERRED #community/xurl__Agent_Skill_Reference

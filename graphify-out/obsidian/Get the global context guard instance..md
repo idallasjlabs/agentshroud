@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "rationale"
-community: "02-infrastructure.md"
+community: "main()"
 location: "L481"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/02-infrastructuremd
+  - community/main
 ---
 
 # Get the global context guard instance.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_context_guard()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/02-infrastructuremd
+#graphify/rationale #graphify/EXTRACTED #community/main

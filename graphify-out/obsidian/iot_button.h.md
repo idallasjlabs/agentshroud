@@ -12,7 +12,6 @@ tags:
 # iot_button.h
 
 ## Connections
-- [[esp-bsp.h]] - `imports` [EXTRACTED]
 - [[iot_button_delete()]] - `contains` [EXTRACTED]
 - [[iot_button_register_cb()]] - `contains` [EXTRACTED]
 

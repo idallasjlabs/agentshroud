@@ -37,8 +37,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_TrustManager]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_MiddlewareManager]]
 
 ## Top bridge nodes
 - [[canvas_proxy.py]] - degree 10, connects to 1 community
-- [[body_was_decoded()]] - degree 4, connects to 1 community
+- [[canvas_proxy_app()]] - degree 6, connects to 1 community
+- [[body_was_decoded()]] - degree 5, connects to 1 community

@@ -16,5 +16,6 @@ tags:
 - [[_output()]] - `calls` [EXTRACTED]
 - [[get()]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
+- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

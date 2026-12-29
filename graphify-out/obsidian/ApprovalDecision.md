@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "hermes/workspace/jira_dev_ticket.py"
+community: "SecurityConfig"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/hermes/workspace/jira_dev_ticketpy
+  - community/SecurityConfig
 ---
 
 # ApprovalDecision
@@ -14,7 +14,9 @@ tags:
 ## Connections
 - [[BaseModel]] - `inherits` [EXTRACTED]
 - [[User's decision on a pending approval request]] - `rationale_for` [EXTRACTED]
+- [[approval.py]] - `imports` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
 - [[test_approval_decision_valid()]] - `calls` [EXTRACTED]
+- [[test_main_simple.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy
+#graphify/code #graphify/EXTRACTED #community/SecurityConfig

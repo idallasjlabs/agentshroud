@@ -12,6 +12,7 @@ tags:
 # test_env_guard_class.py
 
 ## Connections
+- [[EnvironmentGuard]] - `imports` [EXTRACTED]
 - [[TestCheckCommandExecution]] - `contains` [EXTRACTED]
 - [[TestCheckFileAccess]] - `contains` [EXTRACTED]
 - [[TestLooksLikeCredential]] - `contains` [EXTRACTED]

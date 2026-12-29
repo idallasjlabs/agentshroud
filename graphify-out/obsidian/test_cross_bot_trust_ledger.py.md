@@ -12,6 +12,9 @@ tags:
 # test_cross_bot_trust_ledger.py
 
 ## Connections
+- [[BotIncidentSeverity]] - `imports` [EXTRACTED]
+- [[CrossBotTrustLedger]] - `imports` [EXTRACTED]
+- [[IncidentRecord]] - `imports` [EXTRACTED]
 - [[TestBotIncidentSeverity]] - `contains` [EXTRACTED]
 - [[TestBuildFullMesh]] - `contains` [EXTRACTED]
 - [[TestCrossBotTrustLedgerConstruction]] - `contains` [EXTRACTED]
@@ -19,6 +22,9 @@ tags:
 - [[TestIncidentAudit]] - `contains` [EXTRACTED]
 - [[TestIncidentPropagation]] - `contains` [EXTRACTED]
 - [[TestTrustDecayPolicyValidation]] - `contains` [EXTRACTED]
+- [[TrustConfig]] - `imports` [EXTRACTED]
+- [[TrustDecayPolicy]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[hermes_tm()]] - `contains` [EXTRACTED]
 - [[ledger()_1]] - `contains` [EXTRACTED]
 - [[openclaw_tm()]] - `contains` [EXTRACTED]

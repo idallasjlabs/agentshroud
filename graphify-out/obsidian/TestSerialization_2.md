@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "agentshroud-gateway"
+community: "Seccomp Profiles"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/agentshroud-gateway
+  - community/Seccomp_Profiles
 ---
 
 # TestSerialization
@@ -19,4 +19,4 @@ tags:
 - [[.test_string_literals_match_black_quote_preference()]] - `method` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/agentshroud-gateway
+#graphify/code #graphify/EXTRACTED #community/Seccomp_Profiles

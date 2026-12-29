@@ -1,17 +1,26 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "test_voice_stt_model_ab.py"
+community: "test_trust_manager.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_voice_stt_model_abpy
+  - community/test_trust_managerpy
 ---
 
 # test_e2e_watchtower.py
 
 ## Connections
+- [[AuditChain]] - `imports` [EXTRACTED]
+- [[CanaryTripwire]] - `imports` [EXTRACTED]
+- [[ContextGuard]] - `imports` [EXTRACTED]
+- [[EncodingDetector]] - `imports` [EXTRACTED]
+- [[PIIConfig]] - `imports` [EXTRACTED]
+- [[PIISanitizer]] - `imports` [EXTRACTED]
+- [[PipelineAction]] - `imports` [EXTRACTED]
+- [[PromptGuard]] - `imports` [EXTRACTED]
+- [[SecurityPipeline]] - `imports` [EXTRACTED]
 - [[TestE2E01PromptGuardBlocking]] - `contains` [EXTRACTED]
 - [[TestE2E02InboundPIIRedaction]] - `contains` [EXTRACTED]
 - [[TestE2E03OutboundPIIRedaction]] - `contains` [EXTRACTED]
@@ -22,6 +31,8 @@ tags:
 - [[TestE2E08AuditChainIntegrity]] - `contains` [EXTRACTED]
 - [[TestE2E09SessionIsolation]] - `contains` [EXTRACTED]
 - [[TestE2E10FailClosed]] - `contains` [EXTRACTED]
+- [[TrustConfig]] - `imports` [EXTRACTED]
+- [[TrustManager_1]] - `imports` [EXTRACTED]
 - [[_BrokenOutputCanary]] - `contains` [EXTRACTED]
 - [[_BrokenSanitizer]] - `contains` [EXTRACTED]
 - [[pii_config()_1]] - `contains` [EXTRACTED]
@@ -32,4 +43,4 @@ tags:
 - [[test_pipeline_owner_exempt_from_fail_closed()]] - `contains` [EXTRACTED]
 - [[trust_manager()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy
+#graphify/code #graphify/EXTRACTED #community/test_trust_managerpy

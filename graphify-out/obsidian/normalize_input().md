@@ -85,6 +85,13 @@ tags:
 - [[.test_zero_width_space_stripped()]] - `calls` [EXTRACTED]
 - [[Normalize input text to defeat encoding-based evasion.      Applied before all s]] - `rationale_for` [EXTRACTED]
 - [[_normalizer_transforms()]] - `calls` [EXTRACTED]
+- [[call_pipeline.py]] - `imports` [EXTRACTED]
+- [[context_guard.py]] - `imports` [EXTRACTED]
 - [[input_normalizer.py]] - `contains` [EXTRACTED]
+- [[middleware.py]] - `imports` [EXTRACTED]
+- [[prompt_guard.py]] - `imports` [EXTRACTED]
+- [[telegram_proxy.py]] - `imports` [EXTRACTED]
+- [[test_adversarial_injection.py]] - `imports` [EXTRACTED]
+- [[tool_result_injection.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/scanner_integrationpy

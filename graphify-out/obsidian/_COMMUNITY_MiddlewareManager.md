@@ -1,45 +1,119 @@
 ---
 type: community
-members: 32
+members: 106
 ---
 
 # MiddlewareManager
 
-**Members:** 32 nodes
+**Members:** 106 nodes
 
 ## Members
+- [[NOTE Gateway-side Slack Socket Mode listener removed.]] - rationale - gateway/ingest_api/lifespan.py
+- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.__init__()_79]] - code - gateway/security/context_integrity.py
+- [[._get_hmac_key()]] - code - gateway/security/prompt_guard.py
+- [[.guard()_3]] - code - gateway/tests/test_prompt_guard.py
+- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
+- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[.register_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[.score_context()]] - code - gateway/security/context_integrity.py
+- [[.test_below_alert_threshold_logs_warning()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_duplicate_hashes_detected()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_empty_context_scores_clean()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_empty_prompt()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_explicit_key_used()]] - code - gateway/tests/test_prompt_guard.py
 - [[.test_get_module_mode_enforce_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_no_env_override()]] - code - gateway/tests/test_all_modules_enforce.py
 - [[.test_get_module_mode_no_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_get_module_mode_respect_global_override()]] - code - gateway/tests/test_observatory_mode.py
 - [[.test_get_module_mode_with_override()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_global_monitor_override_downgrades_all()]] - code - gateway/tests/test_all_modules_enforce.py
+- [[.test_injected_untrusted_segment_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
 - [[.test_monitor_mode_warning_message_format()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_all_modules()]] - code - gateway/tests/test_enforce_defaults.py
 - [[.test_monitor_mode_warnings_no_warnings_in_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_pii_sanitizer_default_action()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_config_all_defaults_enforce()]] - code - gateway/tests/test_enforce_defaults.py
-- [[.test_security_module_config_default_mode()]] - code - gateway/tests/test_all_modules_enforce.py
-- [[.test_security_module_config_defaults()]] - code - gateway/tests/test_enforce_defaults.py
-- [[AGENTSHROUD_MODE=monitor must downgrade ALL modules to monitor.]] - rationale - gateway/tests/test_all_modules_enforce.py
+- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_pristine_context_scores_high()]] - code - gateway/tests/test_context_integrity.py
+- [[.test_register_and_verify()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tamper_detected()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_tampered_system_prompt_lowers_score()]] - code - gateway/tests/test_context_integrity.py
+- [[.verify_system_prompt()]] - code - gateway/security/prompt_guard.py
+- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[A well-formed context with valid HMAC should score close to 1.0.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Any_45]] - code - gateway/security/context_integrity.py
+- [[Attach BufferHandler to the root agentshroud logger.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[BufferHandler]] - code - gateway/web/dashboard_endpoints.py
+- [[Compute a 0.0–1.0 integrity score for the given context segments.          Args]] - rationale - gateway/security/context_integrity.py
+- [[Compute and return an HMAC-SHA256 fingerprint for the system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[ContextIntegrityScorer]] - code - gateway/security/context_integrity.py
+- [[ContextSegment]] - code - gateway/security/context_guard.py
+- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Duplicate content hashes reduce score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Empty prompt should still register and verify cleanly.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Empty segment list should not penalize the score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Explicit key parameter should override session key.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[FastAPI_1]] - code - gateway/ingest_api/lifespan.py
+- [[FastAPI lifespan - startup and shutdown]] - rationale - gateway/ingest_api/lifespan.py
+- [[HMAC-SHA256 fingerprint for a registered system prompt.]] - rationale - gateway/security/prompt_guard.py
+- [[Install warning filter once for uvicorn logger.]] - rationale - gateway/ingest_api/lifespan.py
+- [[IntegrityScore]] - code - gateway/security/context_integrity.py
 - [[Log warnings for any core modules running in monitor mode.]] - rationale - gateway/ingest_api/config.py
+- [[Logging handler that pushes records into the LogBuffer.]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Mismatched HMAC should reduce score by at least 0.15.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Proxy statistics (requests allowedblockedflagged).]] - rationale - gateway/web/dashboard_endpoints.py
+- [[Resolve each configured bot's OWN Telegram token, distinct from the default.]] - rationale - gateway/ingest_api/lifespan.py
+- [[Return HMAC key env var preferred, session-scoped random fallback.]] - rationale - gateway/security/prompt_guard.py
+- [[Return True if prompt_text matches the stored HMAC fingerprint.]] - rationale - gateway/security/prompt_guard.py
 - [[Return module mode, respecting the global permissive override.]] - rationale - gateway/ingest_api/config.py
-- [[Security module configuration]] - rationale - gateway/ingest_api/config.py
-- [[SecurityModuleConfig]] - code - gateway/ingest_api/config.py
+- [[Rolling context integrity score for a session.]] - rationale - gateway/security/context_integrity.py
+- [[Score below 0.6 should produce a warning log.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Scores the integrity of a session's context.      Usage          scorer = Cont]] - rationale - gateway/security/context_integrity.py
+- [[SystemPromptFingerprint]] - code - gateway/security/prompt_guard.py
+- [[Tagged provenance record for a context segment.]] - rationale - gateway/security/context_guard.py
+- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
 - [[Test get_module_mode returns enforce when explicitly set.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns enforce when no override set.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test get_module_mode returns monitor when AGENTSHROUD_MODE=monitor.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that PII sanitizer defaults to redact action.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that SecurityModuleConfig defaults to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that all core modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that core security modules default to enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[Test that get_module_mode respects AGENTSHROUD_MODE env var.]] - rationale - gateway/tests/test_observatory_mode.py
 - [[Test that monitor mode warnings contain required information.]] - rationale - gateway/tests/test_enforce_defaults.py
 - [[Test that no warnings are logged when all modules are in enforce mode.]] - rationale - gateway/tests/test_enforce_defaults.py
+- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
 - [[Test that warnings are logged for all core modules in monitor mode.]] - rationale - gateway/tests/test_enforce_defaults.py
-- [[TestEnforceDefaults]] - code - gateway/tests/test_enforce_defaults.py
+- [[TestContextIntegrityScorer]] - code - gateway/tests/test_context_integrity.py
+- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
+- [[TestSystemPromptHMAC]] - code - gateway/tests/test_prompt_guard.py
+- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
+- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[ThreatAction]] - code - gateway/security/prompt_guard.py
+- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Untrusted segment injected after system segment reduces score.]] - rationale - gateway/tests/test_context_integrity.py
+- [[Verifying a tampered prompt should return False.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[_build_per_bot_telegram_tokens()]] - code - gateway/ingest_api/lifespan.py
+- [[_install_uvicorn_warning_filter()]] - code - gateway/ingest_api/lifespan.py
+- [[_make_segment()]] - code - gateway/tests/test_context_integrity.py
+- [[_tcp_check()]] - code - gateway/web/dashboard_endpoints.py
 - [[check_monitor_mode_warnings()]] - code - gateway/ingest_api/config.py
+- [[context_integrity.py]] - code - gateway/security/context_integrity.py
+- [[dashboard_endpoints.py]] - code - gateway/web/dashboard_endpoints.py
 - [[get_module_mode()]] - code - gateway/ingest_api/config.py
+- [[guard()_1]] - code - gateway/tests/test_context_integrity.py
+- [[install_log_handler()]] - code - gateway/web/dashboard_endpoints.py
+- [[lifespan()_1]] - code - gateway/ingest_api/lifespan.py
+- [[lifespan.py]] - code - gateway/ingest_api/lifespan.py
+- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[prompt_guard.py]] - code - gateway/security/prompt_guard.py
+- [[proxy_status()_1]] - code - gateway/web/dashboard_endpoints.py
+- [[register_system_prompt + verify_system_prompt should succeed.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[scorer()]] - code - gateway/tests/test_context_integrity.py
+- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_context_integrity.py]] - code - gateway/tests/test_context_integrity.py
+- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +123,101 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Canvas Skill]]
-- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
-- 3 edges to [[_COMMUNITY_The 8D Investigation Process]]
-- 2 edges to [[_COMMUNITY_gen.py]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 44 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 22 edges to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 12 edges to [[_COMMUNITY_KillSwitchMonitor]]
+- 9 edges to [[_COMMUNITY_FetchOutcome]]
+- 8 edges to [[_COMMUNITY_chatbotmain.py]]
+- 8 edges to [[_COMMUNITY_TestKillSwitchScript]]
+- 7 edges to [[_COMMUNITY_hermesskillsi-bsREADME]]
+- 7 edges to [[_COMMUNITY_soc.js]]
+- 6 edges to [[_COMMUNITY_Canvas Skill]]
+- 6 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 6 edges to [[_COMMUNITY_PipelineAction]]
+- 5 edges to [[_COMMUNITY_TestProcScans]]
+- 4 edges to [[_COMMUNITY__t()]]
+- 4 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
+- 4 edges to [[_COMMUNITY_Path]]
+- 4 edges to [[_COMMUNITY_MCPInspector]]
+- 4 edges to [[_COMMUNITY__sleep()]]
+- 4 edges to [[_COMMUNITY_A2AMethod]]
+- 4 edges to [[_COMMUNITY_Colima & Docker Operations Guide — AgentShroud]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_main()]]
+- 3 edges to [[_COMMUNITY_discover_upstream_versions.py]]
+- 3 edges to [[_COMMUNITY_EgressPolicy]]
+- 3 edges to [[_COMMUNITY_test_daily_cve_report.py]]
+- 3 edges to [[_COMMUNITY_SecureBrowser - Enterprise Secure Browser Automa]]
+- 3 edges to [[_COMMUNITY__wrap_response()]]
+- 3 edges to [[_COMMUNITY_EgressFilterConfig]]
+- 3 edges to [[_COMMUNITY__make_cve()]]
+- 3 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 3 edges to [[_COMMUNITY_KeyVaultConfig]]
+- 3 edges to [[_COMMUNITY_GitGuard]]
+- 3 edges to [[_COMMUNITY_ConsentFramework]]
+- 3 edges to [[_COMMUNITY_api.py]]
+- 3 edges to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 2 edges to [[_COMMUNITY_main.rs]]
+- 2 edges to [[_COMMUNITY_DraftEntry]]
+- 2 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 2 edges to [[_COMMUNITY_TrustConfig]]
+- 2 edges to [[_COMMUNITY_WebProxyConfig]]
+- 2 edges to [[_COMMUNITY_test_soc_bots.py]]
+- 2 edges to [[_COMMUNITY_AgentShroud (system, C4 context)]]
+- 2 edges to [[_COMMUNITY_RBACConfig]]
+- 2 edges to [[_COMMUNITY_Function Details]]
+- 2 edges to [[_COMMUNITY_AgentShroud Access Control Matrix]]
+- 2 edges to [[_COMMUNITY_GroupApprovalRouter]]
+- 2 edges to [[_COMMUNITY_TestLogSanitizer]]
+- 2 edges to [[_COMMUNITY_iCloud Services]]
+- 2 edges to [[_COMMUNITY_RateLimiter]]
+- 2 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 2 edges to [[_COMMUNITY_OpenClaw Setup Guide - agentshroud.ai Bot]]
+- 2 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 2 edges to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 2 edges to [[_COMMUNITY_AgentShroud Docker Configuration]]
+- 2 edges to [[_COMMUNITY_test_voice_stt_model_ab.py]]
+- 2 edges to [[_COMMUNITY_MCPAuditTrail]]
+- 2 edges to [[_COMMUNITY_hermesworkspacejira_dev_ticket.py]]
+- 2 edges to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
+- 2 edges to [[_COMMUNITY_ModuleStatsCollector]]
+- 2 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 2 edges to [[_COMMUNITY__FakeHTTPResponse]]
+- 2 edges to [[_COMMUNITY_ProxyDashboard]]
+- 2 edges to [[_COMMUNITY_ControlCenter]]
+- 2 edges to [[_COMMUNITY_What You Must Do When Invoked]]
+- 2 edges to [[_COMMUNITY_test_redteam_probes.py]]
+- 2 edges to [[_COMMUNITY_WebProxy]]
+- 1 edge to [[_COMMUNITY_Community 1406]]
 - 1 edge to [[_COMMUNITY_brand-guidelines]]
+- 1 edge to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
+- 1 edge to [[_COMMUNITY_encrypted_store.py]]
+- 1 edge to [[_COMMUNITY_ReportStore]]
+- 1 edge to [[_COMMUNITY_CollaboratorActivityTracker]]
+- 1 edge to [[_COMMUNITY_iCloud Services Setup - Complete Guide]]
+- 1 edge to [[_COMMUNITY_KeyVault]]
+- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
+- 1 edge to [[_COMMUNITY_DNSFilterConfig]]
+- 1 edge to [[_COMMUNITY_TeamsConfig]]
+- 1 edge to [[_COMMUNITY_test_config_hot_reload.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud Falco Detection Rules]]
+- 1 edge to [[_COMMUNITY_URLAnalyzer]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomou]]
+- 1 edge to [[_COMMUNITY_test_e2e.py]]
+- 1 edge to [[_COMMUNITY_GSDE&G Development Master Checklist (MC)]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_Blue Team Security Assessment — AgentShroud v0.8]]
+- 1 edge to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 1 edge to [[_COMMUNITY_TestSSRFDetection]]
+- 1 edge to [[_COMMUNITY_TestOriginAwareAuthorization]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[SecurityModuleConfig]] - degree 13, connects to 5 communities
-- [[TestEnforceDefaults]] - degree 15, connects to 3 communities
-- [[get_module_mode()]] - degree 10, connects to 2 communities
-- [[check_monitor_mode_warnings()]] - degree 7, connects to 2 communities
-- [[.test_global_monitor_override_downgrades_all()]] - degree 4, connects to 2 communities
+- [[lifespan.py]] - degree 133, connects to 74 communities
+- [[lifespan()_1]] - degree 83, connects to 51 communities
+- [[ThreatAction]] - degree 34, connects to 13 communities
+- [[prompt_guard.py]] - degree 11, connects to 8 communities
+- [[FastAPI_1]] - degree 11, connects to 7 communities

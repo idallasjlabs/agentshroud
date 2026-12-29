@@ -67,12 +67,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
-- 8 edges to [[_COMMUNITY_test_playback_state.c]]
+- 21 edges to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
+- 10 edges to [[_COMMUNITY_test_playback_state.c]]
+- 1 edge to [[_COMMUNITY_ServiceManager]]
+- 1 edge to [[_COMMUNITY_Community 1996]]
 
 ## Top bridge nodes
-- [[FetchOutcome]] - degree 19, connects to 2 communities
+- [[make_httpx_fetcher()]] - degree 18, connects to 3 communities
+- [[FetchOutcome]] - degree 21, connects to 2 communities
 - [[_FakeStreamResponse]] - degree 16, connects to 2 communities
-- [[make_httpx_fetcher()]] - degree 15, connects to 2 communities
 - [[TestMakeHttpxFetcher]] - degree 13, connects to 2 communities
-- [[_StreamResp]] - degree 12, connects to 1 community
+- [[test_intel_endpoint.py]] - degree 12, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/citation_verifier.py"
 type: "code"
-community: "Release Notes - AgentShroud v0.9.0"
+community: "test_playback_state.c"
 location: "L71"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Release_Notes_-_AgentShroud_v090
+  - community/test_playback_statec
 ---
 
 # Fetcher
@@ -18,4 +18,4 @@ tags:
 - [[CompetitorEntry_1]] - `uses` [INFERRED]
 - [[make_httpx_fetcher()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090
+#graphify/code #graphify/INFERRED #community/test_playback_statec

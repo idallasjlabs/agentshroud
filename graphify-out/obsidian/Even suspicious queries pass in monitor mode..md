@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_filter.py"
 type: "rationale"
-community: "PWA Icon 192x192 (AgentShroud logo mark)"
+community: "Canvas Skill"
 location: "L102"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/PWA_Icon_192x192_AgentShroud_logo_mark
+  - community/Canvas_Skill
 ---
 
 # Even suspicious queries pass in monitor mode.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_monitor_mode_never_blocks()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/PWA_Icon_192x192_AgentShroud_logo_mark
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

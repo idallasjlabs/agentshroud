@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "mcp_oauth_preflight.py"
+community: "AgentShroud Device Pairing Management"
 location: "L4627"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/mcp_oauth_preflightpy
+  - community/AgentShroud_Device_Pairing_Management
 ---
 
 # Proxy Telegram Bot API calls through security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[telegram_api_proxy()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/mcp_oauth_preflightpy
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Device_Pairing_Management

@@ -39,7 +39,9 @@ tags:
 - [[TestRedirectURI]] - `uses` [INFERRED]
 - [[TestStateValidation]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
+- [[middleware.py]] - `imports` [EXTRACTED]
 - [[oauth_security.py]] - `contains` [EXTRACTED]
 - [[validator()]] - `calls` [EXTRACTED]
+- [[web_proxy.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TestNewPatternsV080

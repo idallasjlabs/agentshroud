@@ -12,11 +12,19 @@ tags:
 # test_a2a_proxy.py
 
 ## Connections
+- [[A2AMethod]] - `imports` [EXTRACTED]
+- [[A2APolicyConfig]] - `imports` [EXTRACTED]
+- [[A2APolicyEngine_1]] - `imports` [EXTRACTED]
+- [[A2AProxy]] - `imports` [EXTRACTED]
+- [[A2AProxyResult]] - `imports` [EXTRACTED]
+- [[DifferentialPIIConfig]] - `imports` [EXTRACTED]
+- [[DifferentialPIIDetector]] - `imports` [EXTRACTED]
 - [[_Event]] - `contains` [EXTRACTED]
 - [[_StubAuditStore]] - `contains` [EXTRACTED]
 - [[_StubForwarder]] - `contains` [EXTRACTED]
 - [[_base_policy_engine()]] - `contains` [EXTRACTED]
 - [[_jsonrpc()_1]] - `contains` [EXTRACTED]
+- [[_redact_message_text()]] - `imports` [EXTRACTED]
 - [[forwarder()]] - `contains` [EXTRACTED]
 - [[proxy()]] - `contains` [EXTRACTED]
 - [[test_agent_card_discovery_is_never_policy_gated()]] - `contains` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "docs/flows/README.md"
+source_file: "docs/integrations/README.md"
 type: "document"
-community: "Community 1612"
+community: "PromptGuard.reanchor_delimiters() (C8)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1612
+  - community/PromptGuardreanchor_delimiters_C8
 ---
 
 # README.md
 
 ## Connections
-- [[Flows Documentation]] - `contains` [EXTRACTED]
+- [[Integrations Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1612
+#graphify/document #graphify/EXTRACTED #community/PromptGuardreanchor_delimiters_C8

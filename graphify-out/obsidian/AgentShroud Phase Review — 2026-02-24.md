@@ -17,7 +17,7 @@ tags:
 - [[3. Remaining Work — Prioritized by Value_2]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps_2]] - `contains` [EXTRACTED]
 - [[5. Test Results]] - `contains` [EXTRACTED]
-- [[Summary_9]] - `contains` [EXTRACTED]
+- [[Summary_8]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-24]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/CI/CD_Pipeline_Advisor_README

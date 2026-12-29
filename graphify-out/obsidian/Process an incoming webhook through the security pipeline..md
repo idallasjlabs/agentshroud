@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/webhook_receiver.py"
 type: "rationale"
-community: "FileSandbox"
+community: "A2APolicyEngine"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/FileSandbox
+  - community/A2APolicyEngine
 ---
 
 # Process an incoming webhook through the security pipeline.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.process_webhook()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/FileSandbox
+#graphify/rationale #graphify/EXTRACTED #community/A2APolicyEngine

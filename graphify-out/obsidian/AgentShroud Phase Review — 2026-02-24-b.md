@@ -16,7 +16,7 @@ tags:
 - [[2. Security Value Audit — Genuine Protection vs. Security Theater]] - `contains` [EXTRACTED]
 - [[3. Remaining Work — Prioritized by Value_1]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps_1]] - `contains` [EXTRACTED]
-- [[Summary_8]] - `contains` [EXTRACTED]
+- [[Summary_7]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-24-b]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/startsh

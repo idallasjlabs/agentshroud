@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Daedalus — Concept Illustrator"
+community: "TelegramAPIProxy"
 location: "L1662"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Daedalus__Concept_Illustrator
+  - community/TelegramAPIProxy
 ---
 
 # Unknown collaborator slash commands should be blocked by default.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unapproved_collaborator_slash_command_is_quarantined()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Daedalus__Concept_Illustrator
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -12,6 +12,7 @@ tags:
 # test_multilingual_injection.py
 
 ## Connections
+- [[PromptGuard]] - `imports` [EXTRACTED]
 - [[TestMultilingualInjection]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/OpenClaw_Live_Cron_Job_Index_11_jobs

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ToolResultSanitizer"
+community: "AgentShroud User Guide"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ToolResultSanitizer
+  - community/AgentShroud_User_Guide
 ---
 
 # ValueError
@@ -16,4 +16,4 @@ tags:
 - [[SkillScanError]] - `inherits` [EXTRACTED]
 - [[VaultPathError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_User_Guide
