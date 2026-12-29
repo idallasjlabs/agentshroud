@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 64"
+community: "StdioConnection"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/StdioConnection
 ---
 
 # agent_cve_registry.py
@@ -16,6 +16,5 @@ tags:
 - [[get_agent_cve_summary()]] - `contains` [EXTRACTED]
 - [[get_agent_ghsa_repo()]] - `contains` [EXTRACTED]
 - [[list_cve_agents()]] - `contains` [EXTRACTED]
-- [[test_daily_cve_report.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/StdioConnection

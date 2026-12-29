@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/README.md"
 type: "document"
-community: "Community 1525"
+community: ".agents/skills/i-kanban/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1525
+  - community/agents/skills/i-kanban/SKILLmd
 ---
 
 # `docs/planning/` — Index
@@ -16,7 +16,7 @@ tags:
 - [[Historic  archive]] - `contains` [EXTRACTED]
 - [[How to add a plan]] - `contains` [EXTRACTED]
 - [[Layout]] - `contains` [EXTRACTED]
-- [[README_123]] - `contains` [EXTRACTED]
+- [[README_13]] - `contains` [EXTRACTED]
 - [[What does NOT live here]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1525
+#graphify/document #graphify/EXTRACTED #community/agents/skills/i-kanban/SKILLmd

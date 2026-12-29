@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "code"
-community: "Community 1260"
+community: "A2AMessage"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1260
+  - community/A2AMessage
 ---
 
 # client_from_env()
@@ -20,6 +20,5 @@ tags:
 - [[Build SCLClient from args or environment variables.]] - `rationale_for` [EXTRACTED]
 - [[SCLClient]] - `references` [EXTRACTED]
 - [[client.py]] - `contains` [EXTRACTED]
-- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1260
+#graphify/code #graphify/EXTRACTED #community/A2AMessage

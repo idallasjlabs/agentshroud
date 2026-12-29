@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "export-bot-conversations.py"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/export-bot-conversationspy
 ---
 
 # apply_remediation()
@@ -16,10 +16,9 @@ tags:
 - [[RemediationPlan]] - `references` [EXTRACTED]
 - [[_run()_7]] - `calls` [EXTRACTED]
 - [[auto_remediate_cves.py]] - `contains` [EXTRACTED]
-- [[main()_17]] - `calls` [EXTRACTED]
+- [[main()_14]] - `calls` [EXTRACTED]
 - [[read_pin()]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `references` [EXTRACTED]
-- [[triage-cve-mitigations.py]] - `references` [EXTRACTED]
 - [[write_pin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

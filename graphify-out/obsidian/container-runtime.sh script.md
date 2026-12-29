@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/lib/container-runtime.sh"
 type: "code"
-community: "Community 1496"
+community: "Incident Response Team Structure"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1496
+  - community/Incident_Response_Team_Structure
 ---
 
 # container-runtime.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[container-runtime.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1496
+#graphify/code #graphify/EXTRACTED #community/Incident_Response_Team_Structure

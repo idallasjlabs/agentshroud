@@ -1,14 +1,14 @@
 ---
 source_file: "docs/agentshroud-knowledge.md"
 type: "document"
-community: "Community 2582"
+community: "AgentShroud State Diagrams (doc)"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2582
+  - community/AgentShroud_State_Diagrams_doc
 ---
 
 # agentshroud-knowledge.md
 
-#graphify/document #graphify/EXTRACTED #community/Community_2582
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_State_Diagrams_doc

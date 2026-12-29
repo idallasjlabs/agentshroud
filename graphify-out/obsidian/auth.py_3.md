@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/auth.py.md"
 type: "document"
-community: "Community 702"
+community: "Skill: Audit Branch (AB) — Merge Regression Dete"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_702
+  - community/Skill_Audit_Branch_AB__Merge_Regression_Dete
 ---
 
 # auth.py
@@ -19,9 +19,9 @@ tags:
 - [[Imports From  Exports To]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions]] - `contains` [EXTRACTED]
 - [[Known Issues  Notes]] - `contains` [EXTRACTED]
-- [[Purpose_111]] - `contains` [EXTRACTED]
-- [[Related_1]] - `contains` [EXTRACTED]
+- [[Purpose]] - `contains` [EXTRACTED]
+- [[Related_6]] - `contains` [EXTRACTED]
 - [[Responsibilities]] - `contains` [EXTRACTED]
 - [[auth.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_702
+#graphify/document #graphify/EXTRACTED #community/Skill_Audit_Branch_AB__Merge_Regression_Dete

@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
 type: "code"
-community: "Community 916"
+community: ".agents/skills/i-browser/package.json"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_916
+  - community/agents/skills/i-browser/packagejson
 ---
 
 # cve_prefetch.py (CVE fetch-and-diff)
@@ -14,4 +14,4 @@ tags:
 - [[CVE Triage 3-Job Pipeline]] - `rationale_for` [EXTRACTED]
 - [[OpenClaw Cron Jobs Reference & Recreation Guide]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_916
+#graphify/code #graphify/EXTRACTED #community/agents/skills/i-browser/packagejson

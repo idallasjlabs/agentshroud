@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 585"
+community: "FetchOutcome"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/FetchOutcome
 ---
 
 # config_watcher()
@@ -19,9 +19,8 @@ tags:
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[reload_config()]] - `calls` [EXTRACTED]
-- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 - [[test_watcher_ignores_missing_file()]] - `calls` [EXTRACTED]
 - [[test_watcher_reloads_on_mtime_change()]] - `calls` [EXTRACTED]
 - [[test_watcher_stops_on_event()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/FetchOutcome

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/health.py"
 type: "code"
-community: "Community 1310"
+community: "Skill: Mindmap Architect (MM)"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1310
+  - community/Skill_Mindmap_Architect_MM
 ---
 
 # auth_dep()
@@ -18,4 +18,4 @@ tags:
 - [[create_auth_dependency()]] - `calls` [EXTRACTED]
 - [[health.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1310
+#graphify/code #graphify/EXTRACTED #community/Skill_Mindmap_Architect_MM

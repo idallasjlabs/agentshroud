@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "code"
-community: "Community 2"
+community: "TrustManager"
 location: "L2768"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/TrustManager
 ---
 
 # container_security_profile()
@@ -16,4 +16,4 @@ tags:
 - [[Comprehensive container security profile — runs all applicable checks.]] - `rationale_for` [EXTRACTED]
 - [[main.py_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/TrustManager

@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/bot-access-audit.sh"
 type: "code"
-community: "Community 1740"
+community: "AgentShroud GitHub Social Preview Image"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1740
+  - community/AgentShroud_GitHub_Social_Preview_Image
 ---
 
 # bot-access-audit.sh
@@ -15,4 +15,4 @@ tags:
 - [[bot-access-audit.sh script]] - `contains` [EXTRACTED]
 - [[run_op()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1740
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_GitHub_Social_Preview_Image

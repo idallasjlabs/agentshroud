@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_sse_translator.py"
 type: "code"
-community: "Community 69"
+community: "PHASE 4: CLEANUP & v0.4.0 RELEASE"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/PHASE_4_CLEANUP__v040_RELEASE
 ---
 
 # anthropic_openai_sse_translator.py
@@ -17,4 +17,4 @@ tags:
 - [[_sse()]] - `contains` [EXTRACTED]
 - [[translate_openai_sse_to_anthropic()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/PHASE_4_CLEANUP__v040_RELEASE

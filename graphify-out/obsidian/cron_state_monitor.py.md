@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # cron_state_monitor.py
@@ -17,4 +17,4 @@ tags:
 - [[_clean()]] - `contains` [EXTRACTED]
 - [[_run_stamp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

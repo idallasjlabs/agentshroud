@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 45"
+community: "AgentShroud™ README"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/AgentShroud_README
 ---
 
 # a2a_policy.py
@@ -25,6 +25,5 @@ tags:
 - [[_method_of()]] - `contains` [EXTRACTED]
 - [[_norm()]] - `contains` [EXTRACTED]
 - [[is_safe_a2a_callback_url()]] - `contains` [EXTRACTED]
-- [[record_decision()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

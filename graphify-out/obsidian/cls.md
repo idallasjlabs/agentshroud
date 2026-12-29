@@ -31,6 +31,7 @@ tags:
 - [[.from_environment()]] - `calls` [INFERRED]
 - [[.from_file()]] - `calls` [INFERRED]
 - [[.from_source()]] - `calls` [INFERRED]
+- [[.load()]] - `calls` [INFERRED]
 - [[_Instr]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_1662

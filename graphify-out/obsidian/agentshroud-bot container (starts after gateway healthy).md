@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-22-dependency-graph.svg"
 type: "concept"
-community: "Community 1556"
+community: "hermes/skills/i-incident-response/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1556
+  - community/hermes/skills/i-incident-response/SKILLmd
 ---
 
 # agentshroud-bot container (starts after gateway healthy)
@@ -14,4 +14,4 @@ tags:
 - [[agentshroud-gateway container (starts first)]] - `calls` [EXTRACTED]
 - [[docker-agentshroud image (FROM node22-bookworm-slim)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1556
+#graphify/concept #graphify/EXTRACTED #community/hermes/skills/i-incident-response/SKILLmd

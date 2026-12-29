@@ -1,19 +1,17 @@
 ---
 source_file: "docs/runbooks/daily-operations.md"
 type: "document"
-community: "Community 568"
+community: "ADR-001: Transparent Proxy Decision"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_568
+  - community/ADR-001_Transparent_Proxy_Decision
 ---
 
 # daily-operations.md
 
 ## Connections
-- [[Daily Audit Ledger Review]] - `references` [EXTRACTED]
 - [[Daily Operations Runbook — AgentShroud]] - `contains` [EXTRACTED]
-- [[backup-restore]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_568
+#graphify/document #graphify/EXTRACTED #community/ADR-001_Transparent_Proxy_Decision

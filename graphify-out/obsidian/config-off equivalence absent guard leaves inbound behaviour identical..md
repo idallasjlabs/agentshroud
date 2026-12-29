@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rate_limit_guard.py"
 type: "rationale"
-community: "Community 154"
+community: "Colima & Docker Operations Guide — AgentShroud"
 location: "L288"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Colima__Docker_Operations_Guide__AgentShroud
 ---
 
 # config-off equivalence: absent guard leaves inbound behaviour identical.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_pipeline_no_guard_is_unchanged()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_154
+#graphify/rationale #graphify/EXTRACTED #community/Colima__Docker_Operations_Guide__AgentShroud

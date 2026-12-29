@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "code"
-community: "Community 296"
+community: "AgentShroud Security Value Proposition - REVISED"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/AgentShroud_Security_Value_Proposition_-_REVISED
 ---
 
 # build_comment_url()
@@ -16,4 +16,4 @@ tags:
 - [[jira_weekly_review.py]] - `contains` [EXTRACTED]
 - [[post_comment()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition_-_REVISED

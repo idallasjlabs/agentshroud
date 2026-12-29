@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/context_guard.py"
 type: "code"
-community: "Community 802"
+community: "SSHProxy"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_802
+  - community/SSHProxy
 ---
 
 # context_guard.py
@@ -18,6 +18,5 @@ tags:
 - [[SessionContext]] - `contains` [EXTRACTED]
 - [[check_message()]] - `contains` [EXTRACTED]
 - [[get_context_guard()]] - `contains` [EXTRACTED]
-- [[normalize_input()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_802
+#graphify/code #graphify/EXTRACTED #community/SSHProxy

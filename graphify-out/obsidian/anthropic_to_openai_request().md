@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_translator.py"
 type: "code"
-community: "Community 69"
+community: "ProgressiveLockdown"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/ProgressiveLockdown
 ---
 
 # anthropic_to_openai_request()
@@ -20,7 +20,6 @@ tags:
 - [[_random_msg_id()_1]] - `calls` [EXTRACTED]
 - [[anthropic_openai_translator.py]] - `contains` [EXTRACTED]
 - [[llm_proxy.py]] - `imports` [EXTRACTED]
-- [[test_anthropic_openai_translator.py]] - `imports` [EXTRACTED]
 - [[test_translator_anthropic_tool_definitions()]] - `calls` [EXTRACTED]
 - [[test_translator_basic_text_message()]] - `calls` [EXTRACTED]
 - [[test_translator_no_system_prompt()]] - `calls` [EXTRACTED]
@@ -31,4 +30,4 @@ tags:
 - [[test_translator_tool_result_becomes_tool_role_message()]] - `calls` [EXTRACTED]
 - [[test_translator_tool_use_blocks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

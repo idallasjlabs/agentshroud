@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "Community 673"
+community: "mcp_audit.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/mcp_auditpy
 ---
 
 # colima-health-check.sh script
@@ -24,4 +24,4 @@ tags:
 - [[resolve_docker_host()]] - `calls` [EXTRACTED]
 - [[write_state()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_673
+#graphify/code #graphify/EXTRACTED #community/mcp_auditpy

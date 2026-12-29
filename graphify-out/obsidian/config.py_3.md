@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Runtime/config.py.md"
 type: "document"
-community: "Community 912"
+community: "Error Index"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_912
+  - community/Error_Index
 ---
 
 # config.py
@@ -16,10 +16,10 @@ tags:
 - [[Environment Variables_4]] - `contains` [EXTRACTED]
 - [[Function Details_21]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_24]] - `contains` [EXTRACTED]
-- [[Purpose_142]] - `contains` [EXTRACTED]
-- [[Related_28]] - `contains` [EXTRACTED]
+- [[Purpose_31]] - `contains` [EXTRACTED]
+- [[Related_33]] - `contains` [EXTRACTED]
 - [[Responsibilities_26]] - `contains` [EXTRACTED]
 - [[Rootless Resolution Table]] - `contains` [EXTRACTED]
 - [[config.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_912
+#graphify/document #graphify/EXTRACTED #community/Error_Index

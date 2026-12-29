@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/newsletter-coding-agent-clis.txt"
 type: "concept"
-community: "Community 185"
+community: "Local-Model Job Quality Matrix"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Local-Model_Job_Quality_Matrix
 ---
 
 # append_finding.py Finding-Append Script
@@ -17,4 +17,4 @@ tags:
 - [[Prompt Newsletter — Local Inference Engines]] - `references` [EXTRACTED]
 - [[Prompt Today in AI (12-Query Sweep)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_185
+#graphify/concept #graphify/EXTRACTED #community/Local-Model_Job_Quality_Matrix

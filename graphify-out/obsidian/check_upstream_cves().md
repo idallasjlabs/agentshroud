@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 103"
+community: "iCloud Services"
 location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/iCloud_Services
 ---
 
 # check_upstream_cves()
@@ -24,6 +24,5 @@ tags:
 - [[daily_cve_report.py]] - `contains` [EXTRACTED]
 - [[get_agent_ghsa_repo()]] - `calls` [EXTRACTED]
 - [[run_upstream_cve_check()]] - `calls` [EXTRACTED]
-- [[test_daily_cve_report.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

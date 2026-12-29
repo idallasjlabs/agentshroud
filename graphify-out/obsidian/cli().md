@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 915"
+community: "test_soc_realtime_coverage.py"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/test_soc_realtime_coveragepy
 ---
 
 # cli()
@@ -16,8 +16,7 @@ tags:
 - [[SCLClient]] - `calls` [EXTRACTED]
 - [[_default_format()]] - `calls` [EXTRACTED]
 - [[get()]] - `calls` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
-- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_915
+#graphify/code #graphify/EXTRACTED #community/test_soc_realtime_coveragepy

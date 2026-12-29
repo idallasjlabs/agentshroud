@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/backup-bot-memory.sh"
 type: "code"
-community: "Community 2060"
+community: "check_upstream_cves()"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2060
+  - community/check_upstream_cves
 ---
 
 # backup-bot-memory.sh
@@ -15,6 +15,7 @@ tags:
 - [[FR7 Resource Availability]] - `references` [EXTRACTED]
 - [[agentshroud-openclaw bot container]] - `references` [EXTRACTED]
 - [[backup-bot-memory.sh script]] - `contains` [EXTRACTED]
-- [[disaster-recovery-backup.sh]] - `shares_data_with` [EXTRACTED]
+- [[offsite_failed()]] - `defines` [EXTRACTED]
+- [[q()]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2060
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

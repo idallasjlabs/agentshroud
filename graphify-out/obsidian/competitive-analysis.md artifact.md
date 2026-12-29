@@ -1,11 +1,11 @@
 ---
 source_file: "docker/config/hermes/cron/prompts/hermes-competitive-landscape-update-am-pm.txt"
 type: "concept"
-community: "Community 1139"
+community: "._validate_network_definitions()"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1139
+  - community/_validate_network_definitions
 ---
 
 # competitive-analysis.md artifact
@@ -17,4 +17,4 @@ tags:
 - [[OpenClaw cron Daily Competitive Analysis Email (AM)]] - `references` [EXTRACTED]
 - [[OpenClaw cron Daily Competitive Landscape Update (zero-hallucination sourcing rules)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1139
+#graphify/concept #graphify/EXTRACTED #community/_validate_network_definitions
