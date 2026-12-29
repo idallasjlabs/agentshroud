@@ -55,7 +55,14 @@ COPY voice_gateway/requirements.lock .
 # CUDA stack described next is never resolved; --require-hashes also covers the
 # extra index, so a same-named package elsewhere cannot substitute. Regenerate:
 #   uv pip compile voice_gateway/requirements.txt --universal --python-version 3.12 \
-#     --generate-hashes --torch-backend cpu --emit-index-url -o voice_gateway/requirements.lock
+#     --generate-hashes --torch-backend cpu -o voice_gateway/requirements.lock
+# NEVER add --emit-index-url (SCRUM-866): it writes "--index-url ..." into the
+# lock, and pip treats an --index-url inside a requirements file as REPLACING
+# its index list, so the --extra-index-url on the command line below is
+# dropped, no +cpu wheel is visible, and the build fails with "No matching
+# distribution found for torch==<ver>+cpu" (2026-12-29 promotion, rolled
+# back). Both indexes are given on the command line instead, and CI's
+# voice-lock-resolves job resolves this lock the same way on every PR.
 # History: torch used to be installed FIRST from PyTorch's CPU index, before requirements.txt.
 # kokoro declares a bare `torch` dependency, and on linux/aarch64 the default
 # PyPI wheel drags in the CUDA stack even though this service runs CPU-only on
@@ -87,6 +94,7 @@ RUN set -e; \
     ok=0; \
     for attempt in 1 2 3; do \
         if pip install --no-cache-dir --retries 10 --timeout 60 --require-hashes \
+               --index-url https://pypi.org/simple \
                --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.lock; then \
             ok=1; break; \
         fi; \
