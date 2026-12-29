@@ -40,8 +40,10 @@ vulnerabilities:
       agentshroud-gateway, agentshroud-openclaw, agentshroud/hermes and
       voice-gateway.
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 2.12.7+dfsg+really2.9.14-2.1+deb13u3 and trixie-security deb13u1 still vulnerable, fixed only in forky/sid 2.15.4+dfsg-1.
-      Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
-    expiredAt: 2027-01-21
+      #705 (2026-12-28) extended this entry to 2027-01-21 and recorded it as an
+      owner renewal; the owner did not approve that renewal (2026-12-29), so the
+      expiry is restored to the last approved date, 2027-01-07 (SCRUM-844).
+    expiredAt: 2027-01-07
 
   - id: CVE-2026-60002
     statement: >-
@@ -57,8 +59,10 @@ vulnerabilities:
       openssh-client 1:10.0p1-7+deb13u4 in agentshroud-gateway,
       agentshroud-openclaw and agentshroud/hermes.
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 1:10.0p1-7+deb13u4 and trixie-security deb13u2 still vulnerable, fixed only in forky 1:10.6p2-1 and sid 1:10.6p2-2.
-      Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
-    expiredAt: 2027-01-21
+      #705 (2026-12-28) extended this entry to 2027-01-21 and recorded it as an
+      owner renewal; the owner did not approve that renewal (2026-12-29), so the
+      expiry is restored to the last approved date, 2027-01-07 (SCRUM-844).
+    expiredAt: 2027-01-07
 
   # --- Added 2026-12-06 (Sunday dev run). Evidence: Debian security tracker
   # --- fetched 2026-12-06; trivy DB scan of baseline images e6edc6a00ff5
@@ -79,8 +83,10 @@ vulnerabilities:
       2026-12-12) still finds it in agentshroud/hermes linux-libc-dev
       6.12.121-1.
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 6.12.117-1 and trixie-security 6.12.122-1 still vulnerable, fixed only in forky 7.3.9-1 and sid 7.3.11-1.
-      Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
-    expiredAt: 2027-01-21
+      #705 (2026-12-28) extended this entry to 2027-01-21 and recorded it as an
+      owner renewal; the owner did not approve that renewal (2026-12-29), so the
+      expiry is restored to the last approved date, 2027-01-07 (SCRUM-844).
+    expiredAt: 2027-01-07
 
   - id: CVE-2026-115490
     statement: >-
@@ -98,8 +104,10 @@ vulnerabilities:
       (DB 2026-12-12) still finds libmbedcrypto16 3.6.6-0.1~deb13u1 in
       voice-gateway.
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 3.6.6-0.1~deb13u1 still vulnerable, and forky/sid 3.6.7-3 too (no Debian fix anywhere).
-      Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
-    expiredAt: 2027-01-21
+      #705 (2026-12-28) extended this entry to 2027-01-21 and recorded it as an
+      owner renewal; the owner did not approve that renewal (2026-12-29), so the
+      expiry is restored to the last approved date, 2027-01-07 (SCRUM-844).
+    expiredAt: 2027-01-07
 
   - id: CVE-2026-116375
     statement: >-
@@ -113,5 +121,7 @@ vulnerabilities:
       (DB 2026-12-12) still finds libmbedcrypto16 3.6.6-0.1~deb13u1 in
       voice-gateway.
       SCRUM-844 re-check 2026-12-27, Debian tracker: trixie 3.6.6-0.1~deb13u1 still vulnerable, and forky/sid 3.6.7-3 too (no Debian fix anywhere).
-      Owner renewed 2026-12-27 -> 2027-01-21 (SCRUM-844), same terms and arm-2 control.
-    expiredAt: 2027-01-21
+      #705 (2026-12-28) extended this entry to 2027-01-21 and recorded it as an
+      owner renewal; the owner did not approve that renewal (2026-12-29), so the
+      expiry is restored to the last approved date, 2027-01-07 (SCRUM-844).
+    expiredAt: 2027-01-07
