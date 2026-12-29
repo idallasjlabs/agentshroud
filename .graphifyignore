@@ -484,3 +484,16 @@ pnpm-lock.yaml
 yarn.lock
 uv.lock
 
+
+# ==== 5. Nested .gitignore rules, re-anchored here. graphify reads only the
+# root ignore file (and ancestors), never nested ones (docker/.gitignore's
+# rules are already covered by section 1).
+docs/project-map/raw/
+docs/project-map/node_modules/
+docs/project-map/shots/
+docs/project-map/**/*.png
+docs/project-map/**/__pycache__/
+browser-extension/node_modules/
+browser-extension/coverage/
+browser-extension/*.log
+firmware/voice-terminal/test/test_wakeword_state/test_ptt_state
