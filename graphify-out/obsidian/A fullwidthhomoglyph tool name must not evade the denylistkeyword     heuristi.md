@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "rationale"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L553"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # A fullwidth/homoglyph tool name must not evade the denylist/keyword     heuristi
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_enforce_unicode_evasion_still_denied()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_28
+#graphify/rationale #graphify/EXTRACTED #community/_wrap_response

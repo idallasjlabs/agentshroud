@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 995"
+community: "._filter_streaming_event()"
 location: "L491"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_995
+  - community/_filter_streaming_event
 ---
 
 # A fragment under 12 chars is merged into the following chunk.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_short_fragment_merged_forward()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_995
+#graphify/rationale #graphify/EXTRACTED #community/_filter_streaming_event

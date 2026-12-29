@@ -1,16 +1,13 @@
 ---
 source_file: "SECURITY.md"
 type: "concept"
-community: "Community 913"
+community: "§4 — Hermes-Specific Section (NEW — first assess"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_913
+  - community/4__Hermes-Specific_Section_NEW__first_assess
 ---
 
 # 7-Layer Security Architecture
 
-## Connections
-- [[AgentShroud™ Security Policy]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_913
+#graphify/concept #graphify/EXTRACTED #community/4__Hermes-Specific_Section_NEW__first_assess

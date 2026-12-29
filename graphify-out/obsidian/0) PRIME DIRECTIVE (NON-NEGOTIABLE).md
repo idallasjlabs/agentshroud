@@ -1,17 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "Community 1117"
-location: "L487"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L197"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1117
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # 0) PRIME DIRECTIVE (NON-NEGOTIABLE)
 
 ## Connections
-- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
+- [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1117
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

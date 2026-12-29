@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "rationale"
-community: "Community 228"
+community: "CredentialValidator"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/CredentialValidator
 ---
 
 # A single MCP tool call audit entry.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MCPAuditEntry]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/CredentialValidator
