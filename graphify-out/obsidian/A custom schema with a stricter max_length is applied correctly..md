@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_output_schema.py"
 type: "rationale"
-community: "Community 255"
+community: "ModuleStatsCollector"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/ModuleStatsCollector
 ---
 
 # A custom schema with a stricter max_length is applied correctly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_custom_schema_enforced()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_255
+#graphify/rationale #graphify/EXTRACTED #community/ModuleStatsCollector

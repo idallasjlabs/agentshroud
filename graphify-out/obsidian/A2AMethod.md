@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # A2AMethod
@@ -36,10 +36,6 @@ tags:
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[_method_of()]] - `references` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
-- [[a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_a2a_policy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1608
+#graphify/code #graphify/INFERRED #community/AgentShroud_README

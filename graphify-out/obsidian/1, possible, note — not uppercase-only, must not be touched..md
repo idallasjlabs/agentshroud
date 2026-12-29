@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 111"
+community: "test_approval_queue.py"
 location: "L385"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/test_approval_queuepy
 ---
 
 # [1], [possible], [note] — not uppercase-only, must not be touched.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_lowercase_bracket_not_matched()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_111
+#graphify/rationale #graphify/EXTRACTED #community/test_approval_queuepy

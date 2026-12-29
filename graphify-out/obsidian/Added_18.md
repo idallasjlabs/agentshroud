@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
+community: "Skill: Project Management (PM)"
 location: "L1216"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/Skill_Project_Management_PM
 ---
 
 # Added
@@ -17,4 +17,4 @@ tags:
 - [[Phase 3A3B Security Hardening]] - `contains` [EXTRACTED]
 - [[0.1.0 - 2026-02-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "rationale"
-community: "Community 390"
+community: "TestHeuristicClassifier"
 location: "L72"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/TestHeuristicClassifier
 ---
 
 # Add an action to the approval queue          Args:             request: Approval
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.submit()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_390
+#graphify/rationale #graphify/EXTRACTED #community/TestHeuristicClassifier

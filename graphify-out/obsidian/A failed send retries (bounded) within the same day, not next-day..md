@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "rationale"
-community: "Community 342"
+community: "iCloud Services"
 location: "L1767"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # A failed send retries (bounded) within the same day, not next-day.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_retries_on_failed_send_before_giving_up()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_342
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

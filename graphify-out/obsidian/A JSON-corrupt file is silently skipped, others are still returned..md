@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "rationale"
-community: "Community 490"
+community: "Mac App Discovery Skill"
 location: "L1168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_490
+  - community/Mac_App_Discovery_Skill
 ---
 
 # A JSON-corrupt file is silently skipped, others are still returned.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_corrupt_report_file_is_skipped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_490
+#graphify/rationale #graphify/EXTRACTED #community/Mac_App_Discovery_Skill

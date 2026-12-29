@@ -12,7 +12,7 @@ tags:
 # A2AProxy
 
 ## Connections
-- [[.__init__()_35]] - `method` [EXTRACTED]
+- [[.__init__()_32]] - `method` [EXTRACTED]
 - [[._audit()]] - `method` [EXTRACTED]
 - [[._record_trust_violation()]] - `method` [EXTRACTED]
 - [[.extract_text_for_pii_scan()]] - `method` [EXTRACTED]
@@ -35,9 +35,6 @@ tags:
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[_StubForwarder_1]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_full_round_trip_allowed_request_reaches_the_peer()]] - `calls` [EXTRACTED]

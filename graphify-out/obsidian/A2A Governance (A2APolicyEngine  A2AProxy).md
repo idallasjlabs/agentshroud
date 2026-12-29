@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "concept"
-community: "Community 1138"
+community: "_get_gmail_app_password()"
 location: "## [1.5.0]"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1138
+  - community/_get_gmail_app_password
 ---
 
 # A2A Governance (A2APolicyEngine / A2AProxy)
@@ -16,4 +16,4 @@ tags:
 - [[Hermes Bot]] - `references` [EXTRACTED]
 - [[TrustManager Progressive-Trust Ladder]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1138
+#graphify/concept #graphify/EXTRACTED #community/_get_gmail_app_password

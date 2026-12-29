@@ -25,7 +25,6 @@ tags:
 - [[_StubAuditStore]] - `uses` [INFERRED]
 - [[_StubForwarder]] - `uses` [INFERRED]
 - [[a2a_proxy.py]] - `contains` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
 - [[test_proxy_result_defaults_are_safe()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_1608

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/adr/ADR-008-progressive-trust-levels.md"
 type: "concept"
-community: "Community 731"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_731
+  - community/SessionContext
 ---
 
 # ADR-008: Progressive Trust Level System
@@ -15,4 +15,4 @@ tags:
 - [[TrustManager_5]] - `conceptually_related_to` [EXTRACTED]
 - [[agent_trust SQLite table]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_731
+#graphify/concept #graphify/EXTRACTED #community/SessionContext

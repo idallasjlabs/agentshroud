@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 720"
+community: "System Audit & Documentation"
 location: "L144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/System_Audit__Documentation
 ---
 
 # Advanced: Telegram Commands
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Telegram Bot Setup for OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

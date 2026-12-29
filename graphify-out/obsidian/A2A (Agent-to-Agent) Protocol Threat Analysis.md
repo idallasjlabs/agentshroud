@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "Community 1441"
+community: "gen-code-graph.sh"
 location: "L239"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1441
+  - community/gen-code-graphsh
 ---
 
 # A2A (Agent-to-Agent) Protocol Threat Analysis
@@ -21,4 +21,4 @@ tags:
 - [[S — Spoofing Peer Identity Collapse Behind a Reverse Proxy]] - `contains` [EXTRACTED]
 - [[T — Tampering Cross-Tenant Task Ownership via `contextId` Collision]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1441
+#graphify/document #graphify/EXTRACTED #community/gen-code-graphsh

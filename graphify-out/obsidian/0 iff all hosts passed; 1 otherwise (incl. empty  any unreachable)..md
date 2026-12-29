@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/multi_host_test.py"
 type: "rationale"
-community: "Community 572"
+community: "Implement gateway-level outbound information fil"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_572
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # 0 iff all hosts passed; 1 otherwise (incl. empty / any unreachable).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.exit_code()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_572
+#graphify/rationale #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil

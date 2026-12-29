@@ -1,19 +1,17 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "CLAUDE.md"
 type: "document"
-community: "Community 2031"
-location: "L562"
+community: "Google Services Setup - Calendar, Contacts, Keep"
+location: "L224"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2031
+  - community/Google_Services_Setup_-_Calendar_Contacts_Keep
 ---
 
 # 1) PROJECT IDENTITY
 
 ## Connections
-- [[Key Files]] - `contains` [EXTRACTED]
-- [[LLM Operating Context — Isaiah Jefferson]] - `contains` [EXTRACTED]
-- [[Usage_49]] - `contains` [EXTRACTED]
+- [[Applies to Claude Code (primary) · Gemini CLI (secondary) · Codex CLI (tertiary)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2031
+#graphify/document #graphify/EXTRACTED #community/Google_Services_Setup_-_Calendar_Contacts_Keep

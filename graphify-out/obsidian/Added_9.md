@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 487"
+community: "Plan: AgentShroud Security Hardening — Real Agen"
 location: "L711"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_487
+  - community/Plan_AgentShroud_Security_Hardening__Real_Agen
 ---
 
 # Added
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.1.0 — feat-v1.4.0-shroud-another-bot — Hermes (2026-05-29)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_487
+#graphify/document #graphify/EXTRACTED #community/Plan_AgentShroud_Security_Hardening__Real_Agen

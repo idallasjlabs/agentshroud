@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 1608"
+community: "AgentShroud™ README"
 location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1608
+  - community/AgentShroud_README
 ---
 
 # A2APolicyEngine
 
 ## Connections
-- [[.__init__()_66]] - `method` [EXTRACTED]
+- [[.__init__()_63]] - `method` [EXTRACTED]
 - [[._decide()]] - `method` [EXTRACTED]
 - [[._tier_for()]] - `method` [EXTRACTED]
 - [[.enforce()]] - `method` [EXTRACTED]
@@ -47,12 +47,6 @@ tags:
 - [[_StubForwarder_1]] - `uses` [INFERRED]
 - [[_base_policy_engine()]] - `calls` [EXTRACTED]
 - [[a2a_policy.py]] - `contains` [EXTRACTED]
-- [[a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
-- [[test_a2a_policy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_policy_default_failclosed.py]] - `imports` [EXTRACTED]
-- [[test_a2a_proxy.py]] - `imports` [EXTRACTED]
-- [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
 - [[test_adversarial_ssrf_callback_bypass_attempts_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_adversarial_task_ownership_hijack_attempt_over_real_http()]] - `calls` [EXTRACTED]
 - [[test_default_action_allow_lets_unlisted_peers_through_to_risk_tier_check()]] - `calls` [EXTRACTED]
@@ -67,4 +61,4 @@ tags:
 - [[test_task_ownership_denial_is_not_bypassable_by_high_risk_approval_path()]] - `calls` [EXTRACTED]
 - [[test_task_ownership_violation_records_a2a_violation_type()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1608
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README
