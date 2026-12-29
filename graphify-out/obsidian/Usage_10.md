@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/README.md"
+source_file: "src/interfaces/README.md"
 type: "document"
-community: "Community 1487"
-location: "L10"
+community: "Mode B — Comprehensive review sweep"
+location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1487
+  - community/Mode_B__Comprehensive_review_sweep
 ---
 
 # Usage
 
 ## Connections
-- [[8D Root Cause Analysis]] - `contains` [EXTRACTED]
+- [[Control Center]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1487
+#graphify/document #graphify/EXTRACTED #community/Mode_B__Comprehensive_review_sweep

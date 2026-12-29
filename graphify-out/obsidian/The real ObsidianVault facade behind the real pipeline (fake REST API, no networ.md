@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "rationale"
-community: "Community 67"
+community: "SessionManager"
 location: "L537"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/SessionManager
 ---
 
 # The real ObsidianVault facade behind the real pipeline (fake REST API, no networ
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestObsidianVaultWrites]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_67
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Community 956"
+community: "TestCredentialLeakDetection"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/TestCredentialLeakDetection
 ---
 
 # Updating AgentShroud
@@ -20,4 +20,4 @@ tags:
 - [[Update from Release Tarball]] - `contains` [EXTRACTED]
 - [[updating]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/TestCredentialLeakDetection

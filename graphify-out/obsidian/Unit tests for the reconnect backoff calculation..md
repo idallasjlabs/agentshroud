@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_slack_socket_client.py"
 type: "rationale"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L27"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # Unit tests for the reconnect backoff calculation.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestComputeBackoff]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/ToolACLEnforcer

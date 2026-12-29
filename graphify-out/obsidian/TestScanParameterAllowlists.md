@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 44"
+community: "Development Workflow: Read-Only Filesystem Strat"
 location: "L816"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Development_Workflow_Read-Only_Filesystem_Strat
 ---
 
 # TestScanParameterAllowlists
@@ -26,4 +26,4 @@ tags:
 - [[StreamHead]] - `uses` [INFERRED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Development_Workflow_Read-Only_Filesystem_Strat

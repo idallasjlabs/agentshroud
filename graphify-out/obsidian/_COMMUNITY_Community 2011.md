@@ -21,8 +21,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1236]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
 
 ## Top bridge nodes
 - [[.stop_all()]] - degree 3, connects to 1 community

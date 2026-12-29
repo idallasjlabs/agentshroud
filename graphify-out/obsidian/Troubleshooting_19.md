@@ -1,21 +1,20 @@
 ---
-source_file: ".omp/agents/i-mcpm-aws-profile.md"
+source_file: "docs/setup/SETUP_API_KEYS.md"
 type: "document"
-community: "Community 174"
-location: "L248"
+community: "test_jira_weekly_review.py"
+location: "L204"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_174
+  - community/test_jira_weekly_reviewpy
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_4]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_4]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_4]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_4]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_4]] - `contains` [EXTRACTED]
+- [[Missing auth for a provider]] - `contains` [EXTRACTED]
+- [[API Keys Setup Guide]] - `contains` [EXTRACTED]
+- [[Bot not responding on Telegram]] - `contains` [EXTRACTED]
+- [[Container won't start after adding Anthropic secret]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_174
+#graphify/document #graphify/EXTRACTED #community/test_jira_weekly_reviewpy

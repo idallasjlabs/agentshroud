@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 4"
+community: "TelegramAPIProxy"
 location: "L312"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TelegramAPIProxy
 ---
 
 # When all getUpdates items are locally handled/dropped, return ack-only update_id
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_proxy_request_returns_ack_only_updates_when_all_dropped()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_4
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "TestProcScans"
 location: "L123"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # VendorStats
@@ -32,7 +32,5 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[_edge_snapshot()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[test_soc_edge.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/TestProcScans

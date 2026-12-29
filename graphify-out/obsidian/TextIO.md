@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "Community 510"
+community: "test_ptt_state.c"
 location: "L69"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_510
+  - community/test_ptt_statec
 ---
 
 # TextIO
@@ -16,4 +16,4 @@ tags:
 - [[AuditEvent_1]] - `uses` [INFERRED]
 - [[AuditStore_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_510
+#graphify/code #graphify/INFERRED #community/test_ptt_statec

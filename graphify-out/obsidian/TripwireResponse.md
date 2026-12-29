@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "Community 306"
+community: "SessionManager"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/SessionManager
 ---
 
 # TripwireResponse
@@ -16,6 +16,5 @@ tags:
 - [[Bridge result returned by scan_response() for pipeline compatibility.]] - `rationale_for` [EXTRACTED]
 - [[TestCanaryTripwire]] - `uses` [INFERRED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
-- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/SessionManager

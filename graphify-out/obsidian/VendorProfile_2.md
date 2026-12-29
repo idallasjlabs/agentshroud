@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/profiles.py"
 type: "code"
-community: "Community 198"
+community: "A2APolicyEngine"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/A2APolicyEngine
 ---
 
 # VendorProfile
@@ -38,10 +38,7 @@ tags:
 - [[_Denied]] - `uses` [INFERRED]
 - [[_Window]] - `uses` [INFERRED]
 - [[_parse()]] - `references` [EXTRACTED]
-- [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[load_profiles()]] - `references` [EXTRACTED]
-- [[oauth_service.py]] - `imports` [EXTRACTED]
 - [[profiles.py]] - `contains` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/A2APolicyEngine

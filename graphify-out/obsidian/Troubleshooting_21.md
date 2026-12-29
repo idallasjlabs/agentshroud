@@ -1,22 +1,23 @@
 ---
-source_file: ".opencode/agents/browser.md"
+source_file: "docs/setup/setup-guide.md"
 type: "document"
-community: "Community 280"
-location: "L282"
+community: "Fail-Closed Outbound: pipeline exception blocks "
+location: "L787"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Fail-Closed_Outbound_pipeline_exception_blocks_
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Action requires approval but none granted_5]] - `contains` [EXTRACTED]
-- [[Browser timeout_5]] - `contains` [EXTRACTED]
-- [[CAPTCHA detected_5]] - `contains` [EXTRACTED]
-- [[Rate limit exceeded_5]] - `contains` [EXTRACTED]
-- [[URL not in allowlist_5]] - `contains` [EXTRACTED]
-- [[Browser — Secure Browser Automation_6]] - `contains` [EXTRACTED]
+- [[1Password Authentication Failed]] - `contains` [EXTRACTED]
+- [[AgentShroud Setup Guide]] - `contains` [EXTRACTED]
+- [[Container Unhealthy]] - `contains` [EXTRACTED]
+- [[Gmail Connection Issues]] - `contains` [EXTRACTED]
+- [[Performance Issues_1]] - `contains` [EXTRACTED]
+- [[Port Already in Use_1]] - `contains` [EXTRACTED]
+- [[Tests Failing_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Fail-Closed_Outbound_pipeline_exception_blocks_

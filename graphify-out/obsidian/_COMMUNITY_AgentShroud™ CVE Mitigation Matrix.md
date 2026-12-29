@@ -1,48 +1,34 @@
 ---
 type: community
-members: 35
+members: 21
 ---
 
 # AgentShroud™ CVE Mitigation Matrix
 
-**Members:** 35 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[2026-09-12 re-verification (Sunday upgrade cycle)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Agent CVE Registry (source of truth)]] - concept - docs/security/cve-mitigation-matrix.md
-- [[AgentShroud Infrastructure — Container Image Vulnerabilities]] - document - docs/security/cve-mitigation-matrix.md
-- [[AgentShroud™ CVE Mitigation Matrix]] - document - docs/security/cve-mitigation-matrix.md
-- [[Application CVE Domain (OpenClaw  Hermes)]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Application CVEs (OpenClaw  Hermes)]] - document - docs/security/cve-mitigation-matrix.md
-- [[CRITICAL (CVSS 9.0+)]] - document - docs/security/cve-mitigation-matrix.md
-- [[CVE-2026-30741 — CVSS 9.8 CRITICAL — RCE via Request-Side Prompt Injection]] - document - docs/security/cve-mitigation-matrix.md
-- [[CVE-2026-34425 — CVSS 5.4 MEDIUM — Preflight Validation Bypass (Shell-Bleed)]] - document - docs/security/cve-mitigation-matrix.md
-- [[CVE-2026-3690 — CVSS 7.4 HIGH — Canvas Authentication Bypass]] - document - docs/security/cve-mitigation-matrix.md
-- [[CWE Coverage]] - document - docs/security/cve-mitigation-matrix.md
-- [[Container-Image CVE Domain (our own images)]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Currently Unmitigable Residual (verified no fix exists anywhere yet)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Daily GHSA  NVD Registry Sync]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Executive Summary_7]] - document - docs/security/cve-mitigation-matrix.md
-- [[Fresh-DB vs Cached-DB Trivy Verification]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Gateway image (fresh-DB residual 5C  132H — all `fix NONE` or in-place-unfixable)]] - document - docs/security/cve-mitigation-matrix.md
-- [[HIGH (CVSS 7.0–8.9)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Hermes Agent (7 tracked)]] - document - docs/security/cve-mitigation-matrix.md
-- [[MEDIUM (CVSS 4.0–6.9)]] - document - docs/security/cve-mitigation-matrix.md
-- [[OWASP Agentic AI (ASI) Coverage]] - document - docs/security/cve-mitigation-matrix.md
-- [[OpenClaw (816 tracked)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Previously Partial — Now Fully Mitigated]] - document - docs/security/cve-mitigation-matrix.md
-- [[Representative Examples]] - document - docs/security/cve-mitigation-matrix.md
-- [[Three-status taxonomy (SCRUM-101, 2026-07-14)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Tier 1 Hand-Curated OpenClaw CVEs]] - concept - docs/security/cve-mitigation-matrix.md
-- [[Tier 1 — Hand-Curated CVEs (AgentShroud-Specific Mitigations)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Tier 3 — NVD-Sourced Bulk CVEs (276 entries)]] - document - docs/security/cve-mitigation-matrix.md
-- [[Under Review Is Honest, Not Mitigated]] - rationale - docs/security/cve-mitigation-matrix.md
-- [[Verification_11]] - document - docs/security/cve-mitigation-matrix.md
-- [[hermes image (93 residual, all Debian, all `fix NONE`)]] - document - docs/security/cve-mitigation-matrix.md
-- [[openclaw image (2 residual)]] - document - docs/security/cve-mitigation-matrix.md
-- [[slsa-verifier From-Source Dependency Override]] - concept - docs/security/cve-mitigation-matrix.md
-- [[v1.3.0 fresh-DB verification (2026-07-15) — authoritative numbers]] - document - docs/security/cve-mitigation-matrix.md
-- [[voice-gateway image (4 residual, all Debian, all `fix NONE`)]] - document - docs/security/cve-mitigation-matrix.md
+- [[The route allowlist is enforced by EdgeGuard itself, not inherited from the SDK]] - rationale - gateway/tests/test_edge_fuzz.py
+- [[Whatever passes the schema also passes the facade's own re-check, and never]] - rationale - gateway/tests/test_edge_fuzz.py
+- [[_keys()]] - code - gateway/tests/test_edge_fuzz.py
+- [[no_exec()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_control_characters_rejected_in_single_line_fields()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_control_characters_rejected_in_task()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_fuzz.py]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_enums_and_types()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_gateway_rpc_parser_rejects_junk_without_500()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_lab_search_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_max_results_enum()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_ticket_format()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_unknown_keys_always_rejected()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_body_length_cap()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_dates()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_enums_closed()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_single_line_fields_reject_control_chars()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_title_never_carries_shell_or_paths()]] - code - gateway/tests/test_edge_fuzz.py
+- [[test_vault_title_schema_and_facade_agree()]] - code - gateway/tests/test_edge_fuzz.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,9 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_cve-mitigation-matrix]]
-- 1 edge to [[_COMMUNITY_Currently Unmitigable Residual Class]]
-- 1 edge to [[_COMMUNITY_Local-Model Job Quality Matrix]]
+- 2 edges to [[_COMMUNITY_main.rs]]
+- 2 edges to [[_COMMUNITY_._run_and_read()]]
+- 1 edge to [[_COMMUNITY_test_a2a_policy.py]]
 
 ## Top bridge nodes
-- [[AgentShroud™ CVE Mitigation Matrix]] - degree 16, connects to 3 communities
+- [[test_edge_fuzz.py]] - degree 20, connects to 2 communities
+- [[test_vault_shellish_text_is_stored_inert_and_never_executes()]] - degree 3, connects to 2 communities
+- [[test_edge_guard_allowlist_holds_even_if_inner_app_serves_everything()]] - degree 3, connects to 1 community

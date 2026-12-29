@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
 
 ## Top bridge nodes
 - [[.test_edge_cases()_1]] - degree 2, connects to 1 community

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # --watch debounce avoids per-file rebuild storms
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[--watch debounce avoids per-file rebuild storms]] - rationale - docker/config/hermes/skills/graphify/references/add-watch.md
+- [[CVE Registry — Manual Review List]] - document - scripts/cve-registry-manual-review.md
+- [[Hermes — 7 entries]] - document - scripts/cve-registry-manual-review.md
+- [[Openclaw — 168 entries]] - document - scripts/cve-registry-manual-review.md
+- [[Summary_48]] - document - scripts/cve-registry-manual-review.md
+- [[cve-registry-manual-review]] - document - scripts/cve-registry-manual-review.md
 
 ## Live Query (requires Dataview plugin)
 

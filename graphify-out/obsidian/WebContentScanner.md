@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/web_content_scanner.py"
 type: "code"
-community: "Community 70"
+community: "EgressAction"
 location: "L196"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_70
+  - community/EgressAction
 ---
 
 # WebContentScanner
 
 ## Connections
-- [[.__init__()_59]] - `method` [EXTRACTED]
+- [[.__init__()_56]] - `method` [EXTRACTED]
 - [[._scan_encoded_payloads()]] - `method` [EXTRACTED]
 - [[._scan_hidden_content()]] - `method` [EXTRACTED]
 - [[._scan_pii()]] - `method` [EXTRACTED]
@@ -42,9 +42,6 @@ tags:
 - [[WebProxy_1]] - `uses` [INFERRED]
 - [[WebProxyConfig_1]] - `uses` [INFERRED]
 - [[WebProxyResult]] - `uses` [INFERRED]
-- [[test_triage_cve_mitigations.py]] - `imports` [EXTRACTED]
-- [[test_xml_dtd_control.py]] - `imports` [EXTRACTED]
 - [[web_content_scanner.py]] - `contains` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_70
+#graphify/code #graphify/INFERRED #community/EgressAction

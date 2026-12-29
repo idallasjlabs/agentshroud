@@ -1,18 +1,14 @@
 ---
 type: community
-members: 5
+members: 1
 ---
 
 # Atlas — Curriculum Architect
 
-**Members:** 5 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Atlas — Curriculum Architect]] - document - .agents/skills/atlas/README.md
-- [[Purpose_46]] - document - .agents/skills/atlas/README.md
-- [[Related Skills_10]] - document - .agents/skills/atlas/README.md
-- [[Usage_16]] - document - .agents/skills/atlas/README.md
-- [[atlasREADME]] - document - .agents/skills/atlas/README.md
+- [[VpnKitTransparentProxy Setting]] - concept - docker/DOCKER-VPN-NETWORKING.md
 
 ## Live Query (requires Dataview plugin)
 

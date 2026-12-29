@@ -1,31 +1,15 @@
 ---
 type: community
-members: 18
+members: 2
 ---
 
 # Actions
 
-**Members:** 18 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Action groups]] - document - skills/openclaw/slack/SKILL.md
-- [[Actions_1]] - document - skills/openclaw/slack/SKILL.md
-- [[Delete a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Edit a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Emoji list]] - document - skills/openclaw/slack/SKILL.md
-- [[Ideas to try]] - document - skills/openclaw/slack/SKILL.md
-- [[Inputs to collect]] - document - skills/openclaw/slack/SKILL.md
-- [[List pinned items]] - document - skills/openclaw/slack/SKILL.md
-- [[List reactions]] - document - skills/openclaw/slack/SKILL.md
-- [[Member info]] - document - skills/openclaw/slack/SKILL.md
-- [[Overview_44]] - document - skills/openclaw/slack/SKILL.md
-- [[Pin a message]] - document - skills/openclaw/slack/SKILL.md
-- [[React to a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Read recent messages]] - document - skills/openclaw/slack/SKILL.md
-- [[Send a message]] - document - skills/openclaw/slack/SKILL.md
-- [[Slack Actions]] - document - skills/openclaw/slack/SKILL.md
-- [[Unpin a message]] - document - skills/openclaw/slack/SKILL.md
-- [[slackSKILL]] - document - skills/openclaw/slack/SKILL.md
+- [[AgentShroud Threat Model (L-1..L-4 Loss Categories)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Agents Rule of Two]] - concept - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 

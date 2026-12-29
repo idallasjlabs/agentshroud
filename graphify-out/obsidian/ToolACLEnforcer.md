@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L206"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # ToolACLEnforcer
 
 ## Connections
-- [[.__init__()_136]] - `method` [EXTRACTED]
+- [[.__init__()_133]] - `method` [EXTRACTED]
 - [[._can_use_tool_impl()]] - `method` [EXTRACTED]
 - [[._get_group_tool_allowlist()]] - `method` [EXTRACTED]
 - [[._get_role()]] - `method` [EXTRACTED]
@@ -78,10 +78,6 @@ tags:
 - [[enforcer()_3]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_group_rbac.py]] - `imports` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
-- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

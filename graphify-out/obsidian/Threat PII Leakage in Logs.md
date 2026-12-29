@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/threat-model.md"
 type: "document"
-community: "Community 1783"
+community: "Vulcan (i-vulcan skill, script approver)"
 location: "L112"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1783
+  - community/Vulcan_i-vulcan_skill_script_approver
 ---
 
 # Threat: PII Leakage in Logs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[I - Information Disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1783
+#graphify/document #graphify/EXTRACTED #community/Vulcan_i-vulcan_skill_script_approver

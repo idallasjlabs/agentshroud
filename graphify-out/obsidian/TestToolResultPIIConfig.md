@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_result_pii.py"
 type: "code"
-community: "Community 19"
+community: "The 8D Investigation Process"
 location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/The_8D_Investigation_Process
 ---
 
 # TestToolResultPIIConfig
@@ -24,4 +24,4 @@ tags:
 - [[ToolResultSanitizer]] - `uses` [INFERRED]
 - [[test_tool_result_pii.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/The_8D_Investigation_Process

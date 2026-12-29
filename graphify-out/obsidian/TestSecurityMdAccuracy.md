@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "code"
-community: "Community 92"
+community: "AsyncMock"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/AsyncMock
 ---
 
 # TestSecurityMdAccuracy
@@ -23,4 +23,4 @@ tags:
 - [[Verify SECURITY.md content.]] - `rationale_for` [EXTRACTED]
 - [[test_docs_accuracy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/AsyncMock

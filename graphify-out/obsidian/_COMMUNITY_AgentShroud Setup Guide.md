@@ -1,22 +1,40 @@
 ---
 type: community
-members: 9
+members: 27
 ---
 
 # AgentShroud Setup Guide
 
-**Members:** 9 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AgentShroud Setup Guide]] - document - docs/setup/setup-guide.md
-- [[Environment Variables_1]] - document - docs/setup/setup-guide.md
-- [[Mac Studio Example]] - document - docs/setup/setup-guide.md
-- [[Multi-Instance Setup]] - document - docs/setup/setup-guide.md
-- [[Port Auto-Detection]] - document - docs/setup/setup-guide.md
-- [[Quick Start (5 minutes)]] - document - docs/setup/setup-guide.md
-- [[What is AgentShroud]] - document - docs/setup/setup-guide.md
-- [[What's Next]] - document - docs/setup/setup-guide.md
-- [[setup-guide]] - document - docs/setup/setup-guide.md
+- [[.__init__()_235]] - code - src/interfaces/text_control_center.py
+- [[.clear_screen()]] - code - src/interfaces/text_control_center.py
+- [[.draw_approvals()]] - code - src/interfaces/text_control_center.py
+- [[.draw_dashboard()]] - code - src/interfaces/text_control_center.py
+- [[.draw_kill_switch()]] - code - src/interfaces/text_control_center.py
+- [[.draw_log()]] - code - src/interfaces/text_control_center.py
+- [[.draw_modules()]] - code - src/interfaces/text_control_center.py
+- [[.draw_ssh_hosts()]] - code - src/interfaces/text_control_center.py
+- [[.get_auth()]] - code - src/interfaces/text_control_center.py
+- [[.get_key()_1]] - code - src/interfaces/text_control_center.py
+- [[.make_api_request()]] - code - src/interfaces/text_control_center.py
+- [[.run()_13]] - code - src/interfaces/text_control_center.py
+- [[ANSI]] - code - src/interfaces/text_control_center.py
+- [[Clear screen and position cursor at home]] - rationale - src/interfaces/text_control_center.py
+- [[ControlCenter]] - code - src/interfaces/text_control_center.py
+- [[Draw SSH hosts status screen]] - rationale - src/interfaces/text_control_center.py
+- [[Draw approval queue screen]] - rationale - src/interfaces/text_control_center.py
+- [[Draw audit log screen]] - rationale - src/interfaces/text_control_center.py
+- [[Draw kill switch screen]] - rationale - src/interfaces/text_control_center.py
+- [[Draw main dashboard screen]] - rationale - src/interfaces/text_control_center.py
+- [[Draw modules list screen]] - rationale - src/interfaces/text_control_center.py
+- [[Get a single keypress (non-blocking)]] - rationale - src/interfaces/text_control_center.py
+- [[Get gateway authentication]] - rationale - src/interfaces/text_control_center.py
+- [[Main control center loop]] - rationale - src/interfaces/text_control_center.py
+- [[Make authenticated API request to gateway]] - rationale - src/interfaces/text_control_center.py
+- [[main()_30]] - code - src/interfaces/text_control_center.py
+- [[text_control_center.py]] - code - src/interfaces/text_control_center.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,15 +42,3 @@ members: 9
 TABLE source_file, type FROM #community/AgentShroud_Setup_Guide
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Step-by-Step Installation]]
-- 1 edge to [[_COMMUNITY_Prerequisites]]
-- 1 edge to [[_COMMUNITY_1Password Integration]]
-- 1 edge to [[_COMMUNITY_Configuration Reference]]
-- 1 edge to [[_COMMUNITY_Updating]]
-- 1 edge to [[_COMMUNITY_Troubleshooting]]
-- 1 edge to [[_COMMUNITY_Security Verification]]
-
-## Top bridge nodes
-- [[AgentShroud Setup Guide]] - degree 12, connects to 7 communities

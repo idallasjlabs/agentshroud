@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # Browser Fetch Skill
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Browser Fetch Skill]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Features]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Security_5]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Usage_13]] - document - skills/custom/browser-fetch/SKILL.md
-- [[Use Cases_2]] - document - skills/custom/browser-fetch/SKILL.md
-- [[browser-fetchSKILL]] - document - skills/custom/browser-fetch/SKILL.md
+- [[__init__.py]] - code - chatbot/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

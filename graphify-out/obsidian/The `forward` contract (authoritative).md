@@ -1,12 +1,12 @@
 ---
 source_file: "shortcuts/README.md"
 type: "document"
-community: "Community 822"
+community: "competitive-report-*.md dated reports"
 location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_822
+  - community/competitive-report-md_dated_reports
 ---
 
 # The `/forward` contract (authoritative)
@@ -17,4 +17,4 @@ tags:
 - [[Response body — `ForwardResponse`]] - `contains` [EXTRACTED]
 - [[iOS  macOS Shortcuts — Relay to AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_822
+#graphify/document #graphify/EXTRACTED #community/competitive-report-md_dated_reports

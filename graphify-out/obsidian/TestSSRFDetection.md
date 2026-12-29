@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_url_analyzer.py"
 type: "code"
-community: "Community 683"
+community: "format_upstream_cve_alert()"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_683
+  - community/format_upstream_cve_alert
 ---
 
 # TestSSRFDetection
@@ -35,4 +35,4 @@ tags:
 - [[URLVerdict]] - `uses` [INFERRED]
 - [[test_url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_683
+#graphify/code #graphify/EXTRACTED #community/format_upstream_cve_alert

@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # TrustConfig
 
 ## Connections
-- [[.__init__()_142]] - `references` [EXTRACTED]
+- [[.__init__()_139]] - `references` [EXTRACTED]
 - [[.__post_init__()_9]] - `method` [EXTRACTED]
 - [[._pipeline_with_trust()]] - `calls` [EXTRACTED]
 - [[._shared_tm()]] - `calls` [EXTRACTED]
@@ -103,16 +103,8 @@ tags:
 - [[hermes_tm()]] - `calls` [EXTRACTED]
 - [[openclaw_tm()]] - `calls` [EXTRACTED]
 - [[strict_config()_3]] - `calls` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager()_2]] - `calls` [EXTRACTED]
 - [[trust_manager()_3]] - `calls` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

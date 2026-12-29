@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 604"
+community: "DNSForwarderProtocol"
 location: "L527"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_604
+  - community/DNSForwarderProtocol
 ---
 
 # Use Cases
@@ -16,4 +16,4 @@ tags:
 - [[Distributed OpenClaw Node Architecture — Raspberry Pi 4]] - `contains` [EXTRACTED]
 - [[Not Ideal For]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_604
+#graphify/document #graphify/EXTRACTED #community/DNSForwarderProtocol

@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # AgentShroud Project Terminology
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[A]] - document - docs/project/glossary.md
-- [[AgentShroud Project Terminology]] - document - docs/project/glossary.md
-- [[B]] - document - docs/project/glossary.md
-- [[C]] - document - docs/project/glossary.md
-- [[D]] - document - docs/project/glossary.md
-- [[E]] - document - docs/project/glossary.md
-- [[F_1]] - document - docs/project/glossary.md
-- [[Glossary_1]] - document - docs/project/glossary.md
-- [[H]] - document - docs/project/glossary.md
-- [[I]] - document - docs/project/glossary.md
-- [[K]] - document - docs/project/glossary.md
-- [[M]] - document - docs/project/glossary.md
-- [[N]] - document - docs/project/glossary.md
-- [[O]] - document - docs/project/glossary.md
-- [[Operational Terms]] - document - docs/project/glossary.md
-- [[P]] - document - docs/project/glossary.md
-- [[R]] - document - docs/project/glossary.md
-- [[S]] - document - docs/project/glossary.md
-- [[Security Terms]] - document - docs/project/glossary.md
-- [[T]] - document - docs/project/glossary.md
-- [[Technical Abbreviations]] - document - docs/project/glossary.md
-- [[U]] - document - docs/project/glossary.md
-- [[V]] - document - docs/project/glossary.md
-- [[W]] - document - docs/project/glossary.md
-- [[Z]] - document - docs/project/glossary.md
-- [[glossary]] - document - docs/project/glossary.md
+- [[AgentShroud Device Pairing Management]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Approve All Pending Requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Approving Device Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[DEVICE_PAIRING]] - document - docs/setup/DEVICE_PAIRING.md
+- [[File Locations_2]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Finding Pending Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[How Device Pairing Works]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Integration with AgentShroud Workflow_1]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Listing Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Method 1 Via CLI (Recommended)]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Method 2 View Raw Pending File]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Method 3 Check Container Logs]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Overview_11]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Problem pairing required but no pending requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Problem Approved device still can't connect]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Problem Too many pending requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Quick Approval (Single Device)]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Rejecting Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Revoking Device Access]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Security Notes_1]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Troubleshooting_14]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Verify Approval]] - document - docs/setup/DEVICE_PAIRING.md
+- [[View All Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
+- [[View Detailed Device Information]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Why Device Pairing Matters]] - document - docs/setup/DEVICE_PAIRING.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,3 +40,11 @@ members: 26
 TABLE source_file, type FROM #community/AgentShroud_Project_Terminology
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_iMessage Integration Status]]
+- 1 edge to [[_COMMUNITY_GSDE&G Development Master Checklist Skill]]
+- 1 edge to [[_COMMUNITY_Implementation Status]]
+
+## Top bridge nodes
+- [[AgentShroud Device Pairing Management]] - degree 16, connects to 3 communities

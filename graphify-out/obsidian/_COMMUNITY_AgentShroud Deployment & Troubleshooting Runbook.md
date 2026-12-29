@@ -1,32 +1,15 @@
 ---
 type: community
-members: 19
+members: 2
 ---
 
 # AgentShroud Deployment & Troubleshooting Runbook
 
-**Members:** 19 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Fatal glibc error Cannot allocate TLS block]] - document - docs/runbooks/RUNBOOK.md
-- [[AgentShroud Deployment & Troubleshooting Runbook]] - document - docs/runbooks/RUNBOOK.md
-- [[Architecture Notes]] - document - docs/runbooks/RUNBOOK.md
-- [[Check Gateway Health]] - document - docs/runbooks/RUNBOOK.md
-- [[Colima Troubleshooting Procedures]] - concept - docs/runbooks/RUNBOOK.md
-- [[Colima won't start]] - document - docs/runbooks/RUNBOOK.md
-- [[Container starts but unhealthy]] - document - docs/runbooks/RUNBOOK.md
-- [[Deploy Latest Code (Any Host)]] - document - docs/runbooks/RUNBOOK.md
-- [[Deploy to Production]] - document - docs/runbooks/RUNBOOK.md
-- [[Docker says Cannot connect to Docker daemon]] - document - docs/runbooks/RUNBOOK.md
-- [[Glibc TLS Block Allocation Fix (Container Rebuild)]] - rationale - docs/runbooks/RUNBOOK.md
-- [[Glibc TLS Incompatibility (Trillian)]] - rationale - docs/project/TELEGRAM_ISSUES.md
-- [[Infrastructure_2]] - document - docs/runbooks/RUNBOOK.md
-- [[Multi-Host Infrastructure (MarvinTrillianPi)]] - concept - docs/runbooks/RUNBOOK.md
-- [[Quick Restart (No Rebuild)]] - document - docs/runbooks/RUNBOOK.md
-- [[RUNBOOK_1]] - document - docs/runbooks/RUNBOOK.md
-- [[Run Tests on Any Host]] - document - docs/runbooks/RUNBOOK.md
-- [[Tests failing after deploy]] - document - docs/runbooks/RUNBOOK.md
-- [[Troubleshooting_59]] - document - docs/runbooks/RUNBOOK.md
+- [[Fieldflare and other no-auth local backends are left untouched.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_backend_headers_no_auth_for_fieldflare()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Known Log Messages]]
-- 1 edge to [[_COMMUNITY_raspberry-pi]]
-- 1 edge to [[_COMMUNITY_TELEGRAM_ISSUES]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[RUNBOOK_1]] - degree 5, connects to 1 community
-- [[Multi-Host Infrastructure (MarvinTrillianPi)]] - degree 2, connects to 1 community
-- [[Glibc TLS Incompatibility (Trillian)]] - degree 2, connects to 1 community
+- [[test_local_backend_headers_no_auth_for_fieldflare()]] - degree 2, connects to 1 community

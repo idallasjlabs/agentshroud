@@ -25,8 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 519]]
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+- 1 edge to [[_COMMUNITY_MultiHostResult]]
 
 ## Top bridge nodes
 - [[TestUpstreamAlertDedup]] - degree 8, connects to 1 community

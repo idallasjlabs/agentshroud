@@ -1,39 +1,23 @@
 ---
 type: community
-members: 26
+members: 10
 ---
 
 # AuditExporter
 
-**Members:** 26 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-_export_cef()]] - code - gateway/security/audit_export.py
-- [[dot-_export_json()]] - code - gateway/security/audit_export.py
-- [[dot-_export_jsonld()]] - code - gateway/security/audit_export.py
-- [[dot-export_events()]] - code - gateway/security/audit_export.py
-- [[dot-test_export_cef()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_export_filtering()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_export_json()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_export_json_ld()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_tamper_detection()]] - code - gateway/tests/test_audit_export.py
-- [[dot-test_verify_export_integrity()]] - code - gateway/tests/test_audit_export.py
-- [[AuditExporter]] - code - gateway/security/audit_export.py
-- [[Export audit events in the specified format. Args start_time ISO timestamp to…]] - rationale - gateway/security/audit_export.py
-- [[Export events in Common Event Format (CEF). CEF Format CEFVersionDevice…]] - rationale - gateway/security/audit_export.py
-- [[Export events in JSON-LD format with security ontology.]] - rationale - gateway/security/audit_export.py
-- [[Export events in standard JSON format.]] - rationale - gateway/security/audit_export.py
-- [[Exports audit events in various compliance formats.]] - rationale - gateway/security/audit_export.py
-- [[Test AuditExporter functionality.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test CEF export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test JSON-LD export format.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export integrity verification.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test export with filters.]] - rationale - gateway/tests/test_audit_export.py
-- [[Test tamper detection in exports.]] - rationale - gateway/tests/test_audit_export.py
-- [[TestAuditExporter]] - code - gateway/tests/test_audit_export.py
-- [[TextIO]] - code
-- [[escape_cef()]] - code - gateway/security/audit_export.py
+- [[.pg()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_benign_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_direct_injection_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_empty_tool_result_passes()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_lower_threshold_than_direct_scan()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_role_override_in_tool_result_blocked()]] - code - gateway/tests/test_prompt_guard.py
+- [[Explicit ignore-instructions payload embedded in a tool result.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestToolResultScan]] - code - gateway/tests/test_prompt_guard.py
+- [[Tests for indirect prompt injection detection in tool results.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Tool result scan blocks at score ≥ 0.6 vs direct scan threshold of 0.8.]] - rationale - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,16 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_AuditEvent]]
-- 6 edges to [[_COMMUNITY_asyncio_2]]
-- 3 edges to [[_COMMUNITY_AuditExportConfig]]
-- 3 edges to [[_COMMUNITY_AuditStore]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_dot-verify_export_integrity]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_jira_weekly_review.py]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
 
 ## Top bridge nodes
-- [[AuditExporter]] - degree 21, connects to 5 communities
-- [[TestAuditExporter]] - degree 13, connects to 3 communities
-- [[dot-_export_cef()]] - degree 5, connects to 1 community
-- [[dot-_export_json()]] - degree 4, connects to 1 community
-- [[dot-_export_jsonld()]] - degree 4, connects to 1 community
+- [[TestToolResultScan]] - degree 11, connects to 4 communities
+- [[.pg()_1]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_write_file_endpoint.py"
 type: "rationale"
-community: "Community 38"
+community: "test_redteam_probes.py"
 location: "L484"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/test_redteam_probespy
 ---
 
 # The remote command string must not vary with request content —         proving i
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_write_file_remote_command_is_identical_across_calls()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy

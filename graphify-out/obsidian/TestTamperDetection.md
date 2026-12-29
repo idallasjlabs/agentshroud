@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_chain.py"
 type: "code"
-community: "Community 26"
+community: ".claude/settings.json (hook + permission wiring)"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/claude/settingsjson_hook__permission_wiring
 ---
 
 # TestTamperDetection
@@ -21,4 +21,4 @@ tags:
 - [[Tamper detection at various chain positions.]] - `rationale_for` [EXTRACTED]
 - [[test_audit_chain.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring

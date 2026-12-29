@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 149"
+community: "test_agent_cve_registry.py"
 location: "L94"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/test_agent_cve_registrypy
 ---
 
 # TrustManager
 
 ## Connections
-- [[.__init__()_142]] - `method` [EXTRACTED]
+- [[.__init__()_139]] - `method` [EXTRACTED]
 - [[._apply_decay()]] - `method` [EXTRACTED]
 - [[._force_demotion()]] - `method` [EXTRACTED]
 - [[._init_db()_2]] - `method` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[._promotion_allowed()]] - `method` [EXTRACTED]
 - [[._score_to_level()]] - `method` [EXTRACTED]
 - [[._update_score()]] - `method` [EXTRACTED]
-- [[.close()_13]] - `method` [EXTRACTED]
+- [[.close()_10]] - `method` [EXTRACTED]
 - [[.get_history()]] - `method` [EXTRACTED]
 - [[.get_trust()]] - `method` [EXTRACTED]
 - [[.is_action_allowed()]] - `method` [EXTRACTED]
@@ -167,30 +167,12 @@ tags:
 - [[_make_full_pipeline()]] - `calls` [EXTRACTED]
 - [[_make_tm()]] - `calls` [EXTRACTED]
 - [[canary_pipeline()]] - `calls` [EXTRACTED]
-- [[cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[manager()_4]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
 - [[strict_manager()]] - `calls` [EXTRACTED]
-- [[test_a2a_integration.py]] - `imports` [EXTRACTED]
-- [[test_a2a_trust_scoring.py]] - `imports` [EXTRACTED]
-- [[test_canary.py]] - `imports` [EXTRACTED]
-- [[test_cross_bot_trust_ledger.py]] - `imports` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
-- [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager()]] - `calls` [EXTRACTED]
 - [[trust_manager()_2]] - `calls` [EXTRACTED]
 - [[trust_manager()_3]] - `calls` [EXTRACTED]
@@ -198,4 +180,4 @@ tags:
 - [[trust_manager()_5]] - `calls` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/test_agent_cve_registrypy

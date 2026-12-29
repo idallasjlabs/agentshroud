@@ -1,49 +1,29 @@
 ---
 type: community
-members: 36
+members: 16
 ---
 
 # AgentShroud Device Pairing Management
 
-**Members:** 36 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[1. Regular Audits]] - document - docs/setup/DEVICE_PAIRING.md
-- [[2. Principle of Least Privilege]] - document - docs/setup/DEVICE_PAIRING.md
-- [[3. Monitor Remote IPs]] - document - docs/setup/DEVICE_PAIRING.md
-- [[4. Document Your Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[5. Rotate on Compromise]] - document - docs/setup/DEVICE_PAIRING.md
-- [[AgentShroud Device Pairing Management]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Approve All Pending Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Approving Device Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Common Scenarios]] - document - docs/setup/DEVICE_PAIRING.md
-- [[File Locations_1]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Finding Pending Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[How Device Pairing Works]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Integration with AgentShroud Workflow_1]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Listing Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 1 Via CLI (Recommended)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 2 View Raw Pending File]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Method 3 Check Container Logs]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Overview_25]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem pairing required but no pending requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem Approved device still can't connect]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Problem Too many pending requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Quick Approval (Single Device)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Rejecting Pairing Requests]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Revoking Device Access]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 1 New BrowserComputer]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 2 Safari Private Window]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 3 Multiple Computers]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 4 LostStolen Device]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Scenario 5 Clear All Devices (Nuclear Option)]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Security Best Practices_8]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Security Notes_3]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Troubleshooting_39]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Verify Approval]] - document - docs/setup/DEVICE_PAIRING.md
-- [[View All Paired Devices]] - document - docs/setup/DEVICE_PAIRING.md
-- [[View Detailed Device Information]] - document - docs/setup/DEVICE_PAIRING.md
-- [[Why Device Pairing Matters]] - document - docs/setup/DEVICE_PAIRING.md
+- [[._build_ack_only_updates()]] - code - gateway/proxy/telegram_proxy.py
+- [[._forward_file_download()]] - code - gateway/proxy/telegram_proxy.py
+- [[._is_suppressed_outbound_payload()]] - code - gateway/proxy/telegram_proxy.py
+- [[._proxy_request_impl()]] - code - gateway/proxy/telegram_proxy.py
+- [[._resolve_text_field()]] - code - gateway/proxy/telegram_proxy.py
+- [[._suppress_duplicate_system_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[._username_for_bot()]] - code - gateway/proxy/telegram_proxy.py
+- [[.proxy_request()]] - code - gateway/proxy/telegram_proxy.py
+- [[Forward a Telegram file download and return a raw-binary sentinel dict.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Proxy a single Telegram API request.          For getUpdates responses scan eac]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return (field_name, text_value) for Telegram-style outbound payloads.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return minimal getUpdates payload entries containing only update_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Return the @username (without @) for the given bot_id.          Looks up ``_bot_]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Suppress repeated startupshutdown system notices in short windows.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Thin wrapper sets per-request bot identity in contextvars so local replies]] - rationale - gateway/proxy/telegram_proxy.py
+- [[True when filtered payload should be dropped instead of forwarded.]] - rationale - gateway/proxy/telegram_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,8 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
-- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
+- 13 edges to [[_COMMUNITY_scanner_integration.py]]
+- 2 edges to [[_COMMUNITY_DNSBlocklist]]
+- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 2 edges to [[_COMMUNITY_system-requirements]]
 
 ## Top bridge nodes
-- [[AgentShroud Device Pairing Management]] - degree 16, connects to 2 communities
+- [[._proxy_request_impl()]] - degree 15, connects to 3 communities
+- [[._resolve_text_field()]] - degree 7, connects to 3 communities
+- [[._build_ack_only_updates()]] - degree 4, connects to 2 communities
+- [[._username_for_bot()]] - degree 4, connects to 1 community
+- [[._suppress_duplicate_system_notice()]] - degree 4, connects to 1 community

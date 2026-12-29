@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 1962
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
 - [[Claude Code Statusline Documentation]] - document - .claude/statusline.sh
-- [[statusline.sh]] - code - .claude/statusline.sh
-- [[statusline.sh script]] - code - .claude/statusline.sh
 
 ## Live Query (requires Dataview plugin)
 

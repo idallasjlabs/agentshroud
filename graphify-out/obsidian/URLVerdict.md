@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L27"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # URLVerdict
@@ -20,7 +20,6 @@ tags:
 - [[TestPIIInURLs]] - `uses` [INFERRED]
 - [[TestSSRFDetection]] - `uses` [INFERRED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/TelegramAPIProxy

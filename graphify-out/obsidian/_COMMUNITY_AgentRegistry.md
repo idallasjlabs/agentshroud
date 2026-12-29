@@ -1,99 +1,55 @@
 ---
 type: community
-members: 86
+members: 42
 ---
 
 # AgentRegistry
 
-**Members:** 86 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[dot-__init__()_142]] - code - gateway/security/agent_isolation.py
-- [[dot-__init__()_143]] - code - gateway/security/agent_isolation.py
-- [[dot-from_dict()_8]] - code - gateway/security/agent_isolation.py
-- [[dot-generate_compose()]] - code - gateway/security/agent_isolation.py
-- [[dot-get()_2]] - code - gateway/security/agent_isolation.py
-- [[dot-list_agents()]] - code - gateway/security/agent_isolation.py
-- [[dot-register()]] - code - gateway/security/agent_isolation.py
-- [[dot-setup_method()_16]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_capabilities_not_dropped_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_compose_contains_all_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_compose_networks_are_internal()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_compose_security_opts()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_container_config_defaults()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_fully_isolated_agents_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_generate_compose()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_get_missing_returns_none()_1]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_group_agents_are_isolatable()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_group_and_collab_identities_coexist()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_list_agents()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_list_agents()_1]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_network_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_network_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_new_privileges_allowed_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_register_and_get()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_register_and_get()_1]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_register_group_agent_identity()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_register_group_agent_with_chat_type_supergroup()]] - code - gateway/tests/test_group_isolation.py
-- [[dot-test_separate_networks_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_separate_volumes_pass()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_serialization()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_serialization_roundtrip()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_shared_network_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_shared_network_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_shared_nothing_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_shared_nothing_security_issue()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_shared_volume_detected()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_shared_volume_flagged_in_full_check()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_single_agent_fully_secure()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_unregister()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_unregister_missing_returns_none()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_unregister_removes_agent()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-test_volume_isolation_ok()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_volume_isolation_violation()]] - code - gateway/tests/test_security_hardening.py
-- [[dot-test_writable_root_flagged()]] - code - gateway/tests/test_agent_isolation.py
-- [[dot-to_dict()_11]] - code - gateway/security/agent_isolation.py
-- [[dot-unregister()]] - code - gateway/security/agent_isolation.py
-- [[dot-verify_network_isolation()]] - code - gateway/security/agent_isolation.py
-- [[dot-verify_shared_nothing()]] - code - gateway/security/agent_isolation.py
-- [[dot-verify_volume_isolation()]] - code - gateway/security/agent_isolation.py
-- [[A single properly-configured agent should have zero issues.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[AgentRegistry]] - code - gateway/security/agent_isolation.py
-- [[AgentRegistry must accept group-{chat_id} agent IDs with chat_type metadata.]] - rationale - gateway/tests/test_group_isolation.py
-- [[ContainerConfig]] - code - gateway/security/agent_isolation.py
-- [[Deserialize registry from dict.]] - rationale - gateway/security/agent_isolation.py
-- [[Enum_24]] - code
-- [[Full shared-nothing verification network + volume + security settings.]] - rationale - gateway/security/agent_isolation.py
-- [[Generate Docker Compose config for all registered agents.]] - rationale - gateway/security/agent_isolation.py
-- [[Get container config for an agent.]] - rationale - gateway/security/agent_isolation.py
-- [[Helper to create a ContainerConfig with sensible defaults.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[IsolationCheck]] - code - gateway/security/agent_isolation.py
-- [[IsolationStatus]] - code - gateway/security/agent_isolation.py
-- [[IsolationVerifier]] - code - gateway/security/agent_isolation.py
-- [[List all registered agent IDs.]] - rationale - gateway/security/agent_isolation.py
-- [[Register a group-{chat_id} identity in AgentRegistry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register a supergroup-type agent identity.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Register an agent with its container configuration.]] - rationale - gateway/security/agent_isolation.py
-- [[Registry mapping agent IDs to container configurations.]] - rationale - gateway/security/agent_isolation.py
-- [[Remove an agent from the registry.]] - rationale - gateway/security/agent_isolation.py
-- [[Serialize registry to dict.]] - rationale - gateway/security/agent_isolation.py
-- [[TestAgentIsolation]] - code - gateway/tests/test_security_hardening.py
-- [[TestAgentRegistry]] - code - gateway/tests/test_agent_isolation.py
-- [[TestAgentRegistryGroupIdentity]] - code - gateway/tests/test_group_isolation.py
-- [[TestGenerateCompose]] - code - gateway/tests/test_agent_isolation.py
-- [[TestNetworkIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[TestSharedNothing]] - code - gateway/tests/test_agent_isolation.py
-- [[TestVolumeIsolation]] - code - gateway/tests/test_agent_isolation.py
-- [[Tests for gatewaysecurityagent_isolation.py — verify shared-nothing isolation.]] - rationale - gateway/tests/test_agent_isolation.py
-- [[Two group identities should each have distinct volumes.]] - rationale - gateway/tests/test_group_isolation.py
-- [[Verify container isolation properties.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own network namespace.]] - rationale - gateway/security/agent_isolation.py
-- [[Verify that each agent has its own volume (no shared filesystems).]] - rationale - gateway/security/agent_isolation.py
-- [[_make_config()]] - code - gateway/tests/test_agent_isolation.py
-- [[agent_isolation.py]] - code - gateway/security/agent_isolation.py
-- [[group-{chat_id} and collab-{uid} identities can coexist in the same registry.]] - rationale - gateway/tests/test_group_isolation.py
-- [[str_12]] - code
-- [[test_agent_isolation.py]] - code - gateway/tests/test_agent_isolation.py
+- [[._event_fan_out()]] - code - gateway/soc/websocket.py
+- [[._keepalive_loop()]] - code - gateway/soc/websocket.py
+- [[._make_handler()]] - code - gateway/tests/test_soc_websocket.py
+- [[._matches()]] - code - gateway/tests/test_soc_websocket.py
+- [[._send_event()]] - code - gateway/soc/websocket.py
+- [[.run()_10]] - code - gateway/soc/websocket.py
+- [[.test_details_excludes_reserved_keys()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_edge_gateway_event_is_forwarded()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_egress_denied()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_event_type_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_fan_out_honours_edge_subscription()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_import()_1]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_instantiate()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_invalid_dict_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_legacy_inbound_blocked()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_message_fallback_for_summary()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_multi_subscription()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_log_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_no_subscription_accepts_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_preserves_severity()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_returns_none_on_bad_input()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_security_event()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_source_key_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_subscription_filters_correctly()]] - code - gateway/tests/test_soc_websocket.py
+- [[.test_type_mapping()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unknown_severity_defaults_to_info()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[.test_unmapped_gateway_event_still_dropped()]] - code - gateway/tests/test_soc_edge.py
+- [[.test_wsevent_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[Convert an EventBus item to WSEvent, return None if conversion fails.]] - rationale - gateway/soc/websocket.py
+- [[Main connection loop.]] - rationale - gateway/soc/websocket.py
+- [[Replicate the filter logic from _event_fan_out.]] - rationale - gateway/tests/test_soc_websocket.py
+- [[SOCWebSocketHandler_2]] - code - gateway/tests/test_soc_websocket.py
+- [[Subscribe to EventBus and forward matching events to the client.]] - rationale - gateway/soc/websocket.py
+- [[Test event filtering via the subscriptions set (mirrors _event_fan_out logic).]] - rationale - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEvent]] - code - gateway/tests/test_soc_websocket.py
+- [[TestCoerceToWSEventExtra]] - code - gateway/tests/test_soc_realtime_coverage.py
+- [[TestEdgeEventOverWebSocket]] - code - gateway/tests/test_soc_edge.py
+- [[TestSOCWebSocketHandlerImport]] - code - gateway/tests/test_soc_websocket.py
+- [[TestSubscriptionFilter]] - code - gateway/tests/test_soc_websocket.py
+- [[WSEvent_1]] - code - gateway/soc/websocket.py
+- [[_coerce_to_ws_event()]] - code - gateway/soc/websocket.py
+- [[test_soc_websocket.py]] - code - gateway/tests/test_soc_websocket.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -103,17 +59,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_lifespan.py]]
-- 6 edges to [[_COMMUNITY_ContainerSnapshot]]
-- 4 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_parse_clamscan_output]]
-- 1 edge to [[_COMMUNITY_deep_security_test]]
+- 23 edges to [[_COMMUNITY_lifespan.py]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+- 2 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_TestProcScans]]
+- 1 edge to [[_COMMUNITY_._run_and_read()]]
+- 1 edge to [[_COMMUNITY_SessionManager]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY_.agentsskillsi-twSKILL]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_ToolResultSanitizer]]
 
 ## Top bridge nodes
-- [[AgentRegistry]] - degree 50, connects to 6 communities
-- [[agent_isolation.py]] - degree 11, connects to 4 communities
-- [[ContainerConfig]] - degree 22, connects to 3 communities
-- [[IsolationStatus]] - degree 11, connects to 3 communities
-- [[IsolationVerifier]] - degree 37, connects to 2 communities
+- [[TestEdgeEventOverWebSocket]] - degree 13, connects to 7 communities
+- [[.test_fan_out_honours_edge_subscription()]] - degree 4, connects to 3 communities
+- [[_coerce_to_ws_event()]] - degree 21, connects to 2 communities
+- [[WSEvent_1]] - degree 6, connects to 2 communities
+- [[.run()_10]] - degree 5, connects to 2 communities

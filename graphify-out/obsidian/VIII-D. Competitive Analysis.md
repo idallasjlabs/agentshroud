@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 1202"
+community: "Skill: Code Review (CR)"
 location: "L284"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1202
+  - community/Skill_Code_Review_CR
 ---
 
 # VIII-D. Competitive Analysis
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VIII. Evaluation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1202
+#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

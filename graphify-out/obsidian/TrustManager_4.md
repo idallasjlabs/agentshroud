@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_trust_integration.py"
 type: "code"
-community: "Community 6"
+community: "test_soc_router_coverage.py"
 location: "L54"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/test_soc_router_coveragepy
 ---
 
 # TrustManager
@@ -23,4 +23,4 @@ tags:
 - [[_make_tm()]] - `references` [EXTRACTED]
 - [[_set_state()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

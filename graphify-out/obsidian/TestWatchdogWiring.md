@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "code"
-community: "Community 349"
+community: "record_decision"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/record_decision
 ---
 
 # TestWatchdogWiring
@@ -17,4 +17,4 @@ tags:
 - [[.test_script_is_executable_in_git()_1]] - `method` [EXTRACTED]
 - [[test_wazuh_watchdog.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/record_decision

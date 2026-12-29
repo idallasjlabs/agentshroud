@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 38"
+community: "mcp_oauth_preflight.py"
 location: "L393"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/mcp_oauth_preflightpy
 ---
 
 # TestTelegramProxyClientDisconnect
@@ -19,4 +19,4 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/mcp_oauth_preflightpy

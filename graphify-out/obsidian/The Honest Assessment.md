@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "document"
-community: "Community 527"
+community: "AgentShroud Schema Documentation"
 location: "L233"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_527
+  - community/AgentShroud_Schema_Documentation
 ---
 
 # The Honest Assessment
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud Security Value Proposition]] - `contains` [EXTRACTED]
 - [[What's Worth the Effort]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_527
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Schema_Documentation

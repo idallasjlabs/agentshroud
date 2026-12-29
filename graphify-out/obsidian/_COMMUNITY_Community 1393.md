@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 917]]
+- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
 
 ## Top bridge nodes
 - [[Step 3 Configure Secrets Management]] - degree 6, connects to 1 community

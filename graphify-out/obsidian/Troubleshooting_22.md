@@ -1,22 +1,17 @@
 ---
-source_file: ".opencode/agents/i-mcpm-auth-reset.md"
+source_file: "shortcuts/README.md"
 type: "document"
-community: "Community 218"
-location: "L162"
+community: "competitive-report-*.md dated reports"
+location: "L291"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/competitive-report-md_dated_reports
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_5]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_5]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_5]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_5]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_5]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_5]] - `contains` [EXTRACTED]
+- [[iOS  macOS Shortcuts — Relay to AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_218
+#graphify/document #graphify/EXTRACTED #community/competitive-report-md_dated_reports

@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[A2A Governance (A2APolicyEngine  A2AProxy)]] - concept - CHANGELOG.md
-- [[AgentShroud Changelog]] - document - CHANGELOG.md
-- [[ESP-IDF v5.4 Toolchain Setup]] - concept - firmware/voice-terminal/SETUP.md
-- [[ESP32-S3-BOX-3 Voice Terminal]] - concept - CHANGELOG.md
-- [[Gitignored wifi_credentials.h Pattern]] - rationale - firmware/voice-terminal/SETUP.md
-- [[Hermes Bot]] - concept - CHANGELOG.md
-- [[LVGL Animated Face State Machine]] - concept - firmware/voice-terminal/SETUP.md
-- [[OTA Wireless Firmware Updates]] - concept - firmware/voice-terminal/SETUP.md
-- [[OpenClaw Bot]] - concept - CHANGELOG.md
-- [[TrustManager Progressive-Trust Ladder]] - concept - CHANGELOG.md
-- [[Voice Gateway]] - concept - CHANGELOG.md
+- [[Credential Isolation Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Enforce-by-Default Semantics (R-02, R-03)]] - rationale - docs/papers/agentshroud-ieee-paper.md
+- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[Human-in-the-Loop Approval Gating (R-08, R-09)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Outbound Information Filter (R-01)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Per-User Session Isolation (R-04, R-05)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[STPA-Sec Analysis of AgentShroud]] - rationale - docs/papers/agentshroud-ieee-paper.md
+- [[Separation of Concerns  Isolated Bot Accounts]] - rationale - docs/reference/PREREQUISITES.md
+- [[Separation of Privilege (R-06, R-07)]] - concept - docs/papers/agentshroud-ieee-paper.md
+- [[Steve Hay Blue Team Assessment]] - concept - docs/planning/RELEASE-PLAN.md
+- [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - concept - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +26,3 @@ members: 11
 TABLE source_file, type FROM #community/AgentShroud_Changelog
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Hermes Cron Jobs Reference & Recreation Guide]]
-- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers or tables)]]
-- 1 edge to [[_COMMUNITY_Currently Unmitigable Residual Class]]
-
-## Top bridge nodes
-- [[AgentShroud Changelog]] - degree 8, connects to 2 communities
-- [[ESP32-S3-BOX-3 Voice Terminal]] - degree 7, connects to 1 community
-- [[Hermes Bot]] - degree 3, connects to 1 community

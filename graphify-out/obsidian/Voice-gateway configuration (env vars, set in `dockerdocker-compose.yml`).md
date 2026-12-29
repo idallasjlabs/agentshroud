@@ -1,12 +1,12 @@
 ---
 source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "Community 551"
+community: "cls"
 location: "L91"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/cls
 ---
 
 # Voice-gateway configuration (env vars, set in `docker/docker-compose.yml`)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Start the voice gateway]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/cls

@@ -19,9 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_GroupRoleResolver]]
 
 ## Top bridge nodes
-- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - degree 4, connects to 3 communities
+- [[.test_collaborator_form_empty_text_with_caption_payload_is_normalized()]] - degree 4, connects to 1 community

@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # AgentShroud Blue Team Security Auditor
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-agentsagentssec-defense]] - document - .agents/agents/sec-defense.md
-- [[AgentShroud Blue Team Security Auditor_1]] - document - .agents/agents/sec-defense.md
-- [[Audit Procedure_1]] - document - .agents/agents/sec-defense.md
-- [[Critical Rules_18]] - document - .agents/agents/sec-defense.md
-- [[Heat Map Legend_1]] - document - .agents/agents/sec-defense.md
-- [[Infrastructure_14]] - document - .agents/agents/sec-defense.md
-- [[Loss Categories_2]] - document - .agents/agents/sec-defense.md
-- [[Methodology_1]] - document - .agents/agents/sec-defense.md
-- [[Output Format_105]] - document - .agents/agents/sec-defense.md
-- [[Phase 1 Code-Level Module Audit_1]] - document - .agents/agents/sec-defense.md
-- [[Phase 2 Heat Map Reconstruction_1]] - document - .agents/agents/sec-defense.md
-- [[Phase 3 Integration Gap Analysis_1]] - document - .agents/agents/sec-defense.md
-- [[Phase 4 Configuration Audit_1]] - document - .agents/agents/sec-defense.md
-- [[Phase 5 Steve Hay's Specific Probes_1]] - document - .agents/agents/sec-defense.md
-- [[Unsafe Control Actions (UCAs)_1]] - document - .agents/agents/sec-defense.md
+- [[Allowlist Behavior]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Audit Log]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Configuration (DNSFilterConfig)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[DNSFilter._detect_tunneling(domain)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[DNSFilter.check(domain, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[EntropyCalculator.shannon_entropy(s)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Function Details_32]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Key Classes  Functions_35]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Mode Enforce vs Monitor_4]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Purpose_42]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Related_44]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Responsibilities_37]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[dns_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[dns_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
 
 ## Live Query (requires Dataview plugin)
 

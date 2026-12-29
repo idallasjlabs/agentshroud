@@ -1,47 +1,34 @@
 ---
 type: community
-members: 34
+members: 21
 ---
 
 # AgentShroud Operations Cheat Sheet
 
-**Members:** 34 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[7-Layer Security Architecture]] - concept - SECURITY.md
-- [[AgentShroud Operations Cheat Sheet]] - document - CHEATSHEET.md
-- [[AgentShroud™ Security Policy]] - document - SECURITY.md
-- [[CHEATSHEET_8]] - document - CHEATSHEET.md
-- [[CI Security Scanning Toolchain]] - concept - SECURITY.md
-- [[Colima VM]] - document - CHEATSHEET.md
-- [[Compliance Alignment]] - document - SECURITY.md
-- [[Container Basics]] - document - CHEATSHEET.md
-- [[Daily CVE Sync + Page Update Workflow]] - document - .github/workflows/update-cve-page.yml
-- [[Emergency Response]] - document - SECURITY.md
-- [[Hermes Agent Management]] - document - CHEATSHEET.md
-- [[Hermes Control Interface (HCI)]] - concept - CHEATSHEET.md
-- [[Host IPs (extra_hosts)]] - document - CHEATSHEET.md
-- [[Key Paths]] - document - CHEATSHEET.md
-- [[Kill Switch (Emergency)]] - document - CHEATSHEET.md
-- [[Kill Switch Operations]] - concept - CHEATSHEET.md
-- [[Monitor Mode Warning]] - document - SECURITY.md
-- [[Network Diagnostics]] - document - CHEATSHEET.md
-- [[OpenClaw (Bot) Management]] - document - CHEATSHEET.md
-- [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
-- [[Reporting a Vulnerability]] - document - SECURITY.md
-- [[Response Timeline]] - document - SECURITY.md
-- [[SOC API]] - concept - CHEATSHEET.md
-- [[SOC API — Common Queries]] - document - CHEATSHEET.md
-- [[Secrets]] - document - CHEATSHEET.md
-- [[Security Scanners]] - document - CHEATSHEET.md
-- [[Security Scanning]] - document - SECURITY.md
-- [[Supported Versions]] - document - SECURITY.md
-- [[Telegram Bot Commands (Owner)]] - document - CHEATSHEET.md
-- [[Tests_4]] - document - CHEATSHEET.md
-- [[Upgrades & Rollbacks]] - document - CHEATSHEET.md
-- [[Upstream Agent CVE Tracking]] - document - SECURITY.md
-- [[Web Management UI]] - document - CHEATSHEET.md
-- [[asb Wrapper Script]] - concept - CHEATSHEET.md
+- [[.__init__()_190]] - code - gateway/tests/test_key_rotation.py
+- [[.setup_manager_with_credential()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_check_and_rotate_due_credentials()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_emergency_rotation()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_grace_period_cleanup()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_register_validator()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_rotation_with_validation_failure()]] - code - gateway/tests/test_key_rotation.py
+- [[.test_successful_rotation_workflow()]] - code - gateway/tests/test_key_rotation.py
+- [[.validate()_2]] - code - gateway/tests/test_key_rotation.py
+- [[Mock validation that can be controlled.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Mock validator for testing.]] - rationale - gateway/tests/test_key_rotation.py
+- [[MockValidator]] - code - gateway/tests/test_key_rotation.py
+- [[Set up manager with a credential that needs rotation.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test bulk rotation check and execution.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test complete successful rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test emergency rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test grace period and old credential cleanup.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test rotation workflow with validation failure and rollback.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test the complete rotation workflow.]] - rationale - gateway/tests/test_key_rotation.py
+- [[Test validator registration.]] - rationale - gateway/tests/test_key_rotation.py
+- [[TestKeyRotationWorkflow]] - code - gateway/tests/test_key_rotation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,9 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_Security Architecture_1]]
-- 1 edge to [[_COMMUNITY_AgentShroud™ Brand Guidelines]]
+- 6 edges to [[_COMMUNITY_Skill MCP AWS Profile Configuration (MCPM-AWS-P]]
+- 4 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 4 edges to [[_COMMUNITY_Pre-Deployment Checklist]]
+- 4 edges to [[_COMMUNITY_CollaboratorGreeter]]
+- 2 edges to [[_COMMUNITY_AgentShroud™ Security Policy]]
+- 1 edge to [[_COMMUNITY_3. Security Controls]]
 
 ## Top bridge nodes
-- [[AgentShroud™ Security Policy]] - degree 13, connects to 3 communities
+- [[MockValidator]] - degree 14, connects to 5 communities
+- [[TestKeyRotationWorkflow]] - degree 14, connects to 5 communities
+- [[.setup_manager_with_credential()]] - degree 6, connects to 3 communities
+- [[.test_check_and_rotate_due_credentials()]] - degree 6, connects to 3 communities
+- [[.test_register_validator()]] - degree 3, connects to 1 community

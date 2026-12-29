@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "Community 1159"
+community: "3. Brutally Honest Self-Assessment"
 location: "L658"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1159
+  - community/3_Brutally_Honest_Self-Assessment
 ---
 
 # True for a spoken READ of the current volume ("what's the volume",     "current
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_is_volume_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1159
+#graphify/rationale #graphify/EXTRACTED #community/3_Brutally_Honest_Self-Assessment

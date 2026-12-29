@@ -1,21 +1,20 @@
 ---
-source_file: ".opencode/agents/i-mcpm-aws-profile.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 175"
-location: "L248"
+community: "What Does OpenClaw Actually Need to Write?"
+location: "L142"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied_5]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)_5]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials_5]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile_5]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)_5]] - `contains` [EXTRACTED]
+- [[401 Unauthorized_1]] - `contains` [EXTRACTED]
+- [[CalendarContacts not found]] - `contains` [EXTRACTED]
+- [[Connection timeout_1]] - `contains` [EXTRACTED]
+- [[iCloud Services_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_175
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

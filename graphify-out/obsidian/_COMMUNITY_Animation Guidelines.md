@@ -1,20 +1,14 @@
 ---
 type: community
-members: 7
+members: 1
 ---
 
 # Animation Guidelines
 
-**Members:** 7 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Accessibility]] - document - branding/guidelines/brand-guidelines.md
-- [[Animation Guidelines]] - document - branding/guidelines/brand-guidelines.md
-- [[CSS Reference]] - document - branding/guidelines/brand-guidelines.md
-- [[Logo Animation Constraints]] - document - branding/guidelines/brand-guidelines.md
-- [[Motion Principles]] - document - branding/guidelines/brand-guidelines.md
-- [[Status & Feedback Animations]] - document - branding/guidelines/brand-guidelines.md
-- [[Timing & Easing]] - document - branding/guidelines/brand-guidelines.md
+- [[FR6 Timely Response to Events]] - concept - docs/compliance/iec-62443-matrix.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +16,3 @@ members: 7
 TABLE source_file, type FROM #community/Animation_Guidelines
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
-
-## Top bridge nodes
-- [[Animation Guidelines]] - degree 7, connects to 1 community

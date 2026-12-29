@@ -1,34 +1,38 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Audit Ledger (SHA-256 hash only)
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[1Password (op-proxy)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Anthropic API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Approval Queue (human gate)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Audit Ledger (SHA-256 hash only)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Cron Scheduler (8 scheduled jobs)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Execute Action (tool call  reply)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[GitHub API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[HTTP CONNECT Proxy (domain allowlist)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[LLM Inference (OpenAI  Anthropic)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[MCP Inspector]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[OpenAI API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[PII Sanitizer (Presidio  regex)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Receive message  cron trigger]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[SSH Proxy]] - concept - docs/architecture/system-architecture.md
-- [[Telegram API_1]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Telegram Input (@agentshroud_bot)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[Web UI Input (localhost18790)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[agentshroud-config volume (openclaw.json)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[iMessage Input (imsg-ssh bridge)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[ledger.db (90-day retention)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
-- [[ssh_proxy (approved hosts only)]] - image - docs/diagrams/images/diagram-03-gateway-components.svg
+- [[1. Accomplishments This Phase_3]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[2. Security Value Audit_3]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[3. Remaining Work — Prioritized by Value_3]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[4. Risks & Gaps_3]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[5. Merge Readiness Assessment]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Basic Test Infrastructure (⚠️ PARTIAL)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Conclusion_2]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Core Security Pipeline Integration (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Critical Risks (Must Address Before Merge)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Design Concerns]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Estimated Fix Time 4-6 hours]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Executive Summary_3]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Files Modified (8 files, 167 insertions, 18 deletions)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Medium Risks (Address in Next Phase)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P0 - Critical Security Gaps (BLOCK MERGE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P1 - High-Value Security Enhancements (NEXT PHASE)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[P2 - Feature Completeness (FUTURE PHASES)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Phase Review P0 - Core Pipeline Wiring]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Phase Review P0 — Core Pipeline Wiring]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[Security Configuration Hardening (✅ DELIVERED)]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[phase-review-p0-2026-02-23]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[❌ NOT READY FOR MERGE]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🔴 POTENTIAL SECURITY THEATER]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🟡 AREAS REQUIRING VALIDATION]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
+- [[🟢 GENUINE SECURITY VALUE]] - document - docs/planning/reviews/phase-review-p0-2026-02-23.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_ADR-001 Transparent Proxy Decision]]
-- 1 edge to [[_COMMUNITY_Proxy Layer]]
-- 1 edge to [[_COMMUNITY_TrustManager_1]]
-- 1 edge to [[_COMMUNITY_ADR-005 SHA-256 Hash Chain Audit Integrity]]
+- 2 edges to [[_COMMUNITY_AgentShroud Security Assessment — v0.8.0]]
 
 ## Top bridge nodes
-- [[Audit Ledger (SHA-256 hash only)]] - degree 7, connects to 3 communities
-- [[ssh_proxy (approved hosts only)]] - degree 2, connects to 1 community
+- [[Phase Review P0 - Core Pipeline Wiring]] - degree 9, connects to 1 community
+- [[Phase Review P0 — Core Pipeline Wiring]] - degree 8, connects to 1 community

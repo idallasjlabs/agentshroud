@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/facades.py"
 type: "code"
-community: "Community 102"
+community: "test_a2a_policy.py"
 location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/test_a2a_policypy
 ---
 
 # VaultError
@@ -21,4 +21,4 @@ tags:
 - [[Unexpected upstream behaviour fail closed (the pipeline denies the call).]] - `rationale_for` [EXTRACTED]
 - [[facades.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/test_a2a_policypy

@@ -1,24 +1,14 @@
 ---
 type: community
-members: 11
+members: 1
 ---
 
 # Community 1008
 
-**Members:** 11 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Daedalus — Concept Illustrator_3]] - document - .cursor/agents/daedalus.md
-- [[Input Requirements_23]] - document - .cursor/agents/daedalus.md
-- [[Output Format_31]] - document - .cursor/agents/daedalus.md
-- [[Persona_18]] - document - .cursor/agents/daedalus.md
-- [[Quality Checklist_21]] - document - .cursor/agents/daedalus.md
-- [[Role_79]] - document - .cursor/agents/daedalus.md
-- [[System Prompt_18]] - document - .cursor/agents/daedalus.md
-- [[architecture.puml (PlantUML)_2]] - document - .cursor/agents/daedalus.md
-- [[daedalus_1]] - document - .cursor/agents/daedalus.md
-- [[diagramsREADME_2]] - document - .cursor/agents/daedalus.md
-- [[flow.mmd (Mermaid)_2]] - document - .cursor/agents/daedalus.md
+- [[Secrets Setup Script (dockersecretssetup-secrets.sh)]] - concept - docs/operations/raspberry-pi.md
 
 ## Live Query (requires Dataview plugin)
 

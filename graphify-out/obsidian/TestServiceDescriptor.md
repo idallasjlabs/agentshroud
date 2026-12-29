@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_models.py"
 type: "code"
-community: "Community 7"
+community: "The 8D Investigation Process"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/The_8D_Investigation_Process
 ---
 
 # TestServiceDescriptor
@@ -16,4 +16,4 @@ tags:
 - [[.test_with_resource_usage()]] - `method` [EXTRACTED]
 - [[test_soc_models.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/The_8D_Investigation_Process

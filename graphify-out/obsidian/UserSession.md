@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 541"
+community: "migrate-cve-registry-ghsa.py"
 location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_541
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # UserSession
@@ -28,6 +28,5 @@ tags:
 - [[TestSystemPromptReanchoring]] - `uses` [INFERRED]
 - [[TestTrustLevel]] - `uses` [INFERRED]
 - [[session_manager.py]] - `contains` [EXTRACTED]
-- [[test_session_manager.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_541
+#graphify/code #graphify/INFERRED #community/migrate-cve-registry-ghsapy

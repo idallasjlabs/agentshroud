@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 67"
+community: "SessionManager"
 location: "L400"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_67
+  - community/SessionManager
 ---
 
 # TestT9Abuse
@@ -40,4 +40,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_67
+#graphify/code #graphify/INFERRED #community/SessionManager

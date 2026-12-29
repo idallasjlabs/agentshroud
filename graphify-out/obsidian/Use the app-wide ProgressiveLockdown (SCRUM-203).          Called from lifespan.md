@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "scanner_integration.py"
 location: "L632"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/scanner_integrationpy
 ---
 
 # Use the app-wide ProgressiveLockdown (SCRUM-203).          Called from lifespan
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.attach_lockdown()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/scanner_integrationpy

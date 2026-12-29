@@ -1,12 +1,12 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 316"
-location: "L37"
+community: "What Does OpenClaw Actually Need to Write?"
+location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # Update Event
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Calendar Operations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

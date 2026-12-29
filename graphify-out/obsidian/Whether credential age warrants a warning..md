@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation.py"
 type: "rationale"
-community: "Community 457"
+community: "Pre-Deployment Checklist"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_457
+  - community/Pre-Deployment_Checklist
 ---
 
 # Whether credential age warrants a warning.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.should_warn()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_457
+#graphify/rationale #graphify/EXTRACTED #community/Pre-Deployment_Checklist

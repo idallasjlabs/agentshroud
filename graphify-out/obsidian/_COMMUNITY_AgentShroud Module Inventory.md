@@ -1,23 +1,14 @@
 ---
 type: community
-members: 10
+members: 1
 ---
 
 # AgentShroud Module Inventory
 
-**Members:** 10 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[AgentShroud Module Inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[AgentShroud Module Inventory_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
-- [[Original 33 Modules (v0.6.0)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[Original 33 Modules (v0.6.0)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
-- [[Pipeline Integration Points]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[Pipeline Integration Points_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
-- [[agentshroud-blueteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[agentshroud-redteamreferencesmodule-inventory]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
-- [[v0.7.0 New Modules (Tier 2+3 + Hardening)]] - document - skills/custom/agentshroud-blueteam/references/module-inventory.md
-- [[v0.7.0 New Modules (Tier 2+3 + Hardening)_1]] - document - skills/custom/agentshroud-redteam/references/module-inventory.md
+- [[Tailscale Remote Access (Pi)]] - concept - docs/operations/raspberry-pi.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -8,7 +8,7 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[PATH_7]] - code - scripts/deploy.sh
+- [[PATH_1]] - code - scripts/deploy.sh
 - [[deploy.sh]] - code - scripts/deploy.sh
 - [[deploy.sh script]] - code - scripts/deploy.sh
 

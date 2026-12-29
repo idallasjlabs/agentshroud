@@ -1,53 +1,48 @@
 ---
 type: community
-members: 40
+members: 35
 ---
 
 # AgentShroud Access Control Matrix
 
-**Members:** 40 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[Admin (admin)]] - document - docs/security/access-control-matrix.md
-- [[Administrative Roles]] - document - docs/security/access-control-matrix.md
-- [[Agent Management]] - document - docs/security/access-control-matrix.md
-- [[Agent Operational Permissions]] - document - docs/security/access-control-matrix.md
-- [[Agent Trust Levels]] - document - docs/security/access-control-matrix.md
-- [[AgentShroud Access Control Matrix]] - document - docs/security/access-control-matrix.md
-- [[Approval Queue Management]] - document - docs/security/access-control-matrix.md
-- [[Automatic Progression Criteria]] - document - docs/security/access-control-matrix.md
-- [[Category A Safe Operations (All Levels)]] - document - docs/security/access-control-matrix.md
-- [[Category B Standard Operations (L1+)]] - document - docs/security/access-control-matrix.md
-- [[Category C Privileged Operations (L2+)]] - document - docs/security/access-control-matrix.md
-- [[Category D Administrative Operations (L3+)]] - document - docs/security/access-control-matrix.md
-- [[Category E Critical Operations (L4 + Manual Approval)]] - document - docs/security/access-control-matrix.md
-- [[Data Handling Permissions]] - document - docs/security/access-control-matrix.md
-- [[Dynamic Permission Adjustment]] - document - docs/security/access-control-matrix.md
-- [[External Service Access]] - document - docs/security/access-control-matrix.md
-- [[Level 0 → Level 1]] - document - docs/security/access-control-matrix.md
-- [[Level 1 → Level 2]] - document - docs/security/access-control-matrix.md
-- [[Level 2 → Level 3]] - document - docs/security/access-control-matrix.md
-- [[Level 3 → Level 4]] - document - docs/security/access-control-matrix.md
-- [[MCP Proxy Tool Authorization]] - document - docs/security/access-control-matrix.md
-- [[Monitoring and Audit]] - document - docs/security/access-control-matrix.md
-- [[Operator (operator)]] - document - docs/security/access-control-matrix.md
-- [[Overview_17]] - document - docs/security/access-control-matrix.md
-- [[Permission Matrix]] - document - docs/security/access-control-matrix.md
-- [[RBAC Role Definitions]] - document - docs/security/access-control-matrix.md
-- [[Recovery Timeframes]] - document - docs/security/access-control-matrix.md
-- [[Security Violation Penalties]] - document - docs/security/access-control-matrix.md
-- [[System Administration]] - document - docs/security/access-control-matrix.md
-- [[Tool Categories and Trust Requirements]] - document - docs/security/access-control-matrix.md
-- [[Tool and Capability Access]] - document - docs/security/access-control-matrix.md
-- [[Trust Degradation Rules]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 0 (agent_l0)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 1 (agent_l1)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 2 (agent_l2)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 3 (agent_l3)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level 4 (agent_l4)]] - document - docs/security/access-control-matrix.md
-- [[Trust Level Progression Rules]] - document - docs/security/access-control-matrix.md
-- [[Viewer (viewer)]] - document - docs/security/access-control-matrix.md
-- [[access-control-matrix]] - document - docs/security/access-control-matrix.md
+- [[.__init__()_76]] - code - gateway/security/config_integrity.py
+- [[._hash_file()]] - code - gateway/security/config_integrity.py
+- [[._load_baseline()]] - code - gateway/security/config_integrity.py
+- [[._save_baseline()]] - code - gateway/security/config_integrity.py
+- [[.check()_2]] - code - gateway/security/config_integrity.py
+- [[.format_alert_text()]] - code - gateway/security/config_integrity.py
+- [[.reset_baseline()]] - code - gateway/security/config_integrity.py
+- [[Accept current file hashes as the new baseline (owner-acknowledged rebuild).]] - rationale - gateway/security/config_integrity.py
+- [[Compare current file hashes against baseline.          Returns a list of change]] - rationale - gateway/security/config_integrity.py
+- [[Computes and verifies SHA256 hashes of monitored bot config files.      At gatew]] - rationale - gateway/security/config_integrity.py
+- [[ConfigIntegrityMonitor]] - code - gateway/security/config_integrity.py
+- [[Format Telegram alert text for detected config changes.]] - rationale - gateway/security/config_integrity.py
+- [[Load the last known baseline from disk. Returns empty dict if not found.]] - rationale - gateway/security/config_integrity.py
+- [[Path_12]] - code - gateway/security/config_integrity.py
+- [[Persist the current hashes as the new baseline.]] - rationale - gateway/security/config_integrity.py
+- [[Return (bot_config_dir, baseline_path) rooted in an isolated tmp dir.]] - rationale - gateway/tests/test_config_integrity_monitor.py
+- [[Return hex SHA256 of a file, or None if the file does not exist.]] - rationale - gateway/security/config_integrity.py
+- [[_write_openclaw()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[config_integrity.py]] - code - gateway/security/config_integrity.py
+- [[dirs()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_added_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_baseline_advances_only_when_clean()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_config_integrity_monitor.py]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_first_boot_establishes_baseline_without_alerts()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_format_alert_text_handles_missing_hashes()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_format_alert_text_includes_event_and_hash_prefixes()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_hash_file_is_stable_and_content_sensitive()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_hash_file_returns_none_for_missing()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_load_baseline_missing_file_returns_empty()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_load_baseline_tolerates_corrupt_json()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_modified_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_removed_file_is_detected()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_reset_baseline_accepts_current_state()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_tamper_baseline_is_not_advanced_so_alert_refires()]] - code - gateway/tests/test_config_integrity_monitor.py
+- [[test_unchanged_second_run_reports_no_changes()]] - code - gateway/tests/test_config_integrity_monitor.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,3 +50,9 @@ members: 40
 TABLE source_file, type FROM #community/AgentShroud_Access_Control_Matrix
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_MiddlewareManager]]
+
+## Top bridge nodes
+- [[ConfigIntegrityMonitor]] - degree 25, connects to 1 community

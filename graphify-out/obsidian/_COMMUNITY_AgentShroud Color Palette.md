@@ -1,34 +1,20 @@
 ---
 type: community
-members: 21
+members: 7
 ---
 
 # AgentShroud Color Palette
 
-**Members:** 21 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Accessibility_2]] - document - branding/colors/palette.md
-- [[AgentShroud Blue (Primary)]] - document - branding/colors/palette.md
-- [[AgentShroud Color Palette]] - document - branding/colors/palette.md
-- [[Applications]] - document - branding/colors/palette.md
-- [[Borders]] - document - branding/colors/palette.md
-- [[Color Combinations]] - document - branding/colors/palette.md
-- [[Dark Surface Hierarchy]] - document - branding/colors/palette.md
-- [[Dark Theme]] - document - branding/colors/palette.md
-- [[Deep Navy]] - document - branding/colors/palette.md
-- [[Ice Blue]] - document - branding/colors/palette.md
-- [[Light Mode]] - document - branding/colors/palette.md
-- [[Light Theme]] - document - branding/colors/palette.md
-- [[Neutral Colors]] - document - branding/colors/palette.md
-- [[Primary Colors]] - document - branding/colors/palette.md
-- [[Secondary Colors]] - document - branding/colors/palette.md
-- [[Semantic Colors]] - document - branding/colors/palette.md
-- [[Steel Blue]] - document - branding/colors/palette.md
-- [[Text]] - document - branding/colors/palette.md
-- [[Usage Guidelines]] - document - branding/colors/palette.md
-- [[Variations]] - document - branding/colors/palette.md
-- [[palette]] - document - branding/colors/palette.md
+- [[._create_detection_patterns()]] - code - gateway/security/output_canary.py
+- [[._create_invisible_canary()]] - code - gateway/security/output_canary.py
+- [[.generate_canary()]] - code - gateway/security/output_canary.py
+- [[Create an invisible version of the canary using various techniques.          Arg]] - rationale - gateway/security/output_canary.py
+- [[Create regex patterns to detect the canary in responses.          Args]] - rationale - gateway/security/output_canary.py
+- [[Generate and store a canary for this session.          Args             session]] - rationale - gateway/security/output_canary.py
+- [[Pattern_2]] - code - gateway/security/output_canary.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Planning Docs Index (redteam, reviews, recovery, version buckets)]]
+- 3 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[AgentShroud Color Palette]] - degree 8, connects to 1 community
+- [[.generate_canary()]] - degree 4, connects to 1 community
+- [[._create_detection_patterns()]] - degree 4, connects to 1 community
+- [[._create_invisible_canary()]] - degree 3, connects to 1 community

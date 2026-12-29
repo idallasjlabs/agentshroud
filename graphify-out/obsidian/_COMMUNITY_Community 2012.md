@@ -1,18 +1,24 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Community 2012
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 ## Members
+- [[Added_8]] - document - CHANGELOG.md
 - [[Added_13]] - document - CHANGELOG.md
+- [[Fixed_12]] - document - CHANGELOG.md
 - [[Fixed_16]] - document - CHANGELOG.md
-- [[Security_17]] - document - CHANGELOG.md
-- [[Summary_19]] - document - CHANGELOG.md
+- [[Removed]] - document - CHANGELOG.md
+- [[Security_2]] - document - CHANGELOG.md
+- [[Security_5]] - document - CHANGELOG.md
+- [[Summary_13]] - document - CHANGELOG.md
+- [[Summary_20]] - document - CHANGELOG.md
 - [[0.7.0 - 2026-02-25]] - document - CHANGELOG.md
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - document - CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 2072]]
-- 1 edge to [[_COMMUNITY_Community 532]]
-- 1 edge to [[_COMMUNITY_Community 487]]
+- 6 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 2 edges to [[_COMMUNITY_Skill Project Management (PM)]]
+- 2 edges to [[_COMMUNITY_Plan AgentShroud Security Hardening — Real Agen]]
 
 ## Top bridge nodes
-- [[0.7.0 - 2026-02-25]] - degree 9, connects to 4 communities
+- [[1.1.1 — fixguard-wiring-and-ops-hardening (2026-06-10)]] - degree 10, connects to 3 communities
+- [[0.7.0 - 2026-02-25]] - degree 9, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/security/cve-mitigation-matrix.md"
 type: "rationale"
-community: "Community 217"
+community: "Telegram & Gmail Integration Guide"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Telegram__Gmail_Integration_Guide
 ---
 
 # Under Review Is Honest, Not Mitigated
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Application CVE Domain (OpenClaw  Hermes)]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_217
+#graphify/rationale #graphify/EXTRACTED #community/Telegram__Gmail_Integration_Guide

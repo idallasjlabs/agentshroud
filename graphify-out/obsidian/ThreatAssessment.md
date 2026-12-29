@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 82"
+community: "TestNewPatternsV080"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_82
+  - community/TestNewPatternsV080
 ---
 
 # ThreatAssessment
@@ -33,6 +33,5 @@ tags:
 - [[TestSupplyChain_1]] - `uses` [INFERRED]
 - [[TestURLReputation]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_82
+#graphify/code #graphify/INFERRED #community/TestNewPatternsV080

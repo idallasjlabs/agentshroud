@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "rationale"
-community: "Community 39"
+community: "asyncio"
 location: "L1147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/asyncio
 ---
 
 # Write one BEHIND row's edits; mark it UPDATED. A row whose edit no     longer ma
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_apply_row()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_39
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # 01-architecture.md
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[01-architecture]] - document - docs/diagrams/01-architecture.md
-- [[1. C4 Level 0 — Context Diagram (Executive View)]] - document - docs/diagrams/01-architecture.md
-- [[2. C4 Level 1 — Container Diagram]] - document - docs/diagrams/01-architecture.md
-- [[3. Architecture Component Diagram — Gateway internals]] - document - docs/diagrams/01-architecture.md
-- [[AgentShroud — Architecture Diagrams]] - document - docs/diagrams/01-architecture.md
-- [[C4 Level 0 — System Context Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[C4 Level 1 — Container Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[Gateway Internals Component Diagram]] - concept - docs/diagrams/01-architecture.md
-- [[Rendered C4 Context Diagram (PNG)]] - image - docs/diagrams/images/diagram-01-c4-context.png
-- [[Rendered Gateway Components Diagram (PNG)]] - image - docs/diagrams/images/diagram-03-gateway-components.png
+- [[.test_dry_run_allowed_for_any_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_dry_run_changes_nothing_and_previews_actions()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_dry_run_targets_green_ports_not_blue()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_refuses_when_not_green_user()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_tag_fetch_uses_force()]] - code - gateway/tests/test_canary_deploy.py
+- [[.test_unknown_arg_rejected()]] - code - gateway/tests/test_canary_deploy.py
+- [[TestDryRun]] - code - gateway/tests/test_canary_deploy.py
+- [[TestGuard]] - code - gateway/tests/test_canary_deploy.py
+- [[_run()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_canary_deploy.py]] - code - gateway/tests/test_canary_deploy.py
+- [[test_help_prints_usage()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_script_exists_and_is_executable()]] - code - gateway/tests/test_canary_deploy.py
+- [[test_syntax_is_valid()]] - code - gateway/tests/test_canary_deploy.py
 
 ## Live Query (requires Dataview plugin)
 

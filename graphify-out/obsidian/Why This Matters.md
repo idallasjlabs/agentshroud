@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/skills/eightd-root-cause-analysis/references/learning-and-xml.md"
+source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Community 1141"
-location: "L97"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
+location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1141
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
-# Why This Matters:
+# Why This Matters
 
 ## Connections
-- [[XML Configuration File Parsing]] - `contains` [EXTRACTED]
+- [[AgentShroud Security Hardening Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1141
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

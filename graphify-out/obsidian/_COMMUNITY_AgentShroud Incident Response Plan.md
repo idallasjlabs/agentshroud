@@ -1,41 +1,47 @@
 ---
 type: community
-members: 28
+members: 34
 ---
 
 # AgentShroud Incident Response Plan
 
-**Members:** 28 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AgentShroud Incident Response Plan]] - document - docs/operations/incident-response.md
-- [[Audit Chain Tampering]] - document - docs/operations/incident-response.md
-- [[Configuration Drift]] - document - docs/operations/incident-response.md
-- [[Contact Information]] - document - docs/operations/incident-response.md
-- [[Container Escape Attempt]] - document - docs/operations/incident-response.md
-- [[Data Exfiltration Detected]] - document - docs/operations/incident-response.md
-- [[Emergency Contacts_2]] - document - docs/operations/incident-response.md
-- [[Escalation Chain]] - document - docs/operations/incident-response.md
-- [[Evidence Preservation]] - document - docs/operations/incident-response.md
-- [[External Contacts]] - document - docs/operations/incident-response.md
-- [[Incident Classification System]] - document - docs/operations/incident-response.md
-- [[Incident Response Team Structure]] - document - docs/operations/incident-response.md
-- [[Kill Switch Triggered]] - document - docs/operations/incident-response.md
-- [[Lessons Learned Integration]] - document - docs/operations/incident-response.md
-- [[P1 Critical Incidents]] - document - docs/operations/incident-response.md
-- [[P2 High Priority Incidents]] - document - docs/operations/incident-response.md
-- [[P3 Medium Priority Incidents]] - document - docs/operations/incident-response.md
-- [[P4 Low Priority Incidents]] - document - docs/operations/incident-response.md
-- [[PII Leak Incident]] - document - docs/operations/incident-response.md
-- [[Post-Incident Activities]] - document - docs/operations/incident-response.md
-- [[Post-Incident Review Template]] - document - docs/operations/incident-response.md
-- [[Primary Roles]] - document - docs/operations/incident-response.md
-- [[Priority Levels_1]] - document - docs/operations/incident-response.md
-- [[Prompt Injection Detected]] - document - docs/operations/incident-response.md
-- [[Severity Assessment Matrix]] - document - docs/operations/incident-response.md
-- [[Trust Level Anomaly]] - document - docs/operations/incident-response.md
-- [[Unauthorized SSH Access Attempt]] - document - docs/operations/incident-response.md
-- [[operationsincident-response]] - document - docs/operations/incident-response.md
+- [[1. Skills Installation (`.openclawskills`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[2. Conversation Memory (`.openclawMEMORY.md`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[3. Workspace Files (`workspace`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[4. npm Cache (`.npm`, `.cache`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[5. Temporary Files (`tmp`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[6. Session Configuration (`.config`, `.local`)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Answer to Your Question]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Bind Mount vs Docker Volume]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Can We Use ONLY a Shared Folder]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Configuration_1]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Current Docker Configuration]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Current Location]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[For Read-Only to Work]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Goals]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[How to Access Workspace Files]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Minimum Required Configuration]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[OPENCLAW_WRITE_REQUIREMENTS]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option 1 Docker Volume (Current Setup - Recommended)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option 2 Bind Mount (Alternative - More Accessible)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option A Docker Volume (Current)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Option B Bind Mount (Easier for You)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Recommended Configuration for Your Use Case]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Summary What the Bot Needs to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[TL;DR]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What Does OpenClaw Actually Need to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What Does the Bot NOT Need to Write]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What OpenClaw Writes During Normal Operation]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[What You Can Do]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[Your Shared Folder The Workspace]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[✅ Persistent Volumes (Data Survives Container Restart)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[✅ Temporary Filesystems (Cleared on Container Restart)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ Currently Missing (Would Break Read-Only)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ NO - Here's What Would Break]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
+- [[❌ System Directories (Read-Only in Production)]] - document - docs/architecture/OPENCLAW_WRITE_REQUIREMENTS.md
 
 ## Live Query (requires Dataview plugin)
 

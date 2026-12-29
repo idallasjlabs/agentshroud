@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_ssh_endpoints.py"
 type: "code"
-community: "Community 38"
+community: "KillSwitchMonitor"
 location: "L285"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/KillSwitchMonitor
 ---
 
 # TestSSHHistory
@@ -28,4 +28,4 @@ tags:
 - [[SSHResult]] - `uses` [INFERRED]
 - [[test_ssh_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

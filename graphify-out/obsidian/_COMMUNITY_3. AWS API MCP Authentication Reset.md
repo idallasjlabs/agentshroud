@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # 3. AWS API MCP Authentication Reset
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. GitHub MCP Authentication Reset_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[2. Atlassian MCP Authentication Reset_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[3. AWS API MCP Authentication Reset_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Reset Procedures_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[If Using SSO_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Manual Re-authentication_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option A Default AWS Profile_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Option B Named Profile_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 1 Generate New Personal Access Token_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 2 Update .env File_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 3 Verify Authentication_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Step 4 Restart Claude Code_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_14]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Verify Authentication_15]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[When Authentication Expires_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
+- [[1. Architecture Overview]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[10. Known Gaps  Open Items]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[11. Quick Reference — Switching to Local Mode]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[2. Source Files]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[3. How Provider Detection Works (`llm_proxy.py95-153`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[5. Model Switching CLI (`scriptsswitch_model.sh`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[6. Three Local Backends]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[7. Test Coverage (`gatewayteststest_llm_proxy.py`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[8. Telegram Integration]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[9. Bot Startup Flow (local mode)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[LOCAL_LLM_REVIEW]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[Local LLM Support — Implementation Review]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[Multi-model mode (`local-multi`)]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
+- [[Quick Reference — Switching to Turbo Fieldflare]] - document - docs/planning/v1.2/LOCAL_LLM_REVIEW.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]]
+- 1 edge to [[_COMMUNITY_pick_latest_stable()]]
+- 1 edge to [[_COMMUNITY_Technical Specification]]
 
 ## Top bridge nodes
-- [[Authentication Reset Procedures_7]] - degree 4, connects to 1 community
+- [[Local LLM Support — Implementation Review]] - degree 13, connects to 2 communities

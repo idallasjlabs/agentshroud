@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agent_cve_registry.py"
 type: "rationale"
-community: "Community 37"
+community: "ToolResultSanitizer"
 location: "L244"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # The first curated OpenClaw entry (Feishu media download) survives migration.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_openclaw_first_entry_is_feishu_media_download()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_37
+#graphify/rationale #graphify/EXTRACTED #community/ToolResultSanitizer

@@ -1,33 +1,15 @@
 ---
 type: community
-members: 20
+members: 2
 ---
 
 # AgentShroud Security Policy - Final Decision
 
-**Members:** 20 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1Password App]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[AgentShroud Security Policy - Final Decision]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Console (Direct Command)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Internal Use (Bot)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 1.0 No Protection]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 2.0 Context-Aware (Attempted)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[Version 3.0 Ultra-Conservative (FINAL)]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When asked for credentials via ANY chat]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[When executing console commands]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ How to Access Credentials]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[✅ Implementation Status]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎓 Response Templates]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Final Security Policy]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🎯 Success Criteria]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📊 How We Got Here]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📋 Access Methods]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[📚 Authoritative Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🔒 Security Benefits]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🚫 Removed Documentation]] - document - docs/security/SECURITY-POLICY-FINAL.md
-- [[🤖 Why Ultra-Conservative Won]] - document - docs/security/SECURITY-POLICY-FINAL.md
+- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Web access intent without explicit URL should remain restricted and not queue ap]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SECURITY_VALUE_PROPOSITION]]
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
 
 ## Top bridge nodes
-- [[AgentShroud Security Policy - Final Decision]] - degree 12, connects to 1 community
+- [[.test_collaborator_web_access_request_without_url_is_restricted_without_approval()]] - degree 7, connects to 2 communities

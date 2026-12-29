@@ -1,22 +1,38 @@
 ---
 type: community
-members: 9
+members: 25
 ---
 
 # Any
 
-**Members:** 9 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-get_global_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-get_session_stats()_1]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-sanitize_tool_params()]] - code - gateway/security/tool_chain_analyzer.py
-- [[dot-score_reversibility()]] - code - gateway/security/tool_chain_analyzer.py
-- [[Any_11]] - code
-- [[Get global analyzer statistics.]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Get statistics for a session._1]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Return a reversibility score for the given tool call (1.0 = safe, 0.1 =…]] - rationale - gateway/security/tool_chain_analyzer.py
-- [[Scan tool parameters for injection payloads and return sanitized copy.]] - rationale - gateway/security/tool_chain_analyzer.py
+- [[After Phase 3A3B]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Before Phase 3A]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Container Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Created (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Deployment Readiness]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Development Environment_1]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Disconnect Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Files ModifiedCreated]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Freeze Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Kill Switch Testing]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Manual Testing (Next Session)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Modified (4 files)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Next Steps (Not in Phase 3A3B)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[OpenClaw Bot Logs (Recent)]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A.8 Note DM Policy]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3A3B Implementation Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Phase 3B.1 Implementation Status]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Production Environment]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Remaining Work]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Security Improvements Delivered]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Security Verification Results]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Shutdown Mode]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[Testing Recommendations]] - document - docs/security/VERIFICATION_RESULTS.md
+- [[VERIFICATION_RESULTS]] - document - docs/security/VERIFICATION_RESULTS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,16 +40,3 @@ members: 9
 TABLE source_file, type FROM #community/Any
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_ToolChainAnalyzer]]
-- 2 edges to [[_COMMUNITY_tool_chain_analyzer.py]]
-- 1 edge to [[_COMMUNITY_ChainPattern]]
-- 1 edge to [[_COMMUNITY_dot-analyze_tool_call]]
-
-## Top bridge nodes
-- [[Any_11]] - degree 6, connects to 2 communities
-- [[dot-sanitize_tool_params()]] - degree 4, connects to 2 communities
-- [[dot-score_reversibility()]] - degree 4, connects to 2 communities
-- [[dot-get_global_stats()_1]] - degree 3, connects to 1 community
-- [[dot-get_session_stats()_1]] - degree 3, connects to 1 community

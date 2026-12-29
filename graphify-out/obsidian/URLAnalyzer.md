@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "Community 35"
+community: "test_e2e_proxy.py"
 location: "L99"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_35
+  - community/test_e2e_proxypy
 ---
 
 # URLAnalyzer
 
 ## Connections
-- [[.__init__()_58]] - `method` [EXTRACTED]
+- [[.__init__()_55]] - `method` [EXTRACTED]
 - [[._check_base64()]] - `method` [EXTRACTED]
 - [[._is_private_ip()]] - `method` [EXTRACTED]
 - [[._is_ssrf()]] - `method` [EXTRACTED]
@@ -34,8 +34,6 @@ tags:
 - [[WebProxyConfig_1]] - `uses` [INFERRED]
 - [[WebProxyResult]] - `uses` [INFERRED]
 - [[analyzer()]] - `calls` [EXTRACTED]
-- [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_35
+#graphify/code #graphify/INFERRED #community/test_e2e_proxypy

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 1202"
+community: "Skill: Code Review (CR)"
 location: "L231"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1202
+  - community/Skill_Code_Review_CR
 ---
 
 # VIII. Evaluation
@@ -22,4 +22,4 @@ tags:
 - [[VIII-C. Module Coverage Matrix]] - `contains` [EXTRACTED]
 - [[VIII-D. Competitive Analysis]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1202
+#graphify/document #graphify/EXTRACTED #community/Skill_Code_Review_CR

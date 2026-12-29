@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/system-architecture.md"
 type: "document"
-community: "Community 909"
+community: "AgentShroud v1.0.0 Fortress Release Announcement"
 location: "L168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_909
+  - community/AgentShroud_v100_Fortress_Release_Announcement
 ---
 
 # Two-Network Docker Architecture
@@ -15,4 +15,4 @@ tags:
 - [[AgentShroud System Architecture Document (SAD)]] - `contains` [EXTRACTED]
 - [[Network Isolation Benefits]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_909
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v100_Fortress_Release_Announcement

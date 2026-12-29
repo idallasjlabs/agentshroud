@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/web_config.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # WebProxyConfig
 
 ## Connections
-- [[.__init__()_41]] - `calls` [EXTRACTED]
+- [[.__init__()_38]] - `calls` [EXTRACTED]
 - [[.allowlist_config()]] - `calls` [EXTRACTED]
 - [[.get_domain_settings()]] - `method` [EXTRACTED]
 - [[.is_domain_allowed()]] - `method` [EXTRACTED]
@@ -74,7 +74,6 @@ tags:
 - [[_TimeoutReader]] - `uses` [INFERRED]
 - [[_allowlist_proxy()]] - `calls` [EXTRACTED]
 - [[config()_4]] - `calls` [EXTRACTED]
-- [[http_proxy.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[passthrough_proxy()_1]] - `calls` [EXTRACTED]
@@ -85,13 +84,8 @@ tags:
 - [[test_connect_unknown_domain_can_be_allowed_by_interactive_egress()]] - `calls` [EXTRACTED]
 - [[test_hc_ping_allowed()]] - `calls` [EXTRACTED]
 - [[test_hc_ping_subdomain_not_blocked()]] - `calls` [EXTRACTED]
-- [[test_heartbeat_egress.py]] - `imports` [EXTRACTED]
-- [[test_http_proxy.py]] - `imports` [EXTRACTED]
-- [[test_http_proxy_coverage.py]] - `imports` [EXTRACTED]
 - [[test_proxy_created_with_custom_web_proxy()]] - `calls` [EXTRACTED]
 - [[test_telegram_api_blocked_in_connect_proxy()]] - `calls` [EXTRACTED]
-- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 - [[web_config.py]] - `contains` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/EgressPolicy

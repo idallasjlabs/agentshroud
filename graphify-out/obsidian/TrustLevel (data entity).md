@@ -1,11 +1,11 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "concept"
-community: "Community 731"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_731
+  - community/SessionContext
 ---
 
 # TrustLevel (data entity)
@@ -15,4 +15,4 @@ tags:
 - [[ApprovalRequest (data entity)]] - `conceptually_related_to` [INFERRED]
 - [[RateLimitBucket (data entity)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_731
+#graphify/concept #graphify/EXTRACTED #community/SessionContext

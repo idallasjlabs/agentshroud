@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_result_sanitizer_enhanced.py"
 type: "code"
-community: "Community 85"
+community: "Canvas Skill"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Canvas_Skill
 ---
 
 # ToolResultSanitizer
 
 ## Connections
-- [[.__init__()_141]] - `method` [EXTRACTED]
+- [[.__init__()_138]] - `method` [EXTRACTED]
 - [[._domain_matches_pattern()]] - `method` [EXTRACTED]
 - [[._extract_code_blocks()]] - `method` [EXTRACTED]
 - [[._is_domain_allowed()]] - `method` [EXTRACTED]
@@ -39,9 +39,7 @@ tags:
 - [[TestToolResultSanitizer_1]] - `uses` [INFERRED]
 - [[TestToolResultSanitizerConfig]] - `uses` [INFERRED]
 - [[ToolTier]] - `uses` [INFERRED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[sanitize_tool_result()]] - `calls` [EXTRACTED]
-- [[test_tool_result_sanitizer_enhanced.py]] - `imports` [EXTRACTED]
 - [[tool_result_sanitizer_enhanced.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Canvas_Skill

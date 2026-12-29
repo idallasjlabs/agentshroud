@@ -1,40 +1,27 @@
 ---
 type: community
-members: 27
+members: 14
 ---
 
 # AgentShroud User Guide
 
-**Members:** 27 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[1. Find the Bot]] - document - docs/user-guide.md
-- [[2. Verify You're Authorized]] - document - docs/user-guide.md
-- [[3. Start Chatting]] - document - docs/user-guide.md
-- [[AgentShroud User Guide]] - document - docs/user-guide.md
-- [[Commands_2]] - document - docs/user-guide.md
-- [[Dashboard Overview]] - document - docs/user-guide.md
-- [[FAQ_1]] - document - docs/user-guide.md
-- [[Getting Started_1]] - document - docs/user-guide.md
-- [[Interacting via Telegram]] - document - docs/user-guide.md
-- [[Need Help]] - document - docs/user-guide.md
-- [[Q Can I request the AI to do something on the server]] - document - docs/user-guide.md
-- [[Q Can I use the bot in group chats]] - document - docs/user-guide.md
-- [[Q Can the AI see my personal information]] - document - docs/user-guide.md
-- [[Q How do I know my data is being protected]] - document - docs/user-guide.md
-- [[Q The bot isn't responding. What do I do]] - document - docs/user-guide.md
-- [[Q What happens if I accidentally send a password]] - document - docs/user-guide.md
-- [[Q What's the kill switch]] - document - docs/user-guide.md
-- [[Reading the Audit Trail]] - document - docs/user-guide.md
-- [[Regular Messages]] - document - docs/user-guide.md
-- [[SSH Access]] - document - docs/user-guide.md
-- [[Tips]] - document - docs/user-guide.md
-- [[Understanding Approval Requests]] - document - docs/user-guide.md
-- [[What Requires Approval]] - document - docs/user-guide.md
-- [[What You'll See]] - document - docs/user-guide.md
-- [[What is AgentShroud_3]] - document - docs/user-guide.md
-- [[Why Approvals Exist]] - document - docs/user-guide.md
-- [[user-guide]] - document - docs/user-guide.md
+- [[.test_baseline_three_when_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_defined_when_all_passing_no_report_on_disk()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_defined_when_oscap_binary_present()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_five_when_openscap_clean()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_four_when_openscap_running_with_failures()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_managed_when_has_failures()]] - code - gateway/tests/test_scanner_integration.py
+- [[.test_zero_when_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[Score domain 10 Compliance Auditing (0-5).      0=not run, 2=has failures, 3=ze]] - rationale - gateway/security/scanner_integration.py
+- [[Score domain 4 Container Hardening (0-5).      Baseline of 3 because docker-com]] - rationale - gateway/security/scanner_integration.py
+- [[TestScoreComplianceAuditing]] - code - gateway/tests/test_scanner_integration.py
+- [[TestScoreContainerHardening]] - code - gateway/tests/test_scanner_integration.py
+- [[_openscap_not_run()]] - code - gateway/tests/test_scanner_integration.py
+- [[_score_compliance_auditing()]] - code - gateway/security/scanner_integration.py
+- [[_score_container_hardening()]] - code - gateway/security/scanner_integration.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,7 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_README]]
+- 8 edges to [[_COMMUNITY_ADR-006 Multi-Runtime Container Support]]
+- 3 edges to [[_COMMUNITY_TestOpProxyEndpoint]]
+- 3 edges to [[_COMMUNITY_app_main.c]]
+- 3 edges to [[_COMMUNITY_Community 2069]]
 
 ## Top bridge nodes
-- [[user-guide]] - degree 2, connects to 1 community
+- [[_score_compliance_auditing()]] - degree 9, connects to 3 communities
+- [[_score_container_hardening()]] - degree 7, connects to 3 communities
+- [[_openscap_not_run()]] - degree 7, connects to 3 communities
+- [[TestScoreComplianceAuditing]] - degree 5, connects to 1 community
+- [[TestScoreContainerHardening]] - degree 4, connects to 1 community

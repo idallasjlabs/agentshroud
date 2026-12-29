@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "code"
-community: "Community 86"
+community: "export-bot-conversations.py"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/export-bot-conversationspy
 ---
 
 # TestVersionPinIO
@@ -22,4 +22,4 @@ tags:
 - [[Reading and rewriting dockerversions.env.]] - `rationale_for` [EXTRACTED]
 - [[test_auto_remediate_cves.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

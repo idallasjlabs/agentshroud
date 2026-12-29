@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "rationale"
-community: "Community 45"
+community: "AgentShroud™ README"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/AgentShroud_README
 ---
 
 # True only for a terminal ALLOW. REQUIRE_APPROVAL is not allowed on         its o
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.allowed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_45
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_README

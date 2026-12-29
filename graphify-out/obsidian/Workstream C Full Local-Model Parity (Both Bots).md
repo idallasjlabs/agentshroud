@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "concept"
-community: "Community 826"
+community: "Mnemosyne — Retention Engineer"
 location: "Workstream C"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_826
+  - community/Mnemosyne__Retention_Engineer
 ---
 
 # Workstream C: Full Local-Model Parity (Both Bots)
@@ -19,4 +19,4 @@ tags:
 - [[Surface to extend]] - `contains` [EXTRACTED]
 - [[Tests to add]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_826
+#graphify/concept #graphify/EXTRACTED #community/Mnemosyne__Retention_Engineer

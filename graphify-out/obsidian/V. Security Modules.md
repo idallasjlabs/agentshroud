@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 1435"
+community: "blucli/SKILL.md"
 location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1435
+  - community/blucli/SKILLmd
 ---
 
 # V. Security Modules
@@ -21,4 +21,4 @@ tags:
 - [[V-E. DNS-Layer Enforcement]] - `contains` [EXTRACTED]
 - [[V-F. Tamper-Evident Audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1435
+#graphify/document #graphify/EXTRACTED #community/blucli/SKILLmd

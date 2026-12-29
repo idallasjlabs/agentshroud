@@ -22,7 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 794]]
+- 1 edge to [[_COMMUNITY_mcp_config.py]]
 
 ## Top bridge nodes
 - [[TestScoreRuntimeProtection_1]] - degree 5, connects to 1 community

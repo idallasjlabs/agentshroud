@@ -22,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 310]]
+- 3 edges to [[_COMMUNITY_SCLClient]]
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
 
 ## Top bridge nodes
 - [[TestOpenscapSummary]] - degree 5, connects to 1 community

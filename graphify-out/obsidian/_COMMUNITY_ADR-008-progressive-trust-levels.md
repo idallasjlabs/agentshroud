@@ -1,25 +1,15 @@
 ---
 type: community
-members: 12
+members: 2
 ---
 
 # ADR-008-progressive-trust-levels.md
 
-**Members:** 12 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ADR-008-progressive-trust-levels]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[ADR-008 Progressive Trust Levels for Agents]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Consequences]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Context]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Decision_1]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Mitigation]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Negative Consequences]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Positive Consequences]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Progressive Controls]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Status]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Trust Calculation]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
-- [[Trust Levels (0-4)]] - document - docs/architecture/adr/ADR-008-progressive-trust-levels.md
+- [[check-soak-status.sh]] - code - scripts/check-soak-status.sh
+- [[check-soak-status.sh script]] - code - scripts/check-soak-status.sh
 
 ## Live Query (requires Dataview plugin)
 

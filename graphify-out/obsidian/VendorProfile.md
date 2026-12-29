@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "TestProcScans"
 location: "L185"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # VendorProfile
@@ -26,4 +26,4 @@ tags:
 - [[TokenService]] - `uses` [INFERRED]
 - [[VendorProfile_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/TestProcScans

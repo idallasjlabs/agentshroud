@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 1251"
+community: "Athena — Knowledge Distiller"
 location: "L7993"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1251
+  - community/Athena__Knowledge_Distiller
 ---
 
 # Unknown users must always receive either a pending notice or a rate-limit notice
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unknown_user_always_gets_pending_or_rate_limit_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1251
+#graphify/rationale #graphify/EXTRACTED #community/Athena__Knowledge_Distiller

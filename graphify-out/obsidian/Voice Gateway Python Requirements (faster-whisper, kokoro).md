@@ -1,11 +1,11 @@
 ---
 source_file: "voice_gateway/requirements.txt"
 type: "code"
-community: "Community 1623"
+community: "deploy-gateway.sh"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1623
+  - community/deploy-gatewaysh
 ---
 
 # Voice Gateway Python Requirements (faster-whisper, kokoro)
@@ -14,4 +14,4 @@ tags:
 - [[Kokoro TTS Engine]] - `references` [EXTRACTED]
 - [[faster-whisper STT Engine (Local, CPU-friendly)]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1623
+#graphify/code #graphify/EXTRACTED #community/deploy-gatewaysh

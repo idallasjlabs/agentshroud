@@ -1,39 +1,43 @@
 ---
 type: community
-members: 26
+members: 30
 ---
 
 # AgentShroud Prerequisites
 
-**Members:** 26 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Accounts]] - document - docs/reference/PREREQUISITES.md
-- [[Additional Tools in Containers]] - document - docs/reference/PREREQUISITES.md
-- [[AgentShroud Prerequisites]] - document - docs/reference/PREREQUISITES.md
-- [[Annually]] - document - docs/reference/PREREQUISITES.md
-- [[Base Images]] - document - docs/reference/PREREQUISITES.md
-- [[Common Issues_2]] - document - docs/reference/PREREQUISITES.md
-- [[Configuration_20]] - document - docs/reference/PREREQUISITES.md
-- [[Monthly]] - document - docs/reference/PREREQUISITES.md
-- [[Network Security]] - document - docs/reference/PREREQUISITES.md
-- [[Overview_29]] - document - docs/reference/PREREQUISITES.md
-- [[Quarterly]] - document - docs/reference/PREREQUISITES.md
-- [[Secrets Management_1]] - document - docs/reference/PREREQUISITES.md
-- [[Software]] - document - docs/reference/PREREQUISITES.md
-- [[Verification_12]] - document - docs/reference/PREREQUISITES.md
-- [[✅ Setup Checklist_1]] - document - docs/reference/PREREQUISITES.md
-- [[✅ Your Current Setup Status]] - document - docs/reference/PREREQUISITES.md
-- [[🆘 Troubleshooting_1]] - document - docs/reference/PREREQUISITES.md
-- [[🎯 Philosophy Separation of Concerns]] - document - docs/reference/PREREQUISITES.md
-- [[🎯 You're Not Missing Anything!]] - document - docs/reference/PREREQUISITES.md
-- [[📊 Cost Breakdown]] - document - docs/reference/PREREQUISITES.md
-- [[📚 Additional Resources]] - document - docs/reference/PREREQUISITES.md
-- [[📦 Docker Images & Dependencies]] - document - docs/reference/PREREQUISITES.md
-- [[🔄 Maintenance Requirements]] - document - docs/reference/PREREQUISITES.md
-- [[🔐 Security Requirements]] - document - docs/reference/PREREQUISITES.md
-- [[🗂️ File Structure]] - document - docs/reference/PREREQUISITES.md
-- [[🚀 Quick Start Command]] - document - docs/reference/PREREQUISITES.md
+- [[1. SOC Command Center (Web UI)]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[2. Telegram Command Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[3. Collaborator Experience Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[4. Shared Memory Testing]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[5. Log Monitoring]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[6. Security Scan]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[7. Pre-Merge Checklist]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[API Endpoints — Direct Verification]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Access and Login]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[AgentShroud v0.9.0 — Human Interface Testing Guide]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Dashboard Tabs to Verify]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Delegation_1]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Egress Firewall]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Egress Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Group Management]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Groups Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Prerequisites — Start the Stack]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Role and Collaborator Management]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Scanners Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Scorecard Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Security Immunity]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Security Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Status Commands]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Team Configuration Reference]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test Delegation privilege enforcement]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test full_access mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test local_only mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Test project_scoped mode]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[Users Tab]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
+- [[v0.9.0-testing-guide]] - document - docs/planning/v0.9/v0.9.0-testing-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,11 +45,3 @@ members: 26
 TABLE source_file, type FROM #community/AgentShroud_Prerequisites
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Required Software]]
-- 1 edge to [[_COMMUNITY_📱 Required Accounts & Services]]
-- 1 edge to [[_COMMUNITY_STPA-Sec Analysis of AgentShroud]]
-
-## Top bridge nodes
-- [[AgentShroud Prerequisites]] - degree 16, connects to 3 communities

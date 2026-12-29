@@ -1,32 +1,23 @@
 ---
 type: community
-members: 19
+members: 10
 ---
 
 # 02-infrastructure.md
 
-**Members:** 19 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[02-infrastructure]] - document - docs/diagrams/02-infrastructure.md
-- [[07-team-planning]] - document - docs/diagrams/07-team-planning.md
-- [[21. Agile Team Diagram — Structure & Roles]] - document - docs/diagrams/07-team-planning.md
-- [[22. Dependency Graph — Component Dependencies]] - document - docs/diagrams/07-team-planning.md
-- [[23. Roadmap  Timeline — Development Phases]] - document - docs/diagrams/07-team-planning.md
-- [[4. Infrastructure Diagram — Hosting & Servers]] - document - docs/diagrams/02-infrastructure.md
-- [[5. Network Topology Diagram]] - document - docs/diagrams/02-infrastructure.md
-- [[6. Deployment Diagram — What Runs Where]] - document - docs/diagrams/02-infrastructure.md
-- [[AgentShroud — Infrastructure & Network Diagrams]] - document - docs/diagrams/02-infrastructure.md
-- [[AgentShroud — Team, Planning & Dependency Diagrams]] - document - docs/diagrams/07-team-planning.md
-- [[Agile Team Diagram — Structure & Roles]] - concept - docs/diagrams/07-team-planning.md
-- [[Dependency Graph — Component Deployment Order]] - concept - docs/diagrams/07-team-planning.md
-- [[Deployment Diagram — What Runs Where]] - concept - docs/diagrams/02-infrastructure.md
-- [[Infrastructure Diagram — Hosting & Servers]] - concept - docs/diagrams/02-infrastructure.md
-- [[Network Topology Diagram]] - concept - docs/diagrams/02-infrastructure.md
-- [[Rendered CICD Deployment Diagram (PNG)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.png
-- [[Rendered Infrastructure Hosting Diagram (PNG)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.png
-- [[Rendered Network Topology Diagram (PNG)]] - image - docs/diagrams/images/diagram-05-network-topology.png
-- [[Roadmap  Timeline — Development Phases]] - concept - docs/diagrams/07-team-planning.md
+- [[.test_hash_changes_when_content_changes()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_hash_is_sha256_of_content()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_planned_action_is_immutable()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_serialise_roundtrip()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[One unit of work in a deploy plan (canonical entry - per-bot path).      ``acti]] - rationale - gateway/skills/manifest.py
+- [[PlannedAction]] - code - gateway/skills/manifest.py
+- [[TestDeployDryRun]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestManifestEntry]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[_sha256()_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[test_skills_manifest_sync.py]] - code - gateway/tests/test_skills_manifest_sync.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
+- 15 edges to [[_COMMUNITY_test_llm_proxy.py]]
+- 8 edges to [[_COMMUNITY_GatewayEmailService]]
+- 5 edges to [[_COMMUNITY_apple_engine.py]]
 
 ## Top bridge nodes
-- [[Roadmap  Timeline — Development Phases]] - degree 2, connects to 1 community
+- [[PlannedAction]] - degree 14, connects to 3 communities
+- [[test_skills_manifest_sync.py]] - degree 9, connects to 3 communities
+- [[TestDeployDryRun]] - degree 8, connects to 3 communities
+- [[TestManifestEntry]] - degree 7, connects to 2 communities
+- [[_sha256()_1]] - degree 4, connects to 1 community

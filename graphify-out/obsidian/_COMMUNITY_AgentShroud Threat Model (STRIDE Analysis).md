@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # AgentShroud Threat Model (STRIDE Analysis)
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AgentShroud Threat Model (STRIDE Analysis)]] - document - docs/security/threat-model.md
-- [[Assets Under Protection]] - document - docs/security/threat-model.md
-- [[Executive Summary_2]] - document - docs/security/threat-model.md
-- [[Mitigation Coverage Matrix]] - document - docs/security/threat-model.md
-- [[System Components in Scope]] - document - docs/security/threat-model.md
-- [[Threat Feeds]] - document - docs/security/threat-model.md
-- [[Threat Intelligence Integration]] - document - docs/security/threat-model.md
-- [[Threat Modeling Scope]] - document - docs/security/threat-model.md
-- [[Threat Scoring Matrix]] - document - docs/security/threat-model.md
-- [[threat-model]] - document - docs/security/threat-model.md
+- [[.constructor()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[.createConnection()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[ConnectProxyAgent]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[NO_PROXY_HOSTS]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[PatchedWebSocket]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[http]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[https]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[net]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[proxyCreateConnection()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[setup-https-proxy.js]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[shouldBypass()]] - code - docker/config/openclaw/setup-https-proxy.js
+- [[tls]] - code - docker/config/openclaw/setup-https-proxy.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +27,3 @@ members: 10
 TABLE source_file, type FROM #community/AgentShroud_Threat_Model_STRIDE_Analysis
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_A2A (Agent-to-Agent) Protocol Threat Analysis]]
-- 1 edge to [[_COMMUNITY_STRIDE Threat Analysis]]
-
-## Top bridge nodes
-- [[AgentShroud Threat Model (STRIDE Analysis)]] - degree 7, connects to 2 communities

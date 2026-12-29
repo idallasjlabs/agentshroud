@@ -1,12 +1,12 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "Community 911"
+community: "Dockerfile — Gateway"
 location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/Dockerfile__Gateway
 ---
 
 # Usage Guidelines
@@ -16,4 +16,4 @@ tags:
 - [[Do's]] - `contains` [EXTRACTED]
 - [[Don'ts]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

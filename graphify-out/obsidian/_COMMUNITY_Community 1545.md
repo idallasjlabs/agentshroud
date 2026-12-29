@@ -22,10 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 180]]
-- 2 edges to [[_COMMUNITY_Community 790]]
-- 1 edge to [[_COMMUNITY_Community 1148]]
-- 1 edge to [[_COMMUNITY_Community 1025]]
+- 5 edges to [[_COMMUNITY_gateway.security.daily_cve_report]]
+- 2 edges to [[_COMMUNITY_Steps]]
+- 1 edge to [[_COMMUNITY_gh-issuesSKILL]]
+- 1 edge to [[_COMMUNITY_pytest.ini]]
 
 ## Top bridge nodes
 - [[_loadScanners()]] - degree 6, connects to 3 communities

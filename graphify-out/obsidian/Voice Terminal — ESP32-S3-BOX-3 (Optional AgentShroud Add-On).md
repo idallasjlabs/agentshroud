@@ -1,25 +1,25 @@
 ---
 source_file: "docs/integrations/voice-terminal-esp32-s3.md"
 type: "document"
-community: "Community 551"
+community: "cls"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_551
+  - community/cls
 ---
 
 # Voice Terminal — ESP32-S3-BOX-3 (Optional AgentShroud Add-On)
 
 ## Connections
 - [[Architecture_5]] - `contains` [EXTRACTED]
-- [[Installation_1]] - `contains` [EXTRACTED]
+- [[Installation]] - `contains` [EXTRACTED]
 - [[Prerequisites_2]] - `contains` [EXTRACTED]
 - [[Security notes]] - `contains` [EXTRACTED]
 - [[Success pattern — `docker logs agentshroud-voice-gateway`]] - `contains` [EXTRACTED]
-- [[Troubleshooting_38]] - `contains` [EXTRACTED]
+- [[Troubleshooting_5]] - `contains` [EXTRACTED]
 - [[Updating the firmware (OTA — the normal deploy path)]] - `contains` [EXTRACTED]
-- [[Usage_137]] - `contains` [EXTRACTED]
+- [[Usage_1]] - `contains` [EXTRACTED]
 - [[voice-terminal-esp32-s3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_551
+#graphify/document #graphify/EXTRACTED #community/cls

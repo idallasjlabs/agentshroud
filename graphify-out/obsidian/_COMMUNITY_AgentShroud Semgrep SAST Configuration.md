@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # AgentShroud Semgrep SAST Configuration
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AgentShroud Semgrep SAST Configuration]] - document - .semgrep.yml
-- [[Checklist]] - document - .github/PULL_REQUEST_TEMPLATE.md
-- [[IEC 62443 Reference]] - document - .github/PULL_REQUEST_TEMPLATE.md
-- [[PULL_REQUEST_TEMPLATE]] - document - .github/PULL_REQUEST_TEMPLATE.md
-- [[Rule agentshroud-assert-security-check]] - concept - .semgrep.yml
-- [[Rule agentshroud-hardcoded-password]] - concept - .semgrep.yml
-- [[Rule agentshroud-log-sensitive-key]] - concept - .semgrep.yml
-- [[Rule agentshroud-path-traversal-open]] - concept - .semgrep.yml
-- [[Rule agentshroud-pickle-load]] - concept - .semgrep.yml
-- [[Rule agentshroud-sql-injection]] - concept - .semgrep.yml
-- [[Rule agentshroud-ssrf-httpx]] - concept - .semgrep.yml
-- [[Rule agentshroud-ssrf-requests]] - concept - .semgrep.yml
-- [[Rule agentshroud-subprocess-shell-true]] - concept - .semgrep.yml
-- [[Rule agentshroud-subprocess-unvalidated-input]] - concept - .semgrep.yml
-- [[Summary_35]] - document - .github/PULL_REQUEST_TEMPLATE.md
-- [[Type of Change]] - document - .github/PULL_REQUEST_TEMPLATE.md
+- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[AgentShroud Phase Review — 2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Critical]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Design Decisions to Reconsider]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[High]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Medium]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[Summary_31]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[featureterminal-control-center (1 commit)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[featureweb-control-center (2 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p0pipeline-wiring (4 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p1middleware-modules (3 commits, builds on p0)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p2network-modules (3 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[p3infra-modules (0 commits)]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[phase-review-2026-02-23]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[⚠️ Partial Value  Needs Hardening]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[✅ Genuine Security Value]] - document - docs/planning/reviews/phase-review-2026-02-23.md
+- [[🚫 Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-23.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +35,3 @@ members: 16
 TABLE source_file, type FROM #community/AgentShroud_Semgrep_SAST_Configuration
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Incident → Test Backfill Rule (R3 extension) every postmortem must add a regression test in the same PR as the fix, not deferred]]
-- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
-
-## Top bridge nodes
-- [[AgentShroud Semgrep SAST Configuration]] - degree 12, connects to 1 community
-- [[PULL_REQUEST_TEMPLATE]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_proxy.py.md"
 type: "document"
-community: "Community 905"
+community: "TestPatternDetection"
 location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_905
+  - community/TestPatternDetection
 ---
 
 # WebProxy.check_request(url, method, headers)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_18]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_905
+#graphify/document #graphify/EXTRACTED #community/TestPatternDetection

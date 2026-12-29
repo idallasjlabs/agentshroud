@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docs_accuracy.py"
 type: "rationale"
-community: "Community 92"
+community: "AsyncMock"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/AsyncMock
 ---
 
 # This representative sample of modules mentioned in README should exist as code.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_security_modules_listed()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_92
+#graphify/rationale #graphify/EXTRACTED #community/AsyncMock

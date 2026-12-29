@@ -1,19 +1,19 @@
 ---
 source_file: "docs/planning/redteam/02-human-in-the-loop.md"
 type: "document"
-community: "Community 816"
+community: "First Time Setup"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_816
+  - community/First_Time_Setup
 ---
 
 # Wire the Approval Queue to enforce mode for high-risk tool calls
 
 ## Connections
 - [[02-human-in-the-loop]] - `contains` [EXTRACTED]
-- [[Constraints_10]] - `contains` [EXTRACTED]
+- [[Constraints_2]] - `contains` [EXTRACTED]
 - [[Evidence_2]] - `contains` [EXTRACTED]
 - [[Problem_5]] - `contains` [EXTRACTED]
 - [[Remediation_3]] - `contains` [EXTRACTED]
@@ -21,4 +21,4 @@ tags:
 - [[Severity_5]] - `contains` [EXTRACTED]
 - [[Verification_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_816
+#graphify/document #graphify/EXTRACTED #community/First_Time_Setup

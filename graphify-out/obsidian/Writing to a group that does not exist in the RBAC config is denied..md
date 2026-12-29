@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "rationale"
-community: "Community 11"
+community: "DifferentialPIIDetector"
 location: "L140"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/DifferentialPIIDetector
 ---
 
 # Writing to a group that does not exist in the RBAC config is denied.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_unknown_group_write_is_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_11
+#graphify/rationale #graphify/EXTRACTED #community/DifferentialPIIDetector

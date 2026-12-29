@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "iCloud Services"
 location: "L1918"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # TestUpstreamCveCheckSchedulerRetry
@@ -16,4 +16,4 @@ tags:
 - [[.test_zero_new_cves_marks_checked_immediately()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

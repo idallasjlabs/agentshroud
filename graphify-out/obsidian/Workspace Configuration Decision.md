@@ -1,18 +1,18 @@
 ---
 source_file: "docs/architecture/WORKSPACE_DECISION.md"
 type: "document"
-community: "Community 169"
+community: "DockerEngine"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/DockerEngine
 ---
 
 # Workspace Configuration Decision
 
 ## Connections
-- [[Configuration_10]] - `contains` [EXTRACTED]
+- [[Configuration_2]] - `contains` [EXTRACTED]
 - [[Decision Summary]] - `contains` [EXTRACTED]
 - [[Files Created]] - `contains` [EXTRACTED]
 - [[Helper Script]] - `contains` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[WORKSPACE_DECISION]] - `contains` [EXTRACTED]
 - [[Why This Matters for Read-Only Filesystem]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_169
+#graphify/document #graphify/EXTRACTED #community/DockerEngine

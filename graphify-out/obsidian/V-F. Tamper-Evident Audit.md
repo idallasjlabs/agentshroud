@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 1435"
+community: "blucli/SKILL.md"
 location: "L147"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1435
+  - community/blucli/SKILLmd
 ---
 
 # V-F. Tamper-Evident Audit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[V. Security Modules]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1435
+#graphify/document #graphify/EXTRACTED #community/blucli/SKILLmd

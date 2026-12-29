@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1632"
+community: "set-model.sh"
 location: "L987"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1632
+  - community/set-modelsh
 ---
 
 # [Unreleased] — feat/http-connect-proxy + feat/credential-isolation
@@ -20,11 +20,11 @@ tags:
 - [[Changelog — AgentShroud™]] - `contains` [EXTRACTED]
 - [[Fixed]] - `contains` [EXTRACTED]
 - [[Fixed_15]] - `contains` [EXTRACTED]
-- [[Security_12]] - `contains` [EXTRACTED]
-- [[Security_16]] - `contains` [EXTRACTED]
-- [[Summary_1]] - `contains` [EXTRACTED]
-- [[Summary_18]] - `contains` [EXTRACTED]
+- [[Security]] - `contains` [EXTRACTED]
+- [[Security_4]] - `contains` [EXTRACTED]
+- [[Summary_2]] - `contains` [EXTRACTED]
+- [[Summary_19]] - `contains` [EXTRACTED]
 - [[Tests]] - `contains` [EXTRACTED]
 - [[Tests_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1632
+#graphify/document #graphify/EXTRACTED #community/set-modelsh

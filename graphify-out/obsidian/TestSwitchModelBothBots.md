@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "code"
-community: "Community 117"
+community: "falco_monitor.py"
 location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/falco_monitorpy
 ---
 
 # TestSwitchModelBothBots
@@ -20,4 +20,4 @@ tags:
 - [[switch_model.sh must write model config for both OpenClaw and Hermes.]] - `rationale_for` [EXTRACTED]
 - [[test_switch_model_idempotent.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/falco_monitorpy

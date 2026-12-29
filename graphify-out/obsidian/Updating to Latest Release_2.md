@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "document"
-community: "Community 597"
+community: "AgentShroud macOS App Icon (1024x1024, Rounded S"
 location: "L93"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_597
+  - community/AgentShroud_macOS_App_Icon_1024x1024_Rounded_S
 ---
 
 # Updating to Latest Release
@@ -16,4 +16,4 @@ tags:
 - [[From Git (tracking main)]] - `contains` [EXTRACTED]
 - [[From a Tagged Release]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_597
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_macOS_App_Icon_1024x1024_Rounded_S

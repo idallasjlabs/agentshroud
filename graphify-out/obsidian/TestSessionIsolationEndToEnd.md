@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "code"
-community: "Community 36"
+community: "migrate-cve-registry-ghsa.py"
 location: "L491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # TestSessionIsolationEndToEnd
@@ -23,4 +23,4 @@ tags:
 - [[WebhookReceiver]] - `uses` [INFERRED]
 - [[test_session_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

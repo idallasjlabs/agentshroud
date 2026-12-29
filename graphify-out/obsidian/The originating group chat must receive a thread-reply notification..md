@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_approval_routing.py"
 type: "rationale"
-community: "Community 1239"
+community: "auth.py"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/authpy
 ---
 
 # The originating group chat must receive a thread-reply notification.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_group_chat_receives_thread_reply()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/authpy

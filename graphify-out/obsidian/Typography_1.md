@@ -1,17 +1,17 @@
 ---
-source_file: "branding/README.md"
+source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "Community 911"
-location: "L50"
+community: "Docker Desktop Network Settings — Cisco AnyConne"
+location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/Docker_Desktop_Network_Settings__Cisco_AnyConne
 ---
 
 # Typography
 
 ## Connections
-- [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
+- [[AgentShroud Brand Quick Reference]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConne

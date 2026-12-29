@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "rationale"
-community: "Community 76"
+community: "patch"
 location: "L444"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/patch
 ---
 
 # The signed manifest and vendor profiles must reach the gateway at the path     d
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_gateway_mounts_edge_config_read_only()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_76
+#graphify/rationale #graphify/EXTRACTED #community/patch

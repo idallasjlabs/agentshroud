@@ -19,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 514]]
+- 1 edge to [[_COMMUNITY_TestBenchmarkRegression]]
 
 ## Top bridge nodes
 - [[BOT_DEVELOPMENT_TEAM_RPI_SETUP]] - degree 2, connects to 1 community

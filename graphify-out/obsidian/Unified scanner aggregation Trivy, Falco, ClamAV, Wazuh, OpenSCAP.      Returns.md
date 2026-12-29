@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "rationale"
-community: "Community 29"
+community: "AgentTarget"
 location: "L2628"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/AgentTarget
 ---
 
 # Unified scanner aggregation: Trivy, Falco, ClamAV, Wazuh, OpenSCAP.      Returns
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_scanner_results()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_29
+#graphify/rationale #graphify/EXTRACTED #community/AgentTarget

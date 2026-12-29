@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/openscap.md"
 type: "document"
-community: "Community 549"
+community: "Phase 3: MITIGATE (Rollback First!)"
 location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_549
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # What It Checks
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OpenSCAP]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_549
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First
