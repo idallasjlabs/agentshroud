@@ -6027,7 +6027,7 @@ idf.py -p /dev/cu.usbmodem* flash
   <div class="container">
     <div class="section-label">CVE Registry — Hermes Agent</div>
     <!-- HERMES_CVE_HEADING_START -->
-    <h2>17 Hermes Agent CVEs — 16 mitigated, 1 partial</h2>
+    <h2>18 Hermes Agent CVEs — 16 mitigated, 1 partial, 1 under review</h2>
     <p class="section-sub">All CVEs disclosed in Hermes Agent (March–December 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
     <!-- HERMES_CVE_HEADING_END -->
     <!-- HERMES_CVE_TABLE_START -->
@@ -6068,6 +6068,12 @@ idf.py -p /dev/cu.usbmodem* flash
           <td class="badge-med">5.9 MEDIUM</td>
           <td>Dependency CVE: python-olm (libolm) side-channel/signature weaknesses -- permanently unfixed upstream</td>
           <td class="badge-partial">⚠ Partial</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-jhq9-2fj9-wjvq" target="_blank" rel="noopener">ASH-HERMES-018</a></td>
+          <td class="badge-high">7.1 HIGH</td>
+          <td>Dashboard git review routes pass the `base`/`ref` query value to git as an option, allowin</td>
+          <td class="badge-review">◷ Under Review</td>
         </tr>
         <tr>
           <td class="cve-id"><a href="https://github.com/advisories/GHSA-h9mm-g7gx-9mx6" target="_blank" rel="noopener">ASH-HERMES-005</a></td>
