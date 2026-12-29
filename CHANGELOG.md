@@ -40,6 +40,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **macOS no-runner retry** (#708, #711, SCRUM-853): `.github/workflows/macos-retry.yml` reruns macOS parity
   jobs that GitHub cancelled with 0 steps (no runner), one rerun call per attempt, up to attempt 3; a job
   that ran and failed is never retried.
+- **Managed run logs** (#717, #721, SCRUM-860): `scripts/lib/runlog.sh` gives lmstudio-guard and the bot
+  cron jobs one dated start line and one result line per run (`ok`/`failed`/`skipped`/`timed_out` with a
+  reason) in `~/Library/Logs/agentshroud-<job>.log`, capped at 1 MiB plus one older copy, with token-shaped
+  values masked and newlines flattened. lmstudio-guard moved from an inline `sh -c` to a logged script with a
+  tracked plist.
+- **Widget relay in this repo** (#720, SCRUM-856): `widget_relay/` replaces the separate
+  agentshroud-widget-relay checkout and carries the BrokenPipe fix. `read_secret` normalises the path and
+  requires a regular file; the relay's tests run in CI. Its launchd plist is deliberately not installed by
+  `scripts/launchd/install.sh`.
+- **Voice lock CI gate** (#734, SCRUM-866): CI job `voice-lock-resolves` fails when
+  `voice_gateway/requirements.lock` carries an index option, then resolves every hashed pin from the
+  Dockerfile's indexes for linux/aarch64 and Python 3.12.
 
 ### Changed
 
@@ -55,7 +67,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OpenClaw memory backup keeps 6 four-hourly archives, 14 dailies and a NAS copy (#703, SCRUM-848), and runs
   at fixed clock times from a tracked launchd plist installed by `scripts/launchd/install.sh` (#712, SCRUM-854).
 - `.trivyignore.yaml`: CVE-2026-145924 removed (fixed in trixie-security); the other five exceptions re-checked
-  and renewed to 2027-01-21 with owner approval (#705, SCRUM-844).
+  and extended to 2027-01-21 by #705. The owner had not approved that extension, so #723 restored the approved
+  2027-01-07 expiry and each statement now says so (SCRUM-844).
+- `.trivyignore.yaml` gains a misconfigurations section with one owner-accepted risk: AVD-DS-0002 (no non-root
+  `USER`) on `docker/wazuh-agent/Dockerfile` only, to 2027-01-29, with the compose confinement as the gateway-side
+  control. `wazuh-agentd` must start as root to drop privileges itself (#722, SCRUM-846).
+- graphify: `.graphifyignore` cuts llm-init copies, generated, lock and changelog files from the graph (40,421 →
+  29,727 nodes, 17 → 0 ambiguous edges); PreToolUse hooks and CLAUDE.md rules make agents query the graph first
+  and quote `graphify affected` under **Impact**; graph and Obsidian vault refreshed (#718, #733, #735–#742,
+  SCRUM-865).
+- The Claude Code Python auto-format hook runs from the repo root with `gateway/pyproject.toml`'s black settings,
+  so files outside `gateway/` are no longer re-wrapped at 88 columns (#730).
 - CI runs on Node 24; `block-destructive-branch.yml` passes `head_ref` through `env:` (#704, SCRUM-849).
 
 ### Known issues
@@ -91,6 +113,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The Semgrep rules `log-sensitive-key` and `ssrf-httpx` matched non-log and non-request calls while missing
   real leaks.
 - `filelock` (9 CVEs) and `certifi` (2) raised to fixed versions.
+- Daily CVE Sync dropped every agent's results when one GHSA feed hit GitHub's rate limit. A rate-limited feed is
+  now waited out for up to 120 s, then marked DEFERRED (warning, exit 3) while the other results are kept; a real
+  failure still fails the run (#724, SCRUM-800).
+- Memory backup: the off-disk copy failed every run from 2026-12-28 20:00 with no reason. The failure line now
+  names the step and its own error (#725), which showed macOS refusing a launchd job access to the mounted NAS
+  share. The copy now goes over ssh to the NAS by default (`MEMORY_BACKUP_OFFSITE_METHOD=ssh`, upload to
+  `.partial`, `gzip -t`, rename, byte-count check, 14 dailies kept); `=path` keeps the mounted-folder copy
+  (#731, SCRUM-862).
+- The Sunday upgrade disk guard read `docker image inspect .Size`, which the containerd store reports compressed
+  (gateway 0.69 GB against 2.78 GB on disk), so it let a run start that could not finish, then refused a build with
+  reclaimable cache still on disk; the 2026-12-29 06:00 promotion was blocked. It now measures images on disk and
+  empties the build cache before refusing (#728, SCRUM-842).
+- The MCP Edge image sign step failed with a manifest 404 seconds after the push. It now signs the digest the
+  registry serves, polling until it is served, and retries cosign up to 4 times (#729, SCRUM-217).
+- The voice-gateway build could not find `torch==2.16.0+cpu`, so the 2026-12-29 10:42 promotion rolled back:
+  the lock's `--index-url` header replaced pip's index list and hid the PyTorch CPU index. The lock is recompiled
+  without index options (pins and hashes unchanged) and the Dockerfile passes both indexes (#734, SCRUM-866).
 
 ## [1.6.0] (2026-08-28)
 
