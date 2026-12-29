@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: "Socrates — Dialogue Architect"
 location: "L383"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Socrates__Dialogue_Architect
 ---
 
 # Data Entry Points (All User-Controlled)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Data Flow Control]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/Socrates__Dialogue_Architect

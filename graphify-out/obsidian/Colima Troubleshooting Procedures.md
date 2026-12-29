@@ -1,16 +1,13 @@
 ---
 source_file: "docs/runbooks/RUNBOOK.md"
 type: "concept"
-community: "Community 925"
+community: "TestTail"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_925
+  - community/TestTail
 ---
 
 # Colima Troubleshooting Procedures
 
-## Connections
-- [[RUNBOOK]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_925
+#graphify/concept #graphify/EXTRACTED #community/TestTail

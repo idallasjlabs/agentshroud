@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 991"
+community: "Claude Code (claude-sonnet-4-6) — Lead Engineer "
 location: "L265"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_991
+  - community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_
 ---
 
 # Already in your environment at startup
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_991
+#graphify/document #graphify/EXTRACTED #community/Claude_Code_claude-sonnet-4-6__Lead_Engineer_

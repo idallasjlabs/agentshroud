@@ -1,11 +1,11 @@
 ---
 source_file: "docs/flows/sequence-diagrams.md"
 type: "document"
-community: "Community 1553"
+community: "hermes/skills/i-devsecops/SKILL.md"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1553
+  - community/hermes/skills/i-devsecops/SKILLmd
 ---
 
 # AgentShroud Sequence Diagrams (doc)
@@ -16,4 +16,4 @@ tags:
 - [[SSH Command Flow (injection check, approval queue, executor, audit)]] - `references` [EXTRACTED]
 - [[Web Fetch Flow (URL analysis, SSRF protection, content scanning)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1553
+#graphify/document #graphify/EXTRACTED #community/hermes/skills/i-devsecops/SKILLmd

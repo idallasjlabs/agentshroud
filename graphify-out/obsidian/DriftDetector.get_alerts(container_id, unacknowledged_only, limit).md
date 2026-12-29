@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/drift_detector.py.md"
 type: "document"
-community: "Community 607"
+community: "Atlas — Curriculum Architect"
 location: "L55"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_607
+  - community/Atlas__Curriculum_Architect
 ---
 
 # DriftDetector.get_alerts(container_id, unacknowledged_only, limit)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_33]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_607
+#graphify/document #graphify/EXTRACTED #community/Atlas__Curriculum_Architect

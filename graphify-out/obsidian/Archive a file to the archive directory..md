@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/memory_lifecycle.py"
 type: "rationale"
-community: "Community 308"
+community: "hermes/workspace/jira_dev_ticket.py"
 location: "L208"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_308
+  - community/hermes/workspace/jira_dev_ticketpy
 ---
 
 # Archive a file to the archive directory.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.archive_file()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_308
+#graphify/rationale #graphify/EXTRACTED #community/hermes/workspace/jira_dev_ticketpy

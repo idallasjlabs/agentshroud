@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/audit_store.py"
 type: "rationale"
-community: "Community 78"
+community: "test_ptt_state.c"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/test_ptt_statec
 ---
 
 # Compute entry hash including previous hash (chain).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.compute_entry_hash()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_78
+#graphify/rationale #graphify/EXTRACTED #community/test_ptt_statec

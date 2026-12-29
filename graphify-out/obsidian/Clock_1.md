@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_edge_pipeline.py"
 type: "code"
-community: "Community 1239"
+community: "SessionManager"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/SessionManager
 ---
 
 # Clock
 
 ## Connections
 - [[.__call__()_10]] - `method` [EXTRACTED]
-- [[.__init__()_177]] - `method` [EXTRACTED]
+- [[.__init__()_174]] - `method` [EXTRACTED]
 - [[ApprovalQueueConfig_2]] - `uses` [INFERRED]
 - [[ApprovalStore_1]] - `uses` [INFERRED]
 - [[AuditStore_1]] - `uses` [INFERRED]
@@ -36,4 +36,4 @@ tags:
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[test_edge_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/SessionManager

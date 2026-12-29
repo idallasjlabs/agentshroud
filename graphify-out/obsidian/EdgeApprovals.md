@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 198"
+community: "TestProcScans"
 location: "L128"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/TestProcScans
 ---
 
 # EdgeApprovals
 
 ## Connections
-- [[.__init__()_9]] - `method` [EXTRACTED]
+- [[.__init__()_6]] - `method` [EXTRACTED]
 - [[._idem_key()]] - `method` [EXTRACTED]
 - [[._status()]] - `method` [EXTRACTED]
 - [[.handle_callback()]] - `method` [EXTRACTED]
@@ -60,13 +60,8 @@ tags:
 - [[_Window]] - `uses` [INFERRED]
 - [[approvals.py]] - `contains` [EXTRACTED]
 - [[build_edge_service()]] - `calls` [EXTRACTED]
-- [[call_pipeline.py]] - `imports` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[env()]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/TestProcScans

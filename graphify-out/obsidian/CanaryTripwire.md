@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "Community 306"
+community: "SessionManager"
 location: "L44"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_306
+  - community/SessionManager
 ---
 
 # CanaryTripwire
 
 ## Connections
-- [[.__init__()_76]] - `method` [EXTRACTED]
+- [[.__init__()_73]] - `method` [EXTRACTED]
 - [[._check_encoded()]] - `method` [EXTRACTED]
 - [[._check_plain()]] - `method` [EXTRACTED]
 - [[._normalize()]] - `method` [EXTRACTED]
@@ -60,16 +60,10 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[canary_tripwire.py]] - `contains` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_canary_tripwire.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_306
+#graphify/code #graphify/INFERRED #community/SessionManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/models.py"
 type: "code"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 location: "L70"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # AuditResult
@@ -45,8 +45,6 @@ tags:
 - [[UpdateDisplayNameRequest]] - `uses` [INFERRED]
 - [[WebSocket_5]] - `uses` [INFERRED]
 - [[models.py_1]] - `contains` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
 - [[str]] - `inherits` [EXTRACTED]
-- [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_489
+#graphify/code #graphify/INFERRED #community/GSDEG_Skills_Reference_Guide

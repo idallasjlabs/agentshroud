@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/instruction_envelope.py"
 type: "rationale"
-community: "Community 102"
+community: "._run_and_read()"
 location: "L90"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/_run_and_read
 ---
 
 # Convenience: sign a tool result as issuer='tool:<tool_name>'.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.wrap_tool_result()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_102
+#graphify/rationale #graphify/EXTRACTED #community/_run_and_read

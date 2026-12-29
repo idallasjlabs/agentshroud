@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/session_manager.py"
 type: "code"
-community: "Community 11"
+community: "migrate-cve-registry-ghsa.py"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/migrate-cve-registry-ghsapy
 ---
 
 # ConversationMessage
@@ -17,4 +17,4 @@ tags:
 - [[A single message in a conversation.]] - `rationale_for` [EXTRACTED]
 - [[session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/migrate-cve-registry-ghsapy

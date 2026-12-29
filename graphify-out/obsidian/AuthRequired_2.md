@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 848"
+community: "test_e2e.py"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_848
+  - community/test_e2epy
 ---
 
 # AuthRequired
@@ -15,4 +15,4 @@ tags:
 - [[dashboard_stats()]] - `references` [EXTRACTED]
 - [[get_collaborators()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_848
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

@@ -1,17 +1,14 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: ".test_owner_revoke_command_requires_target_user_"
 location: "L66"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/test_owner_revoke_command_requires_target_user_
 ---
 
 # Architecture Diagram
 
-## Connections
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
-
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/test_owner_revoke_command_requires_target_user_

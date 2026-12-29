@@ -1,26 +1,16 @@
 ---
-source_file: ".agents/agents/atlas.md"
-type: "document"
-community: "Community 643"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_643
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Atlas — Curriculum Architect
 
 ## Connections
-- [[Input Requirements_2]] - `contains` [EXTRACTED]
-- [[OKE Channel — CPA Exam Context]] - `contains` [EXTRACTED]
-- [[Output Format_1]] - `contains` [EXTRACTED]
-- [[Persona_1]] - `contains` [EXTRACTED]
-- [[Quality Checklist_2]] - `contains` [EXTRACTED]
-- [[Role_5]] - `contains` [EXTRACTED]
-- [[System Prompt_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template_1]] - `contains` [EXTRACTED]
-- [[User Prompt Template — OKE Channel]] - `contains` [EXTRACTED]
-- [[atlas]] - `contains` [EXTRACTED]
+- [[Socrates — Dialogue Architect]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_643
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

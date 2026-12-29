@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Gateway Core/version_routes.py.md"
 type: "document"
-community: "Community 705"
+community: "AgentShroud Blue Team Security Auditor"
 location: "L64"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_705
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # Config Keys Read
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[version_routes.py_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_705
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

@@ -1,17 +1,16 @@
 ---
 source_file: "docs/security/SECURITY_VALUE_PROPOSITION.md"
 type: "rationale"
-community: "Community 518"
+community: "TestWebAPI"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Community_518
+  - graphify/INFERRED
+  - community/TestWebAPI
 ---
 
 # Approval Queue — Core Security Value
 
 ## Connections
 - [[Approval Queue Control]] - `semantically_similar_to` [INFERRED]
-- [[SECURITY_VALUE_PROPOSITION]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_518
+#graphify/rationale #graphify/INFERRED #community/TestWebAPI

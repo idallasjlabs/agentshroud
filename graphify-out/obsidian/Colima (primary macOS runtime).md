@@ -1,11 +1,11 @@
 ---
 source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "concept"
-community: "Community 253"
+community: "Common Queries"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Common_Queries
 ---
 
 # Colima (primary macOS runtime)
@@ -14,4 +14,4 @@ tags:
 - [[ADR-006 Multi-Runtime Container Support]] - `implements` [EXTRACTED]
 - [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_253
+#graphify/concept #graphify/EXTRACTED #community/Common_Queries

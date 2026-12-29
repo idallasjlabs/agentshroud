@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "rationale"
-community: "Community 4"
+community: "TelegramAPIProxy"
 location: "L2372"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/TelegramAPIProxy
 ---
 
 # Collaborator web requests should return deterministic pending-approval wording.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_collaborator_web_access_request_returns_pending_egress_notice()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_4
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

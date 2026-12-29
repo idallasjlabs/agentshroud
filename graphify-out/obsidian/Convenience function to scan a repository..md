@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/git_guard.py"
 type: "rationale"
-community: "Community 403"
+community: "xurl — Agent Skill Reference"
 location: "L434"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_403
+  - community/xurl__Agent_Skill_Reference
 ---
 
 # Convenience function to scan a repository.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[scan_repository()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_403
+#graphify/rationale #graphify/EXTRACTED #community/xurl__Agent_Skill_Reference

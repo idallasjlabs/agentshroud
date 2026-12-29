@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac.py"
 type: "code"
-community: "Community 1"
+community: "lifespan.py"
 location: "L187"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/lifespanpy
 ---
 
 # Any
@@ -18,4 +18,4 @@ tags:
 - [[Role_1]] - `uses` [INFERRED]
 - [[ToolTier_2]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/lifespanpy

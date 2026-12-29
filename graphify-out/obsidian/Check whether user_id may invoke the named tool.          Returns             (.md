@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 1252"
+community: "iCloud Services"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/iCloud_Services
 ---
 
 # Check whether user_id may invoke the named tool.          Returns:             (
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._can_use_tool_impl()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1252
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

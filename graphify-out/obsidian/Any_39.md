@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/a2a_policy.py"
 type: "code"
-community: "Community 45"
+community: "AgentShroud™ README"
 location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/AgentShroud_README
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.from_dict()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_README

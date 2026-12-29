@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/main.py"
 type: "rationale"
-community: "Community 915"
+community: "TrustManager"
 location: "L3108"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/TrustManager
 ---
 
 # CIS Docker Benchmark checks for this container.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[run_cis_benchmark()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_915
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

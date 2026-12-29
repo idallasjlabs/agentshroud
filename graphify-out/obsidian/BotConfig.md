@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/bot_config.py"
 type: "code"
-community: "Community 585"
+community: "TestOpenAPIContract"
 location: "L25"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_585
+  - graphify/INFERRED
+  - community/TestOpenAPIContract
 ---
 
 # BotConfig
@@ -30,7 +30,7 @@ tags:
 - [[Path_3]] - `uses` [INFERRED]
 - [[Path_43]] - `uses` [INFERRED]
 - [[RouterConfig]] - `uses` [INFERRED]
-- [[SecurityConfig_3]] - `uses` [INFERRED]
+- [[SecurityConfig]] - `uses` [INFERRED]
 - [[SecurityModuleConfig]] - `uses` [INFERRED]
 - [[TestMultiBotContextvarRouting]] - `uses` [INFERRED]
 - [[TestTelegramBotConfigTokenSecretField]] - `uses` [INFERRED]
@@ -41,13 +41,10 @@ tags:
 - [[ToolRiskPolicy_1]] - `uses` [INFERRED]
 - [[_bot()_1]] - `calls` [EXTRACTED]
 - [[bot_config.py]] - `contains` [EXTRACTED]
-- [[config.py]] - `imports` [EXTRACTED]
 - [[load_config()]] - `calls` [EXTRACTED]
 - [[test_bot_config_base_url()]] - `calls` [EXTRACTED]
 - [[test_bot_config_resolved_container_name_defaults_to_agentshroud_id()]] - `calls` [EXTRACTED]
 - [[test_bot_config_resolved_container_name_uses_explicit_override()]] - `calls` [EXTRACTED]
-- [[test_config.py]] - `imports` [EXTRACTED]
 - [[test_openclaw_chat_api.py]] - `imports` [EXTRACTED]
-- [[test_telegram_proxy_multibot.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/INFERRED #community/TestOpenAPIContract

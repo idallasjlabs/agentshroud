@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # DelegationManager
 
 ## Connections
-- [[.__init__()_86]] - `method` [EXTRACTED]
+- [[.__init__()_83]] - `method` [EXTRACTED]
 - [[._load()]] - `method` [EXTRACTED]
 - [[._require_owner()]] - `method` [EXTRACTED]
 - [[._revoke_by_user_privilege()]] - `method` [EXTRACTED]
@@ -36,6 +36,5 @@ tags:
 - [[delegation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_delegation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/RateLimiter

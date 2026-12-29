@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-13-network-security-egress.svg"
 type: "concept"
-community: "Community 1467"
+community: ".test_lifespan_op_prewarm_guarded_against_pytest"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1467
+  - community/test_lifespan_op_prewarm_guarded_against_pytest
 ---
 
 # Domain allowlisted? (agentshroud.yaml proxy.allowed_domains)
@@ -16,4 +16,4 @@ tags:
 - [[HTTP CONNECT tunnel to gateway8181]] - `calls` [EXTRACTED]
 - [[HTTP_PROXY set (httpgateway8181)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1467
+#graphify/concept #graphify/EXTRACTED #community/test_lifespan_op_prewarm_guarded_against_pytest

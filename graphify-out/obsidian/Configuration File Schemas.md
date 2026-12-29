@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/schema-documentation.md"
 type: "document"
-community: "Community 692"
+community: "test_wire_llm_settings.js"
 location: "L274"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_692
+  - community/test_wire_llm_settingsjs
 ---
 
 # Configuration File Schemas
@@ -17,4 +17,4 @@ tags:
 - [[MCP Configuration (mcp-config.yml)]] - `contains` [EXTRACTED]
 - [[Main Configuration (agentshroud.yaml)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_692
+#graphify/document #graphify/EXTRACTED #community/test_wire_llm_settingsjs

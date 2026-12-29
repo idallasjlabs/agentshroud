@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_isolation.py"
 type: "code"
-community: "Community 367"
+community: "chatbot/main.py"
 location: "L28"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_367
+  - graphify/INFERRED
+  - community/chatbot/mainpy
 ---
 
 # ContainerConfig
@@ -49,8 +49,5 @@ tags:
 - [[agent_isolation.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_agent_isolation.py]] - `imports` [EXTRACTED]
-- [[test_group_isolation.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_367
+#graphify/code #graphify/INFERRED #community/chatbot/mainpy

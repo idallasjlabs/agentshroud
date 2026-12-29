@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "Community 153"
+community: "_sleep()"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/_sleep
 ---
 
 # DataExfilVolumeConfig
 
 ## Connections
-- [[.__init__()_85]] - `references` [EXTRACTED]
+- [[.__init__()_82]] - `references` [EXTRACTED]
 - [[Configuration for class`DataExfilVolumeGuard`.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
@@ -25,7 +25,6 @@ tags:
 - [[test_blocked_response_does_not_add_to_cumulative()]] - `calls` [EXTRACTED]
 - [[test_cumulative_cap_blocks_when_crossed()]] - `calls` [EXTRACTED]
 - [[test_cumulative_is_per_session()]] - `calls` [EXTRACTED]
-- [[test_data_exfil_volume_guard.py]] - `imports` [EXTRACTED]
 - [[test_disabled_never_blocks()]] - `calls` [EXTRACTED]
 - [[test_get_stats()]] - `calls` [EXTRACTED]
 - [[test_pipeline_allows_small_response()]] - `calls` [EXTRACTED]
@@ -34,4 +33,4 @@ tags:
 - [[test_single_response_over_cap_blocks()]] - `calls` [EXTRACTED]
 - [[test_under_single_cap_allows()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/_sleep

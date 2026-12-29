@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-24-final.md"
 type: "document"
-community: "Community 281"
+community: "agentshroud-blueteam/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_281
+  - community/agentshroud-blueteam/SKILLmd
 ---
 
 # AgentShroud Phase Review — 2026-02-24-final
@@ -20,4 +20,4 @@ tags:
 - [[6. Conclusion — Mission-Critical Security Infrastructure Delivered]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-24-final]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_281
+#graphify/document #graphify/EXTRACTED #community/agentshroud-blueteam/SKILLmd

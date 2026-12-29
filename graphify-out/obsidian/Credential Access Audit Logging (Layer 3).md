@@ -1,16 +1,13 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "rationale"
-community: "Community 242"
+community: "FODL — Fluence Operational Data Lakehouse"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/FODL__Fluence_Operational_Data_Lakehouse
 ---
 
 # Credential Access Audit Logging (Layer 3)
 
-## Connections
-- [[CREDENTIAL-PROTECTION-IMPLEMENTED]] - `references` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_242
+#graphify/rationale #graphify/EXTRACTED #community/FODL__Fluence_Operational_Data_Lakehouse

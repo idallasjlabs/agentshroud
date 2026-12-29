@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/consent_framework.py.md"
 type: "document"
-community: "Community 904"
+community: "_FakeRBAC"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_904
+  - community/_FakeRBAC
 ---
 
 # ConsentFramework.validate_config(config)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_31]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_904
+#graphify/document #graphify/EXTRACTED #community/_FakeRBAC

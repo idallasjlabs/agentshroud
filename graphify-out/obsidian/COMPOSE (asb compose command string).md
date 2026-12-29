@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/asb"
 type: "code"
-community: "Community 77"
+community: "BaseModel"
 location: "L60-L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # COMPOSE (asb compose command string)
@@ -16,4 +16,4 @@ tags:
 - [[PROJECT (compose project name)]] - `shares_data_with` [EXTRACTED]
 - [[sunday-upgrade-apply main sequence]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

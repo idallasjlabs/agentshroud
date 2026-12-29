@@ -1,12 +1,12 @@
 ---
 source_file: "branding/README.md"
 type: "document"
-community: "Community 911"
+community: "Dockerfile — Gateway"
 location: "L5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_911
+  - community/Dockerfile__Gateway
 ---
 
 # Directory Structure
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Brand Guidelines]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_911
+#graphify/document #graphify/EXTRACTED #community/Dockerfile__Gateway

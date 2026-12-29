@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "rationale"
-community: "Community 122"
+community: "test_scorecard_integrity.py"
 location: "L327"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/test_scorecard_integritypy
 ---
 
 # Drive a single owner command through the proxy and capture admin notices.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._run_owner_cmd()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_122
+#graphify/rationale #graphify/EXTRACTED #community/test_scorecard_integritypy

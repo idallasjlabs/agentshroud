@@ -1,23 +1,18 @@
 ---
-source_file: "gateway/security/module_stats.py"
-type: "code"
-community: "Community 252"
-location: "L29"
+source_file: "docs/architecture/adr/ADR-002-default-allow-security-philosophy.md"
+type: "document"
+community: "init-openclaw-config.sh"
+location: "L22"
 tags:
-  - graphify/code
+  - graphify/document
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/init-openclaw-configsh
 ---
 
 # Decision
 
 ## Connections
-- [[.record()_2]] - `references` [EXTRACTED]
-- [[Enum]] - `inherits` [EXTRACTED]
-- [[TestEgressWiringEndToEnd]] - `uses` [INFERRED]
-- [[TestEnforcementWiring]] - `uses` [INFERRED]
-- [[module_stats.py]] - `contains` [EXTRACTED]
-- [[str]] - `inherits` [EXTRACTED]
-- [[test_module_stats.py]] - `imports` [EXTRACTED]
+- [[ADR-002 Default-Allow Security Philosophy]] - `contains` [EXTRACTED]
+- [[Implementation Approach]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/document #graphify/EXTRACTED #community/init-openclaw-configsh

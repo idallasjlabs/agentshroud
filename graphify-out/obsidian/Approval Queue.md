@@ -1,17 +1,17 @@
 ---
-source_file: "docs/vault/01 - Architecture/Shutdown & Recovery.md"
+source_file: "gateway/README.md"
 type: "document"
-community: "Community 690"
-location: "L169"
+community: ".test_gives_up_and_marks_sent_after_max_retries("
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_690
+  - community/test_gives_up_and_marks_sent_after_max_retries
 ---
 
 # Approval Queue
 
 ## Connections
-- [[Data Integrity After Crash]] - `contains` [EXTRACTED]
+- [[Features]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_690
+#graphify/document #graphify/EXTRACTED #community/test_gives_up_and_marks_sent_after_max_retries

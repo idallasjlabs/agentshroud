@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/MASTER-FEATURE-LIST.md"
 type: "document"
-community: "Community 767"
+community: "MCP AWS Profile Configuration README"
 location: "L373"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_767
+  - community/MCP_AWS_Profile_Configuration_README
 ---
 
 # Apple Reminders — Items Recovered
@@ -16,4 +16,4 @@ tags:
 - [[AgentShroud Tasks (all overdue, added to v0.8.0)]] - `contains` [EXTRACTED]
 - [[AgentShroud — Master Feature List (Everything Ever Mentioned)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_767
+#graphify/document #graphify/EXTRACTED #community/MCP_AWS_Profile_Configuration_README

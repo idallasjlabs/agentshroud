@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_audit.py"
 type: "rationale"
-community: "Community 278"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L861"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # Duplicate alerts should be deduplicated.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_alert_dedup()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_278
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

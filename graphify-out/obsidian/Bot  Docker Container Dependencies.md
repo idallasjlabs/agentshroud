@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 636"
+community: "Security Implementation Verification"
 location: "L72"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_636
+  - community/Security_Implementation_Verification
 ---
 
 # Bot / Docker Container Dependencies
@@ -17,4 +17,4 @@ tags:
 - [[Node.js Packages (installed globally)]] - `contains` [EXTRACTED]
 - [[System Packages (apt)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_636
+#graphify/document #graphify/EXTRACTED #community/Security_Implementation_Verification

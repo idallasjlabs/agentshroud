@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/forward.py"
 type: "code"
-community: "Community 373"
+community: "_make_proxy()"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/_make_proxy
 ---
 
 # AuthRequired
@@ -19,4 +19,4 @@ tags:
 - [[forward_content_stream()]] - `references` [EXTRACTED]
 - [[telegram_webhook()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

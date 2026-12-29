@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/enhanced_queue.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L215"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # ApprovalQueueItem
@@ -25,4 +25,4 @@ tags:
 - [[ToolRiskConfig_1]] - `uses` [INFERRED]
 - [[ToolRiskPolicy_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

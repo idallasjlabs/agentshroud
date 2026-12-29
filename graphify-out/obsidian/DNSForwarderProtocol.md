@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/proxy/dns_forwarder.py"
 type: "code"
-community: "Community 1012"
+community: "test_egress_callback_stale.py"
 location: "L160"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1012
+  - community/test_egress_callback_stalepy
 ---
 
 # DNSForwarderProtocol
 
 ## Connections
-- [[.__init__()_39]] - `method` [EXTRACTED]
+- [[.__init__()_36]] - `method` [EXTRACTED]
 - [[._handle_query()]] - `method` [EXTRACTED]
 - [[._make_protocol()]] - `calls` [EXTRACTED]
 - [[.connection_made()]] - `method` [EXTRACTED]
@@ -42,6 +42,5 @@ tags:
 - [[_FakeWSConnect]] - `uses` [INFERRED]
 - [[dns_forwarder.py]] - `contains` [EXTRACTED]
 - [[start_dns_forwarder()]] - `calls` [EXTRACTED]
-- [[test_dns_canvas_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1012
+#graphify/code #graphify/INFERRED #community/test_egress_callback_stalepy

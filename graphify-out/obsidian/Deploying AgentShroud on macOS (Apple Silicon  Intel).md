@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/macos.md"
 type: "document"
-community: "Community 958"
+community: "TestAuditTrail"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_958
+  - community/TestAuditTrail
 ---
 
 # Deploying AgentShroud on macOS (Apple Silicon / Intel)
@@ -20,4 +20,4 @@ tags:
 - [[Updating to Latest Release_1]] - `contains` [EXTRACTED]
 - [[macos]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_958
+#graphify/document #graphify/EXTRACTED #community/TestAuditTrail

@@ -1,16 +1,13 @@
 ---
 source_file: "docs/vault/09 - Diagrams/Network Topology.md"
 type: "rationale"
-community: "Community 1355"
+community: "colima-health-check.sh"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1355
+  - community/colima-health-checksh
 ---
 
 # Bot Network Isolation Design
 
-## Connections
-- [[Network Topology_2]] - `rationale_for` [EXTRACTED]
-
-#graphify/rationale #graphify/EXTRACTED #community/Community_1355
+#graphify/rationale #graphify/EXTRACTED #community/colima-health-checksh

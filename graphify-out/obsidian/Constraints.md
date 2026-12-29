@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/i-pr.md"
+source_file: "docs/planning/redteam/00-information-disclosure.md"
 type: "document"
-community: "Community 1108"
-location: "L51"
+community: "i-gg SKILL — Git Workflow Guardian (GIT-GUARD)"
+location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1108
+  - community/i-gg_SKILL__Git_Workflow_Guardian_GIT-GUARD
 ---
 
 # Constraints
 
 ## Connections
-- [[Skill Pull Request (PR) Generator]] - `contains` [EXTRACTED]
+- [[Add information filtering to prevent agent self-disclosure]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1108
+#graphify/document #graphify/EXTRACTED #community/i-gg_SKILL__Git_Workflow_Guardian_GIT-GUARD

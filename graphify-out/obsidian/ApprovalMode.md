@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_approval.py"
 type: "code"
-community: "Community 140"
+community: "TrustManager"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_140
+  - community/TrustManager
 ---
 
 # ApprovalMode
@@ -39,9 +39,5 @@ tags:
 - [[_Svc]] - `uses` [INFERRED]
 - [[egress_approval.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[router.py_1]] - `imports` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
-- [[test_egress_approval.py]] - `imports` [EXTRACTED]
-- [[test_soc_router_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_140
+#graphify/code #graphify/INFERRED #community/TrustManager

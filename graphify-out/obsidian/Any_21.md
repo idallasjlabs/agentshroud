@@ -12,7 +12,7 @@ tags:
 # Any
 
 ## Connections
-- [[.__init__()_35]] - `references` [EXTRACTED]
+- [[.__init__()_32]] - `references` [EXTRACTED]
 - [[.extract_text_for_pii_scan()]] - `references` [EXTRACTED]
 - [[.parse_jsonrpc_request()]] - `references` [EXTRACTED]
 - [[.process_inbound_request()]] - `references` [EXTRACTED]

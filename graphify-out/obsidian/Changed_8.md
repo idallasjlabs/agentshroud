@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 532"
+community: "Skill: Project Management (PM)"
 location: "L1170"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_532
+  - community/Skill_Project_Management_PM
 ---
 
 # Changed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[0.4.0 - 2026-02-19]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_532
+#graphify/document #graphify/EXTRACTED #community/Skill_Project_Management_PM

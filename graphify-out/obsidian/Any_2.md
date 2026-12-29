@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Community 390"
+community: "TestHeuristicClassifier"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_390
+  - community/TestHeuristicClassifier
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[._append_audit_event()]] - `references` [EXTRACTED]
 - [[.broadcast()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_390
+#graphify/code #graphify/EXTRACTED #community/TestHeuristicClassifier

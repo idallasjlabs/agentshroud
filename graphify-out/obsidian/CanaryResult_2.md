@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/output_canary.py"
 type: "code"
-community: "Community 1095"
+community: "9. Deep Security Hardening (v0.9.0)"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1095
+  - community/9_Deep_Security_Hardening_v090
 ---
 
 # CanaryResult
@@ -17,4 +17,4 @@ tags:
 - [[Result of checking a response for canary presence.]] - `rationale_for` [EXTRACTED]
 - [[output_canary.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1095
+#graphify/code #graphify/EXTRACTED #community/9_Deep_Security_Hardening_v090

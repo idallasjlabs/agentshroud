@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/ingest_api/alert_telegram_relay.py"
 type: "code"
-community: "Community 46"
+community: "hermes/skills/i-bs/README.md"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/hermes/skills/i-bs/READMEmd
 ---
 
 # AlertTelegramRelay
 
 ## Connections
 - [[.__call__()_1]] - `method` [EXTRACTED]
-- [[.__init__()_27]] - `method` [EXTRACTED]
+- [[.__init__()_24]] - `method` [EXTRACTED]
 - [[._clean_tool()]] - `method` [EXTRACTED]
 - [[._coerce()]] - `method` [EXTRACTED]
 - [[._dedup_key()]] - `method` [EXTRACTED]
@@ -28,7 +28,6 @@ tags:
 - [[alert_telegram_relay.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_alert_telegram_relay.py]] - `imports` [EXTRACTED]
 - [[test_async_sanitizer_supported()]] - `calls` [EXTRACTED]
 - [[test_critical_alert_relayed_to_owner()]] - `calls` [EXTRACTED]
 - [[test_dedup_key_includes_source()]] - `calls` [EXTRACTED]
@@ -46,4 +45,4 @@ tags:
 - [[test_warning_alert_relayed_with_orange_marker()]] - `calls` [EXTRACTED]
 - [[test_warning_flood_cannot_starve_critical()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/hermes/skills/i-bs/READMEmd

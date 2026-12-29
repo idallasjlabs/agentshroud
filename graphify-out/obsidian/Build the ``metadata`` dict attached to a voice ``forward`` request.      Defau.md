@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "rationale"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # Build the ``metadata`` dict attached to a voice ``/forward`` request.      Defau
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_voice_forward_metadata()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_167
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser_Skill

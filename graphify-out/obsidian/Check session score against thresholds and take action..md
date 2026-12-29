@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/multi_turn_tracker.py"
 type: "rationale"
-community: "Community 141"
+community: "SecureBrowser"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/SecureBrowser
 ---
 
 # Check session score against thresholds and take action.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._check_thresholds()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_141
+#graphify/rationale #graphify/EXTRACTED #community/SecureBrowser

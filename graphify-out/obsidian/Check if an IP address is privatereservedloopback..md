@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 35"
+community: "test_e2e_proxy.py"
 location: "L259"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/test_e2e_proxypy
 ---
 
 # Check if an IP address is private/reserved/loopback.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._is_private_ip()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy

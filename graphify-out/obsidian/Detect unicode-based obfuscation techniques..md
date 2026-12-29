@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "Community 31"
+community: "TelegramAPIProxy"
 location: "L224"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/TelegramAPIProxy
 ---
 
 # Detect unicode-based obfuscation techniques.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._detect_unicode_obfuscation()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

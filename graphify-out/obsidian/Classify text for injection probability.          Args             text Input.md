@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/heuristic_classifier.py"
 type: "rationale"
-community: "Community 148"
+community: "AgentShroud Docker Configuration"
 location: "L165"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # Classify text for injection probability.          Args:             text: Input
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.classify()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_148
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

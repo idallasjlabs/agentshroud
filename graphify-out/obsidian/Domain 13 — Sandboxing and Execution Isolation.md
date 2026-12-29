@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/security-assessment-v0.8.0-25-domain.md"
 type: "document"
-community: "Community 443"
+community: "Deploying AgentShroud on Raspberry Pi (aarch64)"
 location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_443
+  - community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64
 ---
 
 # Domain 13 — Sandboxing and Execution Isolation
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DELIVERABLE 1 — Domain-by-Domain Assessment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_443
+#graphify/document #graphify/EXTRACTED #community/Deploying_AgentShroud_on_Raspberry_Pi_aarch64

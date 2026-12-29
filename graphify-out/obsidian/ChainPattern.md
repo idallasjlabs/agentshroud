@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_chain_analyzer.py"
 type: "code"
-community: "Community 186"
+community: "TelegramAPIProxy"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/TelegramAPIProxy
 ---
 
 # ChainPattern
@@ -19,4 +19,4 @@ tags:
 - [[Definition of a suspicious tool call pattern.]] - `rationale_for` [EXTRACTED]
 - [[tool_chain_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

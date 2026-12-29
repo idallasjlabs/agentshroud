@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/APPLE-SERVICES-SETUP.md"
 type: "document"
-community: "Community 357"
+community: "AWS Cloud Management & FinOps Agent"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_357
+  - community/AWS_Cloud_Management__FinOps_Agent
 ---
 
 # Apple Services Setup Guide
@@ -24,4 +24,4 @@ tags:
 - [[🚨 Security Notes]] - `contains` [EXTRACTED]
 - [[🤖 Bot Integration Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_357
+#graphify/document #graphify/EXTRACTED #community/AWS_Cloud_Management__FinOps_Agent

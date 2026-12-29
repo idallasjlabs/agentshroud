@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "Community 278"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # ContainerSnapshot
@@ -73,8 +73,5 @@ tags:
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 82"
+community: "TestEgressApprovalQueue"
 location: "L31"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_82
+  - community/TestEgressApprovalQueue
 ---
 
 # CredentialEntryBlocked
@@ -20,4 +20,4 @@ tags:
 - [[TestURLReputation]] - `uses` [INFERRED]
 - [[browser_security.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_82
+#graphify/code #graphify/INFERRED #community/TestEgressApprovalQueue

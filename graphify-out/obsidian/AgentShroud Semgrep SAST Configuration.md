@@ -1,18 +1,17 @@
 ---
 source_file: ".semgrep.yml"
 type: "document"
-community: "Community 810"
+community: "TestDataExfiltration"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_810
+  - community/TestDataExfiltration
 ---
 
 # AgentShroud Semgrep SAST Configuration
 
 ## Connections
 - [[FR3 System Integrity]] - `references` [EXTRACTED]
-- [[PULL_REQUEST_TEMPLATE]] - `references` [EXTRACTED]
 - [[Rule agentshroud-assert-security-check]] - `references` [EXTRACTED]
 - [[Rule agentshroud-hardcoded-password]] - `references` [EXTRACTED]
 - [[Rule agentshroud-log-sensitive-key]] - `references` [EXTRACTED]
@@ -24,4 +23,4 @@ tags:
 - [[Rule agentshroud-subprocess-shell-true]] - `references` [EXTRACTED]
 - [[Rule agentshroud-subprocess-unvalidated-input]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_810
+#graphify/document #graphify/EXTRACTED #community/TestDataExfiltration

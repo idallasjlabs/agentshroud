@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Community 243"
+community: "test_voice_stt_model_ab.py"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/test_voice_stt_model_abpy
 ---
 
 # Any
@@ -23,4 +23,4 @@ tags:
 - [[.is_request_in_cooldown()]] - `references` [EXTRACTED]
 - [[.record_denied_request()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy

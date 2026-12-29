@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_config.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L201"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_5
+  - graphify/INFERRED
+  - community/ToolACLEnforcer
 ---
 
 # EgressFilterConfig
@@ -96,20 +96,11 @@ tags:
 - [[egress_config.py]] - `contains` [EXTRACTED]
 - [[egress_filter()]] - `calls` [EXTRACTED]
 - [[egress_filter()_1]] - `calls` [EXTRACTED]
-- [[egress_filter.py]] - `imports` [EXTRACTED]
 - [[get_egress_config()]] - `references` [EXTRACTED]
-- [[management.py]] - `imports` [EXTRACTED]
 - [[set_egress_config()]] - `references` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_egress_enforce.py]] - `imports` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 - [[test_egress_filter_flush_without_notifier()]] - `calls` [EXTRACTED]
 - [[test_egress_filter_no_notification_on_allow()]] - `calls` [EXTRACTED]
 - [[test_egress_filter_notifies_on_deny()]] - `calls` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_round2_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 - [[update_egress_allowlist()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

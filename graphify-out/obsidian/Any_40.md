@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/agent_cve_registry.py"
 type: "code"
-community: "Community 37"
-location: "L19332"
+community: "ToolResultSanitizer"
+location: "L19347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/ToolResultSanitizer
 ---
 
 # Any
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[get_agent_cve_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/ToolResultSanitizer

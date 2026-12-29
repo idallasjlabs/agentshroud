@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
+community: "ModeRequest"
 location: "L2687"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # Before any set, the read query reports an unknown-state calibration hint.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_answer_volume_query_unknown_before_any_set()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

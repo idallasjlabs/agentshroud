@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/mcp_audit.py"
 type: "code"
-community: "Community 228"
+community: "CredentialValidator"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/CredentialValidator
 ---
 
 # Any
@@ -15,4 +15,4 @@ tags:
 - [[.generate_report()]] - `references` [EXTRACTED]
 - [[.log_tool_call()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/CredentialValidator

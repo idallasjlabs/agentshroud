@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/key_rotation_config.py"
 type: "code"
-community: "Community 182"
+community: "Skill: MCP AWS Profile Configuration (MCPM-AWS-P"
 location: "L21"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-P
 ---
 
 # CredentialRotationPolicy
@@ -33,8 +33,6 @@ tags:
 - [[TestKeyRotationManager]] - `uses` [INFERRED]
 - [[TestKeyRotationWorkflow]] - `uses` [INFERRED]
 - [[datetime_5]] - `uses` [INFERRED]
-- [[key_rotation.py]] - `imports` [EXTRACTED]
 - [[key_rotation_config.py]] - `contains` [EXTRACTED]
-- [[test_key_rotation.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/Skill_MCP_AWS_Profile_Configuration_MCPM-AWS-P

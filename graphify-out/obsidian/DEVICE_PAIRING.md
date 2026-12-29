@@ -1,19 +1,17 @@
 ---
 source_file: "docs/setup/DEVICE_PAIRING.md"
 type: "document"
-community: "Community 518"
+community: "AgentShroud Project Terminology"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_518
+  - community/AgentShroud_Project_Terminology
 ---
 
 # DEVICE_PAIRING.md
 
 ## Connections
 - [[AgentShroud Device Pairing Management]] - `contains` [EXTRACTED]
-- [[Four-Layer Access Security Model (Password  Pairing  Allowlist  Approval)]] - `references` [EXTRACTED]
-- [[Ultra-Conservative Credential Display Policy]] - `semantically_similar_to` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_518
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Project_Terminology

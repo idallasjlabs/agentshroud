@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/blue-team-assessment-v0.8.0.md"
 type: "document"
-community: "Community 493"
+community: "Incident Response Playbook — AgentShroud"
 location: "L7"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_493
+  - community/Incident_Response_Playbook__AgentShroud
 ---
 
 # CRITICAL — Must Fix Before Release
@@ -17,4 +17,4 @@ tags:
 - [[C3 Bot Tokens Partially Exposed in Chat History]] - `contains` [EXTRACTED]
 - [[Findings]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_493
+#graphify/document #graphify/EXTRACTED #community/Incident_Response_Playbook__AgentShroud

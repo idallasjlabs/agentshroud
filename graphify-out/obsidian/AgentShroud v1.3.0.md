@@ -1,12 +1,12 @@
 ---
 source_file: "docs/api/api-reference.md"
 type: "document"
-community: "Community 417"
+community: "OpenClaw Skill Metadata Schema (frontmatter conv"
 location: "L3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_417
+  - community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv
 ---
 
 # AgentShroud v1.3.0
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[API Reference]] - `contains` [EXTRACTED]
 - [[Integration Guide]] - `contains` [EXTRACTED]
-- [[Overview_9]] - `contains` [EXTRACTED]
-- [[Overview_10]] - `contains` [EXTRACTED]
+- [[Overview]] - `contains` [EXTRACTED]
+- [[Overview_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_417
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Skill_Metadata_Schema_frontmatter_conv

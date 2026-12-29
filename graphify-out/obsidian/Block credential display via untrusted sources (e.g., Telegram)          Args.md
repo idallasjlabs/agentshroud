@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/sanitizer.py"
 type: "rationale"
-community: "Community 19"
+community: "Quick Reference Commands"
 location: "L492"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Quick_Reference_Commands
 ---
 
 # Block credential display via untrusted sources (e.g., Telegram)          Args:
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.block_credentials()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_19
+#graphify/rationale #graphify/EXTRACTED #community/Quick_Reference_Commands

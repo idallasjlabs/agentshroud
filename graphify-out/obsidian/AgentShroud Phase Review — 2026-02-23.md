@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-02-23.md"
 type: "document"
-community: "Community 508"
+community: "AgentShroud Semgrep SAST Configuration"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_508
+  - community/AgentShroud_Semgrep_SAST_Configuration
 ---
 
 # AgentShroud Phase Review — 2026-02-23
@@ -16,7 +16,7 @@ tags:
 - [[2. Security Value Audit]] - `contains` [EXTRACTED]
 - [[3. Remaining Work — Prioritized by Value]] - `contains` [EXTRACTED]
 - [[4. Risks & Gaps]] - `contains` [EXTRACTED]
-- [[Summary_30]] - `contains` [EXTRACTED]
+- [[Summary_31]] - `contains` [EXTRACTED]
 - [[phase-review-2026-02-23]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_508
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Semgrep_SAST_Configuration

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/flows/state-diagrams.md"
 type: "document"
-community: "Community 1573"
+community: "openclaw/skills/i-value-stream-mapping/SKILL.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1573
+  - community/openclaw/skills/i-value-stream-mapping/SKILLmd
 ---
 
 # AgentShroud State Diagrams
@@ -18,4 +18,4 @@ tags:
 - [[4. Gateway Operational Modes]] - `contains` [EXTRACTED]
 - [[state-diagrams]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1573
+#graphify/document #graphify/EXTRACTED #community/openclaw/skills/i-value-stream-mapping/SKILLmd

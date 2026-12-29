@@ -1,17 +1,20 @@
 ---
-source_file: ".github/copilot-instructions.md"
+source_file: "README.md"
 type: "document"
-community: "Community 1766"
-location: "L387"
+community: "Press Kit"
+location: "L430"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1766
+  - community/Press_Kit
 ---
 
 # Documentation
 
 ## Connections
-- [[11. Hard Guardrails (Non-Negotiables)]] - `contains` [EXTRACTED]
+- [[Development Resources]] - `contains` [EXTRACTED]
+- [[Quick Start]] - `contains` [EXTRACTED]
+- [[README_2]] - `contains` [EXTRACTED]
+- [[Technical Documentation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1766
+#graphify/document #graphify/EXTRACTED #community/Press_Kit

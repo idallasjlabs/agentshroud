@@ -1,17 +1,17 @@
 ---
-source_file: "docker/README.md"
+source_file: "docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md"
 type: "document"
-community: "Community 654"
-location: "L102"
+community: ".github/workflows/merge-regression-audit.yml"
+location: "L636"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/github/workflows/merge-regression-audityml
 ---
 
 # Documentation
 
 ## Connections
-- [[Files]] - `contains` [EXTRACTED]
+- [[Resources]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/github/workflows/merge-regression-audityml

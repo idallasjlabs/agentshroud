@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/pipeline.py"
 type: "code"
-community: "Community 149"
+community: "AgentShroud Security Architecture"
 location: "L131"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/AgentShroud_Security_Architecture
 ---
 
 # AuditChain
 
 ## Connections
-- [[.__init__()_50]] - `method` [EXTRACTED]
-- [[.__init__()_51]] - `calls` [EXTRACTED]
+- [[.__init__()_47]] - `method` [EXTRACTED]
+- [[.__init__()_48]] - `calls` [EXTRACTED]
 - [[.__len__()_1]] - `method` [EXTRACTED]
 - [[.append()]] - `method` [EXTRACTED]
 - [[.append_block()]] - `method` [EXTRACTED]
@@ -95,10 +95,6 @@ tags:
 - [[pipeline.py]] - `contains` [EXTRACTED]
 - [[test_audit_chain_empty_valid()]] - `calls` [EXTRACTED]
 - [[test_audit_chain_single_entry()]] - `calls` [EXTRACTED]
-- [[test_e2e_proxy.py]] - `imports` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
 - [[test_inbound_outbound_both_audited()]] - `calls` [EXTRACTED]
-- [[test_pipeline_unit.py]] - `imports` [EXTRACTED]
-- [[test_web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

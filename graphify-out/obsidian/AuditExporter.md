@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/audit_export.py"
 type: "code"
-community: "Community 436"
+community: "TrustManager"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_436
+  - community/TrustManager
 ---
 
 # AuditExporter
 
 ## Connections
-- [[.__init__()_72]] - `method` [EXTRACTED]
+- [[.__init__()_69]] - `method` [EXTRACTED]
 - [[._export_cef()]] - `method` [EXTRACTED]
 - [[._export_json()]] - `method` [EXTRACTED]
 - [[._export_jsonld()]] - `method` [EXTRACTED]
@@ -46,6 +46,5 @@ tags:
 - [[audit_export.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_export()]] - `calls` [EXTRACTED]
-- [[test_audit_export.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_436
+#graphify/code #graphify/EXTRACTED #community/TrustManager

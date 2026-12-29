@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_isolation.py"
 type: "rationale"
-community: "Community 227"
+community: "KeyVaultConfig"
 location: "L34"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_227
+  - community/KeyVaultConfig
 ---
 
 # Create a temporary workspace for testing.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.temp_workspace()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_227
+#graphify/rationale #graphify/EXTRACTED #community/KeyVaultConfig

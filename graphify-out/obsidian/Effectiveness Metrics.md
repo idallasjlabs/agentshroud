@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/security-architecture.md"
 type: "document"
-community: "Community 171"
+community: "egress_monitor.py"
 location: "L270"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/egress_monitorpy
 ---
 
 # Effectiveness Metrics
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PII Detection System]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/egress_monitorpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/models.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L82"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_1239
+  - graphify/INFERRED
+  - community/TestProcScans
 ---
 
 # ApprovalRequest
@@ -78,20 +78,12 @@ tags:
 - [[_HangingWebSocket_1]] - `uses` [INFERRED]
 - [[_submit_enhanced_high_risk()]] - `calls` [EXTRACTED]
 - [[_submit_high_risk()]] - `calls` [EXTRACTED]
-- [[approval.py]] - `imports` [EXTRACTED]
-- [[approvals.py]] - `imports` [EXTRACTED]
 - [[email_send()]] - `calls` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports` [EXTRACTED]
-- [[forward.py]] - `imports` [EXTRACTED]
-- [[group_router.py]] - `imports` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
 - [[mcp_proxy_endpoint()]] - `calls` [EXTRACTED]
 - [[models.py]] - `contains` [EXTRACTED]
-- [[queue.py]] - `imports` [EXTRACTED]
 - [[ssh_exec()]] - `calls` [EXTRACTED]
-- [[test_approval_queue.py]] - `imports` [EXTRACTED]
 - [[test_approval_request_valid()]] - `calls` [EXTRACTED]
-- [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_cleanup_decided_keeps_pending_items()]] - `calls` [EXTRACTED]
 - [[test_cleanup_decided_keeps_recent_decided_items()]] - `calls` [EXTRACTED]
 - [[test_cleanup_decided_persists_removal_to_disk()]] - `calls` [EXTRACTED]
@@ -101,18 +93,14 @@ tags:
 - [[test_decide_approval_approve()]] - `calls` [EXTRACTED]
 - [[test_decide_approval_reject()]] - `calls` [EXTRACTED]
 - [[test_decide_expired_request()]] - `calls` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[test_enhanced_tool_call_medium_not_gated()]] - `calls` [EXTRACTED]
 - [[test_get_item()]] - `calls` [EXTRACTED]
 - [[test_get_pending()]] - `calls` [EXTRACTED]
 - [[test_get_pending_excludes_decided()]] - `calls` [EXTRACTED]
-- [[test_group_approval_routing.py]] - `imports` [EXTRACTED]
-- [[test_main_simple.py]] - `imports` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 - [[test_persist_pending_store_writes_atomically()]] - `calls` [EXTRACTED]
 - [[test_request_expiration()]] - `calls` [EXTRACTED]
 - [[test_store_persists_submit_and_decision()]] - `calls` [EXTRACTED]
 - [[test_submit_approval_request()]] - `calls` [EXTRACTED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

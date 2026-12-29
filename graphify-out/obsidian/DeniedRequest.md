@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "code"
-community: "Community 212"
+community: "test_voice_stt_model_ab.py"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/test_voice_stt_model_abpy
 ---
 
 # DeniedRequest
@@ -20,6 +20,5 @@ tags:
 - [[TestDeceptionDetection]] - `uses` [INFERRED]
 - [[TestDeniedRequest]] - `uses` [INFERRED]
 - [[approval_hardening.py]] - `contains` [EXTRACTED]
-- [[test_approval_hardening.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/test_voice_stt_model_abpy

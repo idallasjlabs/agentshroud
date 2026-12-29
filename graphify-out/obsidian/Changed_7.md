@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1632"
+community: "set-model.sh"
 location: "L1019"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1632
+  - community/set-modelsh
 ---
 
 # Changed
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Unreleased — feathttp-connect-proxy + featcredential-isolation]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1632
+#graphify/document #graphify/EXTRACTED #community/set-modelsh

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/DEVELOPMENT_WORKFLOW_READ_ONLY.md"
 type: "document"
-community: "Community 130"
+community: "AgentShroud™ Brand Guidelines"
 location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/AgentShroud_Brand_Guidelines
 ---
 
 # Development Workflow
@@ -20,4 +20,4 @@ tags:
 - [[Step 5 Verify OS Immutability]] - `contains` [EXTRACTED]
 - [[Step 6 Revert to Development if Needed]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_130
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Brand_Guidelines

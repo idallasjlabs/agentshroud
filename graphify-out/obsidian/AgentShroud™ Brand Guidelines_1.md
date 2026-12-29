@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/workspace/BRAND.md"
 type: "document"
-community: "Community 859"
+community: "TestAuditStore"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_859
+  - community/TestAuditStore
 ---
 
 # AgentShroud™ Brand Guidelines
@@ -21,6 +21,6 @@ tags:
 - [[Logo Usage_3]] - `contains` [EXTRACTED]
 - [[Social Handles_1]] - `contains` [EXTRACTED]
 - [[Trademark_1]] - `contains` [EXTRACTED]
-- [[Voice & Tone_10]] - `contains` [EXTRACTED]
+- [[Voice & Tone_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_859
+#graphify/document #graphify/EXTRACTED #community/TestAuditStore

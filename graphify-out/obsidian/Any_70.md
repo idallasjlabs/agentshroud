@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/trivy_report.py"
 type: "code"
-community: "Community 513"
+community: "Step-by-Step Installation"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/Step-by-Step_Installation
 ---
 
 # Any
@@ -17,4 +17,4 @@ tags:
 - [[run_trivy_scan()_1]] - `references` [EXTRACTED]
 - [[save_report()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_513
+#graphify/code #graphify/EXTRACTED #community/Step-by-Step_Installation

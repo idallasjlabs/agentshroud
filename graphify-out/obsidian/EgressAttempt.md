@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L36"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # EgressAttempt
@@ -33,6 +33,5 @@ tags:
 - [[TestSMTPIMAPPorts]] - `uses` [INFERRED]
 - [[TestURLParsing]] - `uses` [INFERRED]
 - [[egress_filter.py]] - `contains` [EXTRACTED]
-- [[test_egress_filter.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

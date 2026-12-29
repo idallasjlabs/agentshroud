@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tools/agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "Skill: UI Expert (UI)"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/Skill_UI_Expert_UI
 ---
 
 # Any
@@ -19,4 +19,4 @@ tags:
 - [[security_review()]] - `references` [EXTRACTED]
 - [[upgrade()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI

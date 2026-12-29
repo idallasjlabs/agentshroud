@@ -1,17 +1,16 @@
 ---
 source_file: "docs/project/TELEGRAM_ISSUES.md"
 type: "rationale"
-community: "Community 925"
+community: "Security Controls"
 tags:
   - graphify/rationale
-  - graphify/EXTRACTED
-  - community/Community_925
+  - graphify/INFERRED
+  - community/Security_Controls
 ---
 
 # Anthropic API Credits & Rate Limits Issue
 
 ## Connections
 - [[Anthropic API Credits Exhausted Blocker]] - `semantically_similar_to` [INFERRED]
-- [[TELEGRAM_ISSUES]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_925
+#graphify/rationale #graphify/INFERRED #community/Security_Controls

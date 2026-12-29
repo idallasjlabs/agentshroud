@@ -1,17 +1,20 @@
 ---
-source_file: "skills/openclaw/voice-call/SKILL.md"
-type: "document"
-community: "Community 1722"
-location: "L19"
+source_file: "cli/src/main.rs"
+type: "code"
+community: "drift_detector.py"
+location: "L32"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1722
+  - community/drift_detectorpy
 ---
 
-# CLI
+# Cli
 
 ## Connections
-- [[Voice Call]] - `contains` [EXTRACTED]
+- [[Commands]] - `references` [EXTRACTED]
+- [[OutputFormat]] - `references` [EXTRACTED]
+- [[String]] - `references` [EXTRACTED]
+- [[main.rs]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1722
+#graphify/code #graphify/EXTRACTED #community/drift_detectorpy

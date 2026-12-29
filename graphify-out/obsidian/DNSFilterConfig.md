@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/dns_filter.py"
 type: "code"
-community: "Community 0"
+community: "Canvas Skill"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Canvas_Skill
 ---
 
 # DNSFilterConfig
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_61]] - `calls` [EXTRACTED]
-- [[.__init__()_88]] - `references` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_58]] - `calls` [EXTRACTED]
+- [[.__init__()_85]] - `references` [EXTRACTED]
 - [[.dns_filter()]] - `calls` [EXTRACTED]
 - [[.test_dns_filter_config()]] - `calls` [EXTRACTED]
 - [[.test_dns_filter_default_enforce()]] - `calls` [EXTRACTED]
@@ -54,12 +54,7 @@ tags:
 - [[default_config()_1]] - `calls` [EXTRACTED]
 - [[dns_filter.py]] - `contains` [EXTRACTED]
 - [[main.py_2]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[monitor_config()]] - `calls` [EXTRACTED]
 - [[strict_config()]] - `calls` [EXTRACTED]
-- [[test_all_modules_enforce.py]] - `imports` [EXTRACTED]
-- [[test_dns_filter.py]] - `imports` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[web_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Canvas_Skill

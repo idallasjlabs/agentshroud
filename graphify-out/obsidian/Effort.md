@@ -1,12 +1,12 @@
 ---
 source_file: ".github/ISSUE_TEMPLATE/gsd.md"
 type: "document"
-community: "Community 1369"
+community: "iCloud Services Skill"
 location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1369
+  - community/iCloud_Services_Skill
 ---
 
 # Effort
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[gsd]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1369
+#graphify/document #graphify/EXTRACTED #community/iCloud_Services_Skill

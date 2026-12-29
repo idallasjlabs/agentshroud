@@ -1,17 +1,17 @@
 ---
-source_file: ".agents/agents/icloud.md"
+source_file: "skills/custom/icloud/SKILL.md"
 type: "document"
-community: "Community 316"
-location: "L152"
+community: "What Does OpenClaw Actually Need to Write?"
+location: "L150"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/What_Does_OpenClaw_Actually_Need_to_Write
 ---
 
 # "Calendar/Contacts not found"
 
 ## Connections
-- [[Troubleshooting_3]] - `contains` [EXTRACTED]
+- [[Troubleshooting_23]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_316
+#graphify/document #graphify/EXTRACTED #community/What_Does_OpenClaw_Actually_Need_to_Write

@@ -1,17 +1,17 @@
 ---
 source_file: "gateway/approval_queue/queue.py"
 type: "code"
-community: "Community 38"
+community: "AppleContainerEngine"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/AppleContainerEngine
 ---
 
 # ApprovalQueueConfig
 
 ## Connections
-- [[.__init__()_5]] - `references` [EXTRACTED]
+- [[.__init__()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/AppleContainerEngine

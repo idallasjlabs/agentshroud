@@ -1,11 +1,11 @@
 ---
 source_file: "examples/egress-config.yml"
 type: "rationale"
-community: "Community 1736"
+community: "AgentShroud Logo on Dark Background"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_1736
+  - community/AgentShroud_Logo_on_Dark_Background
 ---
 
 # Default Monitor-Mode Egress Rationale
@@ -15,4 +15,4 @@ tags:
 - [[Default-Allow Web Proxy Design Rationale]] - `semantically_similar_to` [INFERRED]
 - [[MCP Proxy Default-Allow Philosophy]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_1736
+#graphify/rationale #graphify/INFERRED #community/AgentShroud_Logo_on_Dark_Background

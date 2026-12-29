@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/workspace/jira_weekly_review.py"
 type: "rationale"
-community: "Community 296"
+community: "AgentShroud Security Value Proposition - REVISED"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/AgentShroud_Security_Value_Proposition_-_REVISED
 ---
 
 # Build the Atlassian Document Format (ADF) body for POST .../comment.      The RE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[build_comment_payload()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_296
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Security_Value_Proposition_-_REVISED

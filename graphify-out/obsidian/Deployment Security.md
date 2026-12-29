@@ -1,18 +1,17 @@
 ---
 source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 171"
+community: "AgentShroud Consolidated Issues Report"
 location: "L424"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/AgentShroud_Consolidated_Issues_Report
 ---
 
 # Deployment Security
 
 ## Connections
-- [[AgentShroud Security Architecture]] - `contains` [EXTRACTED]
 - [[Recommended Production Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_171
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Consolidated_Issues_Report

@@ -1,22 +1,18 @@
 ---
-source_file: ".agents/agents/apollo.md"
-type: "document"
-community: "Community 798"
-location: "L8"
+source_file: "docs/architecture/agentic-os.md"
+type: "concept"
+community: "CI test job (matrix ubuntu/macos x py3.11/3.13)"
 tags:
-  - graphify/document
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_798
+  - community/CI_test_job_matrix_ubuntu/macos_x_py311/313
 ---
 
 # Apollo — Audio Systems Producer
 
 ## Connections
-- [[Input Requirements]] - `contains` [EXTRACTED]
-- [[Output]] - `contains` [EXTRACTED]
-- [[Quality Checklist]] - `contains` [EXTRACTED]
-- [[Role_3]] - `contains` [EXTRACTED]
-- [[Technical Specification]] - `contains` [EXTRACTED]
-- [[apollo]] - `contains` [EXTRACTED]
+- [[Athena — Knowledge Distiller]] - `shares_data_with` [EXTRACTED]
+- [[Mnemosyne — Retention Engineer]] - `shares_data_with` [EXTRACTED]
+- [[Vulcan — Subject Matter Auditor]] - `shares_data_with` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_798
+#graphify/concept #graphify/EXTRACTED #community/CI_test_job_matrix_ubuntu/macos_x_py311/313

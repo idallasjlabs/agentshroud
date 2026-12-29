@@ -1,17 +1,17 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "rationale"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L1255"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # CLI entry point.      Args:         argv: Optional argv override (for tests).
 
 ## Connections
-- [[main()_30]] - `rationale_for` [EXTRACTED]
+- [[main()_27]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_7
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

@@ -1,11 +1,11 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 1138"
+community: "_get_gmail_app_password()"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1138
+  - community/_get_gmail_app_password
 ---
 
 # AgentShroud Changelog
@@ -20,4 +20,4 @@ tags:
 - [[TrustManager Progressive-Trust Ladder]] - `references` [EXTRACTED]
 - [[Voice Gateway]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1138
+#graphify/document #graphify/EXTRACTED #community/_get_gmail_app_password

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/flows/state-diagrams.md"
 type: "concept"
-community: "Community 1554"
+community: "i-hermes README — Podcast Production Orchestrato"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1554
+  - community/i-hermes_README__Podcast_Production_Orchestrato
 ---
 
 # Approval Queue States (PENDING, APPROVED, DENIED, TIMED_OUT, EXECUTED, ARCHIVED)
@@ -14,4 +14,4 @@ tags:
 - [[AgentShroud State Diagrams (doc)]] - `references` [EXTRACTED]
 - [[Diagram 16 State — Approval Queue]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1554
+#graphify/concept #graphify/EXTRACTED #community/i-hermes_README__Podcast_Production_Orchestrato

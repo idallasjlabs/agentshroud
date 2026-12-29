@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "SessionManager"
 location: "L95"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/SessionManager
 ---
 
 # EdgeDeps
 
 ## Connections
-- [[.__init__()_12]] - `references` [EXTRACTED]
+- [[.__init__()_9]] - `references` [EXTRACTED]
 - [[Any_13]] - `uses` [INFERRED]
 - [[ApprovalContext]] - `uses` [INFERRED]
 - [[ApprovalDenied]] - `uses` [INFERRED]
@@ -44,9 +44,6 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/SessionManager

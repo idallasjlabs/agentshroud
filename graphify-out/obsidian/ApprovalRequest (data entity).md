@@ -1,11 +1,11 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "concept"
-community: "Community 731"
+community: "SessionContext"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_731
+  - community/SessionContext
 ---
 
 # ApprovalRequest (data entity)
@@ -15,4 +15,4 @@ tags:
 - [[TrustLevel (data entity)]] - `conceptually_related_to` [INFERRED]
 - [[approval_requests SQLite table]] - `implements` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_731
+#graphify/concept #graphify/INFERRED #community/SessionContext

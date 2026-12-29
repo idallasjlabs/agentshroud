@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/networks.md"
 type: "document"
-community: "Community 1292"
+community: "6. Go / No-Go Recommendation"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1292
+  - community/6_Go_/_No-Go_Recommendation
 ---
 
 # Docker Networks
@@ -19,4 +19,4 @@ tags:
 - [[agentshroud-isolated]] - `contains` [EXTRACTED]
 - [[networks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1292
+#graphify/document #graphify/EXTRACTED #community/6_Go_/_No-Go_Recommendation

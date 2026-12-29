@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/telegram_proxy.py"
 type: "rationale"
-community: "Community 81"
+community: "DNSBlocklist"
 location: "L7341"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/DNSBlocklist
 ---
 
 # Dismiss the Telegram inline button spinner with a brief toast.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._answer_callback_query()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_81
+#graphify/rationale #graphify/EXTRACTED #community/DNSBlocklist

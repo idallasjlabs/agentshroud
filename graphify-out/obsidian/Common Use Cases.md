@@ -1,12 +1,12 @@
 ---
 source_file: "branding/QUICK-REFERENCE.md"
 type: "document"
-community: "Community 782"
+community: "Docker Desktop Network Settings — Cisco AnyConne"
 location: "L85"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_782
+  - community/Docker_Desktop_Network_Settings__Cisco_AnyConne
 ---
 
 # Common Use Cases
@@ -18,4 +18,4 @@ tags:
 - [[Favicon]] - `contains` [EXTRACTED]
 - [[Website Header]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_782
+#graphify/document #graphify/EXTRACTED #community/Docker_Desktop_Network_Settings__Cisco_AnyConne

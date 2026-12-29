@@ -1,18 +1,18 @@
 ---
 source_file: "docs/README.md"
 type: "document"
-community: "Community 268"
+community: "lvgl_kawaii_face.c"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/lvgl_kawaii_facec
 ---
 
 # AgentShroud Documentation
 
 ## Connections
-- [[README_117]] - `contains` [EXTRACTED]
+- [[README_7]] - `contains` [EXTRACTED]
 - [[🎯 Use Cases]] - `contains` [EXTRACTED]
 - [[📋 Current Status]] - `contains` [EXTRACTED]
 - [[📚 Documentation Structure]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[🗂️ Archive]] - `contains` [EXTRACTED]
 - [[🚀 Quick Start]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_268
+#graphify/document #graphify/EXTRACTED #community/lvgl_kawaii_facec

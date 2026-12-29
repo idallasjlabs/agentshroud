@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "code"
-community: "Community 7"
+community: "TelegramAPIProxy"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/TelegramAPIProxy
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_146]] - `references` [EXTRACTED]
+- [[.__init__()_143]] - `references` [EXTRACTED]
 - [[._describe_service()]] - `references` [EXTRACTED]
 - [[._get_engine()]] - `references` [EXTRACTED]
 - [[HealthStatus]] - `uses` [INFERRED]
@@ -20,4 +20,4 @@ tags:
 - [[ServiceStatus]] - `uses` [INFERRED]
 - [[_inspect_via_socket()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/TelegramAPIProxy

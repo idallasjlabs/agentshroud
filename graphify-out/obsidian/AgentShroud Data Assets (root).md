@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-10-data-dictionary.svg"
 type: "concept"
-community: "Community 1552"
+community: "i-daedalus README — Concept Illustrator"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1552
+  - community/i-daedalus_README__Concept_Illustrator
 ---
 
 # AgentShroud Data Assets (root)
@@ -16,4 +16,4 @@ tags:
 - [[OpenClaw Volume (openclaw.json, cronjobs.json, sessions)]] - `conceptually_related_to` [EXTRACTED]
 - [[SQLite DBs (Backed by SQLite)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1552
+#graphify/concept #graphify/EXTRACTED #community/i-daedalus_README__Concept_Illustrator

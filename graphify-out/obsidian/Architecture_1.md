@@ -1,12 +1,12 @@
 ---
 source_file: "docker/README.md"
 type: "document"
-community: "Community 654"
+community: "Mode A — Single task"
 location: "L107"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_654
+  - community/Mode_A__Single_task
 ---
 
 # Architecture
@@ -16,4 +16,4 @@ tags:
 - [[Container Stack]] - `contains` [EXTRACTED]
 - [[Security Features (Implemented)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_654
+#graphify/document #graphify/EXTRACTED #community/Mode_A__Single_task

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "rationale"
-community: "Community 65"
+community: "DNSFilterConfig"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/DNSFilterConfig
 ---
 
 # Check if a rule is AgentShroud-specific.      Args:         rule_name: Falco rul
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[is_agentshroud_rule()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_65
+#graphify/rationale #graphify/EXTRACTED #community/DNSFilterConfig

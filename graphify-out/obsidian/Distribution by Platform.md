@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 168"
+community: "AgentShroud v0.9.0"
 location: "L205"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/AgentShroud_v090
 ---
 
 # Distribution by Platform
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Agent Inventory]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_168
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v090

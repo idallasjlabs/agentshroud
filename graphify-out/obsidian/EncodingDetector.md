@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/encoding_detector.py"
 type: "code"
-community: "Community 67"
+community: "SessionManager"
 location: "L68"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_67
+  - community/SessionManager
 ---
 
 # EncodingDetector
 
 ## Connections
-- [[.__init__()_93]] - `method` [EXTRACTED]
+- [[.__init__()_90]] - `method` [EXTRACTED]
 - [[.analyze()_1]] - `method` [EXTRACTED]
 - [[.decode_base64_segments()]] - `method` [EXTRACTED]
 - [[.decode_hex()]] - `method` [EXTRACTED]
@@ -62,23 +62,15 @@ tags:
 - [[build_edge_service()]] - `calls` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[encoding_detector.py]] - `contains` [EXTRACTED]
-- [[enforcement-audit-script.py]] - `imports` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
 - [[pipeline()_1]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
-- [[service.py]] - `imports` [EXTRACTED]
 - [[stack()]] - `calls` [EXTRACTED]
-- [[test_e2e_watchtower.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_encoding_detector.py]] - `imports` [EXTRACTED]
 - [[test_encoding_detector_decodes_rot13_injection()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_rot13_can_be_disabled()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_rot13_empty_text()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_rot13_ignores_benign_prose()]] - `calls` [EXTRACTED]
 - [[test_encoding_detector_rot13_skips_already_visible_injection()]] - `calls` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_ws_e_rt2_inbound_encoding.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_67
+#graphify/code #graphify/INFERRED #community/SessionManager

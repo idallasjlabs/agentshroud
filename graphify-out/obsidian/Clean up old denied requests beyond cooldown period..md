@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/approval_hardening.py"
 type: "rationale"
-community: "Community 1661"
+community: "test_voice_stt_model_ab.py"
 location: "L394"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1661
+  - community/test_voice_stt_model_abpy
 ---
 
 # Clean up old denied requests beyond cooldown period.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._cleanup_old_denied_requests()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1661
+#graphify/rationale #graphify/EXTRACTED #community/test_voice_stt_model_abpy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # BaseModel
@@ -80,7 +80,7 @@ tags:
 - [[SSHWriteFileRequest_1]] - `inherits` [EXTRACTED]
 - [[SSHWriteFileResponse]] - `inherits` [EXTRACTED]
 - [[ScanRequest_1]] - `inherits` [EXTRACTED]
-- [[SecurityConfig_3]] - `inherits` [EXTRACTED]
+- [[SecurityConfig]] - `inherits` [EXTRACTED]
 - [[SecurityEvent_1]] - `inherits` [EXTRACTED]
 - [[SecurityModuleConfig]] - `inherits` [EXTRACTED]
 - [[ServiceActionRequest]] - `inherits` [EXTRACTED]
@@ -99,4 +99,4 @@ tags:
 - [[VersionRequest]] - `inherits` [EXTRACTED]
 - [[WSEvent]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_489
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

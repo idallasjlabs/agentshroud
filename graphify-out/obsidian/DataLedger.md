@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/ingest_api/ledger.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L66"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # DataLedger
 
 ## Connections
-- [[.__init__()_31]] - `method` [EXTRACTED]
+- [[.__init__()_28]] - `method` [EXTRACTED]
 - [[._hash_content()]] - `method` [EXTRACTED]
-- [[.close()_7]] - `method` [EXTRACTED]
+- [[.close()_4]] - `method` [EXTRACTED]
 - [[.delete_entry()]] - `method` [EXTRACTED]
 - [[.disabled_client()]] - `calls` [EXTRACTED]
 - [[.enforce_retention()]] - `method` [EXTRACTED]
@@ -61,20 +61,12 @@ tags:
 - [[_DropInvalidHTTPRequestFilter]] - `uses` [INFERRED]
 - [[client()_17]] - `calls` [EXTRACTED]
 - [[client()_18]] - `calls` [EXTRACTED]
-- [[conftest.py]] - `imports` [EXTRACTED]
 - [[ledger()]] - `calls` [EXTRACTED]
 - [[ledger()_2]] - `calls` [EXTRACTED]
 - [[ledger.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[state.py]] - `imports` [EXTRACTED]
-- [[test_audit_chain.py]] - `imports` [EXTRACTED]
 - [[test_initialize_is_idempotent()_1]] - `calls` [EXTRACTED]
 - [[test_ledger()]] - `calls` [EXTRACTED]
-- [[test_ledger.py]] - `imports` [EXTRACTED]
-- [[test_performance.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_ssh_endpoints.py]] - `imports` [EXTRACTED]
-- [[test_ssh_write_file_endpoint.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

@@ -1,17 +1,19 @@
 ---
-source_file: "skills/openclaw/summarize/SKILL.md"
-type: "document"
-community: "Community 1238"
-location: "L76"
+source_file: "widget_relay/relay.py"
+type: "code"
+community: "TestNormalizeForSpeech"
+location: "L65"
 tags:
-  - graphify/document
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1238
+  - community/TestNormalizeForSpeech
 ---
 
 # Config
 
 ## Connections
-- [[Summarize]] - `contains` [EXTRACTED]
+- [[.__init__()_236]] - `method` [EXTRACTED]
+- [[.load()]] - `method` [EXTRACTED]
+- [[relay.py]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1238
+#graphify/code #graphify/EXTRACTED #community/TestNormalizeForSpeech

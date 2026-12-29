@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "rationale"
-community: "Community 1252"
+community: "iCloud Services"
 location: "L642"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1252
+  - community/iCloud_Services
 ---
 
 # Collect additional tools granted to the user via their group memberships.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._get_group_tool_allowlist()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1252
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

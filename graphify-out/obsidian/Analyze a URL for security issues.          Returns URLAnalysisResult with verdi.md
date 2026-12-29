@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "rationale"
-community: "Community 35"
+community: "test_e2e_proxy.py"
 location: "L111"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/test_e2e_proxypy
 ---
 
 # Analyze a URL for security issues.          Returns URLAnalysisResult with verdi
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.analyze()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_35
+#graphify/rationale #graphify/EXTRACTED #community/test_e2e_proxypy

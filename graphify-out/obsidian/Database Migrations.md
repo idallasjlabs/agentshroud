@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/updating.md"
 type: "document"
-community: "Community 956"
+community: "TestCredentialLeakDetection"
 location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_956
+  - community/TestCredentialLeakDetection
 ---
 
 # Database Migrations
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Updating AgentShroud]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_956
+#graphify/document #graphify/EXTRACTED #community/TestCredentialLeakDetection

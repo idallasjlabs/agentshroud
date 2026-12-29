@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_queue.py"
 type: "rationale"
-community: "Community 1239"
+community: "TelegramAPIProxy"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1239
+  - community/TelegramAPIProxy
 ---
 
 # Create approval queue instance for testing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[approval_queue()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1239
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

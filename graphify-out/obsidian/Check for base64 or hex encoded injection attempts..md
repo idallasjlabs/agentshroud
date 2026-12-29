@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/tool_result_injection.py"
 type: "rationale"
-community: "Community 31"
+community: "TelegramAPIProxy"
 location: "L188"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/TelegramAPIProxy
 ---
 
 # Check for base64 or hex encoded injection attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._detect_encoded_injection()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/TelegramAPIProxy

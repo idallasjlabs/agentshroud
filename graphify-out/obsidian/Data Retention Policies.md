@@ -1,12 +1,12 @@
 ---
 source_file: "docs/data/data-dictionary.md"
 type: "document"
-community: "Community 691"
+community: "Telegram Bot Setup for OpenClaw"
 location: "L321"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_691
+  - community/Telegram_Bot_Setup_for_OpenClaw
 ---
 
 # Data Retention Policies
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AgentShroud Data Dictionary]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_691
+#graphify/document #graphify/EXTRACTED #community/Telegram_Bot_Setup_for_OpenClaw

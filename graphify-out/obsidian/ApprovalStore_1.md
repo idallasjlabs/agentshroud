@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/approval_queue/store.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # ApprovalStore
 
 ## Connections
-- [[.__init__()_6]] - `method` [EXTRACTED]
-- [[.close()_4]] - `method` [EXTRACTED]
+- [[.__init__()_3]] - `method` [EXTRACTED]
+- [[.close()_1]] - `method` [EXTRACTED]
 - [[.initialize()_1]] - `method` [EXTRACTED]
 - [[.load_all()]] - `method` [EXTRACTED]
 - [[.load_pending()]] - `method` [EXTRACTED]
@@ -74,7 +74,6 @@ tags:
 - [[_real_queue()]] - `calls` [EXTRACTED]
 - [[edge()_1]] - `calls` [EXTRACTED]
 - [[enhanced_mfa_queue()]] - `calls` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports` [EXTRACTED]
 - [[env()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
@@ -83,21 +82,13 @@ tags:
 - [[store()_1]] - `calls` [EXTRACTED]
 - [[store.py]] - `contains` [EXTRACTED]
 - [[temp_store()]] - `calls` [EXTRACTED]
-- [[test_approval_store.py]] - `imports` [EXTRACTED]
-- [[test_approval_stress.py]] - `imports` [EXTRACTED]
 - [[test_broadcast_does_not_hang_forever_on_dead_client()_1]] - `calls` [EXTRACTED]
 - [[test_decide_persists()]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
-- [[test_edge_e2e_sdk.py]] - `imports` [EXTRACTED]
-- [[test_edge_pipeline.py]] - `imports` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[test_expired_items_on_reload()]] - `calls` [EXTRACTED]
 - [[test_initialize_is_idempotent()]] - `calls` [EXTRACTED]
-- [[test_mcp_policy.py]] - `imports` [EXTRACTED]
-- [[test_mfa_guard.py]] - `imports` [EXTRACTED]
 - [[test_persist_and_reload()]] - `calls` [EXTRACTED]
 - [[test_store_survives_restart()]] - `calls` [EXTRACTED]
 - [[test_submit_does_not_deadlock_on_hung_websocket_client()_1]] - `calls` [EXTRACTED]
 - [[test_websocket_notifications()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

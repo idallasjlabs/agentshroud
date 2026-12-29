@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/reviews/phase-review-2026-03-05-r2.md"
 type: "document"
-community: "Community 366"
+community: "System Instructions: Credential Security (Ultra-"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_366
+  - community/System_Instructions_Credential_Security_Ultra-
 ---
 
 # AgentShroud Phase Review — 2026-03-05 (Round 2)
@@ -21,4 +21,4 @@ tags:
 - [[7. Fix Log]] - `contains` [EXTRACTED]
 - [[phase-review-2026-03-05-r2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_366
+#graphify/document #graphify/EXTRACTED #community/System_Instructions_Credential_Security_Ultra-

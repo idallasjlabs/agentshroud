@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/client.py"
 type: "rationale"
-community: "Community 1260"
+community: "A2AMessage"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1260
+  - community/A2AMessage
 ---
 
 # Build SCLClient from args or environment variables.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[client_from_env()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1260
+#graphify/rationale #graphify/EXTRACTED #community/A2AMessage

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/project/SYSTEM_STATUS.md"
 type: "document"
-community: "Community 815"
+community: "Docker Volumes"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_815
+  - community/Docker_Volumes
 ---
 
 # AgentShroud System Status Report
@@ -21,4 +21,4 @@ tags:
 - [[📋 Next Steps for User]] - `contains` [EXTRACTED]
 - [[🔧 System Access]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_815
+#graphify/document #graphify/EXTRACTED #community/Docker_Volumes

@@ -1,23 +1,23 @@
 ---
 source_file: "gateway/security/drift_detector.py"
 type: "code"
-community: "Community 278"
+community: "AgentShroud Phase 3 - Quick Start Guide"
 location: "L59"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_278
+  - community/AgentShroud_Phase_3_-_Quick_Start_Guide
 ---
 
 # DriftDetector
 
 ## Connections
-- [[.__init__()_32]] - `calls` [EXTRACTED]
-- [[.__init__()_89]] - `method` [EXTRACTED]
+- [[.__init__()_29]] - `calls` [EXTRACTED]
+- [[.__init__()_86]] - `method` [EXTRACTED]
 - [[._init_db()_1]] - `method` [EXTRACTED]
 - [[.acknowledge_alert()]] - `method` [EXTRACTED]
 - [[.check_drift()]] - `method` [EXTRACTED]
-- [[.close()_12]] - `method` [EXTRACTED]
+- [[.close()_9]] - `method` [EXTRACTED]
 - [[.get_alerts()]] - `method` [EXTRACTED]
 - [[.get_baseline()]] - `method` [EXTRACTED]
 - [[.set_baseline()]] - `method` [EXTRACTED]
@@ -73,10 +73,6 @@ tags:
 - [[drift_detector.py]] - `contains` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
 - [[lifespan.py]] - `imports` [EXTRACTED]
-- [[middleware.py]] - `imports` [EXTRACTED]
 - [[test_drift_detection_in_pipeline()]] - `calls` [EXTRACTED]
-- [[test_security_audit.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_278
+#graphify/code #graphify/INFERRED #community/AgentShroud_Phase_3_-_Quick_Start_Guide

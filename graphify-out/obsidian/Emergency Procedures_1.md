@@ -1,19 +1,17 @@
 ---
-source_file: "docker/config/openclaw/skills/i-reference/SKILLS_GUIDE.md"
+source_file: "docs/security/SECURITY_ARCHITECTURE.md"
 type: "document"
-community: "Community 340"
-location: "L252"
+community: "AgentShroud Security Verification (13-check driv"
+location: "L541"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/AgentShroud_Security_Verification_13-check_driv
 ---
 
 # Emergency Procedures
 
 ## Connections
-- [[Emergency Contacts_1]] - `contains` [EXTRACTED]
-- [[GSDE&G Skills Reference_1]] - `contains` [EXTRACTED]
-- [[P1 Incident Response_1]] - `contains` [EXTRACTED]
+- [[Quick Reference_3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_340
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Security_Verification_13-check_driv

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/adr/ADR-006-multi-runtime-support.md"
 type: "document"
-community: "Community 253"
+community: "Common Queries"
 location: "L48"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Common_Queries
 ---
 
 # Cisco AnyConnect VPN Networking Fix
@@ -17,4 +17,4 @@ tags:
 - [[Fix (Docker Desktop)]] - `contains` [EXTRACTED]
 - [[Problem_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_253
+#graphify/document #graphify/EXTRACTED #community/Common_Queries

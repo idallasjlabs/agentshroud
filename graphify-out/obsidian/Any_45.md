@@ -1,20 +1,20 @@
 ---
 source_file: "gateway/security/context_integrity.py"
 type: "code"
-community: "Community 802"
+community: "MiddlewareManager"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_802
+  - community/MiddlewareManager
 ---
 
 # Any
 
 ## Connections
-- [[.__init__()_82]] - `references` [EXTRACTED]
+- [[.__init__()_79]] - `references` [EXTRACTED]
 - [[ContextSegment]] - `uses` [INFERRED]
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[SystemPromptFingerprint]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_802
+#graphify/code #graphify/INFERRED #community/MiddlewareManager

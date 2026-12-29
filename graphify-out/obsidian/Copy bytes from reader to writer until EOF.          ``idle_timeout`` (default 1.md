@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "rationale"
-community: "Community 1323"
+community: "Resources"
 location: "L515"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1323
+  - community/Resources
 ---
 
 # Copy bytes from reader to writer until EOF.          ``idle_timeout`` (default 1
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[._relay()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1323
+#graphify/rationale #graphify/EXTRACTED #community/Resources

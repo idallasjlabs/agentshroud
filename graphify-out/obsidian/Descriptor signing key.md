@@ -1,12 +1,12 @@
 ---
 source_file: "docs/inbound-mcp-edge/04-runbook.md"
 type: "document"
-community: "Community 553"
+community: "Contributing to AgentShroud™"
 location: "L168"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_553
+  - community/Contributing_to_AgentShroud
 ---
 
 # Descriptor signing key
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[3. Rotating keys]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_553
+#graphify/document #graphify/EXTRACTED #community/Contributing_to_AgentShroud

@@ -1,12 +1,12 @@
 ---
 source_file: "CHANGELOG.md"
 type: "document"
-community: "Community 839"
+community: "ContainerInfo"
 location: "L905"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_839
+  - community/ContainerInfo
 ---
 
 # Deferred to post-v1.0.0
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[0.9.0 — featv0.9.0-soc-team-collab — Sentinel (2026-03-18)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_839
+#graphify/document #graphify/EXTRACTED #community/ContainerInfo

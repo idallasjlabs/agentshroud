@@ -1,16 +1,13 @@
 ---
 source_file: "docs/setup/IMESSAGE_STATUS.md"
 type: "concept"
-community: "Community 1064"
+community: "TelegramGatewayRelay"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1064
+  - community/TelegramGatewayRelay
 ---
 
 # BlueBubbles (native macOS iMessage relay)
 
-## Connections
-- [[IMESSAGE_STATUS]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_1064
+#graphify/concept #graphify/EXTRACTED #community/TelegramGatewayRelay
