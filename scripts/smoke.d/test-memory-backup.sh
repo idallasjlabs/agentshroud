@@ -32,7 +32,7 @@ case "\$1" in
 esac
 FAKE
 chmod +x "$T/bin/docker"
-run() { env PATH="$T/bin:/usr/bin:/bin" MEMORY_BACKUP_DIR="$T/bk" MEMORY_BACKUP_OFFSITE="$1" MEMORY_BACKUP_TODAY="$2" bash "$SUT" >"$T/out" 2>&1; echo $?; }
+run() { env PATH="$T/bin:/usr/bin:/bin" MEMORY_BACKUP_OFFSITE_METHOD=path MEMORY_BACKUP_DIR="$T/bk" MEMORY_BACKUP_OFFSITE="$1" MEMORY_BACKUP_TODAY="$2" bash "$SUT" >"$T/out" 2>&1; echo $?; }
 
 rc="$(run "$T/offsite" 20261227)"
 check "T1: a normal run exits 0" "$([ "$rc" = 0 ] && echo true || echo false)" "rc=$rc $(cat "$T/out")"
@@ -73,6 +73,48 @@ rc="$(run "$T/ro-target" 20261230)"
 chmod 700 "$T/ro-target"
 check "T6: a refused copy is exit 3" "$([ "$rc" = 3 ] && echo true || echo false)" "rc=$rc"
 check "T6: the log names the cp step and its error" "$(grep -qiE 'OFFSITE FAILED at cp:.*permission denied' "$T/out" && echo true || echo false)" "$(cat "$T/out")"
+
+# SCRUM-862, 2026-12-29 10:43 under launchd: "OFFSITE FAILED at mkdir: ...
+# Operation not permitted" - macOS refuses a launchd job access to the mounted
+# share while a terminal may write it. The default is now ssh to the NAS, the
+# method obsidian-vault-upload uses under launchd without that refusal.
+# Safety: every ssh-mode run also points MEMORY_BACKUP_OFFSITE at a temp
+# folder, so a SUT without ssh support writes there, never to the real share
+# (whose rotation deletes files), and the section refuses to run at all
+# unless the SUT honours MEMORY_BACKUP_NAS_DIR. A fake ssh runs the remote
+# command locally; tailscale is pointed at nothing.
+if ! grep -q 'MEMORY_BACKUP_NAS_DIR' "$SUT"; then
+  check "S0: SUT honours MEMORY_BACKUP_NAS_DIR (ssh tests refused otherwise)" false
+else
+mkdir -p "$T/sbin" "$T/nas" "$T/path-offsite"
+cat > "$T/sbin/ssh" <<FAKE
+#!/usr/bin/env bash
+echo "\$*" >> "$T/ssh-args"
+[ -f "$T/ssh-down" ] && { echo "ssh: connect to host ds418play port 22: Operation timed out" >&2; exit 255; }
+exec bash -c "\${@: -1}"
+FAKE
+chmod +x "$T/sbin/ssh"; cp "$T/bin/docker" "$T/sbin/docker"
+runs() { env PATH="$T/sbin:/usr/bin:/bin" MEMORY_BACKUP_DIR="$T/bks" MEMORY_BACKUP_OFFSITE="$T/path-offsite/x" \
+  MEMORY_BACKUP_NAS_DIR="$T/nas/agentshroud-memory" MEMORY_BACKUP_TAILSCALE=/nonexistent \
+  MEMORY_BACKUP_SSH_RETRY_SLEEP=0 MEMORY_BACKUP_TODAY="$1" bash "$SUT" >"$T/out" 2>&1; echo $?; }
+rc="$(runs 20261229)"
+check "S1: with no method set, the off-disk copy goes over ssh and exits 0" "$([ "$rc" = 0 ] && echo true || echo false)" "rc=$rc $(cat "$T/out")"
+check "S1: the daily is on the NAS under its dated name" "$([ -f "$T/nas/agentshroud-memory/memory-20261229.tar.gz" ] && echo true || echo false)"
+check "S1: no .partial is left behind" "$(compgen -G "$T/nas/agentshroud-memory/*.partial" >/dev/null && echo false || echo true)"
+check "S1: the NAS copy is byte-identical" "$(cmp -s "$T/bks/daily/memory-20261229.tar.gz" "$T/nas/agentshroud-memory/memory-20261229.tar.gz" && echo true || echo false)"
+check "S1: ssh runs non-interactive (BatchMode)" "$(grep -q 'BatchMode=yes' "$T/ssh-args" && echo true || echo false)"
+check "S1: the mounted-path target was not used" "$([ -z "$(ls -A "$T/path-offsite" 2>/dev/null)" ] && echo true || echo false)"
+check "S1: the log names host and folder" "$(grep -q "Offsite OK: ds418play:$T/nas/agentshroud-memory/memory-20261229.tar.gz" "$T/out" && echo true || echo false)" "$(cat "$T/out")"
+for d in $(seq -w 1 15); do : > "$T/nas/agentshroud-memory/memory-202611$d.tar.gz"; done
+rc="$(runs 20261230)"
+check "S2: the NAS keeps 14 dailies" "$(set -- "$T"/nas/agentshroud-memory/memory-*; [ "$#" = 14 ] && echo true || echo false)" "$(ls "$T/nas/agentshroud-memory" | wc -l)"
+touch "$T/ssh-down"
+rc="$(runs 20261231)"
+rm -f "$T/ssh-down"
+check "S3: an unreachable NAS is exit 3, not a success" "$([ "$rc" = 3 ] && echo true || echo false)" "rc=$rc"
+check "S3: the log names the connect step and ssh's own error" "$(grep -qE 'OFFSITE FAILED at connect:.*Operation timed out' "$T/out" && echo true || echo false)" "$(cat "$T/out")"
+check "S3: the local daily is still written" "$([ -f "$T/bks/daily/memory-20261231.tar.gz" ] && echo true || echo false)"
+fi
 
 echo "  Tests: $((pass+fail))  Passed: $pass  Failed: $fail"
 [ "$fail" -eq 0 ]
