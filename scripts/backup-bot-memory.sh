@@ -62,12 +62,23 @@ echo "[$(date)] Backup OK: $BACKUP_FILE ($(du -h "$BACKUP_FILE" | cut -f1)) entr
 # Off the working disk: copy the daily to the NAS and keep DAILY_KEEP there.
 # Only the parent must already exist (a mounted share), so an unmounted NAS
 # fails loudly instead of filling a stray local folder under /Volumes.
-if [ -d "$(dirname "$OFFSITE_DIR")" ] && mkdir -p "$OFFSITE_DIR" 2>/dev/null \
-   && { [ -f "$OFFSITE_DIR/$(basename "$DAILY_FILE")" ] || cp "$DAILY_FILE" "$OFFSITE_DIR/"; } \
-   && cmp -s "$DAILY_FILE" "$OFFSITE_DIR/$(basename "$DAILY_FILE")"; then
-  ls -1 "$OFFSITE_DIR"/memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEEP + 1)) | while IFS= read -r f; do rm -f -- "$f"; done
-  echo "[$(date)] Offsite OK: $OFFSITE_DIR/$(basename "$DAILY_FILE") ($(ls -1 "$OFFSITE_DIR"/memory-*.tar.gz | wc -l | tr -d ' ') dailies)"
-else
-  echo "[$(date)] OFFSITE FAILED: $DAILY_FILE did not reach $OFFSITE_DIR (is the NAS share mounted?); the only copies are on the working disk" >&2
+# Each step logs its own name and error text (SCRUM-862): "folder missing",
+# "permission denied" and a macOS privacy refusal ("Operation not permitted")
+# must not read the same in the log.
+OFFSITE_NAME="$(basename "$DAILY_FILE")"
+offsite_failed() {
+  echo "[$(date)] OFFSITE FAILED at $1: $DAILY_FILE did not reach $OFFSITE_DIR: ${2:-no error text}; the only copies are on the working disk" >&2
   exit 3
+}
+OFFSITE_PARENT="$(dirname "$OFFSITE_DIR")"
+if [ ! -d "$OFFSITE_PARENT" ]; then
+  offsite_failed "parent check" "$OFFSITE_PARENT is not a reachable directory (is the NAS share mounted?): $(ls -ld "$OFFSITE_PARENT" 2>&1 | tr '\n' ' ')"
 fi
+err="$(mkdir -p "$OFFSITE_DIR" 2>&1)" || offsite_failed "mkdir" "$err"
+if [ ! -f "$OFFSITE_DIR/$OFFSITE_NAME" ]; then
+  err="$(cp "$DAILY_FILE" "$OFFSITE_DIR/" 2>&1)" || offsite_failed "cp" "$err"
+fi
+cmp -s "$DAILY_FILE" "$OFFSITE_DIR/$OFFSITE_NAME" \
+  || offsite_failed "verify" "$OFFSITE_DIR/$OFFSITE_NAME differs from $DAILY_FILE or cannot be read"
+ls -1 "$OFFSITE_DIR"/memory-*.tar.gz 2>/dev/null | sort -r | tail -n +$((DAILY_KEEP + 1)) | while IFS= read -r f; do rm -f -- "$f"; done
+echo "[$(date)] Offsite OK: $OFFSITE_DIR/$OFFSITE_NAME ($(ls -1 "$OFFSITE_DIR"/memory-*.tar.gz | wc -l | tr -d ' ') dailies)"
