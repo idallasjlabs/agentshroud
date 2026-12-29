@@ -1,23 +1,29 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # container-net-diag.sh
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[container-net-diag.sh]] - code - docker/scripts/container-net-diag.sh
-- [[container-net-diag.sh script]] - code - docker/scripts/container-net-diag.sh
-- [[fail()_2]] - code - docker/scripts/container-net-diag.sh
-- [[has()]] - code - docker/scripts/container-net-diag.sh
-- [[header()]] - code - docker/scripts/container-net-diag.sh
-- [[http_test()]] - code - docker/scripts/container-net-diag.sh
-- [[info()]] - code - docker/scripts/container-net-diag.sh
-- [[pass()_1]] - code - docker/scripts/container-net-diag.sh
-- [[tcp_test()]] - code - docker/scripts/container-net-diag.sh
-- [[warn()_2]] - code - docker/scripts/container-net-diag.sh
+- [[._filter_msg()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.setup_method()_7]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_aws_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_clean_message_unchanged()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_credit_card_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_filter_always_returns_true()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_openai_key_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_password_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_secret_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_ssn_redacted()_1]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_in_url_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_telegram_bot_token_shorter_id_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_token_assignment_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[.test_user_path_redacted()]] - code - gateway/tests/test_log_sanitizer.py
+- [[TestLogSanitizer]] - code - gateway/tests/test_log_sanitizer.py
+- [[test_log_sanitizer.py]] - code - gateway/tests/test_log_sanitizer.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +31,10 @@ members: 10
 TABLE source_file, type FROM #community/container-net-diagsh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_api.py]]
+
+## Top bridge nodes
+- [[TestLogSanitizer]] - degree 17, connects to 1 community
+- [[.setup_method()_7]] - degree 2, connects to 1 community

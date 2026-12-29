@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_shared_memory_write_acl.py"
 type: "code"
-community: "Community 11"
+community: "Enum"
 location: "L230"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_11
+  - community/Enum
 ---
 
 # TestWriteFailurePath
@@ -20,4 +20,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_shared_memory_write_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_11
+#graphify/code #graphify/INFERRED #community/Enum

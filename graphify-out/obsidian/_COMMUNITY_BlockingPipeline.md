@@ -1,34 +1,22 @@
 ---
 type: community
-members: 21
+members: 9
 ---
 
 # BlockingPipeline
 
-**Members:** 21 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-process_inbound()_3]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-process_inbound()_4]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-process_inbound()_5]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_clean_message_passes_through()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_encoding_detected_on_getUpdates()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_inbound_text_normalized_before_pipeline()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_owner_message_not_blocked()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_pipeline_not_called_without_text()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[dot-test_prompt_injection_blocked_on_getUpdates()]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Base64-encoded injection via getUpdates must be caught.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[BlockingPipeline]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[EncodingDetectingPipeline]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[FakePipelineResult]] - code - gateway/tests/test_telegram_proxy_inbound.py
-- [[Normal messages must pass through the pipeline unmodified.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Owner messages must pass even if the pipeline would block them.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Pipeline that blocks any message containing injection keywords.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Pipeline that detects base64-encoded injections.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Prompt injection via getUpdates must be blocked by the pipeline.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Updates without text (e.g. photos) should skip the pipeline.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[Zero-width obfuscation should be normalized before pipeline evaluation.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
-- [[process_inbound()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Auth dependency that uses the app state config._3]] - rationale - gateway/ingest_api/routes/health.py
+- [[AuthRequired_4]] - code - gateway/ingest_api/routes/health.py
+- [[Detailed health check endpoint — authentication required.      Returns full syst]] - rationale - gateway/ingest_api/routes/health.py
+- [[Minimal health check endpoint — no authentication required.      Returns only ba]] - rationale - gateway/ingest_api/routes/health.py
+- [[Request_6]] - code - gateway/ingest_api/routes/health.py
+- [[auth_dep()_4]] - code - gateway/ingest_api/routes/health.py
+- [[health.py]] - code - gateway/ingest_api/routes/health.py
+- [[health_check()_1]] - code - gateway/ingest_api/routes/health.py
+- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY__wrap_response]]
-- 6 edges to [[_COMMUNITY_asyncio_4]]
-- 5 edges to [[_COMMUNITY__make_update]]
-- 3 edges to [[_COMMUNITY_dot-_make_proxy]]
-- 1 edge to [[_COMMUNITY__make_multipart_body]]
-- 1 edge to [[_COMMUNITY_dot-test_form_outbound_pipeline_block_non_owner]]
-- 1 edge to [[_COMMUNITY_TestOutboundScanUnification]]
+- 2 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 1 edge to [[_COMMUNITY_group_config.py]]
+- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[BlockingPipeline]] - degree 10, connects to 4 communities
-- [[dot-test_clean_message_passes_through()]] - degree 7, connects to 3 communities
-- [[dot-test_encoding_detected_on_getUpdates()]] - degree 7, connects to 3 communities
-- [[dot-test_inbound_text_normalized_before_pipeline()]] - degree 7, connects to 3 communities
-- [[dot-test_owner_message_not_blocked()]] - degree 7, connects to 3 communities
+- [[health.py]] - degree 5, connects to 2 communities
+- [[auth_dep()_4]] - degree 5, connects to 2 communities
+- [[health_check_detail()]] - degree 4, connects to 1 community

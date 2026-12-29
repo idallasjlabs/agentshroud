@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # STPA-Sec Analysis of AgentShroud
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Credential Isolation Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Enforce-by-Default Semantics (R-02, R-03)]] - rationale - docs/papers/agentshroud-ieee-paper.md
-- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - document - docs/papers/agentshroud-ieee-paper.md
-- [[Human-in-the-Loop Approval Gating (R-08, R-09)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Outbound Information Filter (R-01)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[PREREQUISITES_14]] - document - docs/reference/PREREQUISITES.md
-- [[Per-User Session Isolation (R-04, R-05)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[RELEASE-PLAN]] - document - docs/planning/RELEASE-PLAN.md
-- [[STPA-Sec Analysis of AgentShroud]] - rationale - docs/papers/agentshroud-ieee-paper.md
-- [[Secrets Backend Auto-Detection]] - concept - docs/reference/PREREQUISITES.md
-- [[Separation of Concerns  Isolated Bot Accounts]] - rationale - docs/reference/PREREQUISITES.md
-- [[Separation of Privilege (R-06, R-07)]] - concept - docs/papers/agentshroud-ieee-paper.md
-- [[Steve Hay Blue Team Assessment]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v0.8.0 Watchtower — Security Fixes + Module Wiring]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v0.9.0 Sentinel — Data Isolation + SOC]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.0.0 Fortress — Ship-Ready Public Release]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.1.0 Groups — Workspaces for Teams]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.2.0 Local LLMs — Offline Model Support]] - concept - docs/planning/RELEASE-PLAN.md
-- [[v1.3.0 — Platform Expansion]] - concept - docs/planning/RELEASE-PLAN.md
+- [[1Password (op-proxy)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Anthropic API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Approval Queue (human gate)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Cron Scheduler (8 scheduled jobs)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Execute Action (tool call  reply)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[GitHub API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[HTTP CONNECT Proxy (domain allowlist)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[LLM Inference (OpenAI  Anthropic)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[MCP Inspector]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[OpenAI API]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[PII Sanitizer (Presidio  regex)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Receive message  cron trigger]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Telegram API_1]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Telegram Input (@agentshroud_bot)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[Web UI Input (localhost18790)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[agentshroud-config volume (openclaw.json)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
+- [[iMessage Input (imsg-ssh bridge)]] - concept - docs/diagrams/images/diagram-07-data-flow.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,13 +34,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_agentshroud-ieee-paper]]
-- 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
-- 1 edge to [[_COMMUNITY_AgentShroud Prerequisites]]
+- 2 edges to [[_COMMUNITY_.analyze_message()]]
 
 ## Top bridge nodes
-- [[STPA-Sec Analysis of AgentShroud]] - degree 9, connects to 1 community
-- [[RELEASE-PLAN]] - degree 7, connects to 1 community
-- [[Credential Isolation Architecture]] - degree 4, connects to 1 community
-- [[PREREQUISITES_14]] - degree 3, connects to 1 community
-- [[Hay, Enterprise Security Feature Priorities Assessment (2026)]] - degree 3, connects to 1 community
+- [[MCP Inspector]] - degree 3, connects to 1 community
+- [[PII Sanitizer (Presidio  regex)]] - degree 3, connects to 1 community

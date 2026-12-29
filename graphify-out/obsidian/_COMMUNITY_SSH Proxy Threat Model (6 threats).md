@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # SSH Proxy Threat Model (6 threats)
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Approval Request Workflow (user-facing)]] - concept - docs/user-guide.md
-- [[Command Injection Threat — regex + no-shell exec mitigation]] - rationale - docs/ssh-security-review.md
-- [[Host SpoofingMITM Threat — TOFU model residual risk]] - rationale - docs/ssh-security-review.md
-- [[Open Findings (C3-C5, H4-H7, M1-M5)]] - concept - docs/claude-security-audit-prompt.md
-- [[Option 1 Direct SSH (current approach)]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
-- [[Production Deployment Recommendations]] - concept - docs/ssh-security-review.md
-- [[SSH AllowDeny List Evaluation Order]] - concept - docs/ssh-configuration.md
-- [[SSH Auto-Approve Commands]] - concept - docs/ssh-configuration.md
-- [[SSH Proxy Config Schema (agentshroud.yaml ssh section)]] - concept - docs/ssh-configuration.md
-- [[SSH Proxy Threat Model (6 threats)]] - concept - docs/ssh-security-review.md
+- [[._make_dispatcher()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_cleanup_seen()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_critical_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_dedup()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_digest()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_get_stats()_2]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_high_alert_notified()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_log_to_jsonl()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_low_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_medium_alert_buffered()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_notify_failure()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_rate_limiting()]] - code - gateway/tests/test_security_toolchain.py
+- [[TestAlertDispatcher]] - code - gateway/tests/test_security_toolchain.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +30,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_34 Security Modules Pipeline (P0-P3)]]
+- 2 edges to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY_DNSFilterConfig]]
 
 ## Top bridge nodes
-- [[Open Findings (C3-C5, H4-H7, M1-M5)]] - degree 2, connects to 1 community
+- [[TestAlertDispatcher]] - degree 14, connects to 2 communities
+- [[._make_dispatcher()]] - degree 13, connects to 1 community

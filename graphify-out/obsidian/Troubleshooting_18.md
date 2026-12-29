@@ -1,22 +1,20 @@
 ---
-source_file: ".omp/agents/i-mcpm-auth-reset.md"
+source_file: "docs/setup/PAIRING_INSTRUCTIONS.md"
 type: "document"
-community: "Community 214"
-location: "L162"
+community: "event_bus.py"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/event_buspy
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_4]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_4]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_4]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_4]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_4]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_4]] - `contains` [EXTRACTED]
+- [[Cannot save token]] - `contains` [EXTRACTED]
+- [[OpenClaw Control UI Pairing Instructions]] - `contains` [EXTRACTED]
+- [[Still shows pairing required]] - `contains` [EXTRACTED]
+- [[Token field not visible]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/event_buspy

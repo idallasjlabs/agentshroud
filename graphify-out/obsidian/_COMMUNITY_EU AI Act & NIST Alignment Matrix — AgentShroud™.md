@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # EU AI Act & NIST Alignment Matrix — AgentShroud™
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[1. EU AI Act — high-risk operational requirements]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[2. NIST AI RMF 1.0 mapping]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[3. NIST AI Agent Standards Initiative (2026) — identity & authorization themes]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[4. Honest gap list (with tracking)]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[5. Evidence trail — where an auditor looks]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[EU AI Act & NIST Alignment Matrix — AgentShroud™]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[Positioning]] - document - docs/compliance/eu-ai-act-nist-matrix.md
-- [[eu-ai-act-nist-matrix]] - document - docs/compliance/eu-ai-act-nist-matrix.md
+- [[author]] - code - skills/custom/browser-fetch/package.json
+- [[description_2]] - code - skills/custom/browser-fetch/package.json
+- [[keywords]] - code - skills/custom/browser-fetch/package.json
+- [[license_1]] - code - skills/custom/browser-fetch/package.json
+- [[main]] - code - skills/custom/browser-fetch/package.json
+- [[name_2]] - code - skills/custom/browser-fetch/package.json
+- [[package.json_1]] - code - skills/custom/browser-fetch/package.json
+- [[scripts_1]] - code - skills/custom/browser-fetch/package.json
+- [[test_1]] - code - skills/custom/browser-fetch/package.json
+- [[version_4]] - code - skills/custom/browser-fetch/package.json
 
 ## Live Query (requires Dataview plugin)
 

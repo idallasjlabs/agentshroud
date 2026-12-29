@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # GSDE&G Development Master Checklist (MC)
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-agentsskillsi-mcREADME]] - document - .agents/skills/i-mc/README.md
-- [[GSDE&G Development Master Checklist (MC)_1]] - document - .agents/skills/i-mc/README.md
-- [[Purpose_55]] - document - .agents/skills/i-mc/README.md
-- [[Related Skills_19]] - document - .agents/skills/i-mc/README.md
-- [[Usage_25]] - document - .agents/skills/i-mc/README.md
+- [[Hermes API forwarder must include an HTTP-method peek to drop non-HTTP connectio]] - rationale - gateway/tests/test_telegram_executor.py
+- [[Non-HTTP bytes (e.g. TLS ClientHello) must be dropped without proxying.]] - rationale - gateway/tests/test_telegram_executor.py
+- [[lifespan startup must install ThreadPoolExecutor(max_workers=64).]] - rationale - gateway/tests/test_telegram_executor.py
+- [[test_hermes_forwarder_drops_non_http()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_hermes_forwarder_has_http_peek()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_lifespan_installs_64_worker_executor()]] - code - gateway/tests/test_telegram_executor.py
+- [[test_telegram_executor.py]] - code - gateway/tests/test_telegram_executor.py
 
 ## Live Query (requires Dataview plugin)
 

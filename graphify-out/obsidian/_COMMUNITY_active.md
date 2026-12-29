@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # active
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[active_1]] - concept - docs/diagrams/images/diagram-17-state-bot-session.svg
-- [[compacting (token count approaches reserveTokensFloor, 196K of 200K)]] - concept - docs/diagrams/images/diagram-17-state-bot-session.svg
-- [[fresh (container starts, new session created)]] - concept - docs/diagrams/images/diagram-17-state-bot-session.svg
-- [[idle (health monitor 300s interval)]] - concept - docs/diagrams/images/diagram-17-state-bot-session.svg
-- [[reset (new session UUID created, previous archived)]] - concept - docs/diagrams/images/diagram-17-state-bot-session.svg
+- [[.test_healthcheck_skill_sandbox_error_is_rewritten_for_form_payload()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Healthcheck SKILL.md sandbox errors should be rewritten for urlencoded payloads.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/active
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_healthcheck_skill_sandbox_error_is_rewritten_for_form_payload()]] - degree 4, connects to 3 communities

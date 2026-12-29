@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 38"
+community: "DraftEntry"
 location: "L790"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/DraftEntry
 ---
 
 # TestAllExampleConfigsExist
@@ -18,4 +18,4 @@ tags:
 - [[Verify all referenced example configs exist.]] - `rationale_for` [EXTRACTED]
 - [[test_config_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

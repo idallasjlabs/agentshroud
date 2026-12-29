@@ -1,31 +1,16 @@
 ---
 type: community
-members: 18
+members: 3
 ---
 
 # Function Details
 
-**Members:** 18 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[Configuration  Environment Variables_9]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Function Details_14]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Generic Key Patterns Detected]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Key Classes  Functions_15]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyInjector.inject_for_request(url, headers, agent_id, key_name)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyLeakDetector.scan_outbound(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.check_value_match(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.get_audit_log()]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.get_key(name, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.redact(text)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.rotate_key(name, new_value)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[KeyVault.store_key(name, value, scopes)]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Purpose_135]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Related_19]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Responsibilities_19]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[Threat Model_8]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[key_vault.py_2]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
-- [[key_vault.py_1]] - document - docs/vault/02 - Modules/Security Modules/key_vault.py.md
+- [[Dependency Graph — Component Deployment Order]] - concept - docs/diagrams/07-team-planning.md
+- [[Deployment Diagram — What Runs Where]] - concept - docs/diagrams/02-infrastructure.md
+- [[Rendered CICD Deployment Diagram (PNG)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.png
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Proxy Layer/web_content_scanner.py.md"
 type: "document"
-community: "Community 761"
+community: "TestOutboundScanUnification"
 location: "L43"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_761
+  - community/TestOutboundScanUnification
 ---
 
 # WebContentScanner._scan_hidden_content(content, result)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Function Details_17]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_761
+#graphify/document #graphify/EXTRACTED #community/TestOutboundScanUnification

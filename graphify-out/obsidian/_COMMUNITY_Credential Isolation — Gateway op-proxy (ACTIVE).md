@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Credential Isolation — Gateway op-proxy (ACTIVE)
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Allowlist]] - document - docker/bot-capabilities.md
-- [[Already in your environment at startup]] - document - docker/bot-capabilities.md
-- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - document - docker/bot-capabilities.md
-- [[Credential flow]] - document - docker/bot-capabilities.md
-- [[Credentials set at startup (already in environment)]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[How to retrieve a credential]] - document - docker/bot-capabilities.md
-- [[How to retrieve a credential at runtime]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Known working credential paths]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[Known working credentials]] - document - docker/bot-capabilities.md
-- [[What NEVER to do]] - document - docker/bot-capabilities.md
-- [[What NEVER to do_1]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[You do NOT have direct 1Password access]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
-- [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - document - docker/SYSTEM-INSTRUCTIONS-SECURITY.md
+- [[Environment Variables_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Design]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Fail-Closed Patch]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Communication]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Gateway Endpoints Called]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[How It Works_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Key Behavior]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Message Types Intercepted]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Process Architecture]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Purpose_11]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Related Notes_8]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[Usage_3]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_2]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
+- [[mcp-proxy-wrapper.js_1]] - document - docs/vault/02 - Modules/JavaScript/mcp-proxy-wrapper.js.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +29,3 @@ members: 13
 TABLE source_file, type FROM #community/Credential_Isolation__Gateway_op-proxy_ACTIVE
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Trademark Statements]]
-- 1 edge to [[_COMMUNITY_System Instructions Credential Security (Ultra-Conservative)]]
-
-## Top bridge nodes
-- [[Credential Isolation — Gateway op-proxy (ACTIVE)]] - degree 7, connects to 1 community
-- [[🏗️ Credential Architecture — How Secrets Are Retrieved]] - degree 7, connects to 1 community

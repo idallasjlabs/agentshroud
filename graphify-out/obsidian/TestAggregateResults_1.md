@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1415"
+community: ".test_collaborator_approval_action_request_is_bl"
 location: "L520"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1415
+  - community/test_collaborator_approval_action_request_is_bl
 ---
 
 # TestAggregateResults
@@ -19,4 +19,4 @@ tags:
 - [[.test_high_means_warning()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1415
+#graphify/code #graphify/EXTRACTED #community/test_collaborator_approval_action_request_is_bl

@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # dashboard/__init__.py
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dashboard__init__.py]] - code - gateway/dashboard/__init__.py
+- [[.test_full_attestation_chain()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_no_sbom_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestAiModelSupplyChain]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +18,11 @@ members: 1
 TABLE source_file, type FROM #community/dashboard/__init__py
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
+- 1 edge to [[_COMMUNITY_SCLClient]]
+
+## Top bridge nodes
+- [[TestAiModelSupplyChain]] - degree 3, connects to 1 community
+- [[.test_full_attestation_chain()]] - degree 2, connects to 1 community

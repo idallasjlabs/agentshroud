@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 374"
+community: "TrustManager"
 location: "L365"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/TrustManager
 ---
 
 # Test that RBAC is properly initialized in middleware.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_rbac_initialization_in_middleware()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_374
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

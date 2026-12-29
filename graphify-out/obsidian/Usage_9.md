@@ -1,17 +1,21 @@
 ---
-source_file: ".agents/skills/daedalus/README.md"
+source_file: "skills/custom/securebrowser/SKILL.md"
 type: "document"
-community: "Community 1428"
-location: "L10"
+community: "_FakeUpstreamWS"
+location: "L54"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1428
+  - community/_FakeUpstreamWS
 ---
 
 # Usage
 
 ## Connections
-- [[Daedalus — Concept Illustrator_1]] - `contains` [EXTRACTED]
+- [[Click Element]] - `contains` [EXTRACTED]
+- [[Extract Data]] - `contains` [EXTRACTED]
+- [[Navigate to URL]] - `contains` [EXTRACTED]
+- [[SecureBrowser - Enterprise Secure Browser Automation]] - `contains` [EXTRACTED]
+- [[Take Screenshot]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1428
+#graphify/document #graphify/EXTRACTED #community/_FakeUpstreamWS

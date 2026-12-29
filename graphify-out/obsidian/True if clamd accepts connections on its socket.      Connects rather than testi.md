@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "rationale"
-community: "Community 580"
+community: "Function Details"
 location: "L36"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Function_Details
 ---
 
 # True if clamd accepts connections on its socket.      Connects rather than testi
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[clamd_available()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_580
+#graphify/rationale #graphify/EXTRACTED #community/Function_Details

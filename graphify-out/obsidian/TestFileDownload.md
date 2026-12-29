@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 459"
+community: "Distributed OpenClaw Node Architecture — Raspber"
 location: "L8644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_459
+  - community/Distributed_OpenClaw_Node_Architecture__Raspber
 ---
 
 # TestFileDownload
@@ -25,4 +25,4 @@ tags:
 - [[Tests for _forward_file_download() and proxy_request() binary path.      Regress]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_459
+#graphify/code #graphify/EXTRACTED #community/Distributed_OpenClaw_Node_Architecture__Raspber

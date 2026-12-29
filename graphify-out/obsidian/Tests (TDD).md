@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/AGENTSHROUD_PLAN-RESET-20260222-0912.md"
 type: "document"
-community: "Community 196"
+community: "TestApprovalHardening"
 location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/TestApprovalHardening
 ---
 
 # Tests (TDD)
@@ -16,4 +16,4 @@ tags:
 - [[P2 Credential Isolation (op-proxy)]] - `contains` [EXTRACTED]
 - [[P3 Channel Ownership — Telegram + Email]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_196
+#graphify/document #graphify/EXTRACTED #community/TestApprovalHardening

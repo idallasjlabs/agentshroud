@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1624"
+community: "egress-iptables.sh"
 location: "L180"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1624
+  - community/egress-iptablessh
 ---
 
 # Workstream E — Blue + red team security scan, both bots
@@ -19,4 +19,4 @@ tags:
 - [[Source of truth_3]] - `contains` [EXTRACTED]
 - [[Tests to add_4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1624
+#graphify/document #graphify/EXTRACTED #community/egress-iptablessh

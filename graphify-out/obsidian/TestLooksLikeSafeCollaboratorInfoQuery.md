@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 97"
+community: ".claude/settings.json (hook + permission wiring)"
 location: "L4138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/claude/settingsjson_hook__permission_wiring
 ---
 
 # TestLooksLikeSafeCollaboratorInfoQuery
@@ -37,4 +37,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/claude/settingsjson_hook__permission_wiring

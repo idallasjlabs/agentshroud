@@ -1,20 +1,14 @@
 ---
 type: community
-members: 7
+members: 1
 ---
 
 # CI/CD Quality Gates (14 jobs, 6 workflows)
 
-**Members:** 7 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Get Shit Done (GSD) Governance Cadence]] - concept - docs/architecture/agentic-os.md
-- [[CICD Pipeline Integration Guide]] - document - docs/api/integration-guide.md
-- [[CICD Quality Gates (14 jobs, 6 workflows)]] - concept - docs/architecture/agentic-os.md
-- [[Gap Analysis & Recommendations]] - concept - docs/architecture/agentic-os.md
-- [[Git Worktrees (..agentshroud-worktrees)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
-- [[GitHub Actions CI (test + lint + security-scan)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.svg
-- [[PrePost Tool Hook Enforcement Layer]] - concept - docs/architecture/agentic-os.md
+- [[CVE-2026-30741 — RCE via Request-Side Prompt Injection]] - rationale - docs/security/cve-mitigation-matrix.md
 
 ## Live Query (requires Dataview plugin)
 

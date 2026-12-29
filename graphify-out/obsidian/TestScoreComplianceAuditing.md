@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "AgentShroud User Guide"
 location: "L794"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/AgentShroud_User_Guide
 ---
 
 # TestScoreComplianceAuditing
@@ -18,4 +18,4 @@ tags:
 - [[.test_zero_when_not_run()]] - `method` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_User_Guide

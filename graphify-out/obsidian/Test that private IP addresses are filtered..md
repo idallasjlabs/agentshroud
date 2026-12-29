@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 104"
+community: "EgressApprovalQueue"
 location: "L85"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/EgressApprovalQueue
 ---
 
 # Test that private IP addresses are filtered.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_private_ip_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_104
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

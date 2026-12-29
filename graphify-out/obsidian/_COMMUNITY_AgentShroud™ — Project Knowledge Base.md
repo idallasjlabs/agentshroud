@@ -1,42 +1,34 @@
 ---
 type: community
-members: 29
+members: 21
 ---
 
 # AgentShroud™ — Project Knowledge Base
 
-**Members:** 29 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[About the Creator]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[AgentShroud™ — Project Knowledge Base]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Architecture_4]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Architecture Review]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Current Status_11]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Design Philosophy_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Development Phases]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Documentation & Ideas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Egress Pipeline (Agent → Internet)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Frequently Asked Questions]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[How He Works]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[How to Contribute]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Inbound Pipeline (User → Agent)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Infrastructure_1]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Multi-Platform Support]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Outbound Pipeline (Agent → User)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Red Team Testing (Most Valuable!)]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Security Modules]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Technology Stack]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Conjecture]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Problem_2]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Security Pipeline]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Solution]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[The Thesis]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[What He Builds]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[What Is AgentShroud_2]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[Why AgentShroud Exists]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[collaborator-workspacePUBLIC-INFO]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
-- [[v0.8.0 Focus Areas]] - document - docker/bots/openclaw/workspace/collaborator-workspace/PUBLIC-INFO.md
+- [[Final Assessment Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Blue Team Security Assessment — AgentShroud v0.8.0 Round 3 (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Executive Summary_5]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Fixes Applied_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[LOW Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[MEDIUM Findings_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Overall Security Posture STRONG 🟢]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L1 No Global Security Headers Middleware (Reopened from R2-L1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L2 WebSocket Connection Leak in ws_logs (Reopened from R2-L2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L3 OCI Image Version Labels Still Outdated (Reopened from R2-L3)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L4 Dashboard WS Activity Endpoint Accepts Both Master and Scoped Tokens]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-L5 Backup Files Contain Pre-Hardening Code]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M1 Missing `aiohttp` Dependency in requirements.txt (Reopened from R2-M1)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M2 Management WebSocket Endpoints Still Use Master Auth Token (Reopened from R2-M2)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[R3-M3 Stale Version String in Root Dashboard HTML]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 1 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 2 Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Round 3 New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Summary_13]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[Verification of ALL Prior Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
+- [[blue-team-assessment-v0.8.0-r3]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-r3.md
 
 ## Live Query (requires Dataview plugin)
 

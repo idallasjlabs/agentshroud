@@ -1,21 +1,17 @@
 ---
-source_file: ".agents/agents/i-mcpm-aws-profile.md"
+source_file: "docker/bot-capabilities.md"
 type: "document"
-community: "Community 163"
-location: "L249"
+community: "ota.c"
+location: "L211"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/otac
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[Access Denied]] - `contains` [EXTRACTED]
-- [[Token expired (SSO)]] - `contains` [EXTRACTED]
-- [[Unable to locate credentials]] - `contains` [EXTRACTED]
-- [[MCP Not Using Profile]] - `contains` [EXTRACTED]
-- [[Skill MCP AWS Profile Configuration (MCPM-AWS-PROFILE)]] - `contains` [EXTRACTED]
+- [[Credential Management - 1Password Integration]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_163
+#graphify/document #graphify/EXTRACTED #community/otac

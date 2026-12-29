@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_policy.py"
 type: "rationale"
-community: "Community 28"
+community: "_wrap_response()"
 location: "L205"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/_wrap_response
 ---
 
 # When an operator explicitly opts into default-allow, a non-allowlisted     serve
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_default_allow_opt_in_permits_non_allowlisted_safe_tool()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_28
+#graphify/rationale #graphify/EXTRACTED #community/_wrap_response

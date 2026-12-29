@@ -1,40 +1,44 @@
 ---
 type: community
-members: 27
+members: 31
 ---
 
 # AuditStore
 
-**Members:** 27 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[dot-__init__()_145]] - code - gateway/security/audit_store.py
-- [[dot-_get_latest_hash()]] - code - gateway/security/audit_store.py
-- [[dot-audit_store()]] - code - gateway/tests/test_audit_export.py
-- [[dot-audit_store()_1]] - code - gateway/tests/test_audit_export.py
-- [[dot-close()_18]] - code - gateway/security/audit_store.py
-- [[dot-get_recent_entries()]] - code - gateway/security/audit_store.py
-- [[dot-get_stats()_11]] - code - gateway/security/audit_store.py
-- [[dot-initialize()_2]] - code - gateway/security/audit_store.py
-- [[dot-log_event()_1]] - code - gateway/security/audit_store.py
-- [[dot-query_events()]] - code - gateway/security/audit_store.py
-- [[dot-store()_1]] - code - gateway/tests/test_audit_export.py
-- [[dot-store()_2]] - code - gateway/tests/test_audit_export.py
-- [[dot-verify_hash_chain()]] - code - gateway/security/audit_store.py
-- [[AuditStore]] - code - gateway/security/audit_store.py
-- [[Close the database connection._1]] - rationale - gateway/security/audit_store.py
-- [[Create audit store with test data.]] - rationale - gateway/tests/test_audit_export.py
-- [[Create in-memory audit store for testing.]] - rationale - gateway/tests/test_audit_export.py
-- [[Get audit store statistics.]] - rationale - gateway/security/audit_store.py
-- [[Get the entry_hash of the most recent event for chain continuation.]] - rationale - gateway/security/audit_store.py
-- [[Log a new audit event with hash chain integrity. Args bot_id Identifier of…]] - rationale - gateway/security/audit_store.py
-- [[Open the database, create the schema, and run column migrations. Initialization…]] - rationale - gateway/security/audit_store.py
-- [[Path_45]] - code
-- [[Query audit events with optional filters. Args bot_id When set, restricts…]] - rationale - gateway/security/audit_store.py
-- [[Return the most recent audit entries (alias for query_events with limit).]] - rationale - gateway/security/audit_store.py
-- [[SQLite-backed audit event store with tamper-evident hash chain.]] - rationale - gateway/security/audit_store.py
-- [[Verify the integrity of the hash chain. The first examined row's prev_hash must…]] - rationale - gateway/security/audit_store.py
-- [[fixture_81]] - code
+- [[.__init__()_226]] - code - gateway/tests/test_widget_relay.py
+- [[.__init__()_227]] - code - gateway/tests/test_widget_relay.py
+- [[.flush()_1]] - code - gateway/tests/test_widget_relay.py
+- [[.write()_4]] - code - gateway/tests/test_widget_relay.py
+- [[A socket file whose peer already hung up (SCRUM-856).]] - rationale - gateway/tests/test_widget_relay.py
+- [[Gateway]] - code - gateway/tests/test_widget_relay.py
+- [[_GoneClient]] - code - gateway/tests/test_widget_relay.py
+- [[call()]] - code - gateway/tests/test_widget_relay.py
+- [[env()_1]] - code - gateway/tests/test_widget_relay.py
+- [[test_all_ok()]] - code - gateway/tests/test_widget_relay.py
+- [[test_bad_container_warns()]] - code - gateway/tests/test_widget_relay.py
+- [[test_cache_and_failure_cache()]] - code - gateway/tests/test_widget_relay.py
+- [[test_config_refuses()]] - code - gateway/tests/test_widget_relay.py
+- [[test_docker_missing()]] - code - gateway/tests/test_widget_relay.py
+- [[test_down_when_status_fails()]] - code - gateway/tests/test_widget_relay.py
+- [[test_gateway_unreachable()]] - code - gateway/tests/test_widget_relay.py
+- [[test_http()]] - code - gateway/tests/test_widget_relay.py
+- [[test_http_token_missing_or_same_as_password()]] - code - gateway/tests/test_widget_relay.py
+- [[test_no_containers_is_not_ok()]] - code - gateway/tests/test_widget_relay.py
+- [[test_no_redirects()]] - code - gateway/tests/test_widget_relay.py
+- [[test_no_secret_in_output()]] - code - gateway/tests/test_widget_relay.py
+- [[test_one_failed_source_only_degrades_itself()]] - code - gateway/tests/test_widget_relay.py
+- [[test_only_allowlisted_gets()]] - code - gateway/tests/test_widget_relay.py
+- [[test_open_permissions_refused()]] - code - gateway/tests/test_widget_relay.py
+- [[test_post_rejected()]] - code - gateway/tests/test_widget_relay.py
+- [[test_prod_needs_flag()]] - code - gateway/tests/test_widget_relay.py
+- [[test_secret_path_must_be_a_regular_file()]] - code - gateway/tests/test_widget_relay.py
+- [[test_send_to_a_client_that_hung_up_does_not_raise()]] - code - gateway/tests/test_widget_relay.py
+- [[test_warn_rules()]] - code - gateway/tests/test_widget_relay.py
+- [[test_widget_relay.py]] - code - gateway/tests/test_widget_relay.py
+- [[test_wrong_password_degrades()]] - code - gateway/tests/test_widget_relay.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,22 +46,3 @@ members: 27
 TABLE source_file, type FROM #community/AuditStore
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_AuditEvent]]
-- 5 edges to [[_COMMUNITY_asyncio_2]]
-- 4 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_dot-test_concurrent_log_event_two_connections_keeps_linear_chain]]
-- 3 edges to [[_COMMUNITY_AuditExporter]]
-- 2 edges to [[_COMMUNITY_TestAuditStore]]
-- 2 edges to [[_COMMUNITY_run]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 2 edges to [[_COMMUNITY_AuditExportConfig]]
-
-## Top bridge nodes
-- [[AuditStore]] - degree 37, connects to 10 communities
-- [[fixture_81]] - degree 5, connects to 1 community
-- [[dot-log_event()_1]] - degree 4, connects to 1 community
-- [[dot-query_events()]] - degree 4, connects to 1 community
-- [[dot-audit_store()]] - degree 4, connects to 1 community

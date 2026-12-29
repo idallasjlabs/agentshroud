@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # UI Face API Header
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[UI Face API Header]] - code - firmware/voice-terminal/main/ui_face.h
+- [[Env-split cron reconciliation (AGENTSHROUD_PROD_CRON_KEEP)]] - rationale - docker/bots/hermes/init-config.sh
+- [[Missing-secret visibility banner (expected secrets loop)]] - rationale - docker/bots/hermes/start.sh
 
 ## Live Query (requires Dataview plugin)
 

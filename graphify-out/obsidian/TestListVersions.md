@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "Skill: UI Expert (UI)"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/Skill_UI_Expert_UI
 ---
 
 # TestListVersions
@@ -16,4 +16,4 @@ tags:
 - [[.test_empty_history()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/Skill_UI_Expert_UI

@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # OpenClaw cron: Agentic AI Threat Intelligence
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[OpenClaw cron Agentic AI Threat Intelligence]] - code - docker/bots/openclaw/config/cron/jobs.json
+- [[extract_fn()]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
+- [[test_sunday_upgrade_session_guard.sh script]] - code - tests/startup_smoke/test_sunday_upgrade_session_guard.sh
 
 ## Live Query (requires Dataview plugin)
 

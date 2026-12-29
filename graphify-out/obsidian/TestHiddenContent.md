@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L196"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # TestHiddenContent
@@ -25,4 +25,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_web_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/EgressPolicy

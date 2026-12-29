@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # chat_console.py
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AgentShroud Text Chat Console - Chat with OpenClaw as Admin Usage python3…]] - rationale - src/interfaces/chat_console.py
-- [[Check gateway and bot status]] - rationale - src/interfaces/chat_console.py
-- [[Display chat console banner]] - rationale - src/interfaces/chat_console.py
-- [[Read gateway password from secrets file or environment.]] - rationale - src/interfaces/chat_console.py
-- [[Send message to OpenClaw via gateway]] - rationale - src/interfaces/chat_console.py
-- [[_read_auth_token()]] - code - src/interfaces/chat_console.py
-- [[chat_console.py]] - code - src/interfaces/chat_console.py
-- [[check_status()]] - code - src/interfaces/chat_console.py
-- [[main()_3]] - code - src/interfaces/chat_console.py
-- [[print_banner()]] - code - src/interfaces/chat_console.py
-- [[print_help()]] - code - src/interfaces/chat_console.py
-- [[send_message()]] - code - src/interfaces/chat_console.py
+- [[Configuration  Environment Variables_30]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Function Details_49]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Key Classes  Functions_52]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Purpose_59]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Related_61]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Responsibilities_54]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Severity Order (for ranking)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[generate_summary(report)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[parse_trivy_output(raw)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[run_trivy_scan(target, scan_type, severity, timeout, trivy_bin)]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[save_report(report, log_dir)_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[trivy_report.py_2]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
+- [[trivy_report.py_1]] - document - docs/vault/02 - Modules/Security Modules/trivy_report.py.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,46 +1,36 @@
 ---
 type: community
-members: 33
+members: 23
 ---
 
 # PHASE_3A_3B_IMPLEMENTATION.md
 
-**Members:** 33 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[3A.1 Re-enable seccomp profiles ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.2 Make OpenClaw container read-only ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.3 Remove NET_RAW capability ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.4 Add mDNSBonjour disable ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.5 Move gateway password to Docker secrets ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.6 Create verify-security.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.7 Create scan.sh (OpenSCAP) ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3A.8 Change DM policy to allowlist ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[3B.1 Create killswitch.sh ✅]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Created]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[DM Policy Allowlist Configuration]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Disable seccomp (if causing startup failures)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Emergency container access]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Files Changed]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Gateway Password Moved to Docker Secrets]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Kill Switch (freeze  shutdown  disconnect)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Modified]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[NET_RAW Capability Removal]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Next Steps_7]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[No Changes (Already Correct)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[PHASE_3A_3B_IMPLEMENTATION]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A & 3B Implementation Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3A Security Completion (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3B.1 Testing]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Phase 3B.1 Kill Switch (COMPLETE)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Pre-Test Preparation]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Re-enable Seccomp Profiles (ARM64 syscalls)]] - rationale - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Restore hardcoded gateway password (if secret mounting fails)]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Rollback Plan]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Security Improvements Summary]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[Testing Checklist]] - document - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
-- [[verify-security.sh (13 Security Checks)]] - concept - docs/architecture/PHASE_3A_3B_IMPLEMENTATION.md
+- [[.setup_method()_16]] - code - gateway/tests/test_network_validator.py
+- [[.test_gateway_network_bridging_validation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_network_validation_comprehensive_rules()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_empty_config()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_host_network_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_invalid_file()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_missing_internal_network()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_multiple_violations()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_openclaw_isolation()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_privileged_flagged()]] - code - gateway/tests/test_network_validator.py
+- [[.test_validate_docker_compose_config_valid_config_passes()]] - code - gateway/tests/test_network_validator.py
+- [[Test comprehensive network validation rules.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test detection of multiple configuration violations.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of empty configuration.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test handling of invalidnon-existent files.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that OpenClaw container isolation is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that a valid docker-compose configuration passes.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that gateway service network bridging is validated.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that host network mode is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that missing internal network is flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[Test that privileged containers are flagged.]] - rationale - gateway/tests/test_network_validator.py
+- [[TestNetworkValidator]] - code - gateway/tests/test_network_validator.py
+- [[test_network_validator.py]] - code - gateway/tests/test_network_validator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,14 +40,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
-- 2 edges to [[_COMMUNITY_06-operations]]
-- 1 edge to [[_COMMUNITY_02-infrastructure]]
-- 1 edge to [[_COMMUNITY_Per-Agent Container Isolation Architecture]]
+- 2 edges to [[_COMMUNITY_Security Verification Report]]
+- 2 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[Kill Switch (freeze  shutdown  disconnect)]] - degree 3, connects to 2 communities
-- [[PHASE_3A_3B_IMPLEMENTATION]] - degree 15, connects to 1 community
-- [[DM Policy Allowlist Configuration]] - degree 2, connects to 1 community
-- [[Gateway Password Moved to Docker Secrets]] - degree 2, connects to 1 community
-- [[NET_RAW Capability Removal]] - degree 2, connects to 1 community
+- [[TestNetworkValidator]] - degree 15, connects to 2 communities
+- [[.setup_method()_16]] - degree 2, connects to 1 community

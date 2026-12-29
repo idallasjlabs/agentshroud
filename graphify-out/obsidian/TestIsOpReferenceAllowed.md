@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "Community 303"
+community: "Mode A — Single task"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Mode_A__Single_task
 ---
 
 # TestIsOpReferenceAllowed
@@ -22,4 +22,4 @@ tags:
 - [[.test_path_traversal_blocked()]] - `method` [EXTRACTED]
 - [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1351]]
+- 1 edge to [[_COMMUNITY_security-entrypoint.sh]]
 
 ## Top bridge nodes
 - [[E - Elevation of Privilege]] - degree 4, connects to 1 community

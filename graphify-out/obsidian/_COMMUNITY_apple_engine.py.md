@@ -1,29 +1,19 @@
 ---
 type: community
-members: 16
+members: 6
 ---
 
 # apple_engine.py
 
-**Members:** 16 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Apple Containers vs DockerPodman]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.compose_up(file, detach)  compose_down(file)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.health_check()]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.inspect(name)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.network_create  network_rm  volume_create  volume_rm]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.pause(name)  unpause(name)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.ps(all)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[AppleContainerEngine.run(image, name, , ports, volumes, env, privileged, caps, seccomp, detach, ...)]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Configuration  Environment Variables_16]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Function Details_28]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Key Classes  Functions_31]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Purpose_152]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Related_35]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[Responsibilities_35]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[apple_engine.py_2]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
-- [[apple_engine.py_1]] - document - docs/vault/02 - Modules/Runtime/apple_engine.py.md
+- [[.client()_7]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_requires_auth()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_200_with_skills_list()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[.test_reload_returns_500_on_source_missing()]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestClient_1]] - code - gateway/tests/test_skills_manifest_sync.py
+- [[TestSkillsReloadEndpoint]] - code - gateway/tests/test_skills_manifest_sync.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,3 +21,12 @@ members: 16
 TABLE source_file, type FROM #community/apple_enginepy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_test_llm_proxy.py]]
+
+## Top bridge nodes
+- [[TestSkillsReloadEndpoint]] - degree 8, connects to 1 community
+- [[TestClient_1]] - degree 7, connects to 1 community
+- [[.test_reload_returns_200_with_skills_list()]] - degree 5, connects to 1 community
+- [[.client()_7]] - degree 3, connects to 1 community

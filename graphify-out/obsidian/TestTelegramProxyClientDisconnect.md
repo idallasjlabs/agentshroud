@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_fixes.py"
 type: "code"
-community: "Community 38"
+community: "HTTPConnectProxy"
 location: "L393"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/HTTPConnectProxy
 ---
 
 # TestTelegramProxyClientDisconnect
@@ -19,4 +19,4 @@ tags:
 - [[SSHProxy]] - `uses` [INFERRED]
 - [[test_security_fixes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/HTTPConnectProxy

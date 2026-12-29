@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/trust_manager.py"
 type: "code"
-community: "Community 969"
+community: "test_soc_router_coverage.py"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_969
+  - community/test_soc_router_coveragepy
 ---
 
 # TrustLevel
 
 ## Connections
-- [[.__init__()_142]] - `references` [EXTRACTED]
+- [[.__init__()_139]] - `references` [EXTRACTED]
 - [[._force_demotion()]] - `references` [EXTRACTED]
 - [[._promotion_allowed()]] - `references` [EXTRACTED]
 - [[._score_to_level()]] - `references` [EXTRACTED]
@@ -65,14 +65,6 @@ tags:
 - [[TrustLevel_2]] - `uses` [INFERRED]
 - [[TrustManager_4]] - `uses` [INFERRED]
 - [[ViolationType]] - `uses` [INFERRED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_e2e.py]] - `imports` [EXTRACTED]
-- [[test_progressive_trust_integration.py]] - `imports` [EXTRACTED]
-- [[test_redteam_probes.py]] - `imports` [EXTRACTED]
-- [[test_security_hardening.py]] - `imports` [EXTRACTED]
-- [[test_security_integration.py]] - `imports` [EXTRACTED]
-- [[test_security_regressions_v1_2.py]] - `imports` [EXTRACTED]
-- [[test_trust_manager.py]] - `imports` [EXTRACTED]
 - [[trust_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_969
+#graphify/code #graphify/INFERRED #community/test_soc_router_coveragepy

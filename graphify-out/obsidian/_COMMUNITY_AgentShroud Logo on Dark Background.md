@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # AgentShroud Logo on Dark Background
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[AgentShroud Logo on Dark Background]] - image - branding/logos/variants/logo-on-dark-1024x1024.png
+- [[AgentShroud Egress Control Configuration]] - document - examples/egress-config.yml
+- [[AgentShroud MCP Proxy Configuration]] - document - examples/mcp-config.yml
+- [[Default Monitor-Mode Egress Rationale]] - rationale - examples/egress-config.yml
+- [[Default-Allow Web Proxy Design Rationale]] - rationale - examples/web-proxy-config.yml
+- [[MCP Proxy Default-Allow Philosophy]] - rationale - examples/mcp-config.yml
 
 ## Live Query (requires Dataview plugin)
 

@@ -26,9 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 435]]
+- 2 edges to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
+- 1 edge to [[_COMMUNITY_Pre-Purge Secret Rotation Checklist]]
 
 ## Top bridge nodes
 - [[is_stable()]] - degree 8, connects to 2 communities

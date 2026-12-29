@@ -1,34 +1,27 @@
 ---
 type: community
-members: 21
+members: 14
 ---
 
 # AgentShroud Color Palette
 
-**Members:** 21 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Accessibility_2]] - document - branding/colors/palette.md
-- [[AgentShroud Blue (Primary)]] - document - branding/colors/palette.md
-- [[AgentShroud Color Palette]] - document - branding/colors/palette.md
-- [[Applications]] - document - branding/colors/palette.md
-- [[Borders]] - document - branding/colors/palette.md
-- [[Color Combinations]] - document - branding/colors/palette.md
-- [[Dark Surface Hierarchy]] - document - branding/colors/palette.md
-- [[Dark Theme]] - document - branding/colors/palette.md
-- [[Deep Navy]] - document - branding/colors/palette.md
-- [[Ice Blue]] - document - branding/colors/palette.md
-- [[Light Mode]] - document - branding/colors/palette.md
-- [[Light Theme]] - document - branding/colors/palette.md
-- [[Neutral Colors]] - document - branding/colors/palette.md
-- [[Primary Colors]] - document - branding/colors/palette.md
-- [[Secondary Colors]] - document - branding/colors/palette.md
-- [[Semantic Colors]] - document - branding/colors/palette.md
-- [[Steel Blue]] - document - branding/colors/palette.md
-- [[Text]] - document - branding/colors/palette.md
-- [[Usage Guidelines]] - document - branding/colors/palette.md
-- [[Variations]] - document - branding/colors/palette.md
-- [[palette]] - document - branding/colors/palette.md
+- [[Path_43]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[_bot()_1]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[_run_patch()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_api_key_secret_rejects_non_secret_names()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_canvas_proxy_refuses_openai_surface()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_chat_model_names_the_owner_agent_the_patch_seeds()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_example_config_routes_openclaw_to_chat_completions()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_openclaw_chat_api.py]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_enables_chat_completions_only()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_is_idempotent()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_patch_kill_switch_disables_endpoint()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_payload_uses_target_chat_model()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_default_secret_name_unchanged()]] - code - gateway/tests/test_openclaw_chat_api.py
+- [[test_register_bots_reads_named_secret()]] - code - gateway/tests/test_openclaw_chat_api.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,7 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Planning Docs Index (redteam, reviews, recovery, version buckets)]]
+- 2 edges to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 2 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
 
 ## Top bridge nodes
-- [[AgentShroud Color Palette]] - degree 8, connects to 1 community
+- [[Path_43]] - degree 3, connects to 2 communities
+- [[_bot()_1]] - degree 5, connects to 1 community
+- [[test_payload_uses_target_chat_model()]] - degree 2, connects to 1 community

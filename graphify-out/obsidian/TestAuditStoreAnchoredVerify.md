@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "code"
-community: "Community 830"
+community: "SessionManager"
 location: "L459"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_830
+  - community/SessionManager
 ---
 
 # TestAuditStoreAnchoredVerify
@@ -27,4 +27,4 @@ tags:
 - [[test_audit_export.py]] - `contains` [EXTRACTED]
 - [[verify_hash_chain(start_id=X) anchors on X's predecessor (SCRUM-204).]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_830
+#graphify/code #graphify/EXTRACTED #community/SessionManager

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 1158"
+community: "1. Accomplishments This Phase"
 location: "L1069"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1158
+  - community/1_Accomplishments_This_Phase
 ---
 
 # TestBuildImageTargets
@@ -22,4 +22,4 @@ tags:
 - [[.test_whitespace_stripped_from_env_var()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1158
+#graphify/code #graphify/EXTRACTED #community/1_Accomplishments_This_Phase

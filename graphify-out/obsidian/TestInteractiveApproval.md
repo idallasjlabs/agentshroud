@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "code"
-community: "Community 5"
+community: "ToolACLEnforcer"
 location: "L313"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_5
+  - community/ToolACLEnforcer
 ---
 
 # TestInteractiveApproval
@@ -25,4 +25,4 @@ tags:
 - [[Interactive egress approval flow (allow once  deny).]] - `rationale_for` [EXTRACTED]
 - [[test_egress_filter.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_5
+#graphify/code #graphify/INFERRED #community/ToolACLEnforcer

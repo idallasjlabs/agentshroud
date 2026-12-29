@@ -1,12 +1,12 @@
 ---
 source_file: "docs/operations/deployment-procedure.md"
 type: "document"
-community: "Community 115"
+community: "_t()"
 location: "L563"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/_t
 ---
 
 # Troubleshooting Common Issues
@@ -18,4 +18,4 @@ tags:
 - [[Port Already in Use]] - `contains` [EXTRACTED]
 - [[SSL Certificate Issues]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_115
+#graphify/document #graphify/EXTRACTED #community/_t

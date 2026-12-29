@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sync_cve_registry_ghsa.py"
 type: "code"
-community: "Community 1403"
+community: "TestScoreNetworkSegmentation"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1403
+  - community/TestScoreNetworkSegmentation
 ---
 
 # TestFetch
@@ -19,4 +19,4 @@ tags:
 - [[.test_token_refused_retries_public_endpoint_without_token()]] - `method` [EXTRACTED]
 - [[test_sync_cve_registry_ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1403
+#graphify/code #graphify/EXTRACTED #community/TestScoreNetworkSegmentation

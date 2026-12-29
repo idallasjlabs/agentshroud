@@ -1,47 +1,21 @@
 ---
 type: community
-members: 34
+members: 8
 ---
 
 # AgentShroud v0.7.0 Enforcement Audit Results
 
-**Members:** 34 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AgentShroud Recovery Plan v0.4.0 (Partial)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[AgentShroud White Paper (HTML rendering)]] - paper - docs/papers/agentshroud-whitepaper.html
-- [[AgentShroud White Paper v1.1 (Feb 2026)]] - paper - docs/papers/agentshroud-whitepaper.md
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - document - docs/planning/reviews/blue-team-audit-v0.7.0.md
-- [[AgentShroud v0.7.0 Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[AgentShroud v0.7.0 — Enforcement Audit Results]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[ContextGuard (context window poisoning defense)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Egress Filter  SSRF Protection]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[End-to-End Verification]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[FileSandbox (path isolation)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[GitGuard (supply-chain hook scanning)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Kill Switch (FREEZESHUTDOWNDISCONNECT)_1]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Known Gaps (Documented for v0.8.0)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[MCP Proxy Layer (tool-call interception)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[P0 — Critical Path (1616 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[P1 — Active Defense (1414 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[P2 — Infrastructure (1010 ✅)]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[PII Sanitizer (Presidio + regex hybrid)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[PromptGuard (Prompt Injection Defense)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[RBAC (Role-Based Access Control)]] - concept - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Summary_14]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Trust Manager  Progressive Trust System]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[Verdict ✅ CONDITIONAL GO]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - document - docs/integrations/voice-terminal-esp32-s3.md
-- [[Wazuh CVE-2025-24016 (CVSS 9.9 RCE)]] - concept - docs/papers/agentshroud-whitepaper.md
-- [[XMLFunction-Call Leak Filter]] - concept - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
-- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - code - docs/planning/reviews/enforcement-audit-script.py
-- [[enforcement-audit-v0.7.0]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[v0.8.0 Feature Interactive Egress Firewall + Observatory Mode]] - document - docs/planning/v0.8/v0.8.0-egress-firewall.md
-- [[voice-gateway service (ESP32 voice terminal backend)]] - concept - docs/integrations/voice-terminal-esp32-s3.md
-- [[⚠️ Warning ContextGuard Enforcement]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warning SecurityPipeline]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warning killswitch.sh Path]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
-- [[⚠️ Warnings]] - document - docs/planning/reviews/enforcement-audit-v0.7.0.md
+- [[Abstract]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[I. Introduction]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[III-A. Attacker Model]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[III. Threat Model]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[References_2]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[X. Conclusion and Future Work]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[agentshroud-ieee-paper]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_AgentShroud v0.7.0 - Blue Team Security Audit Report]]
-- 2 edges to [[_COMMUNITY_Approval Queue (human-in-the-loop)]]
-- 1 edge to [[_COMMUNITY_README]]
-- 1 edge to [[_COMMUNITY_docsREADME]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0]]
+- 1 edge to [[_COMMUNITY_diagramsREADME]]
+- 1 edge to [[_COMMUNITY_ADR-009 Enforce-by-Default Security Philosophy]]
+- 1 edge to [[_COMMUNITY_blucliSKILL]]
+- 1 edge to [[_COMMUNITY_Safe Refactor Specialist]]
+- 1 edge to [[_COMMUNITY_setup-secrets.sh]]
+- 1 edge to [[_COMMUNITY_Skill Code Review (CR)]]
 
 ## Top bridge nodes
-- [[Voice Terminal — ESP32-S3-BOX-3 Integration Guide]] - degree 5, connects to 2 communities
-- [[AgentShroud v0.7.0 Blue Team Security Audit Report]] - degree 18, connects to 1 community
-- [[AgentShroud White Paper v1.1 (Feb 2026)]] - degree 12, connects to 1 community
-- [[enforcement-audit-script.py (P0P1P2 module smoke test)]] - degree 11, connects to 1 community
+- [[AgentShroud A Transparent Proxy Framework for Enterprise Governance of Autonomous AI Agents]] - degree 13, connects to 7 communities

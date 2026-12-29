@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # SECTION 9: IMPORTANT NOTES
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[SECTION 9 IMPORTANT NOTES]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[TEAS Plus vs. TEAS Standard]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[The TM Symbol]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Trademark vs. Patent]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
-- [[Why Standard Character Mark First]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[.test_memory_provider_error_is_rewritten_for_form_caption_field()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory provider runtime errors should rewrite when form payload uses caption fie]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Trademark Application]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[SECTION 9 IMPORTANT NOTES]] - degree 5, connects to 1 community
+- [[.test_memory_provider_error_is_rewritten_for_form_caption_field()]] - degree 4, connects to 3 communities

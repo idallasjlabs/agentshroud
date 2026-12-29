@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_integration.py"
 type: "rationale"
-community: "Community 1026"
+community: "AGENTSHROUD_MODE"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_1026
+  - community/AGENTSHROUD_MODE
 ---
 
 # Test /forward endpoint rejects requests without auth
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_forward_without_auth()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_1026
+#graphify/rationale #graphify/EXTRACTED #community/AGENTSHROUD_MODE

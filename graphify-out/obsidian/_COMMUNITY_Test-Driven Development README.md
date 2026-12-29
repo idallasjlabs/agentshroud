@@ -1,32 +1,20 @@
 ---
 type: community
-members: 19
+members: 7
 ---
 
 # Test-Driven Development README
 
-**Members:** 19 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-agentsskillsi-tddREADME]] - document - .agents/skills/i-tdd/README.md
-- [[Branding Specialist Skill (i-bs, external)]] - concept - .agents/skills/i-bs/SKILL.md
-- [[Purpose_125]] - document - .agents/skills/i-tdd/README.md
-- [[Purpose_126]] - document - docker/config/hermes/skills/i-tdd/README.md
-- [[Related Skills_100]] - document - .agents/skills/i-tdd/README.md
-- [[Related Skills_101]] - document - docker/config/hermes/skills/i-tdd/README.md
-- [[Technical Illustrator (TI)_3]] - document - .agents/skills/i-ti/SKILL.md
-- [[Technical Illustrator README]] - document - .agents/skills/i-ti/README.md
-- [[Technical Writer (TW)_3]] - document - .agents/skills/i-tw/SKILL.md
-- [[Technical Writer README]] - document - .agents/skills/i-tw/README.md
-- [[Test-Driven Development (TDD)_1]] - document - .agents/skills/i-tdd/README.md
-- [[Test-Driven Development (TDD)_2]] - document - docker/config/hermes/skills/i-tdd/README.md
-- [[Test-Driven Development (TDD) Coach]] - document - .agents/skills/i-tdd/SKILL.md
-- [[Test-Driven Development README]] - document - .agents/skills/i-tdd/README.md
-- [[UI Expert (UI)]] - document - .agents/skills/i-ui/SKILL.md
-- [[UX Skill (i-ux, external)]] - concept - .agents/skills/i-ux/SKILL.md
-- [[Usage_118]] - document - .agents/skills/i-tdd/README.md
-- [[Usage_119]] - document - docker/config/hermes/skills/i-tdd/README.md
-- [[hermesskillsi-tddREADME]] - document - docker/config/hermes/skills/i-tdd/README.md
+- [[.test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
+- [[AgentShroud SOC CLI — Shared Command Layer.]] - rationale - gateway/cli/main.py
+- [[_default_format()]] - code - gateway/cli/main.py
+- [[_is_tty()]] - code - gateway/cli/main.py
+- [[cli()]] - code - gateway/cli/main.py
+- [[main()_8]] - code - gateway/cli/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,9 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_hermesskillsi-bsREADME]]
-- 1 edge to [[_COMMUNITY_dot-agentsskillsi-crSKILL]]
-- 1 edge to [[_COMMUNITY_Project Management (SKILL)]]
+- 7 edges to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 1 edge to [[_COMMUNITY_A2AMessage]]
 
 ## Top bridge nodes
-- [[Test-Driven Development README]] - degree 11, connects to 3 communities
+- [[cli()]] - degree 6, connects to 2 communities
+- [[_default_format()]] - degree 5, connects to 1 community
+- [[_is_tty()]] - degree 4, connects to 1 community
+- [[.test_is_tty_and_default_format_for_tty()]] - degree 3, connects to 1 community
+- [[.test_default_format_for_pipe()]] - degree 3, connects to 1 community

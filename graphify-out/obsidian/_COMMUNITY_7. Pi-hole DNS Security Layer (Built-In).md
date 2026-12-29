@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # 7. Pi-hole DNS Security Layer (Built-In)
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[7. Pi-hole DNS Security Layer (Built-In)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[AgentShroud Web Console Integration]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Architecture_2]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Configuration_5]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Default Blocklists (Auto-Updated)]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Deliverables]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
-- [[Design Philosophy]] - document - docs/planning/v0.8/v0.8.0-release-plan.md
+- [[EnhancedApprovalQueue (`enhanced_queue.py`)]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Key Class `EnhancedApprovalQueue`]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Persistence]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Purpose_12]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Related Notes_9]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Responsibilities_9]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Timeout Behavior]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[Tool Risk Tiers]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[WebSocket Notifications]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
+- [[approval_queue.py]] - document - docs/vault/02 - Modules/Other/approval_queue.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +26,3 @@ members: 7
 TABLE source_file, type FROM #community/7_Pi-hole_DNS_Security_Layer_Built-In
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
-
-## Top bridge nodes
-- [[7. Pi-hole DNS Security Layer (Built-In)]] - degree 7, connects to 1 community

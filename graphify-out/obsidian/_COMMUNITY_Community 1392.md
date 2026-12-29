@@ -23,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1147]]
+- 1 edge to [[_COMMUNITY_test_listen_offset_resumes_partial_upload()]]
 
 ## Top bridge nodes
 - [[Security Verification_1]] - degree 6, connects to 1 community

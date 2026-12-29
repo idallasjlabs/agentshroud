@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Docker Volumes
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Backup]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Cleanup Warning]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Docker Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Inspecting Volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Related Notes_1]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Volume Details]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[Volume Inventory]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[agentshroud-browsers]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[agentshroud-config]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[agentshroud-ssh]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[agentshroud-workspace]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[gateway-data]] - document - docs/vault/06 - Containers & Services/volumes.md
-- [[volumes]] - document - docs/vault/06 - Containers & Services/volumes.md
+- [[AgentShroud System Status Report]] - document - docs/project/SYSTEM_STATUS.md
+- [[Critical Issues]] - document - docs/project/SYSTEM_STATUS.md
+- [[Features Confirmed Working]] - document - docs/project/SYSTEM_STATUS.md
+- [[Immediate (Required for Bot to Work)]] - document - docs/project/SYSTEM_STATUS.md
+- [[Infrastructure_2]] - document - docs/project/SYSTEM_STATUS.md
+- [[Local]] - document - docs/project/SYSTEM_STATUS.md
+- [[Remote (Tailscale)]] - document - docs/project/SYSTEM_STATUS.md
+- [[SYSTEM_STATUS]] - document - docs/project/SYSTEM_STATUS.md
+- [[When Ready to Continue]] - document - docs/project/SYSTEM_STATUS.md
+- [[iMessage Fix Required]] - document - docs/project/SYSTEM_STATUS.md
+- [[⚠️ What's NOT Working]] - document - docs/project/SYSTEM_STATUS.md
+- [[✅ What's WORKING]] - document - docs/project/SYSTEM_STATUS.md
+- [[🎯 Current Focus]] - document - docs/project/SYSTEM_STATUS.md
+- [[📁 Documentation]] - document - docs/project/SYSTEM_STATUS.md
+- [[📊 Container Status]] - document - docs/project/SYSTEM_STATUS.md
+- [[📋 Next Steps for User]] - document - docs/project/SYSTEM_STATUS.md
+- [[🔧 System Access]] - document - docs/project/SYSTEM_STATUS.md
 
 ## Live Query (requires Dataview plugin)
 

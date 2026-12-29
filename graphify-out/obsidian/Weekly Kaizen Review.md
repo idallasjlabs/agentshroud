@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/hermes/cron/JOBS-REFERENCE.md"
 type: "document"
-community: "Community 311"
+community: "Phase Review: P0 — Core Pipeline Wiring"
 location: "L286"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_311
+  - community/Phase_Review_P0__Core_Pipeline_Wiring
 ---
 
 # Weekly Kaizen Review
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Job details]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_311
+#graphify/document #graphify/EXTRACTED #community/Phase_Review_P0__Core_Pipeline_Wiring

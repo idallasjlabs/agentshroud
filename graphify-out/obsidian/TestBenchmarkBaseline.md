@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "Community 149"
+community: "KillSwitchMonitor"
 location: "L352"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_149
+  - community/KillSwitchMonitor
 ---
 
 # TestBenchmarkBaseline
@@ -24,4 +24,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_149
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

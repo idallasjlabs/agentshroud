@@ -1,37 +1,34 @@
 ---
 type: community
-members: 24
+members: 21
 ---
 
 # TestMultiBotContextvarRouting
 
-**Members:** 24 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-_make_proxy()_6]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_active_bot_id_falls_back_to_openclaw()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_active_bot_id_returns_contextvar_when_set()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_active_send_token_returns_contextvar_inside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_active_send_token_returns_default_outside_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_proxy_request_contextvar_visible_inside_impl()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_proxy_request_resets_contextvar_after_return()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_send_telegram_text_falls_back_to_default_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[dot-test_send_telegram_text_uses_inbound_token()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[After proxy_request returns, _inbound_bot_token is reset to its prior value.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Outside a proxy_request call, _active_bot_id() returns 'openclaw'.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Outside a proxy_request call, _active_send_token() returns self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[TestMultiBotContextvarRouting]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[Tests for per-request bot token routing via contextvars. Regression suite for…]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[The contextvar set by proxy_request is visible throughout _proxy_request_impl.…]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When _inbound_bot_id is set, _active_bot_id() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[When _inbound_bot_token is set, _active_send_token() returns it.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[Without contextvar, _send_telegram_text uses self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[_send_telegram_text uses the inbound contextvar token, not self._bot_token.]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_76]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[fake_urlopen()_77]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[impl_capture()]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[run()_4]] - code - gateway/tests/test_telegram_proxy_multibot.py
-- [[run()_5]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[Blocked Command Patterns (via `_contains_env_access_patterns`)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Commands]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Blocked Paths]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Environment Variables_13]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_command_execution(command, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.check_file_access(file_path, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.monitor_environment_access(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[EnvironmentGuard.scrub_command_output(output, command)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Function Details_38]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Global Singleton]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Key Classes  Functions_41]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Purpose_48]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Related_50]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Responsibilities_43]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Threat Model_14]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[Tracked Credential Variable Names (subset)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[check_command(cmd)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_2]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[env_guard.py_1]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
+- [[scrub_output(text)]] - document - docs/vault/02 - Modules/Security Modules/env_guard.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,12 +36,3 @@ members: 24
 TABLE source_file, type FROM #community/TestMultiBotContextvarRouting
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AsyncMock]]
-- 1 edge to [[_COMMUNITY_ingest_apiconfig.py]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
-
-## Top bridge nodes
-- [[TestMultiBotContextvarRouting]] - degree 12, connects to 2 communities
-- [[run()_5]] - degree 2, connects to 1 community

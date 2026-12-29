@@ -1,88 +1,64 @@
 ---
 type: community
-members: 75
+members: 51
 ---
 
 # MCPToolCall
 
-**Members:** 75 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[dot-__post_init__()_7]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-__post_init__()_8]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-_execute_tool_call()]] - code - gateway/proxy/mcp_proxy.py
-- [[dot-test_admin_private_data_not_redacted_for_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_admin_private_data_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_chain_includes_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_chain_valid_after_calls()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_clean_call_allowed()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_clean_result_passes()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_egress_allows_non_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_elevated_agent_can_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_error_result_logged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_execute_none_content_result_does_not_unbind()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_execute_with_content_still_inspects()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_gateway_contributor_paths_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_gateway_data_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_injection_blocked()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_memory_markers_redacted_for_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_mixed_allowed_blocked_chain()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_passthrough_allows_everything()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_passthrough_still_audits()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_pii_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_pii_redacted_in_result()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_private_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_private_redaction_emits_privacy_event()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_private_tool_violation_emits_event()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_processing_time_recorded()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_rate_limit_enforced()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_read_only_agent_can_read()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_read_only_agent_denied_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_result_audit_logged()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_result_processing_time()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_session_store_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_stats_blocked_counted()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_stats_tracking()]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_tool_call_generates_id_and_timestamp()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-test_tool_result_timestamp_default()]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[dot-test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[dot-test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
-- [[A policy-permitted call passes the policy gate (inspectionpermission layers…]] - rationale - gateway/tests/test_mcp_policy.py
-- [[Actually execute the tool call against the MCP server.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
-- [[MCPToolResult]] - code - gateway/proxy/mcp_proxy.py
-- [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Regression result_inspection was possibly-unbound when the executed tool…]] - rationale - gateway/tests/test_mcp_proxy.py
-- [[Represents an MCP tool result.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[Represents an MCP tool_use request.]] - rationale - gateway/proxy/mcp_proxy.py
-- [[TestChainIntegrityMultiple]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestDataclasses]] - code - gateway/tests/test_mcp_proxy_coverage.py
-- [[TestExecuteResultInspectionBinding]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestHashChainIntegration]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestPassthroughMode]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestPrivacyPolicyEvents]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProcessingTime]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyInterception]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyPermissions]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyResultProcessing]] - code - gateway/tests/test_mcp_proxy.py
-- [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
-- [[__init__()_13]] - code - gateway/tests/test_mcp_proxy.py
-- [[_fake_execute()]] - code - gateway/tests/test_mcp_proxy.py
-- [[_fake_execute()_1]] - code - gateway/tests/test_mcp_proxy.py
-- [[_ok()_1]] - code - gateway/tests/test_mcp_policy.py
-- [[asyncio_67]] - code
-- [[check_async()_61]] - code - gateway/tests/test_mcp_proxy.py
-- [[check_async()_62]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_3]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_4]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_5]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_6]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_7]] - code - gateway/tests/test_mcp_proxy.py
-- [[emit()_8]] - code - gateway/tests/test_mcp_proxy.py
-- [[test_mcp_proxy_allows_policy_permitted_call()]] - code - gateway/tests/test_mcp_policy.py
+- [[.__init__()_149]] - code - gateway/tests/test_a2a_proxy.py
+- [[.__init__()_151]] - code - gateway/tests/test_a2a_proxy.py
+- [[.forward()_2]] - code - gateway/tests/test_a2a_proxy.py
+- [[A SendMessage containing PII must have it redacted in what's forwarded     to He]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A filedata Part must not be silently dropped or mis-scanned as text —     it's]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[A2APolicyEngine_3]] - code - gateway/tests/test_a2a_proxy.py
+- [[A2AProxy_1]] - code - gateway/tests/test_a2a_proxy.py
+- [[An unparseable request must be rejected through the same     process_inbound_req]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[GET .well-knownagent-card.json must pass through with NO authpeer     require]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[Pre-1.0 peers send lowercasepath-style method names — Hermes accepts     both f]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[Records what it was asked to forward; returns a canned response.]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[Token comparison must not leak timing information — same guarantee as     Hermes]] - rationale - gateway/tests/test_a2a_proxy.py
+- [[_StubAuditStore]] - code - gateway/tests/test_a2a_proxy.py
+- [[_StubForwarder]] - code - gateway/tests/test_a2a_proxy.py
+- [[_base_policy_engine()]] - code - gateway/tests/test_a2a_proxy.py
+- [[_jsonrpc()_1]] - code - gateway/tests/test_a2a_proxy.py
+- [[forwarder()]] - code - gateway/tests/test_a2a_proxy.py
+- [[proxy()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_a2a_proxy.py]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_agent_card_discovery_is_never_policy_gated()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_agent_card_discovery_is_still_audited()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_extract_text_concatenates_text_parts()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_extract_text_empty_message_returns_empty_string()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_extract_text_flags_binary_parts_without_scanning_them()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_extract_text_handles_missing_parts_key()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_extract_text_skips_non_dict_entries_in_parts()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_accepts_legacy_path_style_method_alias()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_extracts_callback_url_from_set_push_config()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_extracts_method_and_task_id_from_send_message()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_extracts_task_id_from_get_task()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_missing_method_field_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_non_dict_body_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_tolerates_non_dict_params()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_parse_jsonrpc_unknown_method_raises_value_error()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_allowed_peer_low_risk_forwards()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_binary_part_is_forwarded_unscanned_and_flagged()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_denial_is_also_logged_to_audit_store()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_denied_peer_never_reaches_hermes()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_high_risk_method_without_approval_queue_denied()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_logs_to_audit_store_when_configured()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_malformed_body_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_missing_auth_is_blocked_and_never_forwarded()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_pii_in_message_is_redacted_before_forwarding()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_task_ownership_violation_blocked()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_process_inbound_request_unknown_token_is_blocked()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_from_known_bearer_token()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_malformed_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_missing_header_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_unknown_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_uses_constant_time_comparison()]] - code - gateway/tests/test_a2a_proxy.py
+- [[test_resolve_peer_id_whitespace_only_token_returns_none()]] - code - gateway/tests/test_a2a_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,20 +68,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_test_mcp_proxy.py]]
-- 8 edges to [[_COMMUNITY_MCPPolicyEngine]]
-- 4 edges to [[_COMMUNITY_make_proxy]]
-- 4 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 3 edges to [[_COMMUNITY_TestMCPProxyIntegration]]
-- 3 edges to [[_COMMUNITY_MCPAuditTrail]]
-- 3 edges to [[_COMMUNITY_ProxyResult]]
-- 3 edges to [[_COMMUNITY_MCPInspector]]
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 1 edge to [[_COMMUNITY_dot-_extract_egress_targets]]
+- 15 edges to [[_COMMUNITY_AgentShroud™ README]]
+- 12 edges to [[_COMMUNITY_TestCollaboratorPromptClassifiers]]
+- 6 edges to [[_COMMUNITY_ContainerEngine]]
+- 4 edges to [[_COMMUNITY_wakeword.c]]
 
 ## Top bridge nodes
-- [[MCPToolCall]] - degree 59, connects to 7 communities
-- [[MCPToolResult]] - degree 37, connects to 5 communities
-- [[TestProxyInterception]] - degree 12, connects to 3 communities
-- [[dot-test_egress_allows_non_url_tool_call()]] - degree 9, connects to 3 communities
-- [[dot-test_egress_denied_blocks_url_tool_call()]] - degree 8, connects to 3 communities
+- [[A2AProxy_1]] - degree 27, connects to 4 communities
+- [[_StubForwarder]] - degree 26, connects to 4 communities
+- [[_StubAuditStore]] - degree 12, connects to 4 communities
+- [[A2APolicyEngine_3]] - degree 10, connects to 4 communities
+- [[test_a2a_proxy.py]] - degree 41, connects to 2 communities

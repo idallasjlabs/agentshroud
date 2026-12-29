@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Seccomp Profiles
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Allowed Syscall Categories]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Applied By]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Architecture Support]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Blocked Syscalls (Notable)]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Default Action]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Gateway vs Bot Profile Differences]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Purpose_13]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Related Notes_13]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[Seccomp Profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
-- [[seccomp-profiles]] - document - docs/vault/03 - Configuration/seccomp-profiles.md
+- [[.test_cvss_none_when_absent()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_dedup_by_cve_id()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_dedup_by_ghsa_id()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_duplicate_within_same_feed_page_registered_once()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_id_numbering_continues_from_max()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_idempotent_on_rerun()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_never_fabricates_ids_skips_advisory_without_ghsa()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_new_advisory_becomes_under_review()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[.test_per_agent_prefix_applied()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[TestProcessGhsaAdvisories]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
+- [[_adv()]] - code - gateway/tests/test_sync_cve_registry_ghsa.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 10 edges to [[_COMMUNITY_TestScoreLoggingMonitoring]]
+- 4 edges to [[_COMMUNITY_Available MCP Servers]]
+- 4 edges to [[_COMMUNITY_agentshroud-gateway]]
+- 1 edge to [[_COMMUNITY_TestScoreNetworkSegmentation]]
 
 ## Top bridge nodes
-- [[seccomp-profiles]] - degree 2, connects to 1 community
+- [[_adv()]] - degree 18, connects to 4 communities
+- [[TestProcessGhsaAdvisories]] - degree 10, connects to 1 community
+- [[.test_new_advisory_becomes_under_review()]] - degree 3, connects to 1 community
+- [[.test_id_numbering_continues_from_max()]] - degree 3, connects to 1 community
+- [[.test_dedup_by_ghsa_id()]] - degree 3, connects to 1 community

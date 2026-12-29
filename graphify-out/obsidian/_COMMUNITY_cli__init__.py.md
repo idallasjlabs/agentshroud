@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # cli/__init__.py
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud SOC CLI — agentshroud-soc command (Python implementation). Wraps…]] - rationale - gateway/cli/__init__.py
-- [[cli__init__.py]] - code - gateway/cli/__init__.py
+- [[check()_17]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh]] - code - tests/startup_smoke/test_openclaw_photo.sh
+- [[test_openclaw_photo.sh script]] - code - tests/startup_smoke/test_openclaw_photo.sh
 
 ## Live Query (requires Dataview plugin)
 

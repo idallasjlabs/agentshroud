@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_rbac.py"
 type: "rationale"
-community: "Community 374"
+community: "TrustManager"
 location: "L376"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_374
+  - community/TrustManager
 ---
 
 # Test that RBAC blocks unauthorized access attempts.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_rbac_blocks_unauthorized_access()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_374
+#graphify/rationale #graphify/EXTRACTED #community/TrustManager

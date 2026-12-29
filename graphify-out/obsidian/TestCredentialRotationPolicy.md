@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 182"
+community: "AgentShroud™ Security Policy"
 location: "L47"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/AgentShroud_Security_Policy
 ---
 
 # TestCredentialRotationPolicy
@@ -22,4 +22,4 @@ tags:
 - [[Test credential rotation policy configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Policy

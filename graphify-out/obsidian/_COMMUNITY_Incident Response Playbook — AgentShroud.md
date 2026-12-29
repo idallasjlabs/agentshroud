@@ -1,33 +1,34 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Incident Response Playbook — AgentShroud
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[1. Detection — What Triggers an Incident]] - document - docs/security/incident-response.md
-- [[2. Severity Classification]] - document - docs/security/incident-response.md
-- [[3. Response Procedures]] - document - docs/security/incident-response.md
-- [[4. Kill Switch Usage Guide]] - document - docs/security/incident-response.md
-- [[5. Evidence Preservation]] - document - docs/security/incident-response.md
-- [[6. Post-Incident Review Template]] - document - docs/security/incident-response.md
-- [[7. Communication Templates]] - document - docs/security/incident-response.md
-- [[8. Contacts and Escalation]] - document - docs/security/incident-response.md
-- [[Audit Ledger Export]] - document - docs/security/incident-response.md
-- [[Decision Tree]] - document - docs/security/incident-response.md
-- [[Incident Response Playbook — AgentShroud]] - document - docs/security/incident-response.md
-- [[Internal Alert (Telegram)]] - document - docs/security/incident-response.md
-- [[P1 — Critical]] - document - docs/security/incident-response.md
-- [[P2 — High]] - document - docs/security/incident-response.md
-- [[P3 — Medium]] - document - docs/security/incident-response.md
-- [[P4 — Low]] - document - docs/security/incident-response.md
-- [[Recovering from Kill Switch]] - document - docs/security/incident-response.md
-- [[Stakeholder Notification]] - document - docs/security/incident-response.md
-- [[What to Capture]] - document - docs/security/incident-response.md
-- [[securityincident-response]] - document - docs/security/incident-response.md
+- [[AgentShroud v0.8.0 — Blue Team Security Assessment]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C1 Hardcoded Owner User ID in middleware.py94]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C2 Hardcoded Owner User ID in webhook_receiver.py45]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[C3 Bot Tokens Partially Exposed in Chat History]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[CRITICAL — Must Fix Before Release_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H1 Telegram Proxy middleware_manager Never Initialized]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H2 FileSandbox _extract_file_paths Regex Too Broad]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[H3 Gateway Password Still in auth.token]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[HIGH — Should Fix]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L1 State Dir is a Symlink]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L2 Browser Control Enabled]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[L3 Memory Index Not Built]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[LOW — Informational_1]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M1 No Rate Limiting on Security Endpoints]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M2 subprocess Calls Use Lists (Good) but No Resource Limits]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[M3 Pi-hole Web Password in Secrets File]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[MEDIUM — Recommended]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Remediation Plan]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[Summary_14]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
+- [[blue-team-assessment-v0.8.0]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0.md
 
 ## Live Query (requires Dataview plugin)
 

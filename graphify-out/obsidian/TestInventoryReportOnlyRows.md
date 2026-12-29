@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 89"
+community: "LLMProxy"
 location: "L823"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/LLMProxy
 ---
 
 # TestInventoryReportOnlyRows
@@ -16,4 +16,4 @@ tags:
 - [[.test_dependabot_prs_are_listed()]] - `method` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/LLMProxy

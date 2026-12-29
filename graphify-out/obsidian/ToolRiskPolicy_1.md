@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 1239"
+community: "TestProcScans"
 location: "L191"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1239
+  - community/TestProcScans
 ---
 
 # ToolRiskPolicy
@@ -42,10 +42,7 @@ tags:
 - [[ToolRiskPolicy]] - `uses` [INFERRED]
 - [[WebSocket]] - `uses` [INFERRED]
 - [[_HangingWebSocket_1]] - `uses` [INFERRED]
-- [[approvals.py]] - `imports` [EXTRACTED]
 - [[config.py]] - `contains` [EXTRACTED]
-- [[enhanced_queue.py]] - `imports` [EXTRACTED]
-- [[test_enhanced_approval.py]] - `imports` [EXTRACTED]
 - [[tool_risk_config()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_1239
+#graphify/code #graphify/INFERRED #community/TestProcScans

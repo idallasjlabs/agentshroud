@@ -1,24 +1,22 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
-# ClamAV
+# clamav.md
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ClamAV_1]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[First Boot]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Installation]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Purpose_31]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[Related Notes_47]] - document - docs/vault/05 - Dependencies/clamav.md
-- [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[06-operations]] - document - docs/diagrams/06-operations.md
+- [[18. Runbook  Decision Tree — On-Call Logic]] - document - docs/diagrams/06-operations.md
+- [[19. Incident Response Flow — Severity & Escalation]] - document - docs/diagrams/06-operations.md
+- [[20. Monitoring & Observability Map]] - document - docs/diagrams/06-operations.md
+- [[AgentShroud — Operations & Reliability Diagrams]] - document - docs/diagrams/06-operations.md
 
 ## Live Query (requires Dataview plugin)
 
 ```dataview
-TABLE source_file, type FROM #community/ClamAV
+TABLE source_file, type FROM #community/clamavmd
 SORT file.name ASC
 ```

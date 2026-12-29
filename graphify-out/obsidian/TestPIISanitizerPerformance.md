@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_performance.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # TestPIISanitizerPerformance
@@ -25,4 +25,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_performance.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_26
+#graphify/code #graphify/INFERRED #community/KillSwitchMonitor

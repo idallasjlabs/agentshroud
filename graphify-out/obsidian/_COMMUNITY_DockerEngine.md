@@ -1,87 +1,22 @@
 ---
 type: community
-members: 74
+members: 9
 ---
 
 # DockerEngine
 
-**Members:** 74 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-__init__()_9]] - code - gateway/runtime/docker_engine.py
-- [[dot-_cmd()]] - code - gateway/runtime/docker_engine.py
-- [[dot-_run()]] - code - gateway/runtime/engine.py
-- [[dot-build()]] - code - gateway/runtime/docker_engine.py
-- [[dot-build()_1]] - code - gateway/runtime/engine.py
-- [[dot-compose_down()]] - code - gateway/runtime/docker_engine.py
-- [[dot-compose_down()_1]] - code - gateway/runtime/engine.py
-- [[dot-compose_up()]] - code - gateway/runtime/docker_engine.py
-- [[dot-compose_up()_1]] - code - gateway/runtime/engine.py
-- [[dot-exec()]] - code - gateway/runtime/docker_engine.py
-- [[dot-exec()_1]] - code - gateway/runtime/engine.py
-- [[dot-health_check()]] - code - gateway/runtime/docker_engine.py
-- [[dot-health_check()_1]] - code - gateway/runtime/engine.py
-- [[dot-inspect()]] - code - gateway/runtime/docker_engine.py
-- [[dot-inspect()_1]] - code - gateway/runtime/engine.py
-- [[dot-logs()]] - code - gateway/runtime/docker_engine.py
-- [[dot-logs()_1]] - code - gateway/runtime/engine.py
-- [[dot-network_create()]] - code - gateway/runtime/docker_engine.py
-- [[dot-network_create()_1]] - code - gateway/runtime/engine.py
-- [[dot-network_rm()]] - code - gateway/runtime/docker_engine.py
-- [[dot-network_rm()_1]] - code - gateway/runtime/engine.py
-- [[dot-pause()]] - code - gateway/runtime/docker_engine.py
-- [[dot-pause()_1]] - code - gateway/runtime/engine.py
-- [[dot-ps()]] - code - gateway/runtime/apple_engine.py
-- [[dot-ps()_1]] - code - gateway/runtime/docker_engine.py
-- [[dot-ps()_2]] - code - gateway/runtime/engine.py
-- [[dot-ps()_3]] - code - gateway/runtime/podman_engine.py
-- [[dot-pull()]] - code - gateway/runtime/docker_engine.py
-- [[dot-pull()_1]] - code - gateway/runtime/engine.py
-- [[dot-push()]] - code - gateway/runtime/docker_engine.py
-- [[dot-push()_1]] - code - gateway/runtime/engine.py
-- [[dot-rm()]] - code - gateway/runtime/docker_engine.py
-- [[dot-rm()_1]] - code - gateway/runtime/engine.py
-- [[dot-run()]] - code - gateway/runtime/docker_engine.py
-- [[dot-setup_method()_4]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-stop()]] - code - gateway/runtime/docker_engine.py
-- [[dot-stop()_1]] - code - gateway/runtime/engine.py
-- [[dot-test_defaults()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-test_with_data()]] - code - gateway/tests/test_runtime_engines.py
-- [[dot-unpause()]] - code - gateway/runtime/docker_engine.py
-- [[dot-unpause()_1]] - code - gateway/runtime/engine.py
-- [[dot-volume_create()]] - code - gateway/runtime/docker_engine.py
-- [[dot-volume_create()_1]] - code - gateway/runtime/engine.py
-- [[dot-volume_rm()]] - code - gateway/runtime/docker_engine.py
-- [[dot-volume_rm()_1]] - code - gateway/runtime/engine.py
-- [[ABC]] - code
-- [[Any_1]] - code
-- [[Any_2]] - code
-- [[Bring up services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[Build an image. Returns the image idtag.]] - rationale - gateway/runtime/engine.py
-- [[CompletedProcess]] - code
-- [[Container engine backed by the Docker CLI.]] - rationale - gateway/runtime/docker_engine.py
-- [[ContainerEngine]] - code - gateway/runtime/engine.py
-- [[ContainerInfo]] - code - gateway/runtime/engine.py
-- [[DockerEngine]] - code - gateway/runtime/docker_engine.py
-- [[Execute a command inside a running container.]] - rationale - gateway/runtime/engine.py
-- [[Lightweight container metadata returned by psinspect.]] - rationale - gateway/runtime/engine.py
-- [[Multi-runtime container abstraction layer. Supports Docker, Podman, and Apple…]] - rationale - gateway/runtime/__init__.py
-- [[Pull an image from a registry.]] - rationale - gateway/runtime/engine.py
-- [[Push an image to a registry.]] - rationale - gateway/runtime/engine.py
-- [[Retrieve container logs.]] - rationale - gateway/runtime/engine.py
-- [[Return True if the runtime is available and responsive.]] - rationale - gateway/runtime/engine.py
-- [[Return detailed container metadata.]] - rationale - gateway/runtime/engine.py
-- [[Run a CLI command and return the result.]] - rationale - gateway/runtime/engine.py
-- [[Start a container. Returns container id.]] - rationale - gateway/runtime/engine.py
-- [[Stop a running container.]] - rationale - gateway/runtime/engine.py
-- [[Tear down services from a compose file.]] - rationale - gateway/runtime/engine.py
-- [[TestContainerInfo]] - code - gateway/tests/test_runtime_engines.py
-- [[Unified interface for container runtimes (Docker  Podman  Apple Containers).]] - rationale - gateway/runtime/engine.py
-- [[apple_engine.py]] - code - gateway/runtime/apple_engine.py
-- [[docker_engine.py]] - code - gateway/runtime/docker_engine.py
-- [[engine.py]] - code - gateway/runtime/engine.py
-- [[podman_engine.py]] - code - gateway/runtime/podman_engine.py
-- [[runtime__init__.py]] - code - gateway/runtime/__init__.py
+- [[Configuration_2]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Current Setup (Kept)]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Decision Summary]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Files Created]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Helper Script]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Next Steps_3]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[WORKSPACE_DECISION]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Why This Matters for Read-Only Filesystem]] - document - docs/architecture/WORKSPACE_DECISION.md
+- [[Workspace Configuration Decision]] - document - docs/architecture/WORKSPACE_DECISION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,18 +24,3 @@ members: 74
 TABLE source_file, type FROM #community/DockerEngine
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_patch]]
-- 5 edges to [[_COMMUNITY_AppleContainerEngine]]
-- 5 edges to [[_COMMUNITY_PodmanEngine]]
-- 3 edges to [[_COMMUNITY_test_runtime_engines.py]]
-- 2 edges to [[_COMMUNITY_detect_runtime]]
-- 1 edge to [[_COMMUNITY_api.py]]
-
-## Top bridge nodes
-- [[runtime__init__.py]] - degree 13, connects to 5 communities
-- [[ContainerEngine]] - degree 30, connects to 3 communities
-- [[ContainerInfo]] - degree 16, connects to 3 communities
-- [[DockerEngine]] - degree 31, connects to 2 communities
-- [[apple_engine.py]] - degree 5, connects to 1 community

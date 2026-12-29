@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_isolation.py"
 type: "rationale"
-community: "Community 367"
+community: "chatbot/main.py"
 location: "L249"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_367
+  - community/chatbot/mainpy
 ---
 
 # Two group identities should each have distinct volumes.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_group_agents_are_isolatable()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_367
+#graphify/rationale #graphify/EXTRACTED #community/chatbot/mainpy

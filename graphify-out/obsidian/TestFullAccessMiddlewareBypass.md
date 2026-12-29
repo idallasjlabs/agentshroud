@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 627"
+community: "Himalaya Configuration Reference"
 location: "L9511"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_627
+  - community/Himalaya_Configuration_Reference
 ---
 
 # TestFullAccessMiddlewareBypass
@@ -26,4 +26,4 @@ tags:
 - [[full_access collaborators must pass through middleware and secondary pipeline bl]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_627
+#graphify/code #graphify/EXTRACTED #community/Himalaya_Configuration_Reference

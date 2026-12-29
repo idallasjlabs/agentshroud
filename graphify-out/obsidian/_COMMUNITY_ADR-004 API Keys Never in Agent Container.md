@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # ADR-004: API Keys Never in Agent Container
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[ADR-004-api-keys-never-in-agent-container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[ADR-004 API Keys Never in Agent Container]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Consequences_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Context_5]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Decision_5]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Implementation]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Mitigation_2]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Negative Consequences_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Positive Consequences_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
-- [[Status_4]] - document - docs/architecture/adr/ADR-004-api-keys-never-in-agent-container.md
+- [[Daily CVE Sync + Page Update Workflow]] - document - .github/workflows/update-cve-page.yml
+- [[Pinned Vendor Versions Single Source of Truth (dockerversions.env)]] - rationale - .github/workflows/update-cve-page.yml
 
 ## Live Query (requires Dataview plugin)
 

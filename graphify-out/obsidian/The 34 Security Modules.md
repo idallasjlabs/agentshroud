@@ -1,12 +1,12 @@
 ---
 source_file: "docs/claude-security-audit-prompt.md"
 type: "document"
-community: "Community 611"
+community: "sanitizer.py"
 location: "L60"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_611
+  - community/sanitizerpy
 ---
 
 # The 34 Security Modules
@@ -15,4 +15,4 @@ tags:
 - [[Additional Security Components]] - `contains` [EXTRACTED]
 - [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_611
+#graphify/document #graphify/EXTRACTED #community/sanitizerpy

@@ -25,9 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1217]]
-- 1 edge to [[_COMMUNITY_Community 1726]]
-- 1 edge to [[_COMMUNITY_Community 1466]]
+- 1 edge to [[_COMMUNITY_SubagentMonitor._log_event]]
+- 1 edge to [[_COMMUNITY_Favicon 32x32 (AgentShroud logo mark)]]
+- 1 edge to [[_COMMUNITY_.test_hermes_startup_telegram_calls_use_system_h]]
 
 ## Top bridge nodes
 - [[34 Security Modules Pipeline (P0-P3)]] - degree 5, connects to 1 community

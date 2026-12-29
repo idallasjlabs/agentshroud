@@ -1,52 +1,81 @@
 ---
 type: community
-members: 39
+members: 68
 ---
 
 # BaseModel
 
-**Members:** 39 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[dot-get_entry()]] - code - gateway/ingest_api/ledger.py
-- [[dot-query()]] - code - gateway/ingest_api/ledger.py
-- [[dot-test_status_response_model()]] - code - gateway/tests/test_enhanced_status.py
-- [[dot-test_status_response_monitor_mode()]] - code - gateway/tests/test_enhanced_status.py
-- [[dot-test_status_response_optional_fields()]] - code - gateway/tests/test_enhanced_status.py
-- [[AuthRequired_4]] - code
-- [[BaseModel_10]] - code
-- [[Detailed health check endpoint — authentication required. Returns full system…]] - rationale - gateway/ingest_api/routes/health.py
-- [[EmailSendResponse]] - code - gateway/ingest_api/models.py
-- [[Execute SSH command with validation and approval]] - rationale - gateway/ingest_api/main.py
-- [[Fetch a single ledger entry by ID Args entry_id Entry UUID Returns…]] - rationale - gateway/ingest_api/ledger.py
-- [[ForwardResponse]] - code - gateway/ingest_api/models.py
-- [[Health check response with v0.8.0 security dashboard data]] - rationale - gateway/ingest_api/models.py
-- [[LedgerEntry]] - code - gateway/ingest_api/models.py
-- [[LedgerQueryResponse]] - code - gateway/ingest_api/models.py
-- [[Minimal health check endpoint — no authentication required. Returns only basic…]] - rationale - gateway/ingest_api/routes/health.py
-- [[Paginated ledger query results]] - rationale - gateway/ingest_api/models.py
-- [[Query ledger entries with pagination and filters Args page Page number…]] - rationale - gateway/ingest_api/ledger.py
-- [[Request to execute an SSH command]] - rationale - gateway/ingest_api/models.py
-- [[Response after content is ingested, sanitized, and logged]] - rationale - gateway/ingest_api/models.py
-- [[Response from POST emailsend.]] - rationale - gateway/ingest_api/models.py
-- [[Response from POST sshwrite_file. success reflects whether the remote write…]] - rationale - gateway/ingest_api/models.py
-- [[Response from SSH command execution]] - rationale - gateway/ingest_api/models.py
-- [[SSHExecRequest]] - code - gateway/ingest_api/models.py
-- [[SSHExecResponse]] - code - gateway/ingest_api/models.py
-- [[SSHWriteFileResponse]] - code - gateway/ingest_api/models.py
-- [[Single entry from the data ledger]] - rationale - gateway/ingest_api/models.py
-- [[StatusResponse]] - code - gateway/ingest_api/models.py
-- [[Test enhanced status endpoint with observatory mode and egress info.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test status response in monitor mode.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that StatusResponse model accepts new fields.]] - rationale - gateway/tests/test_enhanced_status.py
-- [[Test that new fields are optional (backward compat).]] - rationale - gateway/tests/test_enhanced_status.py
-- [[TestEnhancedStatus]] - code - gateway/tests/test_enhanced_status.py
-- [[_execute_and_record()]] - code - gateway/ingest_api/main.py
-- [[get_7]] - code
-- [[health_check()]] - code - gateway/ingest_api/routes/health.py
-- [[health_check_detail()]] - code - gateway/ingest_api/routes/health.py
-- [[ssh_exec()]] - code - gateway/ingest_api/main.py
-- [[test_enhanced_status.py]] - code - gateway/tests/test_enhanced_status.py
+- [[AGENTSHROUD_HERMES_DISABLE_TELEGRAM]] - code - scripts/sunday-upgrade-apply.sh
+- [[Build one service at a time]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[COMPOSE (asb compose command string)]] - code - scripts/asb
+- [[COMPOSE_CMD]] - code - scripts/sunday-upgrade-apply.sh
+- [[Compose profile gating (voicehermesfull)]] - rationale - scripts/asb
+- [[HEAD_AT_START]] - code - scripts/sunday-upgrade-apply.sh
+- [[PATH_4]] - code - scripts/sunday-upgrade-apply.sh
+- [[PROJECT (compose project name)]] - code - scripts/asb
+- [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[S15 asb _preserve_nonempty_secrets restores emptymissing values and keeps new non-empty ones]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[S16 asb rebuildclean-rebuild build with $_PROFILE_FLAG]] - concept - tests/startup_smoke/test_bot_boot_static.sh
+- [[Shared working-tree stability guard]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[Sunday apply exit-code contract]] - rationale - scripts/sunday-upgrade-apply.sh
+- [[UPGRADE_LOCK]] - code - scripts/sunday-upgrade-apply.sh
+- [[_PROFILE_FLAG]] - code - scripts/asb
+- [[_agent_selfcheck()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_assert_agent_version()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_assert_head_unchanged()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_attempt_rollback()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_build_context_paths()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_build_one_service()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_buildable_service_images()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_buildable_services()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_capture_pins()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_container_is_up()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_dirty_build_files()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_docker_free_gb()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_empty_build_cache()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_ensure_build_space()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_guard_docker_connections()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_hermes_container()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_mark_phase()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_mutating()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_openclaw_container()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_prune_build_cache()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_record_head captures real HEAD]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[_record_head()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_release_apply_lock()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_rollback_target_predates_config()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_scan_json_field()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_selfcheck_fail()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_should_run()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_start_lock_heartbeat()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_take_apply_lock()]] - code - scripts/sunday-upgrade-apply.sh
+- [[_ts()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[_wait_for_docker()]] - code - scripts/sunday-upgrade-apply.sh
+- [[asb clean-rebuild fullhermes]] - code - scripts/asb
+- [[asb rebuild fullhermes]] - code - scripts/asb
+- [[asb up fullhermes]] - code - scripts/asb
+- [[check_noop_gate()]] - code - scripts/sunday-upgrade-apply.sh
+- [[detects HEAD moving mid-run]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[die()_2]] - code - scripts/sunday-upgrade-apply.sh
+- [[err()_1]] - code - scripts/sunday-upgrade-apply.sh
+- [[head-guard function extraction (line-number sed)]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[log()_9]] - code - scripts/sunday-upgrade-apply.sh
+- [[no-baseline case returns success]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[phase_apply build loop calls the guard every iteration]] - code - tests/startup_smoke/test_sunday_upgrade_head_guard.sh
+- [[phase_apply()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_baseline()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_discover()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_preflight()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_scan()]] - code - scripts/sunday-upgrade-apply.sh
+- [[phase_verify()]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply main sequence]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply.sh]] - code - scripts/sunday-upgrade-apply.sh
+- [[sunday-upgrade-apply.sh script]] - code - scripts/sunday-upgrade-apply.sh
+- [[warn()_5]] - code - scripts/sunday-upgrade-apply.sh
+- [[write_handoff()]] - code - scripts/sunday-upgrade-apply.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,22 +83,3 @@ members: 39
 TABLE source_file, type FROM #community/BaseModel
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 14 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 9 edges to [[_COMMUNITY_AgentTarget]]
-- 7 edges to [[_COMMUNITY_test_security_integration.py]]
-- 4 edges to [[_COMMUNITY_ForwardRequest]]
-- 2 edges to [[_COMMUNITY_PIIConfig]]
-- 2 edges to [[_COMMUNITY_ApprovalRequest]]
-- 2 edges to [[_COMMUNITY_make_event]]
-- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue]]
-- 1 edge to [[_COMMUNITY_SSHProxy]]
-- 1 edge to [[_COMMUNITY_test_main_simple.py]]
-
-## Top bridge nodes
-- [[BaseModel_10]] - degree 17, connects to 6 communities
-- [[ssh_exec()]] - degree 10, connects to 4 communities
-- [[LedgerEntry]] - degree 8, connects to 3 communities
-- [[LedgerQueryResponse]] - degree 7, connects to 3 communities
-- [[EmailSendResponse]] - degree 5, connects to 3 communities

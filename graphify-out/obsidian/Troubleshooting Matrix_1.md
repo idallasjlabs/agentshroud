@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/07 - Errors & Troubleshooting/Troubleshooting Matrix.md"
 type: "document"
-community: "Community 863"
+community: "TestHermesEgressAllowlist"
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_863
+  - community/TestHermesEgressAllowlist
 ---
 
 # Troubleshooting Matrix
@@ -25,4 +25,4 @@ tags:
 - [[Startup Issues]] - `contains` [EXTRACTED]
 - [[Troubleshooting Matrix]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_863
+#graphify/document #graphify/EXTRACTED #community/TestHermesEgressAllowlist

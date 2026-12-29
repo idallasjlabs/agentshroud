@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_dns_blocklist.py"
 type: "code"
-community: "Community 116"
+community: "LOW — Informational"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/LOW__Informational
 ---
 
 # TestStats
@@ -17,4 +17,4 @@ tags:
 - [[stats() — verify blockedallowlistdenylist counts.]] - `rationale_for` [EXTRACTED]
 - [[test_dns_blocklist.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/LOW__Informational

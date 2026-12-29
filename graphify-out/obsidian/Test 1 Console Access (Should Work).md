@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md"
 type: "document"
-community: "Community 242"
+community: "OutputSchemaEnforcer"
 location: "L175"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/OutputSchemaEnforcer
 ---
 
 # Test 1: Console Access (Should Work)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[🧪 Testing the Protection]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_242
+#graphify/document #graphify/EXTRACTED #community/OutputSchemaEnforcer

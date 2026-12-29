@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_env_guard.py"
 type: "code"
-community: "Community 145"
+community: "SecureBrowser"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/SecureBrowser
 ---
 
 # TestCheckCommand
@@ -24,4 +24,4 @@ tags:
 - [[.test_blocks_proc_star_environ()]] - `method` [EXTRACTED]
 - [[test_env_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

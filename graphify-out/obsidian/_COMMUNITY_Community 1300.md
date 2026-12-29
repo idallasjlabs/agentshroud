@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # Community 1300
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Deployment Matrix  (Direct to Prod)_3]] - document - .github/agents/i-cicd.agent.md
-- [[GitHub Actions Best Practices_3]] - document - .github/agents/i-cicd.agent.md
-- [[Quality Gates  (execution order)_3]] - document - .github/agents/i-cicd.agent.md
-- [[Review Flags  (block the merge)_3]] - document - .github/agents/i-cicd.agent.md
-- [[Role_117]] - document - .github/agents/i-cicd.agent.md
-- [[Skill CICD Pipeline Advisor (CICD)_3]] - document - .github/agents/i-cicd.agent.md
-- [[i-cicd.agent]] - document - .github/agents/i-cicd.agent.md
+- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type + empty text must not bypass draft filtering (json path).]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +17,11 @@ members: 7
 TABLE source_file, type FROM #community/Community_1300
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_json_without_content_type_empty_text_with_draft_is_still_filtered()]] - degree 4, connects to 3 communities

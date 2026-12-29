@@ -1,12 +1,12 @@
 ---
 source_file: "docs/governance/TEST_STRATEGY.md"
 type: "document"
-community: "Community 385"
+community: "OpenClaw Bot Container"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_385
+  - community/OpenClaw_Bot_Container
 ---
 
 # Test-Type Decision Matrix
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Test Strategy]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_385
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_Container

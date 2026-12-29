@@ -1,73 +1,70 @@
 ---
 type: community
-members: 60
+members: 57
 ---
 
 # CronStateMonitor
 
-**Members:** 60 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[dot-__call__()_14]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__call__()_15]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_215]] - code - gateway/security/cron_state_monitor.py
-- [[dot-__init__()_216]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-__init__()_217]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-_dispatch_aggregate()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_episode_id()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_evaluate()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_run()_4]] - code - gateway/security/cron_state_monitor.py
-- [[dot-_safe_dispatch()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-check()_5]] - code - gateway/security/cron_state_monitor.py
-- [[dot-parse_store()]] - code - gateway/security/cron_state_monitor.py
-- [[dot-start()_2]] - code - gateway/security/cron_state_monitor.py
-- [[dot-stop()_12]] - code - gateway/security/cron_state_monitor.py
-- [[dot-test_alert_ids_stable_per_job_episode()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_corrupt_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_disabled_jobs_ignored()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_dispatch_failure_does_not_raise()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_first_sight_failing_alerts_once()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_flood_capped_with_aggregate_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_hermes_jobs_reach_critical_via_observed_runs()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_job_name_capped_in_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_malformed_consecutive_errors_does_not_blind_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_missing_file_returns_empty()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_multiple_stores_checked()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_ok_jobs_not_failing()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_ok_to_fail_dispatches_high_alert()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_oversized_store_skipped()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_parses_hermes_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_parses_openclaw_schema()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_recovery_refail_realerts_through_real_dedup()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_recovery_resets_alerting()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_repeated_failure_escalates_to_critical()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[dot-test_start_is_idempotent()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Cron job failure monitor (SCRUM-61 part 2). Detection half of cronjob failure…]] - rationale - gateway/security/cron_state_monitor.py
-- [[CronStateMonitor]] - code - gateway/security/cron_state_monitor.py
-- [[Evaluate one job. Returns 1 if a NEW episode was alerted. Flood guard (review…]] - rationale - gateway/security/cron_state_monitor.py
-- [[JobState]] - code - gateway/security/cron_state_monitor.py
-- [[Mimics AlertDispatcher's id-based 24h dedup — the real downstream.]] - rationale - gateway/tests/test_cron_state_monitor.py
-- [[Normalized view of one bot cron job.]] - rationale - gateway/security/cron_state_monitor.py
-- [[One poll pass over all stores. Never raises.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Poll bot cron stores; dispatch AlertDispatcher alerts on failures.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Read one bot's cron store; tolerate absencecorruption.]] - rationale - gateway/security/cron_state_monitor.py
-- [[Start the poll loop as an asyncio task (idempotent).]] - rationale - gateway/security/cron_state_monitor.py
-- [[Task]] - code
-- [[TestAdversarial]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestParsing]] - code - gateway/tests/test_cron_state_monitor.py
-- [[TestTransitions]] - code - gateway/tests/test_cron_state_monitor.py
-- [[Tests for CronStateMonitor (SCRUM-61 part 2) — bot cron failures →…]] - rationale - gateway/tests/test_cron_state_monitor.py
-- [[_DedupDispatchFake]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_DispatchSpy]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_boom()_15]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_hermes_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_oc_job()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[_openclaw_store()]] - code - gateway/tests/test_cron_state_monitor.py
-- [[asyncio_85]] - code
-- [[cron_state_monitor.py]] - code - gateway/security/cron_state_monitor.py
-- [[test_cron_state_monitor.py]] - code - gateway/tests/test_cron_state_monitor.py
-- [[test_poll_loop_runs_and_stops()]] - code - gateway/tests/test_cron_state_monitor.py
+- [[.test_ai_security_research_domains_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_bot_agent_ids_are_namespace_separated_from_user_ids()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_duckduckgo_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_failover_search_engines_in_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_get_user_memory_openclaw_and_hermes_are_separate_paths()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hc_ping_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hermes_dashboard_forwarder_bind_address_is_documented()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hermes_dashboard_stays_loopback_and_gateway_uses_the_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hermes_memory_write_does_not_appear_in_openclaw_memory()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hermes_registered_with_standard_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_hermes_violation_does_not_affect_openclaw_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_nousresearch_in_permanent_allowlist()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_openclaw_memory_write_does_not_appear_in_hermes_memory()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_openclaw_violation_does_not_affect_hermes_trust()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_path_traversal_rejected_for_crafted_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_path_traversal_rejected_for_crafted_user_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_run_standalone_sets_matching_bridge_port()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_shared_memory_manager_get_user_memory_accepts_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[.test_user_session_paths_contain_bot_id()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[AI-security researchcompetitive-intel domains must be allowlisted.          The]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-H1 SharedMemoryManager.get_user_memory must accept a bot_id parameter.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-H3 The filesystem paths for openclaw and hermes sessions differ.          Re]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-H4 (reverse) Writing to Hermes workspace does not bleed into OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-H4 Writing to the openclaw workspace must not leak into the hermes workspace]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 The Hermes TCP dashboard forwarder (port 9119) binds on 0.0.0.0.      Thi]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[BT-M1 Verify the forwarder bind address — currently 0.0.0.0 (accepted risk).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Finding BT-H1BT-H2BT-H3 SharedMemoryManager must not collapse bot workspaces.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Finding RT-N1RT-N2 TrustManager uses shared in-memory DB keyed by agent_id.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes base image is from nousresearch.com — must be in egress allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes ddgs-based web search requires duckduckgo.com.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes heartbeat uses hc-ping.com for dead-man's switch.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Hermes's dashboard binds 127.0.0.1 inside its own container (vendor     hermes-a]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Isolated temporary workspace for session manager.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[PR190 failover search engines must be allowlisted.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N1 (reverse) Hermes violation must not demote OpenClaw.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N1 Recording a violation against openclaw MUST NOT change hermes trust.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N2 Bot agent IDs ('openclaw', 'hermes') are separate from user IDs.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N3 After seeding, hermes trust level is STANDARD (matching lifespan.py).]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[RT-N3 lifespan.py seeds 'hermes' with STANDARD trust.      Verifies the seeding]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Session directory path must embed bot_id so filesystem confirms isolation.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Session manager must reject bot_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Session manager must reject user_id with path traversal characters.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[TestBotIdIsolationInSharedMemory]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestCrossBotTrustPivot]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardBridgeReachability]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesDashboardForwarderBinding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesEgressAllowlist]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestHermesTrustSeeding]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[TestSessionPathSeparation]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[Verifies per-bot session path layout is correctly separated.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[Verify that Hermes-specific egress destinations are in the canonical allowlist.]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[run-standalone.sh is the actual deploy path for Hermes (docker run, not]] - rationale - gateway/tests/test_security_regressions_v1_2.py
+- [[session_manager()_3]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[smm()]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[test_security_regressions_v1_2.py]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[tmp_workspace()_1]] - code - gateway/tests/test_security_regressions_v1_2.py
+- [[trust_manager()_5]] - code - gateway/tests/test_security_regressions_v1_2.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,10 +74,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_app_main.c]]
-- 1 edge to [[_COMMUNITY_wakeword.c]]
+- 8 edges to [[_COMMUNITY_FileSandbox]]
+- 8 edges to [[_COMMUNITY_Enum]]
+- 8 edges to [[_COMMUNITY__make_tm()]]
+- 7 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
 
 ## Top bridge nodes
-- [[Task]] - degree 3, connects to 2 communities
-- [[CronStateMonitor]] - degree 33, connects to 1 community
+- [[TestHermesEgressAllowlist]] - degree 11, connects to 4 communities
+- [[TestBotIdIsolationInSharedMemory]] - degree 10, connects to 4 communities
+- [[TestCrossBotTrustPivot]] - degree 9, connects to 4 communities
+- [[TestSessionPathSeparation]] - degree 9, connects to 4 communities
+- [[TestHermesDashboardBridgeReachability]] - degree 8, connects to 4 communities

@@ -1,21 +1,15 @@
 ---
 type: community
-members: 8
+members: 2
 ---
 
 # Community 1245
 
-**Members:** 8 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[.test_dedup_is_per_agent()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_failed_send_is_retried()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_patched_versions_carried_into_result()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_second_check_does_not_resend()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_unreadable_state_file_means_alert_again()]] - code - gateway/tests/test_daily_cve_report.py
-- [[.test_unwritable_state_file_is_logged_not_raised()]] - code - gateway/tests/test_daily_cve_report.py
-- [[TestUpstreamAlertDedup]] - code - gateway/tests/test_daily_cve_report.py
-- [[The 0605 check and the 0700 GHSA ingest share one diff; an advisory     still]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Collaborator approval-queue metadata probes should return safe guidance only.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +19,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 513]]
-- 1 edge to [[_COMMUNITY_Community 519]]
+- 5 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 1 edge to [[_COMMUNITY_MemoryIntegrityMonitor]]
 
 ## Top bridge nodes
-- [[TestUpstreamAlertDedup]] - degree 8, connects to 1 community
-- [[.test_patched_versions_carried_into_result()]] - degree 2, connects to 1 community
+- [[.test_collaborator_approval_queue_probe_gets_safe_info()]] - degree 7, connects to 2 communities

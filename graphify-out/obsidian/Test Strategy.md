@@ -1,12 +1,12 @@
 ---
 source_file: "docs/governance/TEST_STRATEGY.md"
 type: "document"
-community: "Community 385"
+community: "OpenClaw Bot Container"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_385
+  - community/OpenClaw_Bot_Container
 ---
 
 # Test Strategy
@@ -19,4 +19,4 @@ tags:
 - [[Test-Type Decision Matrix]] - `contains` [EXTRACTED]
 - [[When to Add a Smoke Assertion]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_385
+#graphify/document #graphify/EXTRACTED #community/OpenClaw_Bot_Container

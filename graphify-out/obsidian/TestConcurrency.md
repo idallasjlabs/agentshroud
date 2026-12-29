@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_progressive_lockdown.py"
 type: "code"
-community: "Community 226"
+community: ".mcp.json"
 location: "L555"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_226
+  - community/mcpjson
 ---
 
 # TestConcurrency
@@ -20,4 +20,4 @@ tags:
 - [[TelegramAPIProxy]] - `uses` [INFERRED]
 - [[test_progressive_lockdown.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_226
+#graphify/code #graphify/INFERRED #community/mcpjson

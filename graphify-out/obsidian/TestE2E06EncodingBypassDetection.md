@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 19"
+community: "AgentShroud Security Architecture"
 location: "L227"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/AgentShroud_Security_Architecture
 ---
 
 # TestE2E06EncodingBypassDetection
@@ -28,4 +28,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/AgentShroud_Security_Architecture

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "Community 795"
+community: "web_proxy.py"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_795
+  - community/web_proxypy
 ---
 
 # TestScoreImageIntegrity
@@ -20,4 +20,4 @@ tags:
 - [[.test_zero_when_nothing_present()]] - `method` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_795
+#graphify/code #graphify/EXTRACTED #community/web_proxypy

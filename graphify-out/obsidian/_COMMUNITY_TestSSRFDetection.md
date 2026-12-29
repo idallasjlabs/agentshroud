@@ -1,35 +1,26 @@
 ---
 type: community
-members: 22
+members: 13
 ---
 
 # TestSSRFDetection
 
-**Members:** 22 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-test_0_0_0_0_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_10_255_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_10_x_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_127_0_0_1_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_127_x_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_169_254_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_172_16_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_172_31_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_192_168_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_decimal_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_hex_ip_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ip6_localhost_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ipv4_mapped_ipv6_blocked()_2]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ipv4_mapped_ipv6_private_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ipv6_link_local_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ipv6_loopback_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_ipv6_ula_blocked()]] - code - gateway/tests/test_url_analyzer.py
-- [[dot-test_localhost_blocked()_1]] - code - gateway/tests/test_url_analyzer.py
-- [[0x7f000001 = 127.0.0.1 in hex.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[2130706433 = 127.0.0.1 in decimal.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[SSRF blocking — the one hard block.]] - rationale - gateway/tests/test_url_analyzer.py
-- [[TestSSRFDetection]] - code - gateway/tests/test_url_analyzer.py
+- [[.setup_method()_32]] - code - gateway/tests/test_security_hardening.py
+- [[.test_double_base64_injection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_fullwidth_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_homoglyph_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_mixed_case_still_caught()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_rtl_override_detection()]] - code - gateway/tests/test_security_hardening.py
+- [[.test_zero_width_evasion()]] - code - gateway/tests/test_security_hardening.py
+- [[Double-encoded base64 injection should be caught.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Fullwidth chars NFKC-normalized — injection defeated.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Mix of Latin and Cyrillic should trigger homoglyph detection.]] - rationale - gateway/tests/test_security_hardening.py
+- [[TestPromptGuardEvasion]] - code - gateway/tests/test_security_hardening.py
+- [[Tests for prompt guard evasion techniques.]] - rationale - gateway/tests/test_security_hardening.py
+- [[Zero-width chars between letters should not bypass detection.]] - rationale - gateway/tests/test_security_hardening.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,7 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_URLAnalyzer]]
+- 4 edges to [[_COMMUNITY_chatbotmain.py]]
+- 3 edges to [[_COMMUNITY_api.py]]
+- 2 edges to [[_COMMUNITY_SSHProxy]]
+- 2 edges to [[_COMMUNITY_test_telegram_proxy_outbound.py]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
+- 1 edge to [[_COMMUNITY_ToolACLEnforcer]]
+- 1 edge to [[_COMMUNITY_test_llm_proxy_failover.py]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY__make_tm()]]
 
 ## Top bridge nodes
-- [[TestSSRFDetection]] - degree 21, connects to 1 community
+- [[TestPromptGuardEvasion]] - degree 26, connects to 10 communities
+- [[.setup_method()_32]] - degree 2, connects to 1 community

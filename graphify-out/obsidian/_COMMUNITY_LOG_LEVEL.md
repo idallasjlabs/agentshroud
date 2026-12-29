@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # LOG_LEVEL
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Debug Mode]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[Description_9]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[LOG_LEVEL_1]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[LOG_LEVEL]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[Related Notes_46]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[Set In_2]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
-- [[Values_2]] - document - docs/vault/04 - Environment Variables/LOG_LEVEL.md
+- [[0.1 Code Inventory ✅_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[0.2 Current State ✅_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[1.1 The Problem_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[1.2 Fix Shipped ✅]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[AgentShroud Recovery Plan v0.4.0_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[EXECUTIVE SUMMARY_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[PHASE 0 STABILIZATION ✅ COMPLETE_1]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[PHASE 1 SECURITY FIX ✅ COMPLETE (v0.4.0)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[PHASE 2 NEXT SESSION (v0.5.0)]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[RECOVERY_PLAN_PARTIAL]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
+- [[RELEASE HISTORY]] - document - docs/planning/recovery/RECOVERY_PLAN_PARTIAL.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "rationale"
-community: "Community 544"
+community: "main.rs"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # The SDK's Mcp-Param check lists tools internally and logs a refused listing
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ExpectedDenialFilter]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/mainrs

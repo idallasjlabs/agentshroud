@@ -1,40 +1,36 @@
 ---
 type: community
-members: 27
+members: 23
 ---
 
 # LOW — Informational
 
-**Members:** 27 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AgentShroud v0.8.0 — Blue Team Security Assessment (Final)]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[C4 Root Endpoint `` Exposes System Metrics Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[C5 `status` Endpoint Exposes Security Posture Without Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[CRITICAL — Must Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Fixes Applied]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H4 Docker Network `agentshroud-isolated` Not Actually Isolated]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H5 `dashboardws-token` Returns Master Auth Token to Browser]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H6 Session Manager Path Traversal via Crafted User ID]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[H7 Error Messages Disclose Internal Details]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[HIGH — Should Fix Before Release]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L4 CSP Allows `unsafe-inline` for Scripts and Styles]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L5 WebSocket Token in Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L6 Auto-Refresh via JavaScript on Root Page]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L7 Dead Code After Return in webhook_receiver.py]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[L8 `python-jose` Dependency Has Known CVEs]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[LOW — Informational]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M4 Pi-hole Auth Token Passed in URL Query String]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M5 LLM Proxy Endpoint `v1{path}` Has No Authentication]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M6 Telegram API Proxy Passes Raw Bot Token Without Validation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M7 Dockerfile Uses `curl  sh` for Trivy Installation]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[M8 Unpinned Base Images and `@latest` Tags]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[MEDIUM — Fix Soon]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[New Findings]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Prior Assessment (v0.8.0) — Status]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Summary_17]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[Test Results]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
-- [[blue-team-assessment-v0.8.0-final]] - document - docs/planning/v0.8/blue-team-assessment-v0.8.0-final.md
+- [[.setup_method()_3]] - code - gateway/tests/test_dns_blocklist.py
+- [[.setup_method()_4]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_allowlist_overrides_blocklist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_allowlist_skip()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_case_normalization()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_comments_skipped()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_custom_denylist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_deduplication()_1]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_empty_text()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_exact_match()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_multi_line_parsing()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_not_blocked()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_parent_domain_wildcard()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_stats_attributes()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_system_allowlist()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_trailing_dot_normalization()]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestIsBlocked]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestLoadFromText]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestStats]] - code - gateway/tests/test_dns_blocklist.py
+- [[is_blocked() — exact match, parent-domain wildcard, allowlist, denylist, case.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[load_from_text() — multi-line parsing, dedup, allowlist skip.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[stats() — verify blockedallowlistdenylist counts.]] - rationale - gateway/tests/test_dns_blocklist.py
+- [[test_dns_blocklist.py]] - code - gateway/tests/test_dns_blocklist.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,3 +38,14 @@ members: 27
 TABLE source_file, type FROM #community/LOW__Informational
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 1 edge to [[_COMMUNITY_test_us_ssn_regex_tightened.py]]
+
+## Top bridge nodes
+- [[test_dns_blocklist.py]] - degree 5, connects to 2 communities
+- [[TestIsBlocked]] - degree 12, connects to 1 community
+- [[TestLoadFromText]] - degree 9, connects to 1 community
+- [[TestStats]] - degree 4, connects to 1 community
+- [[.setup_method()_3]] - degree 2, connects to 1 community

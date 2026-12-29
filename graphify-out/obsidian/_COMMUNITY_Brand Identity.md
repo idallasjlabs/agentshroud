@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Brand Identity
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Brand Identity]] - document - branding/guidelines/brand-guidelines.md
-- [[Mission_1]] - document - branding/guidelines/brand-guidelines.md
-- [[Values_3]] - document - branding/guidelines/brand-guidelines.md
-- [[Vision]] - document - branding/guidelines/brand-guidelines.md
+- [[4. Skill System]] - document - docs/architecture/agentic-os.md
+- [[59 Skills by Category]] - document - docs/architecture/agentic-os.md
+- [[Key Skills in Detail]] - document - docs/architecture/agentic-os.md
+- [[`cr` — Code Review]] - document - docs/architecture/agentic-os.md
+- [[`gg` — Git Workflow Guardian]] - document - docs/architecture/agentic-os.md
+- [[`sec-defense` — Blue Team STPA-Sec Auditor]] - document - docs/architecture/agentic-os.md
+- [[`sec-offense` — Red Team Adversarial Tester]] - document - docs/architecture/agentic-os.md
+- [[`tdd` — Test-Driven Development Coach]] - document - docs/architecture/agentic-os.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Brand Guidelines]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.9.0]]
 
 ## Top bridge nodes
-- [[Brand Identity]] - degree 4, connects to 1 community
+- [[4. Skill System]] - degree 3, connects to 1 community

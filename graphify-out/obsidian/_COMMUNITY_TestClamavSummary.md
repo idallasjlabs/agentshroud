@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # TestClamavSummary
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-test_clean_when_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_not_run_when_not_installed()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_report_mtime_timestamp()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_without_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestClamavSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_urlencoded_collaborator_no_reply_gets_protected_notice()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Collaborator form payloads should get protected notice, not suppression.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
-- 1 edge to [[_COMMUNITY__w]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[TestClamavSummary]] - degree 5, connects to 1 community
-- [[dot-test_running_report_mtime_timestamp()]] - degree 2, connects to 1 community
+- [[.test_urlencoded_collaborator_no_reply_gets_protected_notice()]] - degree 4, connects to 3 communities

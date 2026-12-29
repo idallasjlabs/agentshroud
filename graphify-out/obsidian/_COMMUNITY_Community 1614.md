@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 1614
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
 - [[Release Docker build & tag job]] - code - .github/workflows/release.yml
 - [[Release GitHub Release job (CHANGELOG notes extraction)]] - code - .github/workflows/release.yml
 - [[Release test job (py3.13, tagversion sync checks)]] - code - .github/workflows/release.yml
-- [[check_or_fix()]] - code - scripts/sync-version.sh
-- [[sync-version.sh]] - code - scripts/sync-version.sh
-- [[sync-version.sh script]] - code - scripts/sync-version.sh
 
 ## Live Query (requires Dataview plugin)
 

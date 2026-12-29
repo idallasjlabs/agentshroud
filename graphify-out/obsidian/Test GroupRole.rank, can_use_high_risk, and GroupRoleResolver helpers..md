@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "rationale"
-community: "Community 662"
+community: "setup-https-proxy.js"
 location: "L335"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/setup-https-proxyjs
 ---
 
 # Test GroupRole.rank, can_use_high_risk, and GroupRoleResolver helpers.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestGroupRoleProperties]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_662
+#graphify/rationale #graphify/EXTRACTED #community/setup-https-proxyjs

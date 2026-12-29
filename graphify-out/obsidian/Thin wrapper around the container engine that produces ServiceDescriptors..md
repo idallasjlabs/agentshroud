@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/services.py"
 type: "rationale"
-community: "Community 489"
+community: "GSDE&G Skills Reference Guide"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_489
+  - community/GSDEG_Skills_Reference_Guide
 ---
 
 # Thin wrapper around the container engine that produces ServiceDescriptors.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ServiceManager]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_489
+#graphify/rationale #graphify/EXTRACTED #community/GSDEG_Skills_Reference_Guide

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skills_manifest_sync.py"
 type: "rationale"
-community: "Community 91"
+community: "test_llm_proxy.py"
 location: "L52"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/test_llm_proxypy
 ---
 
 # Write {relative_path: content} under *root*.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_write_tree()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_91
+#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxypy

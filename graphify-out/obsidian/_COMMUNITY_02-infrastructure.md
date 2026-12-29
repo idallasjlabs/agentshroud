@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # 02-infrastructure.md
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[02-infrastructure]] - document - docs/diagrams/02-infrastructure.md
-- [[07-team-planning]] - document - docs/diagrams/07-team-planning.md
-- [[21. Agile Team Diagram — Structure & Roles]] - document - docs/diagrams/07-team-planning.md
-- [[22. Dependency Graph — Component Dependencies]] - document - docs/diagrams/07-team-planning.md
-- [[23. Roadmap  Timeline — Development Phases]] - document - docs/diagrams/07-team-planning.md
-- [[4. Infrastructure Diagram — Hosting & Servers]] - document - docs/diagrams/02-infrastructure.md
-- [[5. Network Topology Diagram]] - document - docs/diagrams/02-infrastructure.md
-- [[6. Deployment Diagram — What Runs Where]] - document - docs/diagrams/02-infrastructure.md
-- [[AgentShroud — Infrastructure & Network Diagrams]] - document - docs/diagrams/02-infrastructure.md
-- [[AgentShroud — Team, Planning & Dependency Diagrams]] - document - docs/diagrams/07-team-planning.md
-- [[Agile Team Diagram — Structure & Roles]] - concept - docs/diagrams/07-team-planning.md
-- [[Dependency Graph — Component Deployment Order]] - concept - docs/diagrams/07-team-planning.md
-- [[Deployment Diagram — What Runs Where]] - concept - docs/diagrams/02-infrastructure.md
-- [[Infrastructure Diagram — Hosting & Servers]] - concept - docs/diagrams/02-infrastructure.md
-- [[Network Topology Diagram]] - concept - docs/diagrams/02-infrastructure.md
-- [[Rendered CICD Deployment Diagram (PNG)]] - image - docs/diagrams/images/diagram-06-cicd-deployment.png
-- [[Rendered Infrastructure Hosting Diagram (PNG)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.png
-- [[Rendered Network Topology Diagram (PNG)]] - image - docs/diagrams/images/diagram-05-network-topology.png
-- [[Roadmap  Timeline — Development Phases]] - concept - docs/diagrams/07-team-planning.md
+- [[.test_few_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_normal_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_normal_sized_message_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[.test_oversized_message_blocked()]] - code - gateway/tests/test_context_guard.py
+- [[.test_repeated_pattern_flagged()]] - code - gateway/tests/test_context_guard.py
+- [[.test_short_repetitions_allowed()]] - code - gateway/tests/test_context_guard.py
+- [[Check if message should be allowed, with detailed findings.      Args         t]] - rationale - gateway/security/context_guard.py
+- [[Get the global context guard instance.]] - rationale - gateway/security/context_guard.py
+- [[TestCheckMessage]] - code - gateway/tests/test_context_guard.py
+- [[check_message()]] - code - gateway/security/context_guard.py
+- [[context_guard.py]] - code - gateway/security/context_guard.py
+- [[get_context_guard()]] - code - gateway/security/context_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_PHASE_3A_3B_IMPLEMENTATION]]
+- 3 edges to [[_COMMUNITY_main()]]
+- 3 edges to [[_COMMUNITY_api.py]]
+- 3 edges to [[_COMMUNITY_test_forward_stream.py]]
 
 ## Top bridge nodes
-- [[Roadmap  Timeline — Development Phases]] - degree 2, connects to 1 community
+- [[context_guard.py]] - degree 6, connects to 3 communities
+- [[TestCheckMessage]] - degree 9, connects to 2 communities
+- [[check_message()]] - degree 10, connects to 1 community
+- [[get_context_guard()]] - degree 4, connects to 1 community

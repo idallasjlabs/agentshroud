@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1399"
+community: "TestSocketAndPidProbes"
 location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1399
+  - community/TestSocketAndPidProbes
 ---
 
 # TestProcScans
@@ -19,4 +19,4 @@ tags:
 - [[.test_wazuh_agent_detected()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1399
+#graphify/code #graphify/EXTRACTED #community/TestSocketAndPidProbes

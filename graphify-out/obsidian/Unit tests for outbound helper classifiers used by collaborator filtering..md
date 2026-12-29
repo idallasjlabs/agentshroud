@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 378"
+community: "AgentShroud™ v0.8.0 \"Watchtower\" — Complete Feat"
 location: "L4035"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_378
+  - community/AgentShroud_v080_Watchtower__Complete_Feat
 ---
 
 # Unit tests for outbound helper classifiers used by collaborator filtering.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestOutboundClassifierHelpers]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_378
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_v080_Watchtower__Complete_Feat

@@ -1,28 +1,17 @@
 ---
 type: community
-members: 15
+members: 4
 ---
 
 # SSH Capability Architecture Document
 
-**Members:** 15 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[API Endpoints (`gatewayingest_apimain.py`)]] - document - docs/ssh-capability.md
-- [[Approval-Required Commands]] - document - docs/ssh-capability.md
-- [[Architecture_11]] - document - docs/ssh-capability.md
-- [[Auto-Approved Commands]] - document - docs/ssh-capability.md
-- [[Components_2]] - document - docs/ssh-capability.md
-- [[Denied Commands]] - document - docs/ssh-capability.md
-- [[Overview_47]] - document - docs/ssh-capability.md
-- [[Request Flow]] - document - docs/ssh-capability.md
-- [[RequestResponse Models (`gatewayingest_apimodels.py`)]] - document - docs/ssh-capability.md
-- [[SSH Capability Architecture Document]] - document - docs/ssh-capability.md
-- [[SSH Capability — Architecture Document]] - document - docs/ssh-capability.md
-- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - concept - docs/ssh-capability.md
-- [[Security Layers]] - document - docs/ssh-capability.md
-- [[`SSHConfig`  `SSHHostConfig` (`gatewayingest_apissh_config.py`)]] - document - docs/ssh-capability.md
-- [[`SSHProxy` (`gatewayssh_proxyproxy.py`)]] - document - docs/ssh-capability.md
+- [[API Key Security]] - document - docs/security/security-architecture.md
+- [[Approval Queue Workflow]] - document - docs/security/security-architecture.md
+- [[Authentication and Authorization Framework]] - document - docs/security/security-architecture.md
+- [[Trust Level Progression]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Red Team Assessment v1.2.0]]
+- 1 edge to [[_COMMUNITY_Skill MCP Doctor (MCPM-DOCTOR)]]
 
 ## Top bridge nodes
-- [[SSHProxy Controlled Remote Command Execution via Gateway API]] - degree 2, connects to 1 community
+- [[Authentication and Authorization Framework]] - degree 4, connects to 1 community

@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # asb CLI — Deployment Tool
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Container Architecture (gateway + bot hardening)]] - concept - docs/architecture/agentic-os.md
-- [[asb CLI — Deployment Tool]] - code - docs/architecture/agentic-os.md
+- [[check()_14]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[run_block()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[test_hermes_edge_delegate_profile.sh script]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
+- [[yaml_get()]] - code - tests/startup_smoke/test_hermes_edge_delegate_profile.sh
 
 ## Live Query (requires Dataview plugin)
 

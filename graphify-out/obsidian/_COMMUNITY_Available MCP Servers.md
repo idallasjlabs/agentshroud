@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-agentsagentsi-mcpm]] - document - .agents/agents/i-mcpm.md
-- [[1. GitHub MCP]] - document - .agents/agents/i-mcpm.md
-- [[2. Atlassian MCP (Jira + Confluence)]] - document - .agents/agents/i-mcpm.md
-- [[3. AWS API MCP]] - document - .agents/agents/i-mcpm.md
-- [[Authentication Issues]] - document - .agents/agents/i-mcpm.md
-- [[Available MCP Servers]] - document - .agents/agents/i-mcpm.md
-- [[Common Errors]] - document - .agents/agents/i-mcpm.md
-- [[MCP Troubleshooting]] - document - .agents/agents/i-mcpm.md
-- [[Role_30]] - document - .agents/agents/i-mcpm.md
-- [[Skill MCP Tools Usage (MCP-TOOLS)]] - document - .agents/agents/i-mcpm.md
+- [[1.4 Implementation Plan]] - document - docs/planning/recovery/RECOVERY_PLAN.md
+- [[Implementation Plan]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Phase 1 Pi Preparation (Prerequisites)]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Phase 2 Node Pairing]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Phase 3 Security Configuration]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Phase 4 Skill Development]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Phase 5 Distributed Workflows]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Workflow 1 Automated Testing on Pi]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Workflow 2 Continuous Development]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Workflow 3 IoT + AI Integration]] - document - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +25,11 @@ members: 10
 TABLE source_file, type FROM #community/Available_MCP_Servers
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_DNSForwarderProtocol]]
+- 1 edge to [[_COMMUNITY_Community 1616]]
+
+## Top bridge nodes
+- [[1.4 Implementation Plan]] - degree 7, connects to 2 communities
+- [[Implementation Plan]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_key_rotation.py"
 type: "code"
-community: "Community 182"
+community: "CollaboratorGreeter"
 location: "L61"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_182
+  - community/CollaboratorGreeter
 ---
 
 # TestKeyRotationConfig
@@ -25,4 +25,4 @@ tags:
 - [[Test key rotation configuration.]] - `rationale_for` [EXTRACTED]
 - [[test_key_rotation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_182
+#graphify/code #graphify/INFERRED #community/CollaboratorGreeter

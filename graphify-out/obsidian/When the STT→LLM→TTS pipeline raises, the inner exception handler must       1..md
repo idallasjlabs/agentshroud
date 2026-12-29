@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_voice_gateway.py"
 type: "rationale"
-community: "Community 27"
+community: "ModeRequest"
 location: "L1753"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/ModeRequest
 ---
 
 # When the STT→LLM→TTS pipeline raises, the inner exception handler must:       1.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_ws_pipeline_error_logs_and_recovers_to_idle()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_27
+#graphify/rationale #graphify/EXTRACTED #community/ModeRequest

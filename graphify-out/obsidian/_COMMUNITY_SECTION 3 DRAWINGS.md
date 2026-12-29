@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[Drawing Preparation Checklist]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 1 — System Context Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 2 — Security Pipeline Flow Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 3 — Approval Queue Flow Diagram]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 4 — Trust-Differentiated Processing]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 5 — Multi-Agent Governance with Isolation]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[FIGURE 6 — Delegated Authority Model]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
-- [[SECTION 3 DRAWINGS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[AgentShroud Bot Capabilities]] - document - docker/bot-capabilities.md
+- [[Option 1 — Professional (email, formal)]] - document - docker/bot-capabilities.md
+- [[Option 2 — Compact (Telegram, Slack — default)]] - document - docker/bot-capabilities.md
+- [[Option 3 — Full Collaborator Notice (first contact only)]] - document - docker/bot-capabilities.md
+- [[Rules]] - document - docker/bot-capabilities.md
+- [[Trademark Statements]] - document - docker/bot-capabilities.md
+- [[Which statement to use]] - document - docker/bot-capabilities.md
+- [[bot-capabilities]] - document - docker/bot-capabilities.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud -- USPTO Provisional Patent Application]]
+- 1 edge to [[_COMMUNITY_Claude Code (claude-sonnet-4-6) — Lead Engineer]]
+- 1 edge to [[_COMMUNITY_ota.c]]
 
 ## Top bridge nodes
-- [[SECTION 3 DRAWINGS]] - degree 8, connects to 1 community
+- [[AgentShroud Bot Capabilities]] - degree 4, connects to 2 communities

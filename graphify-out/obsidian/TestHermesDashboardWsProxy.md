@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_main_endpoints.py"
 type: "code"
-community: "Community 44"
+community: "TestNetworkValidator"
 location: "L672"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/TestNetworkValidator
 ---
 
 # TestHermesDashboardWsProxy
@@ -24,4 +24,4 @@ tags:
 - [[hermes_dashboard_ws_proxy WebSocket counterpart of hermes_dashboard_proxy.]] - `rationale_for` [EXTRACTED]
 - [[test_main_endpoints.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/TestNetworkValidator

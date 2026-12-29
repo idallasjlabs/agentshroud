@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 104"
+community: "EgressApprovalQueue"
 location: "L209"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/EgressApprovalQueue
 ---
 
 # Test that function_calls XML blocks are filtered.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_code_block_filtering()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_104
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

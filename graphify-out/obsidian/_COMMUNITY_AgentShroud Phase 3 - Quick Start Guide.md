@@ -1,45 +1,40 @@
 ---
 type: community
-members: 32
+members: 27
 ---
 
 # AgentShroud Phase 3 - Quick Start Guide
 
-**Members:** 32 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[1. Health Check (Gateway)]] - document - docker/QUICKSTART.md
-- [[2. Get Auth Token (Gateway)]] - document - docker/QUICKSTART.md
-- [[3. Send Test Message]] - document - docker/QUICKSTART.md
-- [[4. Verify Isaiah's Personality]] - document - docker/QUICKSTART.md
-- [[API Key Error]] - document - docker/QUICKSTART.md
-- [[AgentShroud Phase 3 - Quick Start Guide]] - document - docker/QUICKSTART.md
-- [[Architecture Diagram_1]] - document - docker/QUICKSTART.md
-- [[Check File Permissions]] - document - docker/QUICKSTART.md
-- [[Check Status_1]] - document - docker/QUICKSTART.md
-- [[Container Won't Start_2]] - document - docker/QUICKSTART.md
-- [[Firmware setup (ESP32-S3-BOX-3)]] - document - docker/QUICKSTART.md
-- [[Gateway Returns 401 Unauthorized]] - document - docker/QUICKSTART.md
-- [[Graceful Shutdown_1]] - document - docker/QUICKSTART.md
-- [[Hermes Setup (full profile only)]] - document - docker/QUICKSTART.md
-- [[Launch the Stack]] - document - docker/QUICKSTART.md
-- [[Next Steps_12]] - document - docker/QUICKSTART.md
-- [[Nuclear Option (Reset Everything)]] - document - docker/QUICKSTART.md
-- [[OpenClaw Not Responding]] - document - docker/QUICKSTART.md
-- [[Prerequisites_18]] - document - docker/QUICKSTART.md
-- [[QUICKSTART_1]] - document - docker/QUICKSTART.md
-- [[Security Validation_1]] - document - docker/QUICKSTART.md
-- [[Server-side setup]] - document - docker/QUICKSTART.md
-- [[Setup (One-Time)]] - document - docker/QUICKSTART.md
-- [[Start Everything]] - document - docker/QUICKSTART.md
-- [[Step 1 Add Your API Key]] - document - docker/QUICKSTART.md
-- [[Stop the Stack_1]] - document - docker/QUICKSTART.md
-- [[Success Criteria_2]] - document - docker/QUICKSTART.md
-- [[Test the System]] - document - docker/QUICKSTART.md
-- [[Troubleshooting_63]] - document - docker/QUICKSTART.md
-- [[Verify_1]] - document - docker/QUICKSTART.md
-- [[Verify Isolation]] - document - docker/QUICKSTART.md
-- [[Voice Terminal (optional — ESP32-S3-BOX-3 + Hermes)]] - document - docker/QUICKSTART.md
+- [[.test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
+- [[Auth dependency that uses the app state config._1]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[AuthRequired_2]] - code - gateway/ingest_api/routes/dashboard.py
+- [[Create a short-lived WebSocket-only token.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[JSON stats for dashboard]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Request_4]] - code - gateway/ingest_api/routes/dashboard.py
+- [[Return a short-lived WS-only auth token for cookie-authenticated sessions.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
+- [[WebSocket wsactivity connects and authenticates via scoped WS token]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsactivity receives emitted events]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsegress connects and emits egress snapshot.]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsegress should forward privacy_ events.]] - rationale - gateway/tests/test_dashboard.py
+- [[_create_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[auth_dep()_2]] - code - gateway/ingest_api/routes/dashboard.py
+- [[dashboard.py]] - code - gateway/ingest_api/routes/dashboard.py
+- [[dashboard_stats()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[dashboard_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[test_ws_activity_connects()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_activity_receives_events()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_egress_connects_and_snapshot()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_egress_receives_privacy_event()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,7 +44,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Docker Configuration]]
+- 8 edges to [[_COMMUNITY_test_e2e.py]]
+- 7 edges to [[_COMMUNITY_Skill Project Management (PM)]]
+- 5 edges to [[_COMMUNITY_check_command()]]
+- 4 edges to [[_COMMUNITY_HTTPConnectProxy]]
+- 2 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_AgentTarget]]
 
 ## Top bridge nodes
-- [[QUICKSTART_1]] - degree 2, connects to 1 community
+- [[dashboard.py]] - degree 17, connects to 6 communities
+- [[auth_dep()_2]] - degree 5, connects to 2 communities
+- [[test_ws_activity_receives_events()]] - degree 4, connects to 2 communities
+- [[test_ws_egress_receives_privacy_event()]] - degree 4, connects to 2 communities
+- [[_create_ws_token()]] - degree 13, connects to 1 community

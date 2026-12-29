@@ -1,36 +1,27 @@
 ---
 type: community
-members: 23
+members: 14
 ---
 
 # 10. Troubleshooting
 
-**Members:** 23 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[10. Troubleshooting]] - document - firmware/voice-terminal/SETUP.md
-- [[AWS Token expired (SSO)_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[AWS Unable to locate credentials_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Atlassian OAuth flow failed_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Authentication Issues_7]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Authentication Issues_8]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Boot loop — abort() in i2c.c before app_main]] - document - firmware/voice-terminal/SETUP.md
-- [[Button component v4.x API error at build time]] - document - firmware/voice-terminal/SETUP.md
-- [[Common Errors_6]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[Common Errors_7]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[First reply is slow (~5-7 s extra thinking)]] - document - firmware/voice-terminal/SETUP.md
-- [[GitHub Bad credentials_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[GitHub Docker image not found_7]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[LVGL compile error — undefined symbol `lv_screen_active` or `.rotate` field]] - document - firmware/voice-terminal/SETUP.md
-- [[MCP Troubleshooting_6]] - document - .agents/skills/i-mcpm/SKILL.md
-- [[MCP Troubleshooting_7]] - document - docker/config/hermes/skills/i-mcpm/SKILL.md
-- [[Opening serial monitor resets the device]] - document - firmware/voice-terminal/SETUP.md
-- [[PSRAM shows 0 KB in logs]] - document - firmware/voice-terminal/SETUP.md
-- [[Troubleshooting_40]] - document - .agents/skills/i-mcpm-auth-reset/SKILL.md
-- [[Undeclared symbol `lv_font_montserrat_28`]] - document - firmware/voice-terminal/SETUP.md
-- [[WebSocket connect times out forever (handshake reaches HTTP 101, then dies)]] - document - firmware/voice-terminal/SETUP.md
-- [[WiFi won't connect — reason=201 NO_AP_FOUND]] - document - firmware/voice-terminal/SETUP.md
-- [[sdkconfig.defaults SSID change doesn't take]] - document - firmware/voice-terminal/SETUP.md
+- [[._call_slack_api()]] - code - gateway/proxy/slack_proxy.py
+- [[._intercept_connections_open()]] - code - gateway/proxy/slack_proxy.py
+- [[._is_owner_channel()]] - code - gateway/proxy/slack_proxy.py
+- [[.invite_channel_member()]] - code - gateway/proxy/slack_proxy.py
+- [[.kick_channel_member()]] - code - gateway/proxy/slack_proxy.py
+- [[.provision_group_channel()]] - code - gateway/proxy/slack_proxy.py
+- [[.proxy_outbound()]] - code - gateway/proxy/slack_proxy.py
+- [[Create a Slack channel for a group. Returns channel_id or None on failure.]] - rationale - gateway/proxy/slack_proxy.py
+- [[Intercept apps.connections.open rewrite the returned WSS URL to route         t]] - rationale - gateway/proxy/slack_proxy.py
+- [[Invite a Slack user to a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
+- [[POST to httpsslack.comapimethod with the bot token.]] - rationale - gateway/proxy/slack_proxy.py
+- [[Proxy a bot Slack Web API call through the security pipeline.          For messa]] - rationale - gateway/proxy/slack_proxy.py
+- [[Remove a Slack user from a channel. Returns True on success.]] - rationale - gateway/proxy/slack_proxy.py
+- [[Return True if channel is a DM with the configured owner.          In Slack, DM]] - rationale - gateway/proxy/slack_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,13 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Skill MCP Tools Usage (MCP-TOOLS)_1]]
-- 2 edges to [[_COMMUNITY_Skill MCP Tools Usage (MCP-TOOLS)_2]]
-- 2 edges to [[_COMMUNITY_Skill MCP Auth Reset (MCPM-AUTH-RESET)_7]]
-- 1 edge to [[_COMMUNITY_ESP32-S3-BOX-3 Voice Terminal — Manual Setup Runbook]]
+- 7 edges to [[_COMMUNITY_EncryptedStore]]
 
 ## Top bridge nodes
-- [[10. Troubleshooting]] - degree 23, connects to 4 communities
-- [[Troubleshooting_40]] - degree 6, connects to 1 community
-- [[MCP Troubleshooting_6]] - degree 3, connects to 1 community
-- [[MCP Troubleshooting_7]] - degree 3, connects to 1 community
+- [[._call_slack_api()]] - degree 7, connects to 1 community
+- [[.proxy_outbound()]] - degree 5, connects to 1 community
+- [[._intercept_connections_open()]] - degree 4, connects to 1 community
+- [[._is_owner_channel()]] - degree 3, connects to 1 community
+- [[.provision_group_channel()]] - degree 3, connects to 1 community

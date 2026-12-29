@@ -1,32 +1,25 @@
 ---
 type: community
-members: 19
+members: 12
 ---
 
 # Crash Recovery
 
-**Members:** 19 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Auto-Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Diagnosis]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Crash Recovery_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Data Recovery]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Immediate Assessment]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Ledger Database]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[OOM Kill (Exit Code 137)_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 1 Simple Restart (most common fix)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 2 Full Stop and Start]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 3 Rebuild and Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 4 Volume-Safe Reset]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Option 5 Nuclear Reset (DATA LOSS WARNING)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Pending Approvals]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Post-Recovery Verification]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Python Exception (Exit Code 1)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recovery Procedures]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Recurring Crashes]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Related Notes_61]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
-- [[Segfault (Exit Code 139)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Test that token verification uses constant-time comparison]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with invalid token]] - rationale - gateway/tests/test_auth.py
+- [[Test token verification with valid token]] - rationale - gateway/tests/test_auth.py
+- [[Verify authentication doesn't leak timing information]] - rationale - gateway/tests/test_security.py
+- [[Verify token comparison is constant-time]] - rationale - gateway/tests/test_security.py
+- [[Verify token using constant-time comparison      Uses hmac.compare_digest to pre]] - rationale - gateway/ingest_api/auth.py
+- [[test_constant_time_comparison()]] - code - gateway/tests/test_security.py
+- [[test_timing_attack_resistance()]] - code - gateway/tests/test_security.py
+- [[test_verify_token_constant_time()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_invalid()]] - code - gateway/tests/test_auth.py
+- [[test_verify_token_valid()]] - code - gateway/tests/test_auth.py
+- [[verify_token()]] - code - gateway/ingest_api/auth.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,7 +29,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 4 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 2 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 1 edge to [[_COMMUNITY_Release Notes - AgentShroud v0.9.0]]
 
 ## Top bridge nodes
-- [[Crash Recovery_1]] - degree 9, connects to 1 community
+- [[verify_token()]] - degree 8, connects to 2 communities
+- [[test_verify_token_valid()]] - degree 3, connects to 1 community
+- [[test_verify_token_invalid()]] - degree 3, connects to 1 community
+- [[test_verify_token_constant_time()]] - degree 3, connects to 1 community
+- [[test_constant_time_comparison()]] - degree 3, connects to 1 community

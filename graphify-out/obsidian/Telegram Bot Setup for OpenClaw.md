@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/TELEGRAM_SETUP.md"
 type: "document"
-community: "Community 720"
+community: "System Audit & Documentation"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_720
+  - community/System_Audit__Documentation
 ---
 
 # Telegram Bot Setup for OpenClaw
@@ -21,6 +21,6 @@ tags:
 - [[Step 2 Configure OpenClaw to Use Telegram]] - `contains` [EXTRACTED]
 - [[Step 3 Start Chatting]] - `contains` [EXTRACTED]
 - [[TELEGRAM_SETUP]] - `contains` [EXTRACTED]
-- [[Troubleshooting_53]] - `contains` [EXTRACTED]
+- [[Troubleshooting_20]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_720
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # TestResourceAvailability
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-test_full_compose()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_no_compose_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_unreadable_first_path_falls_through()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestResourceAvailability]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[._state()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_findings_and_denials_penalised()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_heavy_findings_clamp_to_red_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_stats_exception_defaults_to_zero_denials()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_unknown_bot_clean_score()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComputeBotScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY__w]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
 
 ## Top bridge nodes
-- [[TestResourceAvailability]] - degree 4, connects to 1 community
-- [[dot-test_full_compose()]] - degree 2, connects to 1 community
-- [[dot-test_unreadable_first_path_falls_through()]] - degree 2, connects to 1 community
+- [[TestComputeBotScorecard]] - degree 6, connects to 1 community

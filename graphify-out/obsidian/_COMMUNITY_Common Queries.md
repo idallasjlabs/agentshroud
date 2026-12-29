@@ -1,30 +1,45 @@
 ---
 type: community
-members: 17
+members: 32
 ---
 
 # Common Queries
 
-**Members:** 17 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Common Queries]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Count messages and tokens in a session]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Daily cost summary]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Extract user messages from a session]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Fast text-only hint (low noise)]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Find sessions from a specific day]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Get total cost for a session]] - document - skills/openclaw/session-logs/SKILL.md
-- [[List all sessions by date and size]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Location_1]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Search across ALL sessions for a phrase]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Search for keyword in assistant responses]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Structure_1]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Tips_3]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Tool usage breakdown]] - document - skills/openclaw/session-logs/SKILL.md
-- [[Trigger_4]] - document - skills/openclaw/session-logs/SKILL.md
-- [[session-logs]] - document - skills/openclaw/session-logs/SKILL.md
-- [[session-logsSKILL]] - document - skills/openclaw/session-logs/SKILL.md
+- [[1. Pre-cache the Lima disk image]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[2. Start Colima]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[3. Apply the VPN networking fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[4. Verify_1]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[ADR-006-multi-runtime-support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[ADR-006 Multi-Runtime Container Support]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Cisco AnyConnect VPN Networking Fix]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Cisco AnyConnect VPN Networking Fix (col0 vmnet route)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Colima (primary macOS runtime)]] - concept - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Colima Initial Setup Procedure]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Consequences_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Context_6]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Decision_7]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Docker Desktop (network topology diagram)]] - image - docs/diagrams/images/diagram-05-network-topology.svg
+- [[Fix (Colima)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Fix (Docker Desktop)]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Mitigation_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Multi-Runtime Support (DockerPodmanApple Containers)]] - concept - docs/architecture/deployment-diagram.md
+- [[Negative]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Per-Host Runtime Selection]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Positive]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Problem_2]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Roadmap]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Runtime Abstraction Layer]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Status_5]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Supported Runtimes]] - document - docs/architecture/adr/ADR-006-multi-runtime-support.md
+- [[Tailscale (encrypted overlay network)]] - image - docs/diagrams/images/diagram-01-c4-context.svg
+- [[Tailscale Overlay Network (tail240ea8.ts.net)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[macOS Host (Development Machine)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[marvin (100.90.175.83, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[raspberrypi (100.107.248.66, agentshroud-bot user)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
+- [[trillian (100.94.68.61, development node)]] - image - docs/diagrams/images/diagram-04-infrastructure-hosting.svg
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,3 +47,9 @@ members: 17
 TABLE source_file, type FROM #community/Common_Queries
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Required ≥ 4.5 for text, ≥ 3.0 for UI elements]]
+
+## Top bridge nodes
+- [[Tailscale (encrypted overlay network)]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_adversarial_injection.py"
 type: "code"
-community: "Community 2064"
+community: "AgentShroud Docker Configuration"
 location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2064
+  - community/AgentShroud_Docker_Configuration
 ---
 
 # TestHeuristicClassifierDirectly
@@ -18,4 +18,4 @@ tags:
 - [[PromptGuard]] - `uses` [INFERRED]
 - [[test_adversarial_injection.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2064
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Docker_Configuration

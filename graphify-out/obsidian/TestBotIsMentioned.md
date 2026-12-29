@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1031"
+community: "test_dashboard.py"
 location: "L8855"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1031
+  - community/test_dashboardpy
 ---
 
 # TestBotIsMentioned
@@ -26,4 +26,4 @@ tags:
 - [[Unit tests for TelegramAPIProxy._bot_is_mentioned().]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1031
+#graphify/code #graphify/EXTRACTED #community/test_dashboardpy

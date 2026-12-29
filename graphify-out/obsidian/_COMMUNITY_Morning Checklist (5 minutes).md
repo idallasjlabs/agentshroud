@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Morning Checklist (5 minutes)
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Dependency Updates]] - document - docs/runbooks/daily-operations.md
-- [[1. Service Health]] - document - docs/runbooks/daily-operations.md
-- [[2. Backup Verification]] - document - docs/runbooks/daily-operations.md
-- [[2. Tailscale Connectivity]] - document - docs/runbooks/daily-operations.md
-- [[3. Audit Ledger Review]] - document - docs/runbooks/daily-operations.md
-- [[3. Tailscale ACL Review]] - document - docs/runbooks/daily-operations.md
-- [[4. Log Review]] - document - docs/runbooks/daily-operations.md
-- [[4. Test Suite]] - document - docs/runbooks/daily-operations.md
-- [[5. Resource Usage]] - document - docs/runbooks/daily-operations.md
-- [[Daily Operations Runbook — AgentShroud]] - document - docs/runbooks/daily-operations.md
-- [[Dashboard Monitoring]] - document - docs/runbooks/daily-operations.md
-- [[Monthly Checklist (30 minutes)]] - document - docs/runbooks/daily-operations.md
-- [[Morning Checklist (5 minutes)]] - document - docs/runbooks/daily-operations.md
-- [[Weekly Checklist (15 minutes)]] - document - docs/runbooks/daily-operations.md
+- [[.test_event_without_user_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_message_event_records_activity()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_message_preview_truncated_to_80_chars()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_no_tracker_does_not_raise()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_non_message_event_ignored()]] - code - gateway/tests/test_slack_proxy.py
+- [[.test_tracker_error_does_not_propagate()]] - code - gateway/tests/test_slack_proxy.py
+- [[SlackAPIProxy_1]] - code - gateway/tests/test_slack_proxy.py
+- [[TestHandleEvent]] - code - gateway/tests/test_slack_proxy.py
+- [[Tests for SlackAPIProxy.handle_event() — inbound Socket Mode event processing.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores message events with no user field.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event ignores non-message event types.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event is a no-op and does not raise when tracker is None.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event records inbound activity for message events.]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event swallows tracker exceptions (non-fatal).]] - rationale - gateway/tests/test_slack_proxy.py
+- [[handle_event truncates message_preview to 80 characters.]] - rationale - gateway/tests/test_slack_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +32,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_raspberry-pi]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 2 edges to [[_COMMUNITY_FileSandbox]]
+- 2 edges to [[_COMMUNITY_test_llm_proxy_local_parity.py]]
 
 ## Top bridge nodes
-- [[Daily Operations Runbook — AgentShroud]] - degree 5, connects to 1 community
+- [[TestHandleEvent]] - degree 10, connects to 3 communities
+- [[SlackAPIProxy_1]] - degree 9, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ssh_proxy/proxy.py"
 type: "rationale"
-community: "Community 38"
+community: "test_redteam_probes.py"
 location: "L142"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/test_redteam_probespy
 ---
 
 # Validate a command against allow/deny lists and injection patterns.          Ret
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.validate_command()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/test_redteam_probespy

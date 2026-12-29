@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.8/SECURITY_PLAN.md"
 type: "document"
-community: "Community 528"
+community: "Skill: MCP Doctor (MCPM-DOCTOR)"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_528
+  - community/Skill_MCP_Doctor_MCPM-DOCTOR
 ---
 
 # Threat Coverage Matrix
@@ -16,4 +16,4 @@ tags:
 - [[Injection vectors explicitly covered]] - `contains` [EXTRACTED]
 - [[Key points the Cisco finding implies]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_528
+#graphify/document #graphify/EXTRACTED #community/Skill_MCP_Doctor_MCPM-DOCTOR

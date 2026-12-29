@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_agentshroud_manager.py"
 type: "code"
-community: "Community 753"
+community: "graphify reference: extra exports and benchmark"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_753
+  - community/graphify_reference_extra_exports_and_benchmark
 ---
 
 # TestCheckCurrentVersion
@@ -17,4 +17,4 @@ tags:
 - [[.test_with_env_var()]] - `method` [EXTRACTED]
 - [[test_agentshroud_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_753
+#graphify/code #graphify/EXTRACTED #community/graphify_reference_extra_exports_and_benchmark

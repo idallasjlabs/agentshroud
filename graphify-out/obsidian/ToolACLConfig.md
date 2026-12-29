@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/security/tool_acl.py"
 type: "code"
-community: "Community 9"
+community: "SOCWebSocketHandler"
 location: "L170"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_9
+  - community/SOCWebSocketHandler
 ---
 
 # ToolACLConfig
 
 ## Connections
-- [[.__init__()_136]] - `references` [EXTRACTED]
+- [[.__init__()_133]] - `references` [EXTRACTED]
 - [[.effective_admin()]] - `method` [EXTRACTED]
 - [[.effective_collaborator_allowed()]] - `method` [EXTRACTED]
 - [[.effective_private()]] - `method` [EXTRACTED]
@@ -46,8 +46,6 @@ tags:
 - [[TestViewerAccess]] - `uses` [INFERRED]
 - [[acl_config()]] - `calls` [EXTRACTED]
 - [[enforcer()_3]] - `calls` [EXTRACTED]
-- [[test_group_rbac.py]] - `imports` [EXTRACTED]
-- [[test_tool_acl.py]] - `imports` [EXTRACTED]
 - [[tool_acl.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_9
+#graphify/code #graphify/INFERRED #community/SOCWebSocketHandler

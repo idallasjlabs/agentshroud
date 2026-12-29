@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "Community 714"
+community: "RBACConfig"
 location: "L284"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/RBACConfig
 ---
 
 # Test that OAuth security errors don't block requests.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_oauth_security_error_handling()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

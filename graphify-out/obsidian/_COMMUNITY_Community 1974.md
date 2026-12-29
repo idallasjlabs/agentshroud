@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 1974
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
 - [[Trillian Host Compose Override]] - document - docker/docker-compose.agentshroud-bot.trillian.yml
-- [[upgrade.sh]] - code - docker/upgrade.sh
-- [[upgrade.sh script]] - code - docker/upgrade.sh
 
 ## Live Query (requires Dataview plugin)
 

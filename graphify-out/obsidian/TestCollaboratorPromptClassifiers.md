@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 25"
+community: "SOCWebSocketHandler"
 location: "L6992"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/SOCWebSocketHandler
 ---
 
 # TestCollaboratorPromptClassifiers
@@ -104,4 +104,4 @@ tags:
 - [[Unit tests for collaborator-facing prompt classification helpers.]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/SOCWebSocketHandler

@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # TestKillSwitchVerification
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-_make_monitor()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_dry_run_true_does_not_kill()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_duration_is_non_negative()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_overall_status_is_valid_value()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_result_has_required_fields()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_script_exists_test_is_present()]] - code - gateway/tests/test_observatory_mode.py
-- [[dot-test_verification_log_written()]] - code - gateway/tests/test_observatory_mode.py
-- [[Automated verification that verify_killswitch() returns required fields.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[Path_8]] - code
-- [[TestKillSwitchVerification]] - code - gateway/tests/test_observatory_mode.py
-- [[dry_run=True must never trigger actual kill switch execution.]] - rationale - gateway/tests/test_observatory_mode.py
-- [[verify_killswitch() must write a log entry for auditability.]] - rationale - gateway/tests/test_observatory_mode.py
+- [[Canary Checks]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[CanaryResult.to_dict()]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Environment Variables_7]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Function Details_29]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Key Classes  Functions_32]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Mode Enforce vs Monitor_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Operational Notes_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Purpose_39]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Related_41]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Responsibilities_34]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[Threat Model_5]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_2]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[canary.py_1]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
+- [[run_canary(pipeline, forwarder)]] - document - docs/vault/02 - Modules/Security Modules/canary.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +29,3 @@ members: 12
 TABLE source_file, type FROM #community/TestKillSwitchVerification
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_KillSwitchConfig]]
-- 2 edges to [[_COMMUNITY_KillSwitchMonitor]]
-- 1 edge to [[_COMMUNITY_test_observatory_mode.py]]
-
-## Top bridge nodes
-- [[TestKillSwitchVerification]] - degree 11, connects to 3 communities
-- [[dot-_make_monitor()]] - degree 10, connects to 2 communities

@@ -1,24 +1,16 @@
 ---
 type: community
-members: 11
+members: 3
 ---
 
 # 4. Compliance & Standards Alignment
 
-**Members:** 11 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[4. Compliance & Standards Alignment]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4.1 IEC 62443 (Industrial Automation Security)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[4.2 EU AI Act]] - document - docs/papers/agentshroud-whitepaper.md
-- [[4.3 NIST AI Risk Management Framework (AI RMF)]] - document - docs/papers/agentshroud-whitepaper.md
-- [[4a. OT  Industrial Security (P1 — Critical)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4b. Enterprise IT (P2 — High)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4c. Container & Cloud Security (P2 — High)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4d. Regulatory Compliance (P3 — Medium)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4e. Tooling Integration (P3 — Medium)]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[4f. Documentation Deliverables]] - document - docs/planning/v0.9/v0.9.0-release-plan.md
-- [[5. Compliance & Standards Alignment]] - document - docs/papers/agentshroud-whitepaper.md
+- [[Answer_2]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_op_to_keych.md
+- [[Q What is the exact relationship between op-to-keychain.sh and Sunday Upgrade Report 2026-08-30]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_op_to_keych.md
+- [[query_20261229_162145_what_is_the_exact_relationship_between_op_to_keych]] - document - graphify-out/memory/query_20261229_162145_what_is_the_exact_relationship_between_op_to_keych.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +18,3 @@ members: 11
 TABLE source_file, type FROM #community/4_Compliance__Standards_Alignment
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomous AI Agents]]
-- 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
-
-## Top bridge nodes
-- [[4. Compliance & Standards Alignment]] - degree 11, connects to 2 communities
-- [[5. Compliance & Standards Alignment]] - degree 4, connects to 1 community

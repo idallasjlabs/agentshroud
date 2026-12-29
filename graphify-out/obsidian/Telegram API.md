@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-15-sequence-telegram.svg"
 type: "concept"
-community: "Community 1468"
+community: ".test_lifespan_uvicorn_warning_filter_drops_inva"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1468
+  - community/test_lifespan_uvicorn_warning_filter_drops_inva
 ---
 
 # Telegram API
@@ -14,4 +14,4 @@ tags:
 - [[Gateway (HMAC auth check, PII redaction via Presidio, route to agent)]] - `calls` [EXTRACTED]
 - [[Isaiah (Telegram)]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1468
+#graphify/concept #graphify/EXTRACTED #community/test_lifespan_uvicorn_warning_filter_drops_inva

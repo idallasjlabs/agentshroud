@@ -27,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1441]]
-- 1 edge to [[_COMMUNITY_Community 1351]]
+- 1 edge to [[_COMMUNITY_gen-code-graph.sh]]
+- 1 edge to [[_COMMUNITY_security-entrypoint.sh]]
 
 ## Top bridge nodes
 - [[AgentShroud Threat Model (STRIDE Analysis)]] - degree 7, connects to 2 communities

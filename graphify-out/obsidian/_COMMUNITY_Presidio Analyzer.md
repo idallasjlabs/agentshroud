@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # Presidio Analyzer
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Architecture_1]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Confidence Threshold]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Configured Entities]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[NLP Backend]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Presidio Analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Purpose_20]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Related Notes_25]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[Where Used]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
-- [[presidio-analyzer]] - document - docs/vault/05 - Dependencies/presidio-analyzer.md
+- [[NanoClaw Agent Platform]] - concept - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 

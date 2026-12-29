@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Prerequisites
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Optional Requirements]] - document - docs/setup/setup-guide.md
-- [[Prerequisites_6]] - document - docs/setup/setup-guide.md
-- [[Supported Platforms]] - document - docs/setup/setup-guide.md
-- [[System Requirements_1]] - document - docs/setup/setup-guide.md
+- [[ClamAV]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[First Boot]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Gateway Usage]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Installation_1]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Purpose_74]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[Related Notes_40]] - document - docs/vault/05 - Dependencies/clamav.md
+- [[clamav]] - document - docs/vault/05 - Dependencies/clamav.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +22,3 @@ members: 4
 TABLE source_file, type FROM #community/Prerequisites
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Setup Guide]]
-
-## Top bridge nodes
-- [[Prerequisites_6]] - degree 4, connects to 1 community

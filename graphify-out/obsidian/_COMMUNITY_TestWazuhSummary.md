@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # TestWazuhSummary
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-test_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_not_installed()_2]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_no_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_running_with_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestWazuhSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[_count_recent_restarts()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_log()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_read_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_telegram_alert()]] - code - docker/bots/hermes/crashwatch.sh
+- [[_write_last_alert_epoch()]] - code - docker/bots/hermes/crashwatch.sh
+- [[crashwatch.sh]] - code - docker/bots/hermes/crashwatch.sh
+- [[crashwatch.sh script]] - code - docker/bots/hermes/crashwatch.sh
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +22,3 @@ members: 5
 TABLE source_file, type FROM #community/TestWazuhSummary
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_test_scanner_integration_coverage.py]]
-- 1 edge to [[_COMMUNITY__w]]
-
-## Top bridge nodes
-- [[TestWazuhSummary]] - degree 5, connects to 1 community
-- [[dot-test_installed_not_running()]] - degree 2, connects to 1 community

@@ -1,45 +1,21 @@
 ---
 type: community
-members: 32
+members: 8
 ---
 
 # 1. Accomplishments This Phase
 
-**Members:** 32 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Container Health]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[High Risk]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[High Value (Critical Security Gaps)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Live System Status]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Lower Value (Nice-to-Have)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Medium Risk]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Medium Value (Enhancement & Hardening)]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Monitoring Blindspots]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Unit Test Suite]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[1. Accomplishments This Phase]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[2. Security Value Audit]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[3. Remaining Work — Prioritized by Value]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[4. Risks & Gaps]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[5. Test Results]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[AgentShroud Phase Review — 2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[Summary_16]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[phase-review-2026-02-24]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[⚠️ Areas Requiring Vigilance]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[✅ Genuine Security Value]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[❌ Potential Security Theater]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🌐 NetworkValidator Graceful Degradation]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[💾 Resource Management]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[📁 AlertDispatcher Storage Fix]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[📊 Management API Enhancement]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[📡 Reliable Shutdown Notifications]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🔄 Op-proxy Communication Hardening]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🔐 EncryptedStore Security Hardening]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🔒 Complete Security Module Integration]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🔧 Auto-Configuration Pipeline]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🖥️ Control Interface Authentication]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🚀 Async Startup Optimization]] - document - docs/planning/reviews/phase-review-2026-02-24.md
-- [[🧠 Enhanced PII Detection Pipeline]] - document - docs/planning/reviews/phase-review-2026-02-24.md
+- [[Current Status_9]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Option 1 Tailscale Serve (Recommended - Most Secure)]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Option 2 Bind to All Interfaces (Less Secure)]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Option 3 Bind to Tailscale IP Only (Best Balance)]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[TAILSCALE_SETUP]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Tailscale ACLs (Recommended)]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Tailscale Access to OpenClaw Control UI]] - document - docs/setup/TAILSCALE_SETUP.md
+- [[Verification_19]] - document - docs/setup/TAILSCALE_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_inbound.py"
 type: "code"
-community: "Community 1093"
+community: "TestLoadFromText"
 location: "L7722"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1093
+  - community/TestLoadFromText
 ---
 
 # TestStrangerRateLimit
@@ -22,4 +22,4 @@ tags:
 - [[Unknownunapproved users have stricter rate limits than collaborators.      Afte]] - `rationale_for` [EXTRACTED]
 - [[test_telegram_proxy_inbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1093
+#graphify/code #graphify/EXTRACTED #community/TestLoadFromText

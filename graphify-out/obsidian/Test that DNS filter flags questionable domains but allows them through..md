@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_web_proxy_security.py"
 type: "rationale"
-community: "Community 714"
+community: "RBACConfig"
 location: "L128"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_714
+  - community/RBACConfig
 ---
 
 # Test that DNS filter flags questionable domains but allows them through.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_dns_filter_flags_but_allows_questionable_domains()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_714
+#graphify/rationale #graphify/EXTRACTED #community/RBACConfig

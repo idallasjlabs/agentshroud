@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/data_exfil_volume_guard.py"
 type: "code"
-community: "Community 153"
+community: "_sleep()"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/_sleep
 ---
 
 # VolumeVerdict
@@ -16,4 +16,4 @@ tags:
 - [[Structured verdict returned by meth`DataExfilVolumeGuard.observe`.]] - `rationale_for` [EXTRACTED]
 - [[data_exfil_volume_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/_sleep

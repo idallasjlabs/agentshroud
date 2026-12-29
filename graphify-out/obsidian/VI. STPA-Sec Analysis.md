@@ -1,12 +1,12 @@
 ---
 source_file: "docs/papers/agentshroud-ieee-paper.md"
 type: "document"
-community: "Community 222"
+community: "Safe Refactor Specialist"
 location: "L153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Safe_Refactor_Specialist
 ---
 
 # VI. STPA-Sec Analysis
@@ -19,4 +19,4 @@ tags:
 - [[VI-B. Findings]] - `contains` [EXTRACTED]
 - [[VI-C. Requirements]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_222
+#graphify/document #graphify/EXTRACTED #community/Safe_Refactor_Specialist

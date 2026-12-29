@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # claude_repo_setup.sh
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[append_ignore_line()]] - code - .claude/scripts/claude_repo_setup.sh
-- [[claude_repo_setup.sh]] - code - .claude/scripts/claude_repo_setup.sh
-- [[claude_repo_setup.sh script]] - code - .claude/scripts/claude_repo_setup.sh
-- [[stage_if_exists()]] - code - .claude/scripts/claude_repo_setup.sh
+- [[__init__.py_15]] - code - gateway/tools/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

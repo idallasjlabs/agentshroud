@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # SubagentMonitor._log_event
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[SubagentMonitor._log_event]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.check_tool_usage]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.deregister]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.kill_agent]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.kill_all]] - code - gateway/security/subagent_monitor.py
-- [[SubagentMonitor.register_spawn]] - code - gateway/security/subagent_monitor.py
+- [[Approval Request Workflow (user-facing)]] - concept - docs/user-guide.md
+- [[Command Injection Threat — regex + no-shell exec mitigation]] - rationale - docs/ssh-security-review.md
+- [[Host SpoofingMITM Threat — TOFU model residual risk]] - rationale - docs/ssh-security-review.md
+- [[Open Findings (C3-C5, H4-H7, M1-M5)]] - concept - docs/claude-security-audit-prompt.md
+- [[Option 1 Direct SSH (current approach)]] - concept - docs/architecture/DISTRIBUTED_OPENCLAW_NODE_ARCHITECTURE.md
+- [[Production Deployment Recommendations]] - concept - docs/ssh-security-review.md
+- [[SSH AllowDeny List Evaluation Order]] - concept - docs/ssh-configuration.md
+- [[SSH Auto-Approve Commands]] - concept - docs/ssh-configuration.md
+- [[SSH Proxy Config Schema (agentshroud.yaml ssh section)]] - concept - docs/ssh-configuration.md
+- [[SSH Proxy Threat Model (6 threats)]] - concept - docs/ssh-security-review.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,3 +25,9 @@ members: 6
 TABLE source_file, type FROM #community/SubagentMonitor_log_event
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 1383]]
+
+## Top bridge nodes
+- [[Open Findings (C3-C5, H4-H7, M1-M5)]] - degree 2, connects to 1 community

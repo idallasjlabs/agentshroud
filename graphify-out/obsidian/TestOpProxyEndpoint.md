@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_op_proxy.py"
 type: "code"
-community: "Community 1558"
+community: "Mode A — Single task"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1558
+  - community/Mode_A__Single_task
 ---
 
 # TestOpProxyEndpoint
@@ -20,4 +20,4 @@ tags:
 - [[.test_valid_reference_returns_value()]] - `method` [EXTRACTED]
 - [[test_op_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1558
+#graphify/code #graphify/EXTRACTED #community/Mode_A__Single_task

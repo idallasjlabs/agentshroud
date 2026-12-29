@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_group_rbac.py"
 type: "code"
-community: "Community 662"
+community: "Applies to: Claude Code (primary) · Gemini CLI ("
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_662
+  - community/Applies_to_Claude_Code_primary__Gemini_CLI_
 ---
 
 # TestGroupRoleResolver
@@ -31,4 +31,4 @@ tags:
 - [[ToolACLEnforcer]] - `uses` [INFERRED]
 - [[test_group_rbac.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_662
+#graphify/code #graphify/EXTRACTED #community/Applies_to_Claude_Code_primary__Gemini_CLI_

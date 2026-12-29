@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # 8D Root Cause Analysis
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[8D Root Cause Analysis]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Purpose_50]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Related Skills_14]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[Usage_20]] - document - .agents/skills/eightd-root-cause-analysis/README.md
-- [[eightd-root-cause-analysisREADME]] - document - .agents/skills/eightd-root-cause-analysis/README.md
+- [[AGENTSHROUD_CONFIG_1]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[AGENTSHROUD_CONFIG]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Default Search Order (when NOT set)]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Description]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Related Notes_28]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[Usage_5]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
+- [[When to Set]] - document - docs/vault/04 - Environment Variables/AGENTSHROUD_CONFIG.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,53 +1,100 @@
 ---
 type: community
-members: 40
+members: 87
 ---
 
 # TestEgressTelegramNotify
 
-**Members:** 40 nodes
+**Members:** 87 nodes
 
 ## Members
-- [[dot-notifier()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_answer_callback_error()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_answer_callback_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_cleanup_expired_requests()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_get_pending_count()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_allow_always_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_approve_1h()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_approve_4h()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_approve_permanent()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_deny()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_deny_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_invalid_format()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_missing_agent_id_safe()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_request_not_found()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_handle_callback_returns_agent_id()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_notification_recipients_owner_only_by_default()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_notify_pending_failure()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_notify_pending_success()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[dot-test_risk_emoji_mapping()]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[Collaborators are never added to notification_recipients — only owner gets…]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Denial result also includes agent_id so collaborator can be notified.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Missing agent_id in stored request returns empty string, not a crash.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Permanent approval also includes agent_id in result.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test Telegram egress notification system.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answer_callback handles errors.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test answering callback query.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test callback for non-existent request.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test cleanup removes expired pending requests.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling 1-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling 4-hour time-limited approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling deny callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling invalid callback data.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test handling permanent (allow_always) approval callback.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test notification handles API failure gracefully.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test risk level emoji display.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[Test successful notification sending.]] - rationale - gateway/tests/test_egress_telegram_notify.py
-- [[TestEgressTelegramNotify]] - code - gateway/tests/test_egress_telegram_notify.py
-- [[asyncio_28]] - code
-- [[fixture_44]] - code
-- [[handle_callback must include agent_id so the proxy can notify the originating…]] - rationale - gateway/tests/test_egress_telegram_notify.py
+- [[.content_not_empty()]] - code - gateway/ingest_api/models.py
+- [[.test_chat_console_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
+- [[.test_compose_sets_nemotron_local_model_overrides()]] - code - gateway/tests/test_config_validation.py
+- [[.test_empty_content_rejected()]] - code - gateway/tests/test_config_validation.py
+- [[.test_gateway_yaml_ssh_hosts_cover_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_dashboard_insecure_optin_is_loopback_bounded()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_dockerfile_installs_xxd()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_openai_api_key_wired_via_secret()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_soul_documents_ssh_hosts()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
+- [[.test_hermes_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
+- [[.test_init_config_skips_anthropic_auth_seed_for_local_model()]] - code - gateway/tests/test_config_validation.py
+- [[.test_invalid_router_url_rejected()]] - code - gateway/tests/test_config_validation.py
+- [[.test_invalid_source_rejected()]] - code - gateway/tests/test_config_validation.py
+- [[.test_invalid_target_url_rejected()]] - code - gateway/tests/test_config_validation.py
+- [[.test_lifespan_op_prewarm_guarded_against_pytest()]] - code - gateway/tests/test_config_validation.py
+- [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - code - gateway/tests/test_config_validation.py
+- [[.test_main_compose_sets_openclaw_bind_lan_default()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_defaults_to_qwen_local_model()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_emits_per_chat_group_agents()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_recovers_corrupt_json()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_removes_legacy_gateway_model_key()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_seeds_group_allowlist()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_sets_control_ui_allowed_origins()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_patch_script_uses_multi_group_allowlist_var()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_soul_has_no_refuse_directive()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_ssh_config_allows_all_lab_hosts()]] - code - gateway/tests/test_config_validation.py
+- [[.test_openclaw_version_pin_is_consistent_across_bot_images()]] - code - gateway/tests/test_config_validation.py
+- [[.test_patch_slack_sdk_pong_patch_is_idempotent()]] - code - gateway/tests/test_config_validation.py
+- [[.test_proxy_allowed_network_default_includes_current_subnets()]] - code - gateway/tests/test_config_validation.py
+- [[.test_router_url_must_be_localhost_or_openclaw()]] - code - gateway/tests/test_config_validation.py
+- [[.test_start_control_center_script_uses_repo_relative_exec()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_notifications_use_minimal_message_format()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_notifications_wait_for_runtime_readiness()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_online_notice_sent_only_after_readiness_gate()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_script_skips_anthropic_when_local_model_selected()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_telegram_calls_use_system_header()]] - code - gateway/tests/test_config_validation.py
+- [[.test_startup_wrapper_defaults_openclaw_bind_to_loopback()]] - code - gateway/tests/test_config_validation.py
+- [[.test_switch_model_script_exists_with_supported_targets()]] - code - gateway/tests/test_config_validation.py
+- [[.test_switch_model_script_uses_current_target_syntax()]] - code - gateway/tests/test_config_validation.py
+- [[.test_valid_forward_request()]] - code - gateway/tests/test_config_validation.py
+- [[.test_valid_router_url_accepted()]] - code - gateway/tests/test_config_validation.py
+- [[.validate_source()]] - code - gateway/ingest_api/models.py
+- [[Bot startup should not load Anthropic secrets when Ollama local model is configu]] - rationale - gateway/tests/test_config_validation.py
+- [[Chat console launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
+- [[Control center launcher should be robust to current working directory.]] - rationale - gateway/tests/test_config_validation.py
+- [[ForwardRequest]] - code - gateway/ingest_api/models.py
+- [[GatewayConfig validation behavior.]] - rationale - gateway/tests/test_config_validation.py
+- [[HERMES_DASHBOARD_INSECURE may only be enabled with a loopback-only host publish.]] - rationale - gateway/tests/test_config_validation.py
+- [[Hermes Dockerfile must install xxd — terminal_tool hex dumps fail without it.]] - rationale - gateway/tests/test_config_validation.py
+- [[Hermes SOUL.md must document all three lab hosts and the gateway sshexec recip]] - rationale - gateway/tests/test_config_validation.py
+- [[Hermes SOUL.md must instruct the agent never to issue a blanket 'cannot connect']] - rationale - gateway/tests/test_config_validation.py
+- [[Hermes must receive OPENAI_API_KEY from the shared openai_api_key Docker secret.]] - rationale - gateway/tests/test_config_validation.py
+- [[Hermes startup notifications must use X-AgentShroud-System 1 (bypasses content]] - rationale - gateway/tests/test_config_validation.py
+- [[Init config should seed auth profiles for cloud providers and Ollama in local mo]] - rationale - gateway/tests/test_config_validation.py
+- [[Lifespan filter should suppress repeated malformed HTTP warning noise.]] - rationale - gateway/tests/test_config_validation.py
+- [[Main compose stack should expose a single model-mode switch with localcloud ref]] - rationale - gateway/tests/test_config_validation.py
+- [[Model switch helper should support local and major cloud providers.]] - rationale - gateway/tests/test_config_validation.py
+- [[Online notice must appear after readiness probes to avoid premature status signa]] - rationale - gateway/tests/test_config_validation.py
+- [[OpenClaw SOUL.md must carry the same 'never blanket-refuse cannot connect' direc]] - rationale - gateway/tests/test_config_validation.py
+- [[OpenClaw patch script should default to local Ollama but keep API adapter config]] - rationale - gateway/tests/test_config_validation.py
+- [[OpenClaw's SSH client config must have Host blocks for all three lab hosts.]] - rationale - gateway/tests/test_config_validation.py
+- [[OpenClaw's bot Dockerfile must pin via the shared ARG OPENCLAW_VERSION         (]] - rationale - gateway/tests/test_config_validation.py
+- [[Operator guidance should use valid switch_model target syntax (no legacy cloud p]] - rationale - gateway/tests/test_config_validation.py
+- [[Primary compose stack should bind OpenClaw gateway to lan by default for host Co]] - rationale - gateway/tests/test_config_validation.py
+- [[Proxy CIDR fallback should include current 10.254 ranges plus legacy compatibili]] - rationale - gateway/tests/test_config_validation.py
+- [[Request to forward content through the gateway      Received from iOS Shortcuts,]] - rationale - gateway/ingest_api/models.py
+- [[Startup notification Telegram calls should be marked as system-originated.]] - rationale - gateway/tests/test_config_validation.py
+- [[Startup script should verify Telegrammodel readiness before sending online noti]] - rationale - gateway/tests/test_config_validation.py
+- [[Startup wrapper should default OpenClaw bind to loopback unless explicitly overr]] - rationale - gateway/tests/test_config_validation.py
+- [[Startupshutdown notifications should use minimal, non-identifying text.]] - rationale - gateway/tests/test_config_validation.py
+- [[Test routing to default target]] - rationale - gateway/tests/test_router.py
+- [[Test routing with explicit route_to]] - rationale - gateway/tests/test_router.py
+- [[Test routing with invalid explicit target falls back to default]] - rationale - gateway/tests/test_router.py
+- [[TestConfigValidation]] - code - gateway/tests/test_config_validation.py
+- [[The 1Password prewarm thread must never spawn real op subprocesses under pytest.]] - rationale - gateway/tests/test_config_validation.py
+- [[agentshroud.yaml must define all three lab hosts in ssh.hosts as agentshroud-bot]] - rationale - gateway/tests/test_config_validation.py
+- [[apply-patches.js must create per-chat group-{chatId} agents for the approval rou]] - rationale - gateway/tests/test_config_validation.py
+- [[apply-patches.js must reference AGENTSHROUD_GROUP_CHAT_IDS (multi-group).]] - rationale - gateway/tests/test_config_validation.py
+- [[openclaw init patch script must quarantine malformed JSON instead of exiting.]] - rationale - gateway/tests/test_config_validation.py
+- [[openclaw init patch script must remove unsupported gateway.model key.]] - rationale - gateway/tests/test_config_validation.py
+- [[openclaw init patch script must seed Telegram group allowlist when policy is all]] - rationale - gateway/tests/test_config_validation.py
+- [[openclaw init patch script must seed control UI origins for non-loopback bind.]] - rationale - gateway/tests/test_config_validation.py
+- [[patch-slack-sdk.sh must stay quiet when the pong patch is already applied.]] - rationale - gateway/tests/test_config_validation.py
+- [[test_resolve_target_default()]] - code - gateway/tests/test_router.py
+- [[test_resolve_target_explicit()]] - code - gateway/tests/test_router.py
+- [[test_resolve_target_invalid_explicit()]] - code - gateway/tests/test_router.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,9 +104,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_EgressTelegramNotifier]]
-- 1 edge to [[_COMMUNITY_telegram_egress_notify.py]]
+- 13 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 8 edges to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 6 edges to [[_COMMUNITY_DraftEntry]]
+- 4 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
+- 3 edges to [[_COMMUNITY__make_proxy()]]
+- 3 edges to [[_COMMUNITY_hermesworkspacejira_dev_ticket.py]]
+- 3 edges to [[_COMMUNITY_Core Security Principles]]
+- 2 edges to [[_COMMUNITY_TestNormalizeForSpeech]]
+- 2 edges to [[_COMMUNITY_Skills by Category]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
 
 ## Top bridge nodes
-- [[TestEgressTelegramNotify]] - degree 22, connects to 2 communities
-- [[dot-notifier()]] - degree 3, connects to 1 community
+- [[ForwardRequest]] - degree 48, connects to 11 communities
+- [[TestConfigValidation]] - degree 45, connects to 2 communities
+- [[.test_lifespan_uvicorn_warning_filter_drops_invalid_http_noise()]] - degree 3, connects to 1 community
+- [[test_resolve_target_default()]] - degree 3, connects to 1 community
+- [[test_resolve_target_explicit()]] - degree 3, connects to 1 community

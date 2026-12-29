@@ -1,24 +1,15 @@
 ---
 type: community
-members: 11
+members: 2
 ---
 
 # Git History Purge Plan
 
-**Members:** 11 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude (Codex on Marvin)]] - document - docs/security/history-purge-plan.md
-- [[Git History Purge Plan]] - document - docs/security/history-purge-plan.md
-- [[GitHub Cache Warning]] - document - docs/security/history-purge-plan.md
-- [[Pi]] - document - docs/security/history-purge-plan.md
-- [[Post-Purge — Other Instances]] - document - docs/security/history-purge-plan.md
-- [[Post-Rotation Verification]] - document - docs/security/history-purge-plan.md
-- [[Pre-Purge Checklist]] - document - docs/security/history-purge-plan.md
-- [[Procedure_1]] - document - docs/security/history-purge-plan.md
-- [[Secret Rotation Checklist]] - document - docs/security/history-purge-plan.md
-- [[Trillian (when back online)]] - document - docs/security/history-purge-plan.md
-- [[history-purge-plan]] - document - docs/security/history-purge-plan.md
+- [[_is_local_oom returns False for non-OOM raw 500 bodies.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_is_local_oom_raw_body_false_on_normal_500()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +17,9 @@ members: 11
 TABLE source_file, type FROM #community/Git_History_Purge_Plan
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
+
+## Top bridge nodes
+- [[test_is_local_oom_raw_body_false_on_normal_500()]] - degree 2, connects to 1 community

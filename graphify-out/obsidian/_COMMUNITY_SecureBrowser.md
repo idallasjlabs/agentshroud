@@ -1,58 +1,25 @@
 ---
 type: community
-members: 45
+members: 12
 ---
 
 # SecureBrowser
 
-**Members:** 45 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-__init__()_37]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_classify_risk()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_domain_matches()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_init_browser()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_load_config()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_log_action()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_log_security_event()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_requires_approval()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_take_screenshot()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-_validate_url()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-click()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-close()_5]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-extract()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-fill_field()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-get_audit_log()]] - code - .agents/skills/browser/scripts/browse.py
-- [[dot-navigate()]] - code - .agents/skills/browser/scripts/browse.py
-- [[CLI interface for SecureBrowser]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Check if action requires approval Security Approval queue integration]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Check if domain matches pattern (supports wildcards)]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Classify action risk level Security Determines if approval is needed]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Clean up browser resources]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Click an element Security Risk classification for destructive actions]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Enum_5]] - code
-- [[Exception_5]] - code
-- [[Extract data from page Security No credential extraction allowed]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Fill a single form field Security Risk classification, approval for sensitive…]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Initialize browser with security settings]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Load security configuration]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Log browser action to audit trail]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Log security-related events]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Navigate to URL Security URL validation, audit logging]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Raised when security policy is violated]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Return complete audit log]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Risk classification for browser actions]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[RiskLevel_1]] - code - .agents/skills/browser/scripts/browse.py
-- [[Secure browser automation with enterprise controls Security guarantees - Only…]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[SecureBrowser]] - code - .agents/skills/browser/scripts/browse.py
-- [[SecureBrowser - Enterprise-grade secure browser automation Part of AgentShroud…]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Security configuration for browser automation]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[SecurityConfig]] - code - .agents/skills/browser/scripts/browse.py
-- [[SecurityError]] - code - .agents/skills/browser/scripts/browse.py
-- [[Take screenshot and save to audit directory]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[Validate URL against allowlistblocklist Security This is the primary URL…]] - rationale - .agents/skills/browser/scripts/browse.py
-- [[browserscriptsbrowse.py]] - code - .agents/skills/browser/scripts/browse.py
-- [[main()_6]] - code - .agents/skills/browser/scripts/browse.py
+- [[Emit a structured per-transcription latency record for the STT AB.      Tags ea]] - rationale - voice_gateway/stt.py
+- [[Read WHISPER_MODEL_SIZE from the environment and validate it (AB knob).]] - rationale - voice_gateway/stt.py
+- [[Release the loaded model (for testing  memory pressure).]] - rationale - voice_gateway/stt.py
+- [[Resolve a requested Whisper model size, with a safe default fallback.      Pure]] - rationale - voice_gateway/stt.py
+- [[Transcribe raw 16-bit signed PCM mono audio to text.      Args         pcm_byte]] - rationale - voice_gateway/stt.py
+- [[_get_model()]] - code - voice_gateway/stt.py
+- [[_resolve_model_size()]] - code - voice_gateway/stt.py
+- [[record_transcription_latency()]] - code - voice_gateway/stt.py
+- [[reset_model()]] - code - voice_gateway/stt.py
+- [[select_model_size()]] - code - voice_gateway/stt.py
+- [[stt.py]] - code - voice_gateway/stt.py
+- [[transcribe()]] - code - voice_gateway/stt.py
 
 ## Live Query (requires Dataview plugin)
 

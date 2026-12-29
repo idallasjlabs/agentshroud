@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_daily_cve_report.py"
 type: "code"
-community: "Community 513"
+community: "TestLogSanitizer"
 location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_513
+  - community/TestLogSanitizer
 ---
 
 # TestSendTelegramTruncation
@@ -16,4 +16,4 @@ tags:
 - [[.test_truncates_over_length_text()]] - `method` [EXTRACTED]
 - [[test_daily_cve_report.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_513
+#graphify/code #graphify/EXTRACTED #community/TestLogSanitizer

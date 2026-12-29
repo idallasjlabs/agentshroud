@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # HTTP_PROXY / HTTPS_PROXY
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Current Status_2]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[Description_6]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[Gateway Proxy Port]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[HTTP_PROXY  HTTPS_PROXY]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[HTTP_PROXY]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[Related Notes_32]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[Value_1]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
-- [[When Enabled]] - document - docs/vault/04 - Environment Variables/HTTP_PROXY.md
+- [[Multi-Host Infrastructure (MarvinTrillianPi)]] - concept - docs/runbooks/RUNBOOK.md
 
 ## Live Query (requires Dataview plugin)
 

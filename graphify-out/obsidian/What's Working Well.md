@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 1811"
+community: "AgentShroud v0.9.0"
 location: "L855"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1811
+  - community/AgentShroud_v090
 ---
 
 # What's Working Well
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[14. Gap Analysis & Recommendations]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1811
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_v090

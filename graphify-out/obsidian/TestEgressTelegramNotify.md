@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_telegram_notify.py"
 type: "code"
-community: "Community 189"
+community: "RateLimitGuard"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/RateLimitGuard
 ---
 
 # TestEgressTelegramNotify
@@ -35,4 +35,4 @@ tags:
 - [[Test Telegram egress notification system.]] - `rationale_for` [EXTRACTED]
 - [[test_egress_telegram_notify.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/RateLimitGuard

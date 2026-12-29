@@ -1,28 +1,34 @@
 ---
 type: community
-members: 15
+members: 21
 ---
 
 # Telegram Bot Setup for OpenClaw
 
-**Members:** 15 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Advanced Telegram Commands]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Bot doesn't respond]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Cannot find bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[How Messages Flow]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Important Notes_3]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Messages delayed]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Multi-Device Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Next Steps_10]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Optional Restrict Bot Access]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Security Considerations_1]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 1 Create a Telegram Bot]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 2 Configure OpenClaw to Use Telegram]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Step 3 Start Chatting]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Telegram Bot Setup for OpenClaw]] - document - docs/setup/TELEGRAM_SETUP.md
-- [[Troubleshooting_62]] - document - docs/setup/TELEGRAM_SETUP.md
+- [[AgentShroud Data Dictionary]] - document - docs/data/data-dictionary.md
+- [[ApprovalRequest_5]] - document - docs/data/data-dictionary.md
+- [[AuditEntry]] - document - docs/data/data-dictionary.md
+- [[Configuration Entities]] - document - docs/data/data-dictionary.md
+- [[ConfigurationSetting]] - document - docs/data/data-dictionary.md
+- [[Core Audit Entities]] - document - docs/data/data-dictionary.md
+- [[DNSQuery_1]] - document - docs/data/data-dictionary.md
+- [[Data Classification]] - document - docs/data/data-dictionary.md
+- [[Data Retention Policies]] - document - docs/data/data-dictionary.md
+- [[InspectionResult_1]] - document - docs/data/data-dictionary.md
+- [[MCPAuditEntry_1]] - document - docs/data/data-dictionary.md
+- [[Network Security Entities]] - document - docs/data/data-dictionary.md
+- [[RateLimitBucket]] - document - docs/data/data-dictionary.md
+- [[Relationship Diagram]] - document - docs/data/data-dictionary.md
+- [[Runtime State Entities]] - document - docs/data/data-dictionary.md
+- [[Security Management Entities]] - document - docs/data/data-dictionary.md
+- [[SecurityFinding_1]] - document - docs/data/data-dictionary.md
+- [[SessionState]] - document - docs/data/data-dictionary.md
+- [[TrustLevel_3]] - document - docs/data/data-dictionary.md
+- [[URLAnalysisResult_1]] - document - docs/data/data-dictionary.md
+- [[data-dictionary]] - document - docs/data/data-dictionary.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +36,3 @@ members: 15
 TABLE source_file, type FROM #community/Telegram_Bot_Setup_for_OpenClaw
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_docsREADME]]
-
-## Top bridge nodes
-- [[Telegram Bot Setup for OpenClaw]] - degree 10, connects to 1 community

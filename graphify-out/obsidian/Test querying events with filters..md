@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_audit_export.py"
 type: "rationale"
-community: "Community 2112"
+community: "SessionManager"
 location: "L125"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2112
+  - community/SessionManager
 ---
 
 # Test querying events with filters.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_query_events()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2112
+#graphify/rationale #graphify/EXTRACTED #community/SessionManager

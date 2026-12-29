@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_citation_verifier.py"
 type: "code"
-community: "Community 107"
+community: "Release Notes - AgentShroud v0.9.0"
 location: "L48"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_107
+  - community/Release_Notes_-_AgentShroud_v090
 ---
 
 # TestFetchOutcome
@@ -22,4 +22,4 @@ tags:
 - [[IntelReportStore]] - `uses` [INFERRED]
 - [[test_citation_verifier.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_107
+#graphify/code #graphify/INFERRED #community/Release_Notes_-_AgentShroud_v090

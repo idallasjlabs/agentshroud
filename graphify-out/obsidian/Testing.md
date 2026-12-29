@@ -1,17 +1,17 @@
 ---
-source_file: "CHANGELOG.md"
+source_file: "docs/vault/05 - Dependencies/All Dependencies.md"
 type: "document"
-community: "Community 2072"
-location: "L153"
+community: "Security Implementation Verification"
+location: "L63"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_2072
+  - community/Security_Implementation_Verification
 ---
 
 # Testing
 
 ## Connections
-- [[1.6.0 (2026-08-28)]] - `contains` [EXTRACTED]
+- [[Gateway Python Dependencies (`gatewayrequirements.txt`)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_2072
+#graphify/document #graphify/EXTRACTED #community/Security_Implementation_Verification

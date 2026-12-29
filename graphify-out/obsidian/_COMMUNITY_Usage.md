@@ -1,26 +1,14 @@
 ---
 type: community
-members: 13
+members: 1
 ---
 
 # Usage
 
-**Members:** 13 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Add a comment to a card]] - document - skills/openclaw/trello/SKILL.md
-- [[Archive a card]] - document - skills/openclaw/trello/SKILL.md
-- [[Create a card]] - document - skills/openclaw/trello/SKILL.md
-- [[Examples]] - document - skills/openclaw/trello/SKILL.md
-- [[List boards]] - document - skills/openclaw/trello/SKILL.md
-- [[List cards in a list]] - document - skills/openclaw/trello/SKILL.md
-- [[List lists in a board]] - document - skills/openclaw/trello/SKILL.md
-- [[Move a card to another list]] - document - skills/openclaw/trello/SKILL.md
-- [[Notes]] - document - skills/openclaw/trello/SKILL.md
-- [[Setup]] - document - skills/openclaw/trello/SKILL.md
-- [[Trello Skill]] - document - skills/openclaw/trello/SKILL.md
-- [[Usage]] - document - skills/openclaw/trello/SKILL.md
-- [[trelloSKILL]] - document - skills/openclaw/trello/SKILL.md
+- [[Gateway Credential Filter (Layer 1)]] - rationale - docs/security/CREDENTIAL-PROTECTION-IMPLEMENTED.md
 
 ## Live Query (requires Dataview plugin)
 

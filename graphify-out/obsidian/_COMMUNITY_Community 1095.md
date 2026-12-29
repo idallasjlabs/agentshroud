@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # Community 1095
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[._scan_for_canary()]] - code - gateway/security/output_canary.py
-- [[.check_response()]] - code - gateway/security/output_canary.py
-- [[.get_status()_1]] - code - gateway/security/output_canary.py
-- [[Any_59]] - code - gateway/security/output_canary.py
-- [[CanaryResult_2]] - code - gateway/security/output_canary.py
-- [[Check if response contains the session's canary (prompt leakage detected).]] - rationale - gateway/security/output_canary.py
-- [[Result of checking a response for canary presence.]] - rationale - gateway/security/output_canary.py
-- [[Return canary status for dashboard.          Args             session_id Sessi]] - rationale - gateway/security/output_canary.py
-- [[Scan response text for a specific canary.          Args             session_id]] - rationale - gateway/security/output_canary.py
-- [[output_canary.py]] - code - gateway/security/output_canary.py
+- [[.test_edge_cases()_2]] - code - gateway/tests/test_prompt_protection.py
+- [[Test edge cases and error conditions._1]] - rationale - gateway/tests/test_prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 943]]
+- 1 edge to [[_COMMUNITY_plan_remediation()]]
 
 ## Top bridge nodes
-- [[output_canary.py]] - degree 3, connects to 2 communities
-- [[._scan_for_canary()]] - degree 5, connects to 1 community
-- [[.check_response()]] - degree 4, connects to 1 community
-- [[.get_status()_1]] - degree 3, connects to 1 community
+- [[.test_edge_cases()_2]] - degree 2, connects to 1 community

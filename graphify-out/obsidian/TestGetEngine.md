@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_runtime_engines.py"
 type: "code"
-community: "Community 106"
+community: "Blue Team Security Assessment — AgentShroud v0.8"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Blue_Team_Security_Assessment__AgentShroud_v08
 ---
 
 # TestGetEngine
@@ -25,4 +25,4 @@ tags:
 - [[ServiceDef]] - `uses` [INFERRED]
 - [[test_runtime_engines.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Blue_Team_Security_Assessment__AgentShroud_v08

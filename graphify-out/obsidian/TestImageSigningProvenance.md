@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 159"
+community: "SCLClient"
 location: "L766"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/SCLClient
 ---
 
 # TestImageSigningProvenance
@@ -19,4 +19,4 @@ tags:
 - [[.test_no_cosign_outside_container_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/SCLClient

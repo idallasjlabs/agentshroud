@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 1756"
+community: "dashboard/__init__.py"
 location: "L1017"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1756
+  - community/dashboard/__init__py
 ---
 
 # TestAiModelSupplyChain
@@ -16,4 +16,4 @@ tags:
 - [[.test_no_sbom_zero()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1756
+#graphify/code #graphify/EXTRACTED #community/dashboard/__init__py

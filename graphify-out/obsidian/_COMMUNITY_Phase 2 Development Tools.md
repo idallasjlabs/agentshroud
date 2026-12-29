@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Phase 2: Development Tools
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Additional Dev Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Docker & Docker Compose]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Git Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Node.js (for OpenClaw & AgentShroud)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Phase 2 Development Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
-- [[Python (for testing tools)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[.test_gives_up_after_attempts_and_reraises_last_error()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_passes_zero_based_attempt_index()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_returns_result_after_transient_failures()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[.test_single_attempt_never_sleeps()]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Call ``fn(attempt)`` up to ``attempts`` times; re-raise the last error if all fa]] - rationale - scripts/discover_upstream_versions.py
+- [[TestRetry]] - code - gateway/tests/test_discover_upstream_versions.py
+- [[Upstream fetches must survive a transient blip.      2026-10-16, dev host marvin]] - rationale - gateway/tests/test_discover_upstream_versions.py
+- [[_retry()]] - code - scripts/discover_upstream_versions.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Dev Environment — Raspberry Pi 4 (8GB) Setup Checklist]]
+- 2 edges to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_LLMProxy]]
+- 1 edge to [[_COMMUNITY_test_security_toolchain.py]]
+- 1 edge to [[_COMMUNITY_Shutdown & Recovery]]
+- 1 edge to [[_COMMUNITY_vTaskDelay()]]
 
 ## Top bridge nodes
-- [[Phase 2 Development Tools]] - degree 6, connects to 1 community
+- [[_retry()]] - degree 10, connects to 4 communities
+- [[TestRetry]] - degree 6, connects to 1 community

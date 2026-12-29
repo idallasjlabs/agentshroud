@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_discover_upstream_versions.py"
 type: "code"
-community: "Community 1396"
+community: "TestFluentBitSummary"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1396
+  - community/TestFluentBitSummary
 ---
 
 # TestFetchDockerhubTagsUsesCurl
@@ -19,4 +19,4 @@ tags:
 - [[2026-10-23 on marvin every Python HTTPS read to hub.docker.com hung     (Homebr]] - `rationale_for` [EXTRACTED]
 - [[test_discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1396
+#graphify/code #graphify/EXTRACTED #community/TestFluentBitSummary

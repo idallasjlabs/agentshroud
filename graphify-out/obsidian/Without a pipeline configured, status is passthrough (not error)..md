@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_channel_ownership.py"
 type: "rationale"
-community: "Community 432"
+community: "TestPerAgentUpstreamChecks"
 location: "L71"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_432
+  - community/TestPerAgentUpstreamChecks
 ---
 
 # Without a pipeline configured, status is passthrough (not error).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_passthrough_status_without_pipeline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_432
+#graphify/rationale #graphify/EXTRACTED #community/TestPerAgentUpstreamChecks

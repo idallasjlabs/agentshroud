@@ -1,44 +1,41 @@
 ---
 type: community
-members: 31
+members: 28
 ---
 
 # OpenClaw Management Scripts
 
-**Members:** 31 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Missing auth for API providers]] - document - docker/scripts/README.md
-- [[API Keys_1]] - document - docker/scripts/README.md
-- [[Changing AI Model]] - document - docker/scripts/README.md
-- [[Common Tasks]] - document - docker/scripts/README.md
-- [[Container Management]] - document - docker/scripts/README.md
-- [[Container unhealthy_1]] - document - docker/scripts/README.md
-- [[Debugging Issues]] - document - docker/scripts/README.md
-- [[Direct Docker Commands]] - document - docker/scripts/README.md
-- [[File Locations]] - document - docker/scripts/README.md
-- [[Initial Setup]] - document - docker/scripts/README.md
-- [[OpenClaw CLI]] - document - docker/scripts/README.md
-- [[OpenClaw Management Scripts]] - document - docker/scripts/README.md
-- [[Quick Reference_13]] - document - docker/scripts/README.md
-- [[Security Notes_2]] - document - docker/scripts/README.md
-- [[Telegram bot not responding]] - document - docker/scripts/README.md
-- [[Troubleshooting_30]] - document - docker/scripts/README.md
-- [[Updating Telegram Bot Token]] - document - docker/scripts/README.md
-- [[check-status.sh_1]] - document - docker/scripts/README.md
-- [[devices.sh_1]] - document - docker/scripts/README.md
-- [[dockerscripts README]] - document - docker/scripts/README.md
-- [[dockerscriptsREADME]] - document - docker/scripts/README.md
-- [[drift-detector.sh (planned)]] - concept - scripts/README.md
-- [[logs.sh_1]] - document - docker/scripts/README.md
-- [[memory-scrubber.py (planned)]] - concept - scripts/README.md
-- [[restart.sh_1]] - document - docker/scripts/README.md
-- [[security-audit.sh (planned)]] - concept - scripts/README.md
-- [[set-model.sh_1]] - document - docker/scripts/README.md
-- [[skill-scanner.sh (planned)]] - concept - scripts/README.md
-- [[telegram.sh_1]] - document - docker/scripts/README.md
-- [[test-network-isolation.sh (planned)]] - concept - scripts/README.md
-- [[test-pii-sanitization.sh (planned)]] - concept - scripts/README.md
+- [[delivery_resume_offset()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[delivery_track_sent_ok()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[face_set_state()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[face_state_t]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[main()_6]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[playback_gate_should_open()]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[playback_logic.h]] - code - firmware/voice-terminal/main/playback_logic.h
+- [[playback_step()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[reset_all()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_drain_clears_playing_and_returns_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_drain_keeps_face_off_idle_when_retriggered()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_open_sets_speaking_and_tts_playing()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_20s_age()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_768kb_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_opens_on_reply_complete()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_stays_closed_before_any_cap()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_gate_stays_closed_leaves_state_idle()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_playback_state.c]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_resume_offset_first_attempt_is_zero()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_resume_offset_rewinds_8kb()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[test_track_sent_ok_is_monotonic()]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[tts_task()]] - code - firmware/voice-terminal/main/app_main.c
+- [[vt_agent_count()_1]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[vt_remote_log()_1]] - code - firmware/voice-terminal/test/test_playback_state/test_playback_state.c
+- [[wakeword_set_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_playing()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_stop_clear()]] - code - firmware/voice-terminal/main/wakeword.c
+- [[wakeword_tts_stop_requested()]] - code - firmware/voice-terminal/main/wakeword.c
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +43,16 @@ members: 31
 TABLE source_file, type FROM #community/OpenClaw_Management_Scripts
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 11 edges to [[_COMMUNITY_test_jira_dev_ticket.py]]
+- 8 edges to [[_COMMUNITY_gateway service (prod, sole egress point, 75-mod]]
+- 3 edges to [[_COMMUNITY_Step-by-Step Deployment]]
+- 1 edge to [[_COMMUNITY_TestAuth]]
+
+## Top bridge nodes
+- [[wakeword_tts_playing()]] - degree 8, connects to 3 communities
+- [[tts_task()]] - degree 9, connects to 2 communities
+- [[wakeword_tts_stop_requested()]] - degree 6, connects to 2 communities
+- [[test_playback_state.c]] - degree 18, connects to 1 community
+- [[playback_step()]] - degree 10, connects to 1 community

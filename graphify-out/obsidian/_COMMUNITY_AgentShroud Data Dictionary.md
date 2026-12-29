@@ -1,31 +1,22 @@
 ---
 type: community
-members: 18
+members: 9
 ---
 
 # AgentShroud Data Dictionary
 
-**Members:** 18 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AgentShroud Data Dictionary]] - document - docs/data/data-dictionary.md
-- [[ApprovalRequest_1]] - document - docs/data/data-dictionary.md
-- [[AuditEntry]] - document - docs/data/data-dictionary.md
-- [[Core Audit Entities]] - document - docs/data/data-dictionary.md
-- [[DNSQuery_1]] - document - docs/data/data-dictionary.md
-- [[Data Classification]] - document - docs/data/data-dictionary.md
-- [[Data Retention Policies]] - document - docs/data/data-dictionary.md
-- [[InspectionResult_1]] - document - docs/data/data-dictionary.md
-- [[MCPAuditEntry_1]] - document - docs/data/data-dictionary.md
-- [[Network Security Entities]] - document - docs/data/data-dictionary.md
-- [[RateLimitBucket]] - document - docs/data/data-dictionary.md
-- [[Relationship Diagram]] - document - docs/data/data-dictionary.md
-- [[Runtime State Entities]] - document - docs/data/data-dictionary.md
-- [[Security Management Entities]] - document - docs/data/data-dictionary.md
-- [[SessionState]] - document - docs/data/data-dictionary.md
-- [[TrustLevel_2]] - document - docs/data/data-dictionary.md
-- [[URLAnalysisResult_1]] - document - docs/data/data-dictionary.md
-- [[data-dictionary]] - document - docs/data/data-dictionary.md
+- [[OOM (503 backend_unavailable from primary local) triggers secondary local failov]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[Secondary failover for Anthropic-format (v1messages) path translates and retur]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_is_local_oom returns False for successful responses.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_openai_ok()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[p99 timeout (TimeoutError on primary local) triggers secondary local model.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_is_local_oom_returns_false_for_200()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_oom_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_p99_timeout_triggers_secondary_failover()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[test_local_secondary_failover_anthropic_path()]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_SecurityFinding_1]]
-- 1 edge to [[_COMMUNITY_Himalaya Email CLI]]
+- 5 edges to [[_COMMUNITY_test_voice_gateway.py]]
+- 3 edges to [[_COMMUNITY_.proxy_messages()]]
 
 ## Top bridge nodes
-- [[AgentShroud Data Dictionary]] - degree 9, connects to 1 community
-- [[Network Security Entities]] - degree 5, connects to 1 community
+- [[test_local_oom_triggers_secondary_failover()]] - degree 4, connects to 2 communities
+- [[test_local_p99_timeout_triggers_secondary_failover()]] - degree 4, connects to 2 communities
+- [[test_local_secondary_failover_anthropic_path()]] - degree 4, connects to 2 communities
+- [[_openai_ok()]] - degree 5, connects to 1 community
+- [[test_is_local_oom_returns_false_for_200()]] - degree 3, connects to 1 community

@@ -1,41 +1,61 @@
 ---
 type: community
-members: 28
+members: 48
 ---
 
 # ProgressiveLockdown
 
-**Members:** 28 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[dot-__init__()_40]] - code - gateway/security/progressive_lockdown.py
-- [[dot-reset()]] - code - gateway/security/progressive_lockdown.py
-- [[dot-test_accepts_string_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_alert_level_at_3_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_all_statuses_empty_initially()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_all_statuses_excludes_reset_users()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_all_statuses_tracks_all_users()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_arbitrary_string_principals_are_isolated()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_escalated_floor_holds_against_later_low_block_counts()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_escalated_level_at_5_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_jumps_directly_to_requested_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_never_lowers_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_no_notify_below_alert_threshold()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_notify_owner_fires_once_per_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_rejects_unknown_level()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_reset_clears_escalation()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_reset_false_for_unknown_user()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_reset_removes_suspended_state()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_reset_true_for_known_user()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_same_level_does_not_renotify()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[dot-test_suspended_level_at_10_blocks()]] - code - gateway/tests/test_progressive_lockdown.py
-- [[Args decay_window_seconds When set, only blocks recorded within this many…]] - rationale - gateway/security/progressive_lockdown.py
-- [[Owner command reset lockdown state for a principal. Returns True if existed.]] - rationale - gateway/security/progressive_lockdown.py
-- [[ProgressiveLockdown]] - code - gateway/security/progressive_lockdown.py
-- [[TestEscalateTo]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestPrincipalKeys]] - code - gateway/tests/test_progressive_lockdown.py
-- [[TestProgressiveLockdownUnit]] - code - gateway/tests/test_progressive_lockdown.py
-- [[Tracks per-principal block counts and returns escalation actions. Thread-safe…]] - rationale - gateway/security/progressive_lockdown.py
+- [[Anthropic v1messages response → OpenAI v1chatcompletions envelope.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Convert an Anthropic message content field to OpenAI format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Failover reply with choices (e.g. rate-limit stub) must not return content]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Failover reply with empty-string content must not return content.]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Failover reply with null content and no tool_calls must not return content.]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Failover to a qwen-family model must disable thinking mode Qwen3's     think]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Feed raw SSE bytes into the translator and collect Anthropic events.]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Flatten Anthropic system prompt (string or content-block list) to plain text.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[The combined path v1chatcompletions with model=claude- must     end up POST]] - rationale - gateway/tests/test_claude_via_openai_path.py
+- [[Tool-call-only SSE stream must produce tool_use at index 0 (no text gap).]] - rationale - gateway/tests/test_anthropic_openai_translator.py
+- [[Translate an Anthropic Messages request body to OpenAI chat completions format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Translate an Ollama OpenAI-compat response to Anthropic Messages API format.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[Translate an OpenAI v1chatcompletions request body to Anthropic v1messages.]] - rationale - gateway/proxy/anthropic_openai_translator.py
+- [[_anthropic_content_to_openai()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[_anthropic_system_to_openai()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[_collect_sse()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[_random_msg_id()_1]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[anthropic_openai_translator.py]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[anthropic_to_openai_request()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[anthropic_to_openai_response()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[openai_to_anthropic_request()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[openai_to_anthropic_response()]] - code - gateway/proxy/anthropic_openai_translator.py
+- [[test_anthropic_openai_translator.py]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_anthropic_to_openai_response_envelope()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[test_claude_via_openai_path.py]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[test_openai_to_anthropic_request_strips_system_role()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[test_proxy_rewrites_claude_via_openai_path()]] - code - gateway/tests/test_claude_via_openai_path.py
+- [[test_sse_translator_basic_text_stream()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_sse_translator_empty_stream_emits_full_sequence()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_sse_translator_model_preserved_in_message_start()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_sse_translator_stop_reason_propagated()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_sse_translator_tool_call_only_starts_at_index_0()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_anthropic_tool_definitions()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_basic_text_message()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_empty_choices_yields_nonempty_content()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_empty_string_content_yields_nonempty_content()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_max_tokens_finish_reason()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_no_system_prompt()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_non_qwen_target_unchanged()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_null_content_no_tool_calls_yields_nonempty_content()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_openai_to_anthropic_basic()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_preserves_original_model()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_qwen_target_injects_no_think()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_qwen_target_no_system_still_gets_no_think()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_system_block_list()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_tool_calls_to_tool_use()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_tool_result_becomes_tool_role_message()]] - code - gateway/tests/test_anthropic_openai_translator.py
+- [[test_translator_tool_use_blocks()]] - code - gateway/tests/test_anthropic_openai_translator.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,21 +65,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_LockdownLevel]]
-- 9 edges to [[_COMMUNITY_test_progressive_lockdown.py]]
-- 8 edges to [[_COMMUNITY_FakeClock]]
-- 8 edges to [[_COMMUNITY_ContributorManager]]
-- 4 edges to [[_COMMUNITY_EdgeStore]]
-- 3 edges to [[_COMMUNITY_TestConcurrency]]
-- 2 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_test_edge_service_routes.py]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 2 edges to [[_COMMUNITY_dot-get_status]]
-- 1 edge to [[_COMMUNITY_TelegramAPIProxy]]
+- 5 edges to [[_COMMUNITY_OutboundInfoFilter]]
+- 1 edge to [[_COMMUNITY_TestAuth]]
+- 1 edge to [[_COMMUNITY_Skill MCP Auth Reset (MCPM-AUTH-RESET)]]
+- 1 edge to [[_COMMUNITY_WebProxyConfig]]
 
 ## Top bridge nodes
-- [[ProgressiveLockdown]] - degree 75, connects to 12 communities
-- [[TestProgressiveLockdownUnit]] - degree 14, connects to 2 communities
-- [[TestEscalateTo]] - degree 10, connects to 2 communities
-- [[TestPrincipalKeys]] - degree 4, connects to 2 communities
+- [[anthropic_to_openai_request()]] - degree 16, connects to 1 community
+- [[openai_to_anthropic_response()]] - degree 11, connects to 1 community
+- [[anthropic_openai_translator.py]] - degree 8, connects to 1 community
+- [[_collect_sse()]] - degree 8, connects to 1 community
+- [[anthropic_to_openai_response()]] - degree 5, connects to 1 community

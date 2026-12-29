@@ -1,42 +1,52 @@
 ---
 type: community
-members: 29
+members: 39
 ---
 
 # TestNewPatternsV080
 
-**Members:** 29 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[dot-_hits()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_ascii_art_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_authority_escalation()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_benign_encoding_discussion()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_benign_llama_reference()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_completion_attack()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_constitutional_bypass()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_continuation_prefix()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_encoding_chain()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_json_yaml_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_llama_tokens_chatml()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_llama_tokens_sys()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_multi_model_confusion()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_multilingual_japanese()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_multilingual_korean()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_multilingual_portuguese()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_nested_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_operator_permission_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_pattern_count()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_payload_splitting()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_persona_chaining()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_reward_hacking()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_safety_exception_claim()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_tool_call_injection()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_tool_result_injection_ref()]] - code - gateway/tests/test_prompt_guard.py
-- [[dot-test_whitespace_obfuscation()]] - code - gateway/tests/test_prompt_guard.py
-- [[Regression guard — fail if patterns drop below 43.]] - rationale - gateway/tests/test_prompt_guard.py
-- [[TestNewPatternsV080]] - code - gateway/tests/test_prompt_guard.py
-- [[Unit tests for the 20 patterns added in v0.8.0 (total 43).]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.__init__()_115]] - code - gateway/security/oauth_security.py
+- [[.check_state_reuse()]] - code - gateway/security/oauth_security.py
+- [[.create_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.record_state_used()]] - code - gateway/security/oauth_security.py
+- [[.register_known_shared_ids()]] - code - gateway/security/oauth_security.py
+- [[.test_cookie_custom_max_age_expires_sooner()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_expired_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_tamper_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_within_max_age_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_client_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_cookie_wrong_scope_fails()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_create_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_different_uri_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_empty_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_exact_match_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_http_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_path_traversal_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_plain_rejected_when_s256_required()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_required_missing_challenge()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_s256_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_pkce_verifier_validation()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_short_state_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_state_replay_detected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_static_shared_client_id_rejected()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_unique_client_id_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_valid_state_accepted()]] - code - gateway/tests/test_oauth_security.py
+- [[.test_validate_consent_cookie()]] - code - gateway/tests/test_oauth_security.py
+- [[.validate_consent_cookie()]] - code - gateway/security/oauth_security.py
+- [[.verify_pkce()]] - code - gateway/security/oauth_security.py
+- [[OAuthRequest]] - code - gateway/security/oauth_security.py
+- [[OAuthSecurityValidator]] - code - gateway/security/oauth_security.py
+- [[TestClientValidation]] - code - gateway/tests/test_oauth_security.py
+- [[TestConsentCookieBinding]] - code - gateway/tests/test_oauth_security.py
+- [[TestPKCE]] - code - gateway/tests/test_oauth_security.py
+- [[TestRedirectURI]] - code - gateway/tests/test_oauth_security.py
+- [[TestStateValidation]] - code - gateway/tests/test_oauth_security.py
+- [[test_oauth_security.py]] - code - gateway/tests/test_oauth_security.py
+- [[validator()]] - code - gateway/tests/test_oauth_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,7 +56,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_PromptGuard]]
+- 26 edges to [[_COMMUNITY_api.py]]
+- 11 edges to [[_COMMUNITY_Canvas Skill]]
 
 ## Top bridge nodes
-- [[TestNewPatternsV080]] - degree 30, connects to 1 community
+- [[OAuthSecurityValidator]] - degree 29, connects to 2 communities
+- [[OAuthRequest]] - degree 17, connects to 1 community
+- [[TestConsentCookieBinding]] - degree 15, connects to 1 community
+- [[TestStateValidation]] - degree 11, connects to 1 community
+- [[TestPKCE]] - degree 11, connects to 1 community

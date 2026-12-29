@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/gemini_openai_translator.py"
 type: "rationale"
-community: "Community 105"
+community: "_call_agent_stream()"
 location: "L253"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/_call_agent_stream
 ---
 
 # Translate an Ollama OpenAI-compat response to Gemini candidates format.      The
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[openai_to_gemini_response()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_105
+#graphify/rationale #graphify/EXTRACTED #community/_call_agent_stream

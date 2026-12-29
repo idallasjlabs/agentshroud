@@ -1,36 +1,31 @@
 ---
 type: community
-members: 23
+members: 18
 ---
 
 # TestKillSwitchScript
 
-**Members:** 23 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-script_content()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_creates_incident_record()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_disconnect_exports_ledger()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_freeze_pauses_containers()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_has_confirmation_prompt()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_has_usage_function()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_invalid_mode_shows_usage()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_paranoid_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_paranoid_env_kill_switch_action()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_recommended_env_has_kill_switch()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_script_exists()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_script_is_executable()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_sets_strict_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_supports_disconnect_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_supports_freeze_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[dot-test_supports_shutdown_mode()]] - code - gateway/tests/test_killswitch_modes.py
-- [[Kill Switch Tests — verify freeze, shutdown, disconnect modes.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[Kill switch configuration in example configs.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[TestKillSwitchConfig_1]] - code - gateway/tests/test_killswitch_modes.py
-- [[TestKillSwitchScript]] - code - gateway/tests/test_killswitch_modes.py
-- [[Verify the kill switch script structure and modes.]] - rationale - gateway/tests/test_killswitch_modes.py
-- [[fixture_94]] - code
-- [[test_killswitch_modes.py]] - code - gateway/tests/test_killswitch_modes.py
+- [[When pipeline exists, stats should reflect its data.]] - rationale - gateway/tests/test_dashboard_endpoints.py
+- [[auth_headers()_1]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[client()_5]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[tail parameter is clamped to 1-100.]] - rationale - gateway/tests/test_dashboard_endpoints.py
+- [[test_alerts_summary_empty()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_alerts_summary_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_alerts_summary_with_alerts()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_dashboard_endpoints.py]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_logs_recent_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_logs_recent_returns_entries()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_logs_recent_tail_clamped()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_logs_recent_tail_param()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_proxy_status_includes_pipeline_stats()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_proxy_status_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_proxy_status_returns_stats()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_ssh_hosts_online()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_ssh_hosts_requires_auth()]] - code - gateway/tests/test_dashboard_endpoints.py
+- [[test_ssh_hosts_returns_hosts()]] - code - gateway/tests/test_dashboard_endpoints.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +33,10 @@ members: 23
 TABLE source_file, type FROM #community/TestKillSwitchScript
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_gateway.security.agent_cve_registry]]
+- 1 edge to [[_COMMUNITY_hermesSOUL]]
+
+## Top bridge nodes
+- [[test_dashboard_endpoints.py]] - degree 18, connects to 2 communities

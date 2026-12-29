@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/proxy/http_proxy.py"
 type: "code"
-community: "Community 24"
+community: "EgressPolicy"
 location: "L111"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_24
+  - community/EgressPolicy
 ---
 
 # WebProxy
 
 ## Connections
-- [[.__init__()_41]] - `references` [EXTRACTED]
+- [[.__init__()_38]] - `references` [EXTRACTED]
 - [[WebProxy_1]] - `uses` [INFERRED]
 - [[WebProxyConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_24
+#graphify/code #graphify/INFERRED #community/EgressPolicy

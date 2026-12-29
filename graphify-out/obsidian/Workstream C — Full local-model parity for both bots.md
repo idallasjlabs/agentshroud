@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v1.2/v1.2.0-master-plan.md"
 type: "document"
-community: "Community 1791"
+community: "pending (bot submits action requiring approval)"
 location: "L106"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1791
+  - community/pending_bot_submits_action_requiring_approval
 ---
 
 # Workstream C — Full local-model parity for both bots
@@ -19,4 +19,4 @@ tags:
 - [[Surface to extend]] - `contains` [EXTRACTED]
 - [[Tests to add_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1791
+#graphify/document #graphify/EXTRACTED #community/pending_bot_submits_action_requiring_approval

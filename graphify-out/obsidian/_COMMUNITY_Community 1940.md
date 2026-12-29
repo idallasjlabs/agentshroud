@@ -9,7 +9,7 @@ members: 2
 
 ## Members
 - [[list_registry_ghsa_ids.py]] - code - scripts/list_registry_ghsa_ids.py
-- [[main()_26]] - code - scripts/list_registry_ghsa_ids.py
+- [[main()_23]] - code - scripts/list_registry_ghsa_ids.py
 
 ## Live Query (requires Dataview plugin)
 

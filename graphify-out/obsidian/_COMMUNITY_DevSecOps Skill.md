@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # DevSecOps Skill
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[DevSecOps Skill]] - document - .agents/skills/i-devsecops/SKILL.md
+- [[confirm()]] - code - docker/scripts/killswitch.sh
+- [[killswitch.sh]] - code - docker/scripts/killswitch.sh
+- [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
+- [[usage()_1]] - code - docker/scripts/killswitch.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,61 +1,50 @@
 ---
 type: community
-members: 48
+members: 37
 ---
 
 # Mode A — Single task
 
-**Members:** 48 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-agentsskillsi-hdevSKILL]] - document - .agents/skills/i-hdev/SKILL.md
-- [[dot-agentsskillsi-odevSKILL]] - document - .agents/skills/i-odev/SKILL.md
-- [[Guardrails_1]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Guardrails_2]] - document - .agents/skills/i-odev/SKILL.md
-- [[Invocation_1]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Invocation_2]] - document - .agents/skills/i-odev/SKILL.md
-- [[Jira ticket — every development batch gets one]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Jira ticket — every development batch gets one_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Mode A — Single task]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Mode A — Single task_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Mode B — Comprehensive review sweep]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Mode B — Comprehensive review sweep_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Reviewers and fixer available to you]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Reviewers and fixer available to you_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Role_21]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Role_22]] - document - .agents/skills/i-odev/SKILL.md
-- [[Skill Hermes Dev Workflow (HDEV)]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Skill OpenClaw Dev Workflow (ODEV)]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 1 — Sync and confirm clean state]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 1 — Sync and confirm clean state_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 10 — Notify the owner]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 10 — Notify the owner_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 11 — Merge (only on explicit owner instruction)_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 12 — Clean up]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 12 — Clean up_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 2 — Create a branch + worktree]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 2 — Create a branch + worktree_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 2b — Create the Jira ticket]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 2b — Create the Jira ticket_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 3 — Write and edit code]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 3 — Write and edit code_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 4 — Test and lint]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 4 — Test and lint_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 5 — Multi-LLM review]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 5 — Multi-LLM review_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 6 — Build and validate containers]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 6 — Build and validate containers_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 7 — Update documentation and website]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 7 — Update documentation and website_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 8 — Update the knowledge graph]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 8 — Update the knowledge graph_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 9 — Push and open the PR]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 9 — Push and open the PR_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Step 9b — Update the Jira ticket with the PR link_1]] - document - .agents/skills/i-odev/SKILL.md
-- [[Tools you have for this workflow]] - document - .agents/skills/i-hdev/SKILL.md
-- [[Tools you have for this workflow_1]] - document - .agents/skills/i-odev/SKILL.md
+- [[AgentShroud Docker Configuration]] - document - docker/README.md
+- [[Architecture_1]] - document - docker/README.md
+- [[Check Status_1]] - document - docker/README.md
+- [[Container Runtime Support (SCRUM-92)]] - document - docker/README.md
+- [[Container Stack]] - document - docker/README.md
+- [[Core Configuration]] - document - docker/README.md
+- [[Cron Failure Alerting (SCRUM-61)]] - document - docker/README.md
+- [[Detection contract]] - document - docker/README.md
+- [[Development_1]] - document - docker/README.md
+- [[Documentation_3]] - document - docker/README.md
+- [[Exec into Container]] - document - docker/README.md
+- [[Files]] - document - docker/README.md
+- [[Hermes  HCI]] - document - docker/README.md
+- [[MFA for High-Risk Approvals — IEC 62443 FR1 (SCRUM-93)]] - concept - docker/README.md
+- [[MFA for High-Risk Approvals — IEC 62443 FR1 · SCRUM-93]] - document - docker/README.md
+- [[Multi-Bot Shared Report Store (SCRUM-79)]] - document - docker/README.md
+- [[Network DMZ — IEC 62443 FR5 (Restricted Data Flow) · SCRUM-93]] - document - docker/README.md
+- [[Next Steps (Phase 4+)]] - document - docker/README.md
+- [[Port Reference]] - document - docker/README.md
+- [[Progressive-Trust Enforcement Mode (SCRUM-78)]] - document - docker/README.md
+- [[Quick Start_1]] - document - docker/README.md
+- [[README_5]] - document - docker/README.md
+- [[Rebuild Containers]] - document - docker/README.md
+- [[Reference]] - document - docker/README.md
+- [[Reproducible dev shell (Nix flake)]] - document - docker/README.md
+- [[SOC Per-Module Enforcement Heat-Map (SCRUM-80)]] - document - docker/README.md
+- [[Secrets_1]] - document - docker/README.md
+- [[Security Features (Deferred to Phase 5+)]] - document - docker/README.md
+- [[Security Features (Implemented)]] - document - docker/README.md
+- [[Start the Stack]] - document - docker/README.md
+- [[Startup Warnings Reference]] - document - docker/README.md
+- [[Stop the Stack_1]] - document - docker/README.md
+- [[Test Chat]] - document - docker/README.md
+- [[Troubleshooting_1]] - document - docker/README.md
+- [[Usage]] - document - docker/README.md
+- [[Verify Security]] - document - docker/README.md
+- [[View Logs]] - document - docker/README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # AgentShroud Telegram Avatar
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud Telegram Avatar]] - image - branding/social/telegram-avatar-512x512.png
+- [[log()_3]] - code - docker/scripts/security-report.sh
+- [[security-report.sh]] - code - docker/scripts/security-report.sh
+- [[security-report.sh script]] - code - docker/scripts/security-report.sh
 
 ## Live Query (requires Dataview plugin)
 

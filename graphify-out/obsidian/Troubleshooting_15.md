@@ -1,22 +1,17 @@
 ---
-source_file: ".github/agents/i-mcpm-auth-reset.agent.md"
+source_file: "docs/setup/HERMES_SETUP.md"
 type: "document"
-community: "Community 205"
-location: "L166"
+community: "Phase 3: MITIGATE (Rollback First!)"
+location: "L253"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_205
+  - community/Phase_3_MITIGATE_Rollback_First
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[AWS Token expired (SSO)_3]] - `contains` [EXTRACTED]
-- [[AWS Unable to locate credentials_3]] - `contains` [EXTRACTED]
-- [[Atlassian OAuth flow failed_3]] - `contains` [EXTRACTED]
-- [[GitHub Bad credentials_3]] - `contains` [EXTRACTED]
-- [[GitHub Docker image not found_3]] - `contains` [EXTRACTED]
-- [[Skill MCP Auth Reset (MCPM-AUTH-RESET)_3]] - `contains` [EXTRACTED]
+- [[Hermes Agent — Connection Setup]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_205
+#graphify/document #graphify/EXTRACTED #community/Phase_3_MITIGATE_Rollback_First

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_tool_injection_scan.py"
 type: "rationale"
-community: "Community 31"
+community: "iCloud Services"
 location: "L82"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/iCloud_Services
 ---
 
 # Test detection of base64 encoded injections.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_base64_encoded_injection()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_31
+#graphify/rationale #graphify/EXTRACTED #community/iCloud_Services

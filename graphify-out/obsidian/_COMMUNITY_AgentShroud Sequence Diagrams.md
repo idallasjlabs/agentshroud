@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # AgentShroud Sequence Diagrams
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[1. Normal Message Flow]] - document - docs/flows/sequence-diagrams.md
-- [[2. MCP Tool Call Flow]] - document - docs/flows/sequence-diagrams.md
-- [[3. Kill Switch Activation Flow]] - document - docs/flows/sequence-diagrams.md
-- [[4. SSH Command Flow]] - document - docs/flows/sequence-diagrams.md
-- [[5. Web Fetch Flow]] - document - docs/flows/sequence-diagrams.md
-- [[AgentShroud Sequence Diagrams]] - document - docs/flows/sequence-diagrams.md
-- [[sequence-diagrams]] - document - docs/flows/sequence-diagrams.md
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Caption-only payloads should not bypass collaborator leak normalization.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +17,11 @@ members: 7
 TABLE source_file, type FROM #community/AgentShroud_Sequence_Diagrams
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_collaborator_caption_tool_payload_is_normalized_json()]] - degree 4, connects to 3 communities

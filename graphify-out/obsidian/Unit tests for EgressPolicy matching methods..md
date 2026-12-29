@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_filter.py"
 type: "rationale"
-community: "Community 5"
+community: "test_llm_proxy_failover.py"
 location: "L403"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/test_llm_proxy_failoverpy
 ---
 
 # Unit tests for EgressPolicy matching methods.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TestEgressPolicy]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_5
+#graphify/rationale #graphify/EXTRACTED #community/test_llm_proxy_failoverpy

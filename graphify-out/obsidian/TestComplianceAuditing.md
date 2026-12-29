@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 667"
+community: "mcp-proxy-wrapper.js"
 location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_667
+  - community/mcp-proxy-wrapperjs
 ---
 
 # TestComplianceAuditing
@@ -19,4 +19,4 @@ tags:
 - [[.test_oscap_binary_present_not_run()]] - `method` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_667
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

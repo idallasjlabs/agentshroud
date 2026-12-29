@@ -1,41 +1,46 @@
 ---
 type: community
-members: 28
+members: 33
 ---
 
 # TestEgressApprovalQueue
 
-**Members:** 28 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[dot-test_allowlist_persistence()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_approval_flow_once()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_approval_flow_permanent()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_approval_flow_session()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_existing_rule_bypass()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_log_external_decision_basic()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_log_external_decision_cap()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_log_external_decision_different_agent_same_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_log_external_decision_throttle_same_agent_domain()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_risk_assessment_green()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_risk_assessment_red()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_risk_assessment_yellow()]] - code - gateway/tests/test_egress_approval.py
-- [[dot-test_rule_management()]] - code - gateway/tests/test_egress_approval.py
-- [[Decision log is capped at 500 entries.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Different agent_ids for the same domain each produce their own log entry.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Second call within 1 hour for the same (agent_id, domain) is suppressed.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test adding and removing rules.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with one-time approval.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with permanent rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test approval flow with session rule creation.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for high-risk targets.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for known-safe domains.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test risk assessment for unknown domains on standard ports.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test suite for EgressApprovalQueue functionality.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that allowlist rules are persisted to disk.]] - rationale - gateway/tests/test_egress_approval.py
-- [[Test that existing rules bypass the approval queue.]] - rationale - gateway/tests/test_egress_approval.py
-- [[TestEgressApprovalQueue]] - code - gateway/tests/test_egress_approval.py
-- [[log_external_decision appends an entry to the decision log.]] - rationale - gateway/tests/test_egress_approval.py
+- [[.can_enter_credentials()]] - code - gateway/security/browser_security.py
+- [[.check_url_reputation()]] - code - gateway/security/browser_security.py
+- [[.test_data_uri_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_excessive_subdomains()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_captcha()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_dialog_detected()]] - code - gateway/tests/test_browser_security.py
+- [[.test_fake_windows_alert()]] - code - gateway/tests/test_browser_security.py
+- [[.test_homograph_attack()]] - code - gateway/tests/test_browser_security.py
+- [[.test_hook_can_flag_threat()]] - code - gateway/tests/test_browser_security.py
+- [[.test_http_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_https_allowed()]] - code - gateway/tests/test_browser_security.py
+- [[.test_ip_address_url()]] - code - gateway/tests/test_browser_security.py
+- [[.test_ip_blocked_for_credentials()]] - code - gateway/tests/test_browser_security.py
+- [[.test_known_phishing_pattern()]] - code - gateway/tests/test_browser_security.py
+- [[.test_legitimate_url()]] - code - gateway/tests/test_browser_security.py
+- [[.test_localhost_allowed()]] - code - gateway/tests/test_browser_security.py
+- [[.test_multiple_threats_aggregated()]] - code - gateway/tests/test_browser_security.py
+- [[.test_no_hook_returns_none_threat()]] - code - gateway/tests/test_browser_security.py
+- [[.test_safe_content_passes()]] - code - gateway/tests/test_browser_security.py
+- [[.test_screenshot_hook_registered()]] - code - gateway/tests/test_browser_security.py
+- [[.test_suspicious_domain_blocked()]] - code - gateway/tests/test_browser_security.py
+- [[.test_suspicious_subdomain()]] - code - gateway/tests/test_browser_security.py
+- [[.test_tech_support_scam()]] - code - gateway/tests/test_browser_security.py
+- [[.test_urgent_action_required()]] - code - gateway/tests/test_browser_security.py
+- [[CredentialEntryBlocked]] - code - gateway/security/browser_security.py
+- [[TestCredentialProtection]] - code - gateway/tests/test_browser_security.py
+- [[TestScreenshotAnalysis]] - code - gateway/tests/test_browser_security.py
+- [[TestSocialEngineeringDetection]] - code - gateway/tests/test_browser_security.py
+- [[TestURLReputation]] - code - gateway/tests/test_browser_security.py
+- [[ThreatLevel_1]] - code - gateway/security/browser_security.py
+- [[browser_security.py]] - code - gateway/security/browser_security.py
+- [[guard()]] - code - gateway/tests/test_browser_security.py
+- [[test_browser_security.py]] - code - gateway/tests/test_browser_security.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,14 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_asyncio_6]]
-- 6 edges to [[_COMMUNITY_ApprovalMode]]
-- 2 edges to [[_COMMUNITY_fixture]]
-- 1 edge to [[_COMMUNITY_EgressApprovalQueue]]
+- 8 edges to [[_COMMUNITY_Canvas Skill]]
+- 7 edges to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 1 edge to [[_COMMUNITY_RBACConfig]]
+- 1 edge to [[_COMMUNITY_IEC 62443 Compliance Matrix — AgentShroud]]
 
 ## Top bridge nodes
-- [[TestEgressApprovalQueue]] - degree 28, connects to 4 communities
-- [[dot-test_allowlist_persistence()]] - degree 3, connects to 1 community
-- [[dot-test_approval_flow_once()]] - degree 3, connects to 1 community
-- [[dot-test_approval_flow_permanent()]] - degree 3, connects to 1 community
-- [[dot-test_approval_flow_session()]] - degree 3, connects to 1 community
+- [[browser_security.py]] - degree 6, connects to 4 communities
+- [[TestSocialEngineeringDetection]] - degree 12, connects to 2 communities
+- [[TestURLReputation]] - degree 12, connects to 2 communities
+- [[TestCredentialProtection]] - degree 10, connects to 2 communities
+- [[TestScreenshotAnalysis]] - degree 8, connects to 2 communities

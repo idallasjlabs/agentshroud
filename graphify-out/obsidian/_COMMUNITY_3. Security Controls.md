@@ -1,29 +1,22 @@
 ---
 type: community
-members: 16
+members: 9
 ---
 
 # 3. Security Controls
 
-**Members:** 16 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[3. Security Controls]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.1 PII Sanitizer]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.10 Egress Filtering — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.11 Drift Detection — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.12 Container Hardening]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.13 MCP Proxy Layer — Phase 9]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.14 Web Traffic Proxy — Phase 10]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.15 Full Egress Control — Phase 11]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.2 Audit Ledger]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.3 Approval Queue]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.4 Kill Switch]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.5 SSH Proxy]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.6 Live Security Dashboard]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.7 Encrypted Memory (AES-256-GCM) — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.8 Prompt Injection Defense — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
-- [[3.9 Progressive Trust System — Phase 7]] - document - docs/papers/agentshroud-whitepaper.md
+- [[TestClient with a stubbed proxy IP that passes the network allowlist.]] - rationale - gateway/tests/test_v1_models_synthetic.py
+- [[client()_19]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_images_edits_is_refused_and_never_reaches_llm()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_images_generations_passes_flux_503_through()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_images_generations_routes_to_flux_not_llm()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_messages_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_get_returns_synthetic_200()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_post_still_goes_through_proxy()]] - code - gateway/tests/test_v1_models_synthetic.py
+- [[test_v1_models_synthetic.py]] - code - gateway/tests/test_v1_models_synthetic.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Enterprise Governance for Autonomous AI Agents]]
+- 4 edges to [[_COMMUNITY_EncryptedStore]]
 
 ## Top bridge nodes
-- [[3. Security Controls]] - degree 16, connects to 1 community
+- [[client()_19]] - degree 3, connects to 1 community
+- [[test_v1_images_generations_routes_to_flux_not_llm()]] - degree 2, connects to 1 community
+- [[test_v1_images_generations_passes_flux_503_through()]] - degree 2, connects to 1 community
+- [[test_v1_images_edits_is_refused_and_never_reaches_llm()]] - degree 2, connects to 1 community

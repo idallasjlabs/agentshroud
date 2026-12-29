@@ -1,12 +1,12 @@
 ---
 source_file: "docs/planning/v0.9/release-notes-v0.9.0.md"
 type: "document"
-community: "Community 184"
+community: "apply-patches.js"
 location: "L160"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/apply-patchesjs
 ---
 
 # Throughput Improvements
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Performance Benchmarks]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_184
+#graphify/document #graphify/EXTRACTED #community/apply-patchesjs

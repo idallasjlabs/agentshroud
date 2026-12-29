@@ -1,36 +1,18 @@
 ---
 type: community
-members: 23
+members: 5
 ---
 
 # Features
 
-**Members:** 23 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[1. Install Dependencies]] - document - gateway/README.md
-- [[2. Configure]] - document - gateway/README.md
-- [[3. Run]] - document - gateway/README.md
-- [[4. Test]] - document - gateway/README.md
-- [[Approval Queue]] - document - gateway/README.md
-- [[Authentication_2]] - document - gateway/README.md
-- [[Data Ledger]] - document - gateway/README.md
-- [[Dependency Graph_1]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Dependency Graph]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Features_4]] - document - gateway/README.md
-- [[Gateway Layer]] - document - gateway/README.md
-- [[Gateway Module Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Gateway Startup Initialization Order]] - concept - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Implementation Status_3]] - document - gateway/README.md
-- [[Ingest API]] - document - gateway/README.md
-- [[Key Initialization Order (main.py lifespan)]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[PII Sanitizer]] - document - gateway/README.md
-- [[Python Package Dependencies]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Related Notes_60]] - document - docs/vault/09 - Diagrams/Dependency Graph.md
-- [[Setup_11]] - document - gateway/README.md
-- [[Structure]] - document - gateway/README.md
-- [[Tech Stack_1]] - document - gateway/README.md
-- [[gatewayREADME]] - document - gateway/README.md
+- [[Create a PromptProtection instance for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[Sample protected content for testing.]] - rationale - gateway/tests/test_prompt_protection.py
+- [[prompt_protection()]] - code - gateway/tests/test_prompt_protection.py
+- [[sample_protected_content()]] - code - gateway/tests/test_prompt_protection.py
+- [[test_prompt_protection.py]] - code - gateway/tests/test_prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,3 +20,11 @@ members: 23
 TABLE source_file, type FROM #community/Features
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_migrate-cve-registry-ghsa.py]]
+- 1 edge to [[_COMMUNITY_plan_remediation()]]
+
+## Top bridge nodes
+- [[test_prompt_protection.py]] - degree 3, connects to 1 community
+- [[prompt_protection()]] - degree 3, connects to 1 community

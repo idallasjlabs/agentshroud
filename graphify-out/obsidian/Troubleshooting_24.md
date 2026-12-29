@@ -1,20 +1,22 @@
 ---
-source_file: ".opencode/agents/icloud.md"
+source_file: "skills/custom/securebrowser/README.md"
 type: "document"
-community: "Community 353"
-location: "L143"
+community: "test_hermes_model_resolver.py"
+location: "L293"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/test_hermes_model_resolverpy
 ---
 
 # Troubleshooting
 
 ## Connections
-- [[401 Unauthorized_5]] - `contains` [EXTRACTED]
-- [[CalendarContacts not found_5]] - `contains` [EXTRACTED]
-- [[Connection timeout_5]] - `contains` [EXTRACTED]
-- [[iCloud Services_5]] - `contains` [EXTRACTED]
+- [[Approval required but none granted]] - `contains` [EXTRACTED]
+- [[Browser timeout]] - `contains` [EXTRACTED]
+- [[CAPTCHA detected]] - `contains` [EXTRACTED]
+- [[Credential extraction blocked]] - `contains` [EXTRACTED]
+- [[URL not in allowlist]] - `contains` [EXTRACTED]
+- [[SecureBrowser Skill]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/test_hermes_model_resolverpy

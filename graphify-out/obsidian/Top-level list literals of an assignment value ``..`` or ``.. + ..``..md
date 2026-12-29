@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "rationale"
-community: "Community 64"
+community: "TestScoreIncidentResponse"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/TestScoreIncidentResponse
 ---
 
 # Top-level list literals of an assignment value: ``[..]`` or ``[..] + [..]``.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_list_literals()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_64
+#graphify/rationale #graphify/EXTRACTED #community/TestScoreIncidentResponse

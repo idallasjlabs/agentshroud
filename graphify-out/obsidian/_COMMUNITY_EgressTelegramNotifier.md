@@ -1,36 +1,28 @@
 ---
 type: community
-members: 23
+members: 15
 ---
 
 # EgressTelegramNotifier
 
-**Members:** 23 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-__init__()_172]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-_api_url()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-_async_send()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-_send_request()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-_token_for()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-answer_callback()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-cleanup_expired()_3]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-edit_decision_message()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-get_pending_count()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-handle_callback()_1]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-notify_pending()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[dot-send_text()]] - code - gateway/proxy/telegram_egress_notify.py
-- [[Async wrapper around sync Telegram API call.]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[EgressTelegramNotifier]] - code - gateway/proxy/telegram_egress_notify.py
-- [[Process inline button callback. Returns action result. Actions allow_1h,…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Remove pending requests older than max_age_seconds. Returns count removed.]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Replace the inline keyboard approval message with a decision record. Removes…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Return the Telegram bot token to use for a given agent_id. If the agent maps to…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Send Telegram message with time-limited approvedeny buttons. Buttons Allow 1h…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Send a plain text message — public transport for other gateway components (e.g.…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Send a request to Telegram Bot API (sync, run in executor).]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Send answerCallbackQuery to dismiss the button loading state. Pass ``token``…]] - rationale - gateway/proxy/telegram_egress_notify.py
-- [[Sends Telegram inline keyboard notifications for egress approval. Supports…]] - rationale - gateway/proxy/telegram_egress_notify.py
+- [[--- new instructions patterns should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[.guard()_4]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_preserves_legitimate_markdown()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_fake_system_tags()]] - code - gateway/tests/test_prompt_guard.py
+- [[.test_strips_separator_overrides()]] - code - gateway/tests/test_prompt_guard.py
+- [[system style fake tags should be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Create a PromptGuard instance for testing]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Normal markdown headers ( Title) should not be stripped.]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test PromptGuard initialization]] - rationale - gateway/tests/test_prompt_guard.py
+- [[Test that normal messages pass through]] - rationale - gateway/tests/test_prompt_guard.py
+- [[TestReanchorDelimiters]] - code - gateway/tests/test_prompt_guard.py
+- [[prompt_guard()_1]] - code - gateway/tests/test_prompt_guard.py
+- [[test_benign_message()]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard.py]] - code - gateway/tests/test_prompt_guard.py
+- [[test_prompt_guard_init()]] - code - gateway/tests/test_prompt_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,12 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
-- 4 edges to [[_COMMUNITY_telegram_egress_notify.py]]
-- 2 edges to [[_COMMUNITY_TestEgressTelegramNotify]]
-- 2 edges to [[_COMMUNITY_lifespan.py]]
+- 5 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_AgentShroud Security Architecture]]
+- 1 edge to [[_COMMUNITY_session-prompt-setup.sh]]
+- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation]]
+- 1 edge to [[_COMMUNITY_TestMultiBotIsolation]]
 
 ## Top bridge nodes
-- [[EgressTelegramNotifier]] - degree 24, connects to 4 communities
-- [[dot-answer_callback()]] - degree 4, connects to 1 community
-- [[dot-edit_decision_message()]] - degree 4, connects to 1 community
+- [[TestReanchorDelimiters]] - degree 8, connects to 3 communities
+- [[test_prompt_guard.py]] - degree 7, connects to 3 communities
+- [[prompt_guard()_1]] - degree 3, connects to 1 community
+- [[test_prompt_guard_init()]] - degree 3, connects to 1 community
+- [[.guard()_4]] - degree 2, connects to 1 community

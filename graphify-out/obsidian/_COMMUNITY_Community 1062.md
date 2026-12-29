@@ -1,20 +1,25 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # Community 1062
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 ## Members
 - [[AgentShroud Branding Assets Index]] - document - branding/INDEX.md
 - [[Assets Needed]] - document - branding/INDEX.md
+- [[Brand Color]] - document - branding/INDEX.md
+- [[Documentation_1]] - document - branding/INDEX.md
 - [[Documentation Needed]] - document - branding/INDEX.md
 - [[Documentation Status]] - document - branding/INDEX.md
+- [[INDEX]] - document - branding/INDEX.md
 - [[Icon Sets]] - document - branding/INDEX.md
+- [[Logo Files]] - document - branding/INDEX.md
 - [[Logo Formats Available]] - document - branding/INDEX.md
 - [[Social Media]] - document - branding/INDEX.md
+- [[🎨 Quick Access]] - document - branding/INDEX.md
 - [[💡 Usage Tips]] - document - branding/INDEX.md
 - [[📁 Directory Overview]] - document - branding/INDEX.md
 - [[📊 Asset Summary]] - document - branding/INDEX.md
@@ -27,10 +32,3 @@ members: 12
 TABLE source_file, type FROM #community/Community_1062
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 1364]]
-- 1 edge to [[_COMMUNITY_Community 1815]]
-
-## Top bridge nodes
-- [[AgentShroud Branding Assets Index]] - degree 7, connects to 2 communities

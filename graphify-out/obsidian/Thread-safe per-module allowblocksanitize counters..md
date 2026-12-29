@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/module_stats.py"
 type: "rationale"
-community: "Community 252"
+community: "forward.py"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/forwardpy
 ---
 
 # Thread-safe per-module allow/block/sanitize counters.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ModuleStatsCollector]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_252
+#graphify/rationale #graphify/EXTRACTED #community/forwardpy

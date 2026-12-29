@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_egress_approval.py"
 type: "rationale"
-community: "Community 140"
+community: "troubleshooting.md"
 location: "L488"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/troubleshootingmd
 ---
 
 # Test GET /manage/egress/pending endpoint logic.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_pending_requests_endpoint()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_140
+#graphify/rationale #graphify/EXTRACTED #community/troubleshootingmd

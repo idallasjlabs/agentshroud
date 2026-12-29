@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_session_manager.py"
 type: "code"
-community: "Community 541"
+community: "DNSBlocklist"
 location: "L148"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_541
+  - community/DNSBlocklist
 ---
 
 # TestTrustLevel
@@ -17,4 +17,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_session_manager.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_541
+#graphify/code #graphify/INFERRED #community/DNSBlocklist

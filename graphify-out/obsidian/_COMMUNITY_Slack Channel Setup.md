@@ -1,27 +1,18 @@
 ---
 type: community
-members: 14
+members: 5
 ---
 
 # Slack Channel Setup
 
-**Members:** 14 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Architecture_12]] - document - docs/setup-slack.md
-- [[Sending Messages to the Bot]] - document - docs/setup-slack.md
-- [[Slack Channel Setup]] - document - docs/setup-slack.md
-- [[Step 10 Verify]] - document - docs/setup-slack.md
-- [[Step 1 Create a Slack App]] - document - docs/setup-slack.md
-- [[Step 2 Enable Socket Mode]] - document - docs/setup-slack.md
-- [[Step 3 Add Bot Token Scopes]] - document - docs/setup-slack.md
-- [[Step 4 Enable Event Subscriptions]] - document - docs/setup-slack.md
-- [[Step 5 Enable App Home Messages Tab]] - document - docs/setup-slack.md
-- [[Step 6 Install the App]] - document - docs/setup-slack.md
-- [[Step 7 Find Your Slack User ID]] - document - docs/setup-slack.md
-- [[Step 9 Rebuild and Start]] - document - docs/setup-slack.md
-- [[Troubleshooting_64]] - document - docs/setup-slack.md
-- [[setup-slack]] - document - docs/setup-slack.md
+- [[.test_empty_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_long_user_id_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[.test_path_traversal_rejected()_1]] - code - gateway/tests/test_session_manager.py
+- [[.test_special_chars_rejected()]] - code - gateway/tests/test_session_manager.py
+- [[TestInputValidation]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,8 +22,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Telegram Channel Setup]]
-- 1 edge to [[_COMMUNITY_Collaborators]]
+- 2 edges to [[_COMMUNITY_DNSBlocklist]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
 
 ## Top bridge nodes
-- [[Slack Channel Setup]] - degree 15, connects to 2 communities
+- [[TestInputValidation]] - degree 7, connects to 2 communities

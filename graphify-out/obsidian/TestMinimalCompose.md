@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_compose.py"
 type: "code"
-community: "Community 150"
+community: "test_telegram_replay.py"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/test_telegram_replaypy
 ---
 
 # TestMinimalCompose
@@ -19,4 +19,4 @@ tags:
 - [[Validate examplesdocker-compose.minimal.yml.]] - `rationale_for` [EXTRACTED]
 - [[test_docker_compose.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/test_telegram_replaypy

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-09-data-lineage.svg"
 type: "concept"
-community: "Community 1080"
+community: "Project Documentation"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1080
+  - community/Project_Documentation
 ---
 
 # Telegram message (raw user text)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[original_content_hash = SHA-256(raw)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1080
+#graphify/concept #graphify/EXTRACTED #community/Project_Documentation

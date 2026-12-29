@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_mcp_proxy_endpoint.py"
 type: "rationale"
-community: "Community 453"
+community: "TestMCPProxyEndpoint"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_453
+  - community/TestMCPProxyEndpoint
 ---
 
 # Tool call with injection pattern in parameters should return 403.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_injection_in_parameters_blocked()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_453
+#graphify/rationale #graphify/EXTRACTED #community/TestMCPProxyEndpoint

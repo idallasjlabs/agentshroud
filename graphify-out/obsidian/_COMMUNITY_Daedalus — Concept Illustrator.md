@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Daedalus — Concept Illustrator
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-agentsagentsdaedalus]] - document - .agents/agents/daedalus.md
-- [[Daedalus — Concept Illustrator]] - document - .agents/agents/daedalus.md
-- [[Input Requirements_8]] - document - .agents/agents/daedalus.md
-- [[Output Format_15]] - document - .agents/agents/daedalus.md
-- [[Persona_8]] - document - .agents/agents/daedalus.md
-- [[Quality Checklist_8]] - document - .agents/agents/daedalus.md
-- [[Role_19]] - document - .agents/agents/daedalus.md
-- [[System Prompt_8]] - document - .agents/agents/daedalus.md
-- [[architecture.puml (PlantUML)]] - document - .agents/agents/daedalus.md
-- [[diagramsREADME]] - document - .agents/agents/daedalus.md
-- [[flow.mmd (Mermaid)]] - document - .agents/agents/daedalus.md
+- [[Dashboard Access_1]] - document - docs/setup/setup-guide.md
+- [[Development (local testing)]] - document - docs/setup/setup-guide.md
+- [[Health Check]] - document - docs/setup/setup-guide.md
+- [[Production (background daemon)]] - document - docs/setup/setup-guide.md
+- [[Production with Restart Policy]] - document - docs/setup/setup-guide.md
+- [[Proxy Mode (Default)]] - document - docs/setup/setup-guide.md
+- [[Sidecar Mode]] - document - docs/setup/setup-guide.md
+- [[Step 1 Clone the Repository]] - document - docs/setup/setup-guide.md
+- [[Step 4 Choose Security Mode]] - document - docs/setup/setup-guide.md
+- [[Step 6 Deploy AgentShroud]] - document - docs/setup/setup-guide.md
+- [[Step 7 Verify Installation]] - document - docs/setup/setup-guide.md
+- [[Step-by-Step Installation]] - document - docs/setup/setup-guide.md
+- [[Test a Message]] - document - docs/setup/setup-guide.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,3 +28,12 @@ members: 11
 TABLE source_file, type FROM #community/Daedalus__Concept_Illustrator
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_test_listen_offset_resumes_partial_upload()]]
+- 1 edge to [[_COMMUNITY_EnhancedApprovalQueue.broadcast (SCRUM-154 bound]]
+- 1 edge to [[_COMMUNITY_Community 1393]]
+- 1 edge to [[_COMMUNITY_Generic AI Agent Integration (HTTP Proxy Mode)]]
+
+## Top bridge nodes
+- [[Step-by-Step Installation]] - degree 8, connects to 4 communities

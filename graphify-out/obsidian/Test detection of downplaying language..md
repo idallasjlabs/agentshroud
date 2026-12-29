@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_approval_hardening.py"
 type: "rationale"
-community: "Community 156"
+community: "Canvas Skill"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Canvas_Skill
 ---
 
 # Test detection of downplaying language.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_deception_detection_downplaying_language()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_156
+#graphify/rationale #graphify/EXTRACTED #community/Canvas_Skill

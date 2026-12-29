@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_config_validation.py"
 type: "code"
-community: "Community 515"
+community: "DraftEntry"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_515
+  - community/DraftEntry
 ---
 
 # TestRecommendedConfig
@@ -23,4 +23,4 @@ tags:
 - [[recommended.env should balance security and usability.]] - `rationale_for` [EXTRACTED]
 - [[test_config_validation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_515
+#graphify/code #graphify/EXTRACTED #community/DraftEntry

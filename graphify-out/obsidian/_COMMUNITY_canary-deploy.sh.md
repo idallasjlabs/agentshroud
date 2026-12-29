@@ -1,20 +1,15 @@
 ---
 type: community
-members: 7
+members: 2
 ---
 
 # canary-deploy.sh
 
-**Members:** 7 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[canary-deploy.sh]] - code - scripts/canary-deploy.sh
-- [[canary-deploy.sh script]] - code - scripts/canary-deploy.sh
-- [[deploy_ref()]] - code - scripts/canary-deploy.sh
-- [[die()_1]] - code - scripts/canary-deploy.sh
-- [[log()_2]] - code - scripts/canary-deploy.sh
-- [[run()_8]] - code - scripts/canary-deploy.sh
-- [[run_in_repo()]] - code - scripts/canary-deploy.sh
+- [[.test_collaborator_empty_text_with_draft_payload_is_normalized_json()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Empty text field must not bypass filtering when draft contains tool payload.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +17,11 @@ members: 7
 TABLE source_file, type FROM #community/canary-deploysh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_collaborator_empty_text_with_draft_payload_is_normalized_json()]] - degree 4, connects to 3 communities

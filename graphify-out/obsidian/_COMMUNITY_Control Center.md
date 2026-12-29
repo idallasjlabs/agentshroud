@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Control Center
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AgentShroud Text Interfaces]] - document - src/interfaces/README.md
-- [[Control Center]] - document - src/interfaces/README.md
-- [[Controls]] - document - src/interfaces/README.md
-- [[Future Interfaces]] - document - src/interfaces/README.md
-- [[Usage_10]] - document - src/interfaces/README.md
-- [[What it Shows]] - document - src/interfaces/README.md
-- [[interfacesREADME]] - document - src/interfaces/README.md
+- [[ABSTRACT]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[BACKGROUND OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[CROSS-REFERENCE TO RELATED APPLICATIONS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — INTERCEPTION MECHANISMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — SECURITY MODULE PIPELINE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[DETAILED DESCRIPTION — SYSTEM ARCHITECTURE]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[FIELD OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[INDUSTRIAL APPLICABILITY]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[NOVEL ASPECTS]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
+- [[SUMMARY OF THE INVENTION]] - document - docs/USPTO_PROVISIONAL_PATENT_APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +26,9 @@ members: 7
 TABLE source_file, type FROM #community/Control_Center
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_render_md_email.py]]
+
+## Top bridge nodes
+- [[ENTERPRISE GOVERNANCE PROXY SYSTEM AND METHOD FOR POLICY-ENFORCED INTERCEPTION, INSPECTION, AND MEDIATION OF AUTONOMOUS AI AGENT COMMUNICATIONS WITH EXTERNAL SYSTEMS]] - degree 11, connects to 1 community

@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Examples
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[App + window management]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Capture screenshots + analyze]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common capture parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common motiontyping parameters]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Common targeting parameters (most interaction commands)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Examples_2]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Features (all CLI capabilities, excluding agentMCP)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Keyboard input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Live capture (motion-aware)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Menus, menubar, dock]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Mouse + gesture input]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Peekaboo]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Quickstart (happy path)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[See - click - type (most reliable flow)]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[Target by window id]] - document - skills/openclaw/peekaboo/SKILL.md
-- [[peekabooSKILL]] - document - skills/openclaw/peekaboo/SKILL.md
+- [[Create Test Script]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[GOOGLE-CALENDAR-QUICK-SETUP]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Google Calendar & Contacts - Quick Setup]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Install Node CalDAV Client]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Option A Simple (App Password + CalDAV) - RECOMMENDED FOR NOW]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Option B Full (OAuth2 + Google APIs) - Better for production]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Run Test]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Step 1 Create Google Cloud Project]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Step 2 Create OAuth Credentials]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Step 3 Get OAuth Token (One-Time)]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[Step 4 Use Google Calendar]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[⚡ Fastest Path Forward]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[✅ Next Steps]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[🎮 Option B Using Google APIs (Better but requires OAuth)]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[🎯 My Recommendation]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[🎯 Two Options]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[📊 Comparison]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
+- [[🚀 Option A Simple Setup (5 minutes)]] - document - docs/setup/GOOGLE-CALENDAR-QUICK-SETUP.md
 
 ## Live Query (requires Dataview plugin)
 

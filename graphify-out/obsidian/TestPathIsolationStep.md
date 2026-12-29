@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_middleware_coverage.py"
 type: "code"
-community: "Community 13"
+community: "FileSandbox"
 location: "L625"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_13
+  - community/FileSandbox
 ---
 
 # TestPathIsolationStep
@@ -21,4 +21,4 @@ tags:
 - [[UserSessionManager]] - `uses` [INFERRED]
 - [[test_middleware_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_13
+#graphify/code #graphify/INFERRED #community/FileSandbox

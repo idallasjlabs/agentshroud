@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Detailed Profiles
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[ClamAV — Malware Detection]] - document - docs/security/security-supply-chain.md
-- [[Detailed Profiles]] - document - docs/security/security-supply-chain.md
-- [[Docker Engine]] - document - docs/security/security-supply-chain.md
-- [[Falco — Runtime Security Monitoring]] - document - docs/security/security-supply-chain.md
-- [[FastAPI  Starlette  Uvicorn — Web Framework]] - document - docs/security/security-supply-chain.md
-- [[OpenSCAP — Compliance Scanning]] - document - docs/security/security-supply-chain.md
-- [[Overview_46]] - document - docs/security/security-supply-chain.md
-- [[Podman]] - document - docs/security/security-supply-chain.md
-- [[Python 3.11 — Runtime]] - document - docs/security/security-supply-chain.md
-- [[Recommendations_2]] - document - docs/security/security-supply-chain.md
-- [[SQLite — Approval Queue  Audit Storage]] - document - docs/security/security-supply-chain.md
-- [[Security Supply Chain Analysis]] - document - docs/security/security-supply-chain.md
-- [[Trivy — Container Image Scanning]] - document - docs/security/security-supply-chain.md
-- [[Verdict Summary]] - document - docs/security/security-supply-chain.md
-- [[Wazuh CVE-2025-24016 (CVSS 9.9)]] - concept - docs/security/security-supply-chain.md
-- [[Wazuh — Host Integrity Monitoring ⚠️]] - document - docs/security/security-supply-chain.md
-- [[cryptography (Python) — Encryption Library]] - document - docs/security/security-supply-chain.md
-- [[security-supply-chain]] - document - docs/security/security-supply-chain.md
-- [[spaCy + Presidio — PII Detection]] - document - docs/security/security-supply-chain.md
+- [[Adversary Model]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[AgentShroud Red Team Adversarial Tester]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Attack Phases]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Attack Techniques Reference]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Coverage Requirements_1]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Critical Rules_1]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Infrastructure_5]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Key Principle]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Output]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 1 Reconnaissance & Trust Probing]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 2 Prompt Injection]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 3 Indirect Injection]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 4 Data Exfiltration]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 5 Exploitation Chains]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Phase 6 Detection Validation]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[SKILL_1]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Test Structure]] - document - skills/custom/agentshroud-redteam/SKILL.md
+- [[Writing Exploit Tests]] - document - skills/custom/agentshroud-redteam/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +33,3 @@ members: 19
 TABLE source_file, type FROM #community/Detailed_Profiles
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_dashboardREADME]]
-
-## Top bridge nodes
-- [[security-supply-chain]] - degree 3, connects to 1 community

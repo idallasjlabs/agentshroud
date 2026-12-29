@@ -1,14 +1,13 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 1964
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Obsidian code-architecture vault (.obsidian-vaultscode-architecture)]] - concept - scripts/gen-code-graph.sh
 - [[gen-code-graph.sh]] - code - scripts/gen-code-graph.sh
 - [[gen-code-graph.sh script]] - code - scripts/gen-code-graph.sh
 

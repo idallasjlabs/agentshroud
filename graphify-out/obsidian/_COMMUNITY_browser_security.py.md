@@ -1,28 +1,20 @@
 ---
 type: community
-members: 15
+members: 7
 ---
 
 # browser_security.py
 
-**Members:** 15 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[BrowserSecurityGuard.analyze_content(content)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.analyze_screenshot(image_data)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.can_enter_credentials(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.check_url_reputation(url)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[BrowserSecurityGuard.register_screenshot_hook(hook)]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Function Details_43]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Key Classes  Functions_46]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Purpose_179]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Related_50]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Responsibilities_50]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Social Engineering Patterns]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[Threat Model_25]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[URL Reputation Signals]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[browser_security.py_2]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
-- [[browser_security.py_1]] - document - docs/vault/02 - Modules/Security Modules/browser_security.py.md
+- [[.test_reanchor_contains_security_notice()]] - code - gateway/tests/test_session_manager.py
+- [[.test_reanchor_prepends_preamble()]] - code - gateway/tests/test_session_manager.py
+- [[.test_reanchor_preserves_original_content()]] - code - gateway/tests/test_session_manager.py
+- [[Original system prompt content is always preserved in the output.]] - rationale - gateway/tests/test_session_manager.py
+- [[Preamble contains a security notice keyword.]] - rationale - gateway/tests/test_session_manager.py
+- [[Re-anchoring prepends a security notice to the system prompt.]] - rationale - gateway/tests/test_session_manager.py
+- [[TestSystemPromptReanchoring]] - code - gateway/tests/test_session_manager.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +22,10 @@ members: 15
 TABLE source_file, type FROM #community/browser_securitypy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_DNSBlocklist]]
+- 1 edge to [[_COMMUNITY_FileSandbox]]
+
+## Top bridge nodes
+- [[TestSystemPromptReanchoring]] - degree 6, connects to 2 communities

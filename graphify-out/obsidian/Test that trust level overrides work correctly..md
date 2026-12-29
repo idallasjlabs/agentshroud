@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 2047"
+community: "EgressApprovalQueue"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2047
+  - community/EgressApprovalQueue
 ---
 
 # Test that trust level overrides work correctly.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_trust_level_overrides()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2047
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

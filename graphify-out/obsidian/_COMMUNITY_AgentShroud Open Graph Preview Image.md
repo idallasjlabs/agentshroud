@@ -1,14 +1,16 @@
 ---
 type: community
-members: 1
+members: 3
 ---
 
 # AgentShroud Open Graph Preview Image
 
-**Members:** 1 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[AgentShroud Open Graph Preview Image]] - image - branding/social/open-graph-1200x630.png
+- [[op-auth-common.sh]] - code - docker/scripts/op-auth-common.sh
+- [[op-auth-common.sh script]] - code - docker/scripts/op-auth-common.sh
+- [[op_authenticate()]] - code - docker/scripts/op-auth-common.sh
 
 ## Live Query (requires Dataview plugin)
 

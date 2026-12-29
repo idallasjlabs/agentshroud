@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # MCP Doctor (MCPM-DOCTOR)
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[MCP Doctor (MCPM-DOCTOR)]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Purpose_78]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Related Skills_42]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[Usage_48]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
-- [[hermesskillsi-mcpm-doctorREADME]] - document - docker/config/hermes/skills/i-mcpm-doctor/README.md
+- [[.test_long_outbound_message_blocked_for_non_owner()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Messages above hard size cap should be blocked to prevent split bypass.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/MCP_Doctor_MCPM-DOCTOR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_long_outbound_message_blocked_for_non_owner()]] - degree 4, connects to 3 communities

@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # 8D Root Cause Analysis SKILL (OpenClaw)
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[8D Root Cause Analysis README (OpenClaw)]] - document - docker/config/openclaw/skills/i-eightd/README.md
-- [[8D Root Cause Analysis SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-eightd/SKILL.md
-- [[Data Validation (DATA-VAL) README (OpenClaw)]] - document - docker/config/openclaw/skills/i-data/README.md
-- [[Data Validation (DATA-VAL) SKILL (OpenClaw)]] - document - docker/config/openclaw/skills/i-data/SKILL.md
+- [[Brand Applications]] - document - branding/guidelines/brand-guidelines.md
+- [[Documentation_2]] - document - branding/guidelines/brand-guidelines.md
+- [[Presentations]] - document - branding/guidelines/brand-guidelines.md
+- [[Print Materials]] - document - branding/guidelines/brand-guidelines.md
+- [[Social Media_1]] - document - branding/guidelines/brand-guidelines.md
+- [[Website]] - document - branding/guidelines/brand-guidelines.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_GIT-GUARD Skill Definition]]
+- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect (SKILL)]]
 
 ## Top bridge nodes
-- [[8D Root Cause Analysis SKILL (OpenClaw)]] - degree 3, connects to 1 community
+- [[Brand Applications]] - degree 6, connects to 1 community

@@ -1,56 +1,80 @@
 ---
 type: community
-members: 43
+members: 67
 ---
 
 # ResourceGuard
 
-**Members:** 43 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[dot-__del__()]] - code - gateway/security/resource_guard.py
-- [[dot-check_cpu_limit()]] - code - gateway/security/resource_guard.py
-- [[dot-check_memory_limit()]] - code - gateway/security/resource_guard.py
-- [[dot-cleanup_temp_files()]] - code - gateway/security/resource_guard.py
-- [[dot-register_temp_file()]] - code - gateway/security/resource_guard.py
-- [[dot-setup_method()_19]] - code - gateway/tests/test_resource_guard.py
-- [[dot-start_request_tracking()]] - code - gateway/security/resource_guard.py
-- [[dot-stop()_6]] - code - gateway/security/resource_guard.py
-- [[dot-test_check_cpu_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[dot-test_check_disk_write_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[dot-test_check_memory_limit_returns_false_on_exception()]] - code - gateway/tests/test_round2_hardening.py
-- [[dot-test_cpu_limit_check()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_disk_write_limit()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_memory_limit_check()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_prompt_guard_large_input()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_resource_guard_init()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_subagent_monitor_loaded()]] - code - gateway/tests/test_security_audit.py
-- [[dot-test_usage_stats()]] - code - gateway/tests/test_security_audit.py
-- [[128k token request at 4 bytestoken KV cache triggers rejection at 4096 MB…]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Best-effort cleanup for test contexts that don't call stop().]] - rationale - gateway/security/resource_guard.py
-- [[Check if agent has exceeded CPU time limit.]] - rationale - gateway/security/resource_guard.py
-- [[Check if agent has exceeded memory limit.]] - rationale - gateway/security/resource_guard.py
-- [[Clean up temporary files for an agent.]] - rationale - gateway/security/resource_guard.py
-- [[Configuration for resource limits.]] - rationale - gateway/security/resource_guard.py
-- [[Large inputs shouldn't crash prompt guard.]] - rationale - gateway/tests/test_security_audit.py
-- [[Monitor and limit resource usage per agentrequest.]] - rationale - gateway/security/resource_guard.py
-- [[Register a temporary file for tracking.]] - rationale - gateway/security/resource_guard.py
-- [[ResourceGuard]] - code - gateway/security/resource_guard.py
-- [[ResourceLimits]] - code - gateway/security/resource_guard.py
-- [[Small context request passes VRAM headroom check.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Start tracking resources for a specific agentrequest.]] - rationale - gateway/security/resource_guard.py
-- [[Stop background monitoring task cleanly.]] - rationale - gateway/security/resource_guard.py
-- [[Test resource limits and DoS prevention.]] - rationale - gateway/tests/test_security_audit.py
-- [[TestResourceGuardFailClosed]] - code - gateway/tests/test_round2_hardening.py
-- [[TestResourceProtection]] - code - gateway/tests/test_security_audit.py
-- [[VRAM check is skipped when max_vram_headroom_mb=0 (disabled).]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[Verify resource check methods return False (deny) on exception.]] - rationale - gateway/tests/test_round2_hardening.py
-- [[check_vram_headroom raises VRAMHeadroomError when estimated VRAM exceeds budget.]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
-- [[t_resource()]] - code - gateway/ingest_api/main.py
-- [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_allows_small_context()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_disabled_when_threshold_zero()]] - code - gateway/tests/test_llm_proxy_local_parity.py
-- [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[._handle_addtogroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groupinfo_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_groups_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_projects_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_rmfromgroup_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._handle_setmode_command()]] - code - gateway/proxy/telegram_proxy.py
+- [[._mirror_to_owner_if_collaborator()]] - code - gateway/proxy/telegram_proxy.py
+- [[._send_owner_admin_notice()]] - code - gateway/proxy/telegram_proxy.py
+- [[.matches_topic()]] - code - gateway/security/group_config.py
+- [[.normalise_topics()]] - code - gateway/security/group_config.py
+- [[.test_addtogroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_already_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_outside_scope_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_collab_unavailable_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_allowed_tools()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_contains_group_and_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_member_sees_project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_groups_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_permission()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_for_unknown_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_no_projects_not_empty()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_not_member()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_rmfromgroup_success()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_setmode_success_user()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_admin()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_shows_projects()]] - code - gateway/tests/test_collaborator_responses.py
+- [[.test_unknown_group()]] - code - gateway/tests/test_collaborator_responses.py
+- [[A project defines a scoped focus area for a team.]] - rationale - gateway/security/group_config.py
+- [[Build the system-prompt injection for project_scoped mode.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's accessible projects for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format a user's group memberships for display.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Format detailed info for a single group.]] - rationale - gateway/proxy/collaborator_responses.py
+- [[Handle addtogroup user_id group_id (owner only).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groupinfo group_id.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle groups — list groups this user belongs to.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle projects — list accessible projects.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle rmfromgroup user_id group_id (owner or group admin).]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Handle setmode group_iduser_id local_onlyproject_scopedfull_access (owne]] - rationale - gateway/proxy/telegram_proxy.py
+- [[ProjectConfig]] - code - gateway/security/group_config.py
+- [[Return True if any focus_topic appears in the text (case-insensitive).]] - rationale - gateway/security/group_config.py
+- [[Send a rate-limited activity mirror to the owner chat for collaborator messages.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[Send deterministic owner admin notice without model invocation.]] - rationale - gateway/proxy/telegram_proxy.py
+- [[TestBuildProjectContextInjection]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestConstantMessages]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestErrorFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupInfo]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatGroupsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestFormatProjectsList]] - code - gateway/tests/test_collaborator_responses.py
+- [[TestMutationFormatters]] - code - gateway/tests/test_collaborator_responses.py
+- [[build_project_context_injection()]] - code - gateway/proxy/collaborator_responses.py
+- [[collaborator_responses.py]] - code - gateway/proxy/collaborator_responses.py
+- [[format_addtogroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_already_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_group_info()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_groups_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_no_permission()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_not_member()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_projects_list()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_rmfromgroup_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_setmode_success()]] - code - gateway/proxy/collaborator_responses.py
+- [[format_unknown_group()]] - code - gateway/proxy/collaborator_responses.py
+- [[project()]] - code - gateway/tests/test_collaborator_responses.py
+- [[teams()]] - code - gateway/tests/test_collaborator_responses.py
+- [[test_collaborator_responses.py]] - code - gateway/tests/test_collaborator_responses.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,27 +84,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_dot-_get_disk_io_stats]]
-- 10 edges to [[_COMMUNITY_test_resource_guard_limits.py]]
-- 9 edges to [[_COMMUNITY_setup_resource_guard]]
-- 8 edges to [[_COMMUNITY_TestResourceGuard]]
-- 6 edges to [[_COMMUNITY_LLMProxy]]
-- 4 edges to [[_COMMUNITY_deep_security_test]]
-- 3 edges to [[_COMMUNITY_lifespan.py]]
-- 2 edges to [[_COMMUNITY_TestResourceGuardAlertBridge]]
-- 2 edges to [[_COMMUNITY_TestAuth]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 2 edges to [[_COMMUNITY_test_round2_hardening.py]]
-- 2 edges to [[_COMMUNITY_SubagentMonitor]]
-- 2 edges to [[_COMMUNITY_PromptGuard]]
-- 1 edge to [[_COMMUNITY_MiddlewareManager]]
-- 1 edge to [[_COMMUNITY_PIIConfig]]
-- 1 edge to [[_COMMUNITY_dot-check_resource]]
-- 1 edge to [[_COMMUNITY_dot-stop_monitoring]]
+- 16 edges to [[_COMMUNITY_scanner_integration.py]]
+- 9 edges to [[_COMMUNITY_TestPathIsolationManager]]
+- 8 edges to [[_COMMUNITY_Enum]]
+- 5 edges to [[_COMMUNITY_Security Module Inventory]]
+- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
+- 1 edge to [[_COMMUNITY_._run_and_read()]]
+- 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
+- 1 edge to [[_COMMUNITY_DifferentialPIIDetector]]
 
 ## Top bridge nodes
-- [[ResourceGuard]] - degree 59, connects to 14 communities
-- [[ResourceLimits]] - degree 29, connects to 8 communities
-- [[TestResourceProtection]] - degree 16, connects to 4 communities
-- [[test_resource_guard_vram_estimate_128k_tokens_triggers_rejection()]] - degree 5, connects to 2 communities
-- [[test_resource_guard_vram_headroom_check_raises_on_insufficient_vram()]] - degree 5, connects to 2 communities
+- [[ProjectConfig]] - degree 15, connects to 3 communities
+- [[._send_owner_admin_notice()]] - degree 12, connects to 3 communities
+- [[TestConstantMessages]] - degree 8, connects to 2 communities
+- [[TestMutationFormatters]] - degree 8, connects to 2 communities
+- [[TestErrorFormatters]] - degree 8, connects to 2 communities

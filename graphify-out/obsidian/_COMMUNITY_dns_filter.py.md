@@ -1,29 +1,18 @@
 ---
 type: community
-members: 16
+members: 5
 ---
 
 # dns_filter.py
 
-**Members:** 16 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Allowlist Behavior]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Audit Log]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Configuration (DNSFilterConfig)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[DNSFilter._detect_tunneling(domain)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[DNSFilter.check(domain, agent_id)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[EntropyCalculator.shannon_entropy(s)]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Environment Variables_12]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Function Details_31]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Key Classes  Functions_34]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Mode Enforce vs Monitor_8]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Purpose_155]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Related_38]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Responsibilities_38]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[Threat Model_18]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[dns_filter.py_2]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
-- [[dns_filter.py_1]] - document - docs/vault/02 - Modules/Security Modules/dns_filter.py.md
+- [[.__init__()_87]] - code - gateway/security/egress_approval.py
+- [[._load_rules()]] - code - gateway/security/egress_approval.py
+- [[.from_dict()_6]] - code - gateway/security/egress_approval.py
+- [[Initialize the approval queue.          Args             rules_file Path to pe]] - rationale - gateway/security/egress_approval.py
+- [[Load rules from persistent storage.]] - rationale - gateway/security/egress_approval.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +22,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 3 edges to [[_COMMUNITY_auto_remediate_cves.py]]
+- 1 edge to [[_COMMUNITY_Community 1662]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_Skill Technical Illustrator (TI)]]
 
 ## Top bridge nodes
-- [[dns_filter.py_1]] - degree 2, connects to 1 community
+- [[._load_rules()]] - degree 6, connects to 3 communities
+- [[.from_dict()_6]] - degree 3, connects to 2 communities
+- [[.__init__()_87]] - degree 3, connects to 1 community

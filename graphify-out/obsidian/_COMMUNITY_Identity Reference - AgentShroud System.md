@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # Identity Reference - AgentShroud System
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Identity Reference - AgentShroud System]] - document - docs/architecture/IDENTITY.md
-- [[Via Control UI]] - document - docs/architecture/IDENTITY.md
-- [[Via Telegram]] - document - docs/architecture/IDENTITY.md
-- [[architectureIDENTITY]] - document - docs/architecture/IDENTITY.md
-- [[🎯 Bot Identity Configuration]] - document - docs/architecture/IDENTITY.md
-- [[👤 You (The Real Person)]] - document - docs/architecture/IDENTITY.md
-- [[💬 Communication Flow]] - document - docs/architecture/IDENTITY.md
-- [[📱 How It Works]] - document - docs/architecture/IDENTITY.md
-- [[🔐 Security]] - document - docs/architecture/IDENTITY.md
-- [[🤖 Your AI Bot]] - document - docs/architecture/IDENTITY.md
+- [[smoke.sh_1]] - code - scripts/testing/smoke.sh
+- [[smoke.sh script_1]] - code - scripts/testing/smoke.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_e2e_watchtower.py"
 type: "code"
-community: "Community 19"
+community: "test_voice_stt_model_ab.py"
 location: "L383"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_19
+  - community/test_voice_stt_model_abpy
 ---
 
 # _BrokenOutputCanary
@@ -28,4 +28,4 @@ tags:
 - [[test_e2e_watchtower.py]] - `contains` [EXTRACTED]
 - [[test_pipeline_fails_closed_on_output_canary_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_19
+#graphify/code #graphify/INFERRED #community/test_voice_stt_model_abpy

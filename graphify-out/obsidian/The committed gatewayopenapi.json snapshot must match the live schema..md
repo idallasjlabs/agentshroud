@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_api_contract.py"
 type: "rationale"
-community: "Community 689"
+community: "falco_monitor.py"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_689
+  - community/falco_monitorpy
 ---
 
 # The committed gateway/openapi.json snapshot must match the live schema.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_openapi_snapshot_matches_live_schema()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_689
+#graphify/rationale #graphify/EXTRACTED #community/falco_monitorpy

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_auto_remediate_cves.py"
 type: "code"
-community: "Community 183"
+community: "export-bot-conversations.py"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/export-bot-conversationspy
 ---
 
 # TestPlanRemediation
@@ -25,4 +25,4 @@ tags:
 - [[The planner decides WHAT bump remediates WHICH advisories.]] - `rationale_for` [EXTRACTED]
 - [[test_auto_remediate_cves.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/export-bot-conversationspy

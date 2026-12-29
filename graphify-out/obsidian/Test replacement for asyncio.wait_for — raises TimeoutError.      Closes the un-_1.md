@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_image_verifier.py"
 type: "rationale"
-community: "Community 596"
+community: "AgentShroud Falco Detection Rules"
 location: "L68"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_596
+  - community/AgentShroud_Falco_Detection_Rules
 ---
 
 # Test replacement for asyncio.wait_for — raises TimeoutError.      Closes the un-
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_timeout_wait_for()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_596
+#graphify/rationale #graphify/EXTRACTED #community/AgentShroud_Falco_Detection_Rules

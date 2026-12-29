@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Manual Usage (Current Method)
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Manual Usage (Current Method)]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Step 1 Create 1Password Share Link]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Step 2 Fetch with Browser-Fetch Skill]] - document - docs/reference/BROWSER_FETCH_SKILL.md
-- [[Step 3 Parse Output]] - document - docs/reference/BROWSER_FETCH_SKILL.md
+- [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Uppercase HTTP schemes should normalize and queue on port 80.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Browser-Fetch Skill for 1Password Share Links]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[Manual Usage (Current Method)]] - degree 4, connects to 1 community
+- [[.test_raw_web_fetch_json_uppercase_http_scheme_queues_port_80_approval()]] - degree 4, connects to 3 communities

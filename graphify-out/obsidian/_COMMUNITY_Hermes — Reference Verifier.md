@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # Hermes — Reference Verifier
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-agentsagentshermes]] - document - .agents/agents/hermes.md
-- [[Hermes — Reference Verifier]] - document - .agents/agents/hermes.md
-- [[Input Requirements_24]] - document - .agents/agents/hermes.md
-- [[Output Format_32]] - document - .agents/agents/hermes.md
-- [[Persona_24]] - document - .agents/agents/hermes.md
-- [[Quality Checklist_24]] - document - .agents/agents/hermes.md
-- [[Role_69]] - document - .agents/agents/hermes.md
-- [[System Prompt_24]] - document - .agents/agents/hermes.md
+- [[Transparent Proxy Architecture]] - concept - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_security_hardening.py"
 type: "code"
-community: "Community 367"
+community: "chatbot/main.py"
 location: "L887"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_367
+  - community/chatbot/mainpy
 ---
 
 # TestTrustManagerHardened
@@ -34,4 +34,4 @@ tags:
 - [[TrustManager_1]] - `uses` [INFERRED]
 - [[test_security_hardening.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_367
+#graphify/code #graphify/INFERRED #community/chatbot/mainpy

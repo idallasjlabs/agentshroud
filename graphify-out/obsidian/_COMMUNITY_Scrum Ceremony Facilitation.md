@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Scrum Ceremony Facilitation
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[SDLC Governance]] - document - .agents/skills/i-sdlc/SKILL.md
-- [[Scrum Ceremony Facilitation]] - document - .agents/skills/i-scrum/SKILL.md
+- [[canary-deploy.sh]] - code - scripts/canary-deploy.sh
+- [[canary-deploy.sh script]] - code - scripts/canary-deploy.sh
+- [[deploy_ref()]] - code - scripts/canary-deploy.sh
+- [[die()]] - code - scripts/canary-deploy.sh
+- [[log()_6]] - code - scripts/canary-deploy.sh
+- [[run()_4]] - code - scripts/canary-deploy.sh
+- [[run_in_repo()]] - code - scripts/canary-deploy.sh
 
 ## Live Query (requires Dataview plugin)
 

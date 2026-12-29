@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_delegation.py"
 type: "code"
-community: "Community 53"
+community: "RateLimiter"
 location: "L88"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_53
+  - community/RateLimiter
 ---
 
 # TestRevoke
@@ -21,4 +21,4 @@ tags:
 - [[DelegationPrivilege]] - `uses` [INFERRED]
 - [[test_delegation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_53
+#graphify/code #graphify/INFERRED #community/RateLimiter

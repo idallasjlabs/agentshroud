@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Skill: Code Review (CR)
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-agentsagentsi-cr]] - document - .agents/agents/i-cr.md
-- [[Feedback Guidelines_1]] - document - .agents/agents/i-cr.md
-- [[Output Format_55]] - document - .agents/agents/i-cr.md
-- [[Production-Specific Review Checks_1]] - document - .agents/agents/i-cr.md
-- [[Review Principles_1]] - document - .agents/agents/i-cr.md
-- [[Role_93]] - document - .agents/agents/i-cr.md
-- [[Skill Code Review (CR)_1]] - document - .agents/agents/i-cr.md
+- [[TABLE IV Test Coverage by Defense Layer]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE V Phase 8.5 E2E Verification Scenarios]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VI Post-Remediation Coverage Summary]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[TABLE VII Security Module Comparison]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-A. Test Coverage]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-B. Enforcement Verification]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-C. Module Coverage Matrix]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII-D. Competitive Analysis]] - document - docs/papers/agentshroud-ieee-paper.md
+- [[VIII. Evaluation]] - document - docs/papers/agentshroud-ieee-paper.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,3 +24,9 @@ members: 7
 TABLE source_file, type FROM #community/Skill_Code_Review_CR
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud v0.7.0 Enforcement Audit Results]]
+
+## Top bridge nodes
+- [[VIII. Evaluation]] - degree 9, connects to 1 community

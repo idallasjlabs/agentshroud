@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Branding Specialist (BS)
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-agentsskillsi-bsREADME]] - document - .agents/skills/i-bs/README.md
-- [[Branding Specialist (BS)]] - document - .agents/skills/i-bs/README.md
-- [[Purpose_52]] - document - .agents/skills/i-bs/README.md
-- [[Related Skills_16]] - document - .agents/skills/i-bs/README.md
-- [[Usage_22]] - document - .agents/skills/i-bs/README.md
+- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Malformed host with leading dot should still queue approval for normalized domai]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/Branding_Specialist_BS
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_raw_web_fetch_json_approval_normalizes_leading_dot_domain()]] - degree 4, connects to 3 communities

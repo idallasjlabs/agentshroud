@@ -1,12 +1,12 @@
 ---
 source_file: "docs/setup/OPENCLAW_SETUP.md"
 type: "document"
-community: "Community 179"
+community: "A2AGovernanceProxy"
 location: "L191"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/A2AGovernanceProxy
 ---
 
 # Through Control UI (Port 18789)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Using OpenClaw]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_179
+#graphify/document #graphify/EXTRACTED #community/A2AGovernanceProxy

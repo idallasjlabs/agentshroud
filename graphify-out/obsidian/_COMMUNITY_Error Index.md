@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Error Index
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Auth Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Container Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Egress Filter Errors_2]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Error Index]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[HTTP Status Codes]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[MCP Proxy Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[PII Pipeline Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Prompt Injection Blocks]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Related Notes_16]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
-- [[Startup Errors]] - document - docs/vault/07 - Errors & Troubleshooting/Error Index.md
+- [[Configuration  Environment Variables_15]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Environment Variables_4]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Function Details_21]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Key Classes  Functions_24]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Purpose_31]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Related_33]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Responsibilities_26]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[Rootless Resolution Table]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.effective_rootless (property)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.from_dict(data)]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[RuntimeConfig.from_env()]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[config.py_3]] - document - docs/vault/02 - Modules/Runtime/config.py.md
+- [[config.py_2]] - document - docs/vault/02 - Modules/Runtime/config.py.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +28,3 @@ members: 10
 TABLE source_file, type FROM #community/Error_Index
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[Error Index]] - degree 10, connects to 1 community

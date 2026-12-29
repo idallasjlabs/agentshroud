@@ -1,18 +1,14 @@
 ---
 type: community
-members: 5
+members: 1
 ---
 
 # Hermes — Podcast Production Orchestrator
 
-**Members:** 5 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Hermes — Podcast Production Orchestrator]] - document - .agents/skills/hermes/README.md
-- [[Purpose_51]] - document - .agents/skills/hermes/README.md
-- [[Related Skills_15]] - document - .agents/skills/hermes/README.md
-- [[Usage_21]] - document - .agents/skills/hermes/README.md
-- [[hermesREADME]] - document - .agents/skills/hermes/README.md
+- [[Option 1 — Clean & Professional Trademark Notice]] - concept - docs/project/legal/COMMUNICATION-TEMPLATES.md
 
 ## Live Query (requires Dataview plugin)
 

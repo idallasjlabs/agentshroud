@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_scoring.py"
 type: "code"
-community: "Community 1718"
+community: "AWS Glue Jobs"
 location: "L380"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1718
+  - community/AWS_Glue_Jobs
 ---
 
 # TestScoreNetworkSegmentation
@@ -17,4 +17,4 @@ tags:
 - [[.test_three_baseline()]] - `method` [EXTRACTED]
 - [[test_scorecard_scoring.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1718
+#graphify/code #graphify/EXTRACTED #community/AWS_Glue_Jobs
