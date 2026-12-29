@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_triage_cve_mitigations.py"
 type: "code"
-community: "Community 62"
+community: "openclaw/skills/i-cr/SKILL.md"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/openclaw/skills/i-cr/SKILLmd
 ---
 
 # _entry()
@@ -28,4 +28,4 @@ tags:
 - [[.test_unknown_class_not_source_fixed_stays_under_review()]] - `calls` [EXTRACTED]
 - [[test_triage_cve_mitigations.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/openclaw/skills/i-cr/SKILLmd

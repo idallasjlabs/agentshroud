@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/agent_isolation.py.md"
 type: "document"
-community: "Community 716"
+community: "System Audit & Documentation"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_716
+  - community/System_Audit__Documentation
 ---
 
 # agent_isolation.py
@@ -18,10 +18,10 @@ tags:
 - [[Integration Notes]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_29]] - `contains` [EXTRACTED]
 - [[Mode Enforce vs Monitor]] - `contains` [EXTRACTED]
-- [[Purpose_147]] - `contains` [EXTRACTED]
-- [[Related_33]] - `contains` [EXTRACTED]
+- [[Purpose_36]] - `contains` [EXTRACTED]
+- [[Related_38]] - `contains` [EXTRACTED]
 - [[Responsibilities_31]] - `contains` [EXTRACTED]
 - [[Threat Model_2]] - `contains` [EXTRACTED]
 - [[agent_isolation.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_716
+#graphify/document #graphify/EXTRACTED #community/System_Audit__Documentation

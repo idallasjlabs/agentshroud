@@ -1,17 +1,18 @@
 ---
-source_file: ".agents/agents/i-bs.md"
+source_file: "docs/planning/v0.8/v0.8.0-release-plan.md"
 type: "document"
-community: "Community 530"
-location: "L300"
+community: "AgentShroud™ — Trademark Prior Use Record"
+location: "L177"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_530
+  - community/AgentShroud__Trademark_Prior_Use_Record
 ---
 
 # Dependencies
 
 ## Connections
-- [[Required ≥ 4.5 for text, ≥ 3.0 for UI elements]] - `contains` [EXTRACTED]
+- [[AgentShroud v0.8.0 — Release Plan]] - `contains` [EXTRACTED]
+- [[🛡️ AgentShroud Release Plan]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_530
+#graphify/document #graphify/EXTRACTED #community/AgentShroud__Trademark_Prior_Use_Record

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/alert_dispatcher.py"
 type: "code"
-community: "Community 278"
+community: "api.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/apipy
 ---
 
 # alert_dispatcher.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AlertDispatcher]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/apipy

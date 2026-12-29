@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # mcp_audit.py
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_19]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Function Details_33]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Hash Chain Structure_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Key Classes  Functions_36]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[MCPAuditTrail.generate_report()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[MCPAuditTrail.log_tool_call(agent_id, server_name, tool_name, parameters, findings_count, threat_level, blocked, block_reason, pii_redacted, call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[MCPAuditTrail.log_tool_result(call_id, agent_id, server_name, tool_name, success, error_message, result_summary, findings_count, threat_level, pii_redacted)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[MCPAuditTrail.start_call(call_id)]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[MCPAuditTrail.verify_chain()]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Purpose_169]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Query Methods]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Related_40]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[Responsibilities_40]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[mcp_audit.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
-- [[mcp_audit.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/mcp_audit.py.md
+- [[PATH]] - code - docker/scripts/colima-health-check.sh
+- [[_bounded()]] - code - docker/scripts/colima-health-check.sh
+- [[_colima_vm_flags()]] - code - docker/scripts/colima-health-check.sh
+- [[_dead_dns_servers()]] - code - docker/scripts/colima-health-check.sh
+- [[_lock_owner()]] - code - docker/scripts/colima-health-check.sh
+- [[_timed_out()]] - code - docker/scripts/colima-health-check.sh
+- [[_upgrade_in_progress()]] - code - docker/scripts/colima-health-check.sh
+- [[_wait_healthy()]] - code - docker/scripts/colima-health-check.sh
+- [[colima()]] - code - docker/scripts/colima-health-check.sh
+- [[colima-health-check.sh]] - code - docker/scripts/colima-health-check.sh
+- [[colima-health-check.sh script]] - code - docker/scripts/colima-health-check.sh
+- [[docker()]] - code - docker/scripts/colima-health-check.sh
+- [[log()]] - code - docker/scripts/colima-health-check.sh
+- [[notify()_1]] - code - docker/scripts/colima-health-check.sh
+- [[read_state()]] - code - docker/scripts/colima-health-check.sh
+- [[resolve_docker_host()]] - code - docker/scripts/colima-health-check.sh
+- [[write_state()]] - code - docker/scripts/colima-health-check.sh
 
 ## Live Query (requires Dataview plugin)
 

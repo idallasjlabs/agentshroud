@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_service_routes.py"
 type: "code"
-community: "Community 544"
+community: "main.rs"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # _post()
@@ -17,4 +17,4 @@ tags:
 - [[test_rpc_params_must_be_object()]] - `calls` [EXTRACTED]
 - [[test_rpc_too_large_and_disabled()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_544
+#graphify/code #graphify/EXTRACTED #community/mainrs

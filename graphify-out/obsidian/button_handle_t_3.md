@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/test/test_wakeword_state/stubs/iot_button.h"
 type: "code"
-community: "Community 1232"
+community: "._get_hmac_key()"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1232
+  - community/_get_hmac_key
 ---
 
 # button_handle_t
@@ -15,4 +15,4 @@ tags:
 - [[iot_button_delete()_1]] - `references` [EXTRACTED]
 - [[iot_button_register_cb()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1232
+#graphify/code #graphify/EXTRACTED #community/_get_hmac_key

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/skill_guard.py"
 type: "code"
-community: "Community 87"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # _c()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

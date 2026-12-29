@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 0"
+community: "MiddlewareManager"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/MiddlewareManager
 ---
 
 # check_monitor_mode_warnings()
@@ -19,7 +19,5 @@ tags:
 - [[config.py]] - `contains` [EXTRACTED]
 - [[get_module_mode()]] - `calls` [EXTRACTED]
 - [[lifespan()_1]] - `calls` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
-- [[test_enforce_defaults.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/MiddlewareManager

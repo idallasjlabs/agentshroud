@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/config.py"
 type: "code"
-community: "Community 585"
+community: "FetchOutcome"
 location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_585
+  - community/FetchOutcome
 ---
 
 # apply_reloadable_config()
@@ -17,6 +17,5 @@ tags:
 - [[config.py]] - `contains` [EXTRACTED]
 - [[reload_config()]] - `calls` [EXTRACTED]
 - [[test_apply_swaps_only_reloadable_fields()]] - `calls` [EXTRACTED]
-- [[test_config_hot_reload.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_585
+#graphify/code #graphify/EXTRACTED #community/FetchOutcome

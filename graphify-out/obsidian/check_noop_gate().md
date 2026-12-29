@@ -1,18 +1,17 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
-location: "L862"
+community: "BaseModel"
+location: "L880"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # check_noop_gate()
 
 ## Connections
-- [[No-op gate false negative baseline captured after pin commits]] - `references` [EXTRACTED]
 - [[Prove the outcome, never the steps (CLAUDE.md 0.0)]] - `rationale_for` [EXTRACTED]
 - [[Sunday apply exit-code contract]] - `implements` [EXTRACTED]
 - [[_capture_pins()]] - `calls` [EXTRACTED]
@@ -22,7 +21,6 @@ tags:
 - [[sunday-upgrade-apply main sequence]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
 - [[sunday-upgrade-apply.sh script]] - `calls` [EXTRACTED]
-- [[upgrade-2026-09-20-dev]] - `references` [EXTRACTED]
 - [[write_handoff()]] - `shares_data_with` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

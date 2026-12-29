@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # test_us_ssn_regex_tightened.py
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[A competitive-intel body with multiple CVEs is not collapsed into redaction…]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE IDs with 5-digit suffix must also be excluded.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[CVE identifiers must NOT be treated as US_SSN.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[Real SSNs (not preceded by uppercase) must still be detected.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[Regression tests for the tightened US_SSN regex. CVE-2024-NNNN identifiers…]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[SSN at the very start of a string (no preceding character) is still flagged.]] - rationale - gateway/tests/test_us_ssn_regex_tightened.py
-- [[asyncio_4]] - code
-- [[test_cve_dense_report_body_preserved()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_pattern_not_flagged_as_ssn()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_cve_with_five_digit_suffix_not_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_real_ssn_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_ssn_at_start_of_string_still_flagged()]] - code - gateway/tests/test_us_ssn_regex_tightened.py
-- [[test_us_ssn_regex_tightened.py]] - code - gateway/tests/test_us_ssn_regex_tightened.py
+- [[.setup_method()_2]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_adblock_format()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_adblock_format_invalid_chars()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_blank_whitespace()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_comment_line()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_domain_only()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_empty_line()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_localhost()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_localhost_skip()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_hosts_format_zero()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_inline_comment_stripped()]] - code - gateway/tests/test_dns_blocklist.py
+- [[.test_invalid_no_dot()]] - code - gateway/tests/test_dns_blocklist.py
+- [[TestParseHostsLine]] - code - gateway/tests/test_dns_blocklist.py
+- [[parse_hosts_line() — hosts format, adblock format, comments, empty, localhost.]] - rationale - gateway/tests/test_dns_blocklist.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +29,11 @@ members: 13
 TABLE source_file, type FROM #community/test_us_ssn_regex_tightenedpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 2 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 1 edge to [[_COMMUNITY_LOW — Informational]]
+
+## Top bridge nodes
+- [[TestParseHostsLine]] - degree 15, connects to 2 communities
+- [[.setup_method()_2]] - degree 2, connects to 1 community

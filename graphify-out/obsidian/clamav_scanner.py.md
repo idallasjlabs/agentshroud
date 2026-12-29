@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/clamav_scanner.py"
 type: "code"
-community: "Community 580"
+community: "Function Details"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_580
+  - community/Function_Details
 ---
 
 # clamav_scanner.py
@@ -14,15 +14,11 @@ tags:
 ## Connections
 - [[clamd_available()]] - `contains` [EXTRACTED]
 - [[generate_summary()]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports_from` [EXTRACTED]
-- [[main.py_2]] - `imports_from` [EXTRACTED]
 - [[parse_clamscan_output()]] - `contains` [EXTRACTED]
 - [[preferred_scan_binary()]] - `contains` [EXTRACTED]
 - [[run_clamscan()]] - `contains` [EXTRACTED]
 - [[save_report()]] - `contains` [EXTRACTED]
 - [[scan_bytes()]] - `contains` [EXTRACTED]
-- [[test_clamav_pipeline.py]] - `imports_from` [EXTRACTED]
-- [[test_security_audit.py]] - `imports_from` [EXTRACTED]
 - [[update_virus_db()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_580
+#graphify/code #graphify/EXTRACTED #community/Function_Details

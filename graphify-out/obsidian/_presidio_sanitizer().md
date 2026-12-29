@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "soc/router.py"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/soc/routerpy
 ---
 
 # _presidio_sanitizer()
@@ -21,4 +21,4 @@ tags:
 - [[test_raised_threshold_with_block_only_blocks_above_threshold()]] - `calls` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

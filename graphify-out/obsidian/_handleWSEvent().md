@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 1025"
+community: "pytest.ini"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1025
+  - community/pytestini
 ---
 
 # _handleWSEvent()
@@ -18,4 +18,4 @@ tags:
 - [[_renderSecurityTable()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1025
+#graphify/code #graphify/EXTRACTED #community/pytestini

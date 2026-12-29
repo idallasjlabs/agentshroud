@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 372"
+community: "_make_cve()"
 location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_372
+  - community/_make_cve
 ---
 
 # _load_persisted_groups()
@@ -17,4 +17,4 @@ tags:
 - [[Read custom groups from disk.]] - `rationale_for` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_372
+#graphify/code #graphify/EXTRACTED #community/_make_cve

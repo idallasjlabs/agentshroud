@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/dashboard_bridge.py"
 type: "code"
-community: "Community 1142"
+community: "TestOutputTrustScoring"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1142
+  - community/TestOutputTrustScoring
 ---
 
 # dashboard_bridge.py
@@ -15,7 +15,7 @@ tags:
 - [[_handle()]] - `contains` [EXTRACTED]
 - [[_pipe()]] - `contains` [EXTRACTED]
 - [[_read_request_headers()]] - `contains` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[rewrite_request_headers()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1142
+#graphify/code #graphify/EXTRACTED #community/TestOutputTrustScoring

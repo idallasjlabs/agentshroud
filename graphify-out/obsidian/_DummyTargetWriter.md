@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_http_proxy.py"
 type: "code"
-community: "Community 68"
+community: "EgressFilter"
 location: "L110"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_68
+  - community/EgressFilter
 ---
 
 # _DummyTargetWriter
 
 ## Connections
-- [[.close()_16]] - `method` [EXTRACTED]
+- [[.close()_13]] - `method` [EXTRACTED]
 - [[.drain()_1]] - `method` [EXTRACTED]
 - [[.write()_1]] - `method` [EXTRACTED]
 - [[EgressAction]] - `uses` [INFERRED]
@@ -21,4 +21,4 @@ tags:
 - [[WebProxyConfig]] - `uses` [INFERRED]
 - [[test_http_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_68
+#graphify/code #graphify/INFERRED #community/EgressFilter

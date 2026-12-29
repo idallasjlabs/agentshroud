@@ -1,22 +1,17 @@
 ---
 source_file: "gateway/soc/auth.py"
 type: "code"
-community: "Community 1"
+community: "AgentShroud -- USPTO Trademark Application"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/AgentShroud_--_USPTO_Trademark_Application
 ---
 
 # auth.py
 
 ## Connections
-- [[Action_1]] - `imports` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[RBACManager_1]] - `imports` [EXTRACTED]
-- [[Resource_1]] - `imports` [EXTRACTED]
-- [[Role_1]] - `imports` [EXTRACTED]
 - [[SCLCaller]] - `contains` [EXTRACTED]
 - [[_get_config_token()]] - `contains` [EXTRACTED]
 - [[_get_rbac_manager()]] - `contains` [EXTRACTED]
@@ -32,4 +27,4 @@ tags:
 - [[router.py_1]] - `imports_from` [EXTRACTED]
 - [[websocket.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_--_USPTO_Trademark_Application

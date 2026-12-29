@@ -1,47 +1,53 @@
 ---
 type: community
-members: 34
+members: 40
 ---
 
 # test_config_hot_reload.py
 
-**Members:** 34 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[A missing file (mtime -1.0) must not trigger a reload (no reject storm).]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[A structurally-valid YAML that violates the pydantic schema is rejected.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[Background mtime-poll watcher reload the config when the file changes. Polls…]] - rationale - gateway/ingest_api/config.py
-- [[Copy only the reloadable-field subset from ``new`` onto ``current`` in place.…]] - rationale - gateway/ingest_api/config.py
-- [[Every GatewayConfig field is classified exactly once, disjointly.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[File mtime changes but no reloadable field differs — reload still succeeds.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[Path_36]] - code
-- [[Re-parse and validate ``config_path``; atomically swap in reloadable fields.…]] - rationale - gateway/ingest_api/config.py
-- [[Tests for SCRUM-89 config hot-reload (config.py). Covers the validated, fail-…]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_default_mtime returns the file mtime, and -1.0 when the file is absent.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[_drive()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_drive()_1]] - code - gateway/tests/test_config_hot_reload.py
-- [[_drive()_2]] - code - gateway/tests/test_config_hot_reload.py
-- [[_fake_mtime()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_load()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_on_reload()]] - code - gateway/tests/test_config_hot_reload.py
-- [[_write()_1]] - code - gateway/tests/test_config_hot_reload.py
-- [[apply_reloadable_config()]] - code - gateway/ingest_api/config.py
-- [[config_watcher()]] - code - gateway/ingest_api/config.py
-- [[reload_config()]] - code - gateway/ingest_api/config.py
-- [[resolve_config_path honors the explicit arg and AGENTSHROUD_CONFIG env.]] - rationale - gateway/tests/test_config_hot_reload.py
-- [[test_apply_swaps_only_reloadable_fields()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_config_hot_reload.py]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_default_mtime_reads_real_file_and_handles_missing()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_field_partition_is_disjoint_and_covers_model()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_applies_valid_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_missing_file_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_no_reloadable_field_changed()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_invalid_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_reload_rejects_schema_violation_and_keeps_last_good()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_resolve_config_path_explicit_and_env()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_ignores_missing_file()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_reloads_on_mtime_change()]] - code - gateway/tests/test_config_hot_reload.py
-- [[test_watcher_stops_on_event()]] - code - gateway/tests/test_config_hot_reload.py
+- [[.test_all_clean()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_empty_summaries()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_error_status_gets_50()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_format_report_string()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_generate_report()_1]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_a()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_b()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_c()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_d()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_grade_f()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_history_persistence()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_mixed_severities()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_one_critical()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_partial_tools()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_perfect_score()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_score_floor()]] - code - gateway/tests/test_security_toolchain.py
+- [[.test_trend_empty_db()]] - code - gateway/tests/test_security_toolchain.py
+- [[Any_49]] - code - gateway/security/health_report.py
+- [[Calculate score for a single tool (0-100).      Args         summary Tool summ]] - rationale - gateway/security/health_report.py
+- [[Calculate weighted overall security score.      Args         summaries Dict ma]] - rationale - gateway/security/health_report.py
+- [[Connection_1]] - code - gateway/security/health_report.py
+- [[Convert score to letter grade.      Args         score Numeric score (0-100).]] - rationale - gateway/security/health_report.py
+- [[Format a health report as a human-readable string.      Args         report Fu]] - rationale - gateway/security/health_report.py
+- [[Generate a full health report.      Args         summaries Dict mapping tool n]] - rationale - gateway/security/health_report.py
+- [[Get score trend for the last N days.      Args         days Number of days to]] - rationale - gateway/security/health_report.py
+- [[Initialize the SQLite database for history tracking.      Args         db_path]] - rationale - gateway/security/health_report.py
+- [[Path_16]] - code - gateway/security/health_report.py
+- [[Save a health report to history.      Args         score Overall score.]] - rationale - gateway/security/health_report.py
+- [[TestHealthOverallScore]] - code - gateway/tests/test_security_toolchain.py
+- [[TestHealthReport]] - code - gateway/tests/test_security_toolchain.py
+- [[TestHealthScoring]] - code - gateway/tests/test_security_toolchain.py
+- [[calculate_overall_score()]] - code - gateway/security/health_report.py
+- [[calculate_tool_score()]] - code - gateway/security/health_report.py
+- [[format_report()]] - code - gateway/security/health_report.py
+- [[generate_report()]] - code - gateway/security/health_report.py
+- [[get_trend()]] - code - gateway/security/health_report.py
+- [[health_report.py]] - code - gateway/security/health_report.py
+- [[init_db()]] - code - gateway/security/health_report.py
+- [[save_to_history()]] - code - gateway/security/health_report.py
+- [[score_to_grade()]] - code - gateway/security/health_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,12 +57,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_lifespan]]
+- 3 edges to [[_COMMUNITY_api.py]]
+- 3 edges to [[_COMMUNITY_DNSFilterConfig]]
 
 ## Top bridge nodes
-- [[config_watcher()]] - degree 14, connects to 2 communities
-- [[test_config_hot_reload.py]] - degree 23, connects to 1 community
-- [[reload_config()]] - degree 13, connects to 1 community
-- [[_load()]] - degree 13, connects to 1 community
-- [[apply_reloadable_config()]] - degree 6, connects to 1 community
+- [[TestHealthScoring]] - degree 12, connects to 2 communities
+- [[TestHealthReport]] - degree 6, connects to 2 communities
+- [[TestHealthOverallScore]] - degree 5, connects to 2 communities

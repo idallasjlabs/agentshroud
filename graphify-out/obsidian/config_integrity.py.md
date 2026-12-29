@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/config_integrity.py"
 type: "code"
-community: "Community 187"
+community: "AgentShroud Access Control Matrix"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/AgentShroud_Access_Control_Matrix
 ---
 
 # config_integrity.py
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ConfigIntegrityMonitor]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Access_Control_Matrix

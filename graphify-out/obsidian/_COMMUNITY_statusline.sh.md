@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # statusline.sh
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Claude Code Statusline Documentation]] - document - .claude/statusline.sh
-- [[statusline.sh]] - code - .claude/statusline.sh
-- [[statusline.sh script]] - code - .claude/statusline.sh
+- [[.test_memory_provider_guidance_phrase_is_rewritten_generic()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Memory guidance mentioning agents.defaults.memorySearch.provider should normaliz]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,11 @@ members: 3
 TABLE source_file, type FROM #community/statuslinesh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_memory_provider_guidance_phrase_is_rewritten_generic()]] - degree 4, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 1233"
+community: "Phase 2: Development Tools"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1233
+  - community/Phase_2_Development_Tools
 ---
 
 # _retry()
@@ -23,4 +23,4 @@ tags:
 - [[discover()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1233
+#graphify/code #graphify/EXTRACTED #community/Phase_2_Development_Tools

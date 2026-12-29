@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/wakeword.c"
 type: "code"
-community: "Community 173"
+community: "test_jira_dev_ticket.py"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/test_jira_dev_ticketpy
 ---
 
 # _ptt_end()
@@ -16,4 +16,4 @@ tags:
 - [[wakeword.c]] - `contains` [EXTRACTED]
 - [[wakeword_ptt_release()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/test_jira_dev_ticketpy

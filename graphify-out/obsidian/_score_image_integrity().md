@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L926"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # _score_image_integrity()
@@ -21,6 +21,5 @@ tags:
 - [[_is_fresh()]] - `calls` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

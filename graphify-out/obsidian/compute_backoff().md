@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/slack_socket_client.py"
 type: "code"
-community: "Community 133"
+community: "ToolACLEnforcer"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/ToolACLEnforcer
 ---
 
 # compute_backoff()
@@ -19,6 +19,5 @@ tags:
 - [[.test_jitter_stays_within_half_to_full_ceiling()]] - `calls` [EXTRACTED]
 - [[Capped exponential backoff with jitter for reconnect attempts.      Returns a wa]] - `rationale_for` [EXTRACTED]
 - [[slack_socket_client.py]] - `contains` [EXTRACTED]
-- [[test_slack_socket_client.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/ToolACLEnforcer

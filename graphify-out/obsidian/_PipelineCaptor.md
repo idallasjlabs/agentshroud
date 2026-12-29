@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_forward_routing.py"
 type: "code"
-community: "Community 96"
+community: "test_anthropic_openai_translator.py"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/test_anthropic_openai_translatorpy
 ---
 
 # _PipelineCaptor
 
 ## Connections
-- [[.__init__()_180]] - `method` [EXTRACTED]
+- [[.__init__()_177]] - `method` [EXTRACTED]
 - [[._run_forward()]] - `references` [EXTRACTED]
 - [[.process_inbound()_2]] - `method` [EXTRACTED]
 - [[.process_outbound()_2]] - `method` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[_make_mock_app_state()]] - `references` [EXTRACTED]
 - [[test_forward_routing.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/test_anthropic_openai_translatorpy

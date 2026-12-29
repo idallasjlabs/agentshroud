@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "Community 7"
+community: "MCPServerConfig"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/MCPServerConfig
 ---
 
 # _consume_field
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[rewrite_registry_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/MCPServerConfig

@@ -1,31 +1,33 @@
 ---
 type: community
-members: 18
+members: 20
 ---
 
 # encrypted_store.py
 
-**Members:** 18 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Blob Wire Format]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Configuration_26]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.__init__(master_secret, secret_path, iterations, key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.decrypt(blob)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.encrypt(data)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[EncryptedStore.rotate(blobs, new_secret, new_key_id)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Environment Variables_7]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Function Details_13]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Key Classes  Functions_14]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Key Rotation Workflow]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Mode Enforce vs Monitor_3]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Purpose_134]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Related_18]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Responsibilities_18]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[Threat Model_7]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[_secure_zero(buffer)]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[encrypted_store.py_2]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
-- [[encrypted_store.py_1]] - document - docs/vault/02 - Modules/Security Modules/encrypted_store.py.md
+- [[ASGI application auth-gated transparent reverse proxy for Canvas.      Handles]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Any_22]] - code - gateway/proxy/canvas_proxy.py
+- [[Build headers to forward upstream, stripping hop-by-hop, Authorization     and e]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Content codings this process's httpx can decode. br and zstd appear     only]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Proxy a WebSocket connection after validating auth.      Auth is extracted from]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Proxy an HTTP request after validating Basic Auth.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Return gateway password from secret file or env var.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[True when httpx decoded every listed coding, so the body we hold is plain.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Validate HTTP Basic Auth credentials against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[Validate token query parameter against the gateway password.]] - rationale - gateway/proxy/canvas_proxy.py
+- [[_build_proxy_headers()]] - code - gateway/proxy/canvas_proxy.py
+- [[_check_basic_auth()]] - code - gateway/proxy/canvas_proxy.py
+- [[_check_token_auth()]] - code - gateway/proxy/canvas_proxy.py
+- [[_handle_http()]] - code - gateway/proxy/canvas_proxy.py
+- [[_handle_websocket()]] - code - gateway/proxy/canvas_proxy.py
+- [[_httpx_decodable_encodings()]] - code - gateway/proxy/canvas_proxy.py
+- [[_read_gateway_password()]] - code - gateway/proxy/canvas_proxy.py
+- [[body_was_decoded()]] - code - gateway/proxy/canvas_proxy.py
+- [[canvas_proxy.py]] - code - gateway/proxy/canvas_proxy.py
+- [[canvas_proxy_app()]] - code - gateway/proxy/canvas_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +37,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 2 edges to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[encrypted_store.py_1]] - degree 2, connects to 1 community
+- [[canvas_proxy.py]] - degree 10, connects to 1 community
+- [[body_was_decoded()]] - degree 4, connects to 1 community

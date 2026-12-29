@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "AgentShroud User Guide"
 location: "L1020"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/AgentShroud_User_Guide
 ---
 
 # _score_container_hardening()
@@ -19,6 +19,5 @@ tags:
 - [[Score domain 4 Container Hardening (0-5).      Baseline of 3 because docker-com]] - `rationale_for` [EXTRACTED]
 - [[compute_scorecard()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_User_Guide

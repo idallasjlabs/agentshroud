@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soak_status.py"
 type: "code"
-community: "Community 517"
+community: "TestGroupRoleResolver"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_517
+  - community/TestGroupRoleResolver
 ---
 
 # _job()
@@ -23,4 +23,4 @@ tags:
 - [[.test_runs_before_boot_are_ignored()]] - `calls` [EXTRACTED]
 - [[test_soak_status.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_517
+#graphify/code #graphify/EXTRACTED #community/TestGroupRoleResolver

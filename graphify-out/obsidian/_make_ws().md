@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_soc_realtime_coverage.py"
 type: "code"
-community: "Community 392"
+community: "TrustManager"
 location: "L782"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_392
+  - community/TrustManager
 ---
 
 # _make_ws()
@@ -21,4 +21,4 @@ tags:
 - [[AsyncMock]] - `calls` [INFERRED]
 - [[test_soc_realtime_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_392
+#graphify/code #graphify/EXTRACTED #community/TrustManager

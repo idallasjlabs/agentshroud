@@ -1,25 +1,15 @@
 ---
 type: community
-members: 12
+members: 2
 ---
 
 # web_config.py
 
-**Members:** 12 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Configuration  Environment Variables_5]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Function Details_6]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Key Classes  Functions_7]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Purpose_9]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Related_8]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[Responsibilities_7]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig Fields]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.get_domain_settings(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.is_domain_allowed(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[WebProxyConfig.is_domain_denied(domain)]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[web_config.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
-- [[web_config.py]] - document - docs/vault/02 - Modules/Proxy Layer/web_config.py.md
+- [[patch-telegram-sdk.sh]] - code - docker/scripts/patch-telegram-sdk.sh
+- [[patch-telegram-sdk.sh script]] - code - docker/scripts/patch-telegram-sdk.sh
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,46 +1,40 @@
 ---
 type: community
-members: 33
+members: 27
 ---
 
 # xurl — Agent Skill Reference
 
-**Members:** 33 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Check your activity]] - document - skills/openclaw/xurl/SKILL.md
-- [[Command Details]] - document - skills/openclaw/xurl/SKILL.md
-- [[Common Workflows_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Direct Messages]] - document - skills/openclaw/xurl/SKILL.md
-- [[Engagement]] - document - skills/openclaw/xurl/SKILL.md
-- [[Error Handling_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Global Flags]] - document - skills/openclaw/xurl/SKILL.md
-- [[Go]] - document - skills/openclaw/xurl/SKILL.md
-- [[Homebrew (macOS)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Installation_2]] - document - skills/openclaw/xurl/SKILL.md
-- [[Media Upload]] - document - skills/openclaw/xurl/SKILL.md
-- [[Notes_8]] - document - skills/openclaw/xurl/SKILL.md
-- [[Other auth methods]] - document - skills/openclaw/xurl/SKILL.md
-- [[Output Format_62]] - document - skills/openclaw/xurl/SKILL.md
-- [[Post with an image]] - document - skills/openclaw/xurl/SKILL.md
-- [[Posting]] - document - skills/openclaw/xurl/SKILL.md
-- [[Prerequisites_8]] - document - skills/openclaw/xurl/SKILL.md
-- [[Quick Reference_12]] - document - skills/openclaw/xurl/SKILL.md
-- [[Raw API Access]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reading]] - document - skills/openclaw/xurl/SKILL.md
-- [[Register an app (recommended)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Reply to a conversation]] - document - skills/openclaw/xurl/SKILL.md
-- [[Search and engage]] - document - skills/openclaw/xurl/SKILL.md
-- [[Secret Safety (Mandatory)]] - document - skills/openclaw/xurl/SKILL.md
-- [[Set up multiple apps]] - document - skills/openclaw/xurl/SKILL.md
-- [[Shell script]] - document - skills/openclaw/xurl/SKILL.md
-- [[Social Graph]] - document - skills/openclaw/xurl/SKILL.md
-- [[Streaming]] - document - skills/openclaw/xurl/SKILL.md
-- [[Timelines & Mentions]] - document - skills/openclaw/xurl/SKILL.md
-- [[User Info]] - document - skills/openclaw/xurl/SKILL.md
-- [[npm]] - document - skills/openclaw/xurl/SKILL.md
-- [[xurl — Agent Skill Reference]] - document - skills/openclaw/xurl/SKILL.md
-- [[xurlSKILL]] - document - skills/openclaw/xurl/SKILL.md
+- [[.__init__()_95]] - code - gateway/security/git_guard.py
+- [[._analyze_file_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_content()]] - code - gateway/security/git_guard.py
+- [[._analyze_script_file()]] - code - gateway/security/git_guard.py
+- [[._quarantine_suspicious_files()]] - code - gateway/security/git_guard.py
+- [[._scan_git_hooks()]] - code - gateway/security/git_guard.py
+- [[._scan_package_json()]] - code - gateway/security/git_guard.py
+- [[._scan_pyproject_toml()]] - code - gateway/security/git_guard.py
+- [[._scan_setup_py()]] - code - gateway/security/git_guard.py
+- [[.scan_content()]] - code - gateway/security/git_guard.py
+- [[.scan_git_repository()]] - code - gateway/security/git_guard.py
+- [[A security finding in git hooks or install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Analyze a script file for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze file content for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Analyze script content string for malicious patterns.]] - rationale - gateway/security/git_guard.py
+- [[Args             mode 'monitor' (log findings) or 'enforce' (quarantine suspic]] - rationale - gateway/security/git_guard.py
+- [[Convenience function to scan a repository.]] - rationale - gateway/security/git_guard.py
+- [[Move suspicious files to quarantine directory.]] - rationale - gateway/security/git_guard.py
+- [[Path_15]] - code - gateway/security/git_guard.py
+- [[Scan a git repository for malicious hooks and scripts.          Args]] - rationale - gateway/security/git_guard.py
+- [[Scan arbitrary text content for malicious gitsupply-chain patterns.          Th]] - rationale - gateway/security/git_guard.py
+- [[Scan git hooks directory for malicious content.]] - rationale - gateway/security/git_guard.py
+- [[Scan package.json for suspicious install scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan pyproject.toml for suspicious build scripts.]] - rationale - gateway/security/git_guard.py
+- [[Scan setup.py for suspicious installation scripts.]] - rationale - gateway/security/git_guard.py
+- [[SecurityFinding]] - code - gateway/security/git_guard.py
+- [[scan_repository()]] - code - gateway/security/git_guard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,3 +42,14 @@ members: 33
 TABLE source_file, type FROM #community/xurl__Agent_Skill_Reference
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 12 edges to [[_COMMUNITY_api.py]]
+- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+
+## Top bridge nodes
+- [[scan_repository()]] - degree 4, connects to 2 communities
+- [[SecurityFinding]] - degree 12, connects to 1 community
+- [[.scan_git_repository()]] - degree 10, connects to 1 community
+- [[._scan_package_json()]] - degree 7, connects to 1 community
+- [[._analyze_script_file()]] - degree 7, connects to 1 community

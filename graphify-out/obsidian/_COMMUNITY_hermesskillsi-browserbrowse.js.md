@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # hermes/skills/i-browser/browse.js
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[appendLog()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[browserFetch()_1]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[fs_2]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[hermesskillsi-browserbrowse.js]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[path_23]] - code - docker/config/hermes/skills/i-browser/browse.js
-- [[{ chromium }_1]] - code - docker/config/hermes/skills/i-browser/browse.js
+- [[patch_slack_session_recreate.py]] - code - docker/bots/hermes/patch_slack_session_recreate.py
 
 ## Live Query (requires Dataview plugin)
 

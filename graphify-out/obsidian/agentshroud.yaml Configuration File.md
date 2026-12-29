@@ -1,16 +1,13 @@
 ---
 source_file: "docs/operations/raspberry-pi.md"
 type: "concept"
-community: "Community 925"
+community: "post-deploy-check.sh"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_925
+  - community/post-deploy-checksh
 ---
 
 # agentshroud.yaml Configuration File
 
-## Connections
-- [[raspberry-pi]] - `references` [EXTRACTED]
-
-#graphify/concept #graphify/EXTRACTED #community/Community_925
+#graphify/concept #graphify/EXTRACTED #community/post-deploy-checksh

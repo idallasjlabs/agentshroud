@@ -1,16 +1,13 @@
 ---
 source_file: "browser-extension/package.json"
 type: "code"
-community: "Community 783"
+community: "run-standalone.sh"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_783
+  - graphify/EXTRACTED
+  - community/run-standalonesh
 ---
 
 # browser-extension package.json (Jest test harness)
 
-## Connections
-- [[README_39]] - `conceptually_related_to` [INFERRED]
-
-#graphify/code #graphify/INFERRED #community/Community_783
+#graphify/code #graphify/EXTRACTED #community/run-standalonesh

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 790"
+community: "Steps"
 location: "L1967"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_790
+  - community/Steps
 ---
 
 # _loadConfig()
@@ -16,4 +16,4 @@ tags:
 - [[_get()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_790
+#graphify/code #graphify/EXTRACTED #community/Steps

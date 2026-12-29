@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 915"
+community: "TrustManager"
 location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/TrustManager
 ---
 
 # add()
@@ -15,4 +15,4 @@ tags:
 - [[main.py_1]] - `contains` [EXTRACTED]
 - [[run_cis_benchmark()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_915
+#graphify/code #graphify/EXTRACTED #community/TrustManager

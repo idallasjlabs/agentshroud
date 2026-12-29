@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/canary_tripwire.py"
 type: "code"
-community: "Community 306"
+community: "MCPInspector"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/MCPInspector
 ---
 
 # canary_tripwire.py
@@ -17,4 +17,4 @@ tags:
 - [[CanaryTripwire]] - `contains` [EXTRACTED]
 - [[TripwireResponse]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/MCPInspector

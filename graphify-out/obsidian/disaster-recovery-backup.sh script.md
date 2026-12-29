@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/disaster-recovery-backup.sh"
 type: "code"
-community: "Community 2060"
+community: "Bear Notes"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2060
+  - community/Bear_Notes
 ---
 
 # disaster-recovery-backup.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[disaster-recovery-backup.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2060
+#graphify/code #graphify/EXTRACTED #community/Bear_Notes

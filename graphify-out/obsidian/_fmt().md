@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/daily-checkin.sh"
 type: "code"
-community: "Community 1741"
+community: "AgentShroud LinkedIn Banner"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1741
+  - community/AgentShroud_LinkedIn_Banner
 ---
 
 # _fmt()
@@ -15,4 +15,4 @@ tags:
 - [[daily-checkin.sh]] - `defines` [EXTRACTED]
 - [[daily-checkin.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1741
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_LinkedIn_Banner

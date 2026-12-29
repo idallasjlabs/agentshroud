@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-telegram-history.py"
 type: "code"
-community: "Community 2050"
+community: "check_upstream_cves()"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2050
+  - community/check_upstream_cves
 ---
 
 # datetime
@@ -16,4 +16,4 @@ tags:
 - [[export()]] - `references` [EXTRACTED]
 - [[export-telegram-history.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2050
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

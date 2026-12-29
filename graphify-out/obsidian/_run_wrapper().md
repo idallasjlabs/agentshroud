@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_multi_host_test.py"
 type: "code"
-community: "Community 877"
+community: "Implement gateway-level outbound information fil"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_877
+  - community/Implement_gateway-level_outbound_information_fil
 ---
 
 # _run_wrapper()
@@ -19,4 +19,4 @@ tags:
 - [[Path_40]] - `references` [EXTRACTED]
 - [[test_multi_host_test.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_877
+#graphify/code #graphify/EXTRACTED #community/Implement_gateway-level_outbound_information_fil

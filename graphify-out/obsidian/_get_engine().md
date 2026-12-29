@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/web/api.py"
 type: "code"
-community: "Community 22"
+community: "ServiceManager"
 location: "L1238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/ServiceManager
 ---
 
 # _get_engine()
@@ -28,4 +28,4 @@ tags:
 - [[upgrade_bot()_1]] - `calls` [EXTRACTED]
 - [[ws_logs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/ServiceManager

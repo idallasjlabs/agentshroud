@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_http_proxy_coverage.py"
 type: "code"
-community: "Community 930"
+community: "_fake_kokoro_pipeline()"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_930
+  - community/_fake_kokoro_pipeline
 ---
 
 # _DummyTargetWriter
 
 ## Connections
-- [[.__init__()_187]] - `method` [EXTRACTED]
-- [[.close()_19]] - `method` [EXTRACTED]
+- [[.__init__()_184]] - `method` [EXTRACTED]
+- [[.close()_16]] - `method` [EXTRACTED]
 - [[.drain()_3]] - `method` [EXTRACTED]
 - [[.write()_3]] - `method` [EXTRACTED]
 - [[HTTPConnectProxy]] - `uses` [INFERRED]
@@ -22,4 +22,4 @@ tags:
 - [[_CloseRaisesTargetWriter]] - `inherits` [EXTRACTED]
 - [[test_http_proxy_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_930
+#graphify/code #graphify/EXTRACTED #community/_fake_kokoro_pipeline

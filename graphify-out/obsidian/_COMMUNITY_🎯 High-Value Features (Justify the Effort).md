@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # 🎯 High-Value Features (Justify the Effort)
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[1. Approval Queue (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[2. PII Sanitization (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[3. Audit Ledger (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[4. Persona System (Gateway)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[5. Docker Isolation]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[6. Separate Bot Accounts (iCloud, Gmail)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[7. Ultra-Conservative Credential Policy]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[8. Seccomp Profiles (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[9. Read-Only Filesystem (Currently Disabled)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[Where's The REAL Value]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[⚖️ Medium-Value Features (Nice to Have)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[❓ Low-Value Features (Questionable ROI)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
-- [[🎯 High-Value Features (Justify the Effort)]] - document - docs/security/SECURITY_VALUE_PROPOSITION.md
+- [[.test_all_servers_answer()]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_all_servers_answer()_1]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_container_without_dns_override_passes()]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_dead_server_fails_the_deploy_and_is_named()]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_dead_server_is_a_failure_that_names_it()]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_never_restarts_anything()]] - code - gateway/tests/test_container_dns_check.py
+- [[.test_probe_matches_the_health_check()]] - code - gateway/tests/test_container_dns_check.py
+- [[Path_31]] - code - gateway/tests/test_container_dns_check.py
+- [[TestHealthCheckDnsServers]] - code - gateway/tests/test_container_dns_check.py
+- [[TestPostDeployDnsServers]] - code - gateway/tests/test_container_dns_check.py
+- [[_block()]] - code - gateway/tests/test_container_dns_check.py
+- [[_run()_2]] - code - gateway/tests/test_container_dns_check.py
+- [[_run_hc()]] - code - gateway/tests/test_container_dns_check.py
+- [[_run_pd()]] - code - gateway/tests/test_container_dns_check.py
+- [[test_container_dns_check.py]] - code - gateway/tests/test_container_dns_check.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,3 @@ members: 13
 TABLE source_file, type FROM #community/_High-Value_Features_Justify_the_Effort
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Security Value Proposition]]
-
-## Top bridge nodes
-- [[Where's The REAL Value]] - degree 4, connects to 1 community

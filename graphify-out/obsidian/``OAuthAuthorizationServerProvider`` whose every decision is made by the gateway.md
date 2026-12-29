@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/edge_app.py"
 type: "rationale"
-community: "Community 544"
+community: "main.rs"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_544
+  - community/mainrs
 ---
 
 # ``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GatewayBackedProvider]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_544
+#graphify/rationale #graphify/EXTRACTED #community/mainrs

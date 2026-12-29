@@ -1,12 +1,12 @@
 ---
 source_file: "docs/runbooks/troubleshooting.md"
 type: "document"
-community: "Community 241"
+community: "ContextSegment"
 location: "L399"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/ContextSegment
 ---
 
 # `[agent/embedded] embedded run agent end: isError=true error=Ollama API stream ended without a final response`
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Known Log Messages]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_241
+#graphify/document #graphify/EXTRACTED #community/ContextSegment

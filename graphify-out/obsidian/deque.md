@@ -1,24 +1,24 @@
 ---
 source_file: "gateway/security/killswitch_monitor.py"
 type: "code"
-community: "Community 423"
+community: "test_security_integration.py"
 location: "L497"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_423
+  - community/test_security_integrationpy
 ---
 
 # deque
 
 ## Connections
-- [[.__init__()_43]] - `calls` [INFERRED]
-- [[.__init__()_50]] - `calls` [INFERRED]
-- [[.__init__()_69]] - `calls` [INFERRED]
-- [[.__init__()_84]] - `calls` [INFERRED]
-- [[.__init__()_108]] - `calls` [EXTRACTED]
+- [[.__init__()_40]] - `calls` [INFERRED]
+- [[.__init__()_47]] - `calls` [INFERRED]
+- [[.__init__()_66]] - `calls` [INFERRED]
+- [[.__init__()_81]] - `calls` [INFERRED]
+- [[.__init__()_105]] - `calls` [EXTRACTED]
 - [[._count_recent_events()]] - `references` [EXTRACTED]
 - [[.analyze_message()]] - `calls` [INFERRED]
 - [[KillSwitchConfig]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_423
+#graphify/code #graphify/INFERRED #community/test_security_integrationpy

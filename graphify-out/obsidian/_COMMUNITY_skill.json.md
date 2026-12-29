@@ -1,28 +1,18 @@
 ---
 type: community
-members: 15
+members: 5
 ---
 
 # skill.json
 
-**Members:** 15 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[auditLogging]] - code - skills/custom/browser-fetch/skill.json
-- [[author_4]] - code - skills/custom/browser-fetch/skill.json
-- [[dependencies_50]] - code - skills/custom/browser-fetch/skill.json
-- [[description_16]] - code - skills/custom/browser-fetch/skill.json
-- [[filesystemAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[keywords_4]] - code - skills/custom/browser-fetch/skill.json
-- [[name_6]] - code - skills/custom/browser-fetch/skill.json
-- [[networkAccess]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_2]] - code - skills/custom/browser-fetch/skill.json
-- [[playwright_3]] - concept - skills/custom/browser-fetch/skill.json
-- [[requiresApproval]] - code - skills/custom/browser-fetch/skill.json
-- [[security_31]] - code - skills/custom/browser-fetch/skill.json
-- [[skill.json]] - code - skills/custom/browser-fetch/skill.json
-- [[tools_1]] - code - skills/custom/browser-fetch/skill.json
-- [[version_8]] - code - skills/custom/browser-fetch/skill.json
+- [[.test_daily_fs_scan_skips_security_log_tree()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_skip_dirs_flag_when_omitted()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_skip_dirs_added_to_command()]] - code - gateway/tests/test_daily_cve_report.py
+- [[TestTrivySkipDirs]] - code - gateway/tests/test_daily_cve_report.py
+- [[The daily fs scan of  must exclude varlogsecurity (trivy's own         cache]] - rationale - gateway/tests/test_daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +20,9 @@ members: 15
 TABLE source_file, type FROM #community/skilljson
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+
+## Top bridge nodes
+- [[TestTrivySkipDirs]] - degree 4, connects to 1 community

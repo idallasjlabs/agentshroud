@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # multi_host_test.py
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-test_argv_shape()]] - code - gateway/tests/test_multi_host_test.py
-- [[dot-test_custom_user()]] - code - gateway/tests/test_multi_host_test.py
-- [[Build the ssh argv for a host. Non-interactive, fail-fast on connect.…]] - rationale - gateway/tools/multi_host_test.py
-- [[Describe exactly what would run, without executing anything.]] - rationale - gateway/tools/multi_host_test.py
-- [[Enum_38]] - code
-- [[HostStatus]] - code - gateway/tools/multi_host_test.py
-- [[Outcome classification for a single host.]] - rationale - gateway/tools/multi_host_test.py
-- [[TestBuildSshArgv]] - code - gateway/tests/test_multi_host_test.py
-- [[Turn argparse REMAINDER tokens into a command string. Drops a leading ``--``…]] - rationale - gateway/tools/multi_host_test.py
-- [[_dry_run_report()]] - code - gateway/tools/multi_host_test.py
-- [[_resolve_command()]] - code - gateway/tools/multi_host_test.py
-- [[_run()_12]] - code - gateway/tools/multi_host_test.py
-- [[build_ssh_argv()]] - code - gateway/tools/multi_host_test.py
-- [[multi_host_test.py]] - code - gateway/tools/multi_host_test.py
-- [[str_23]] - code
+- [[Phase 10 Community & GitHub Setup (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 11 Command Center — Web (11 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 12 One-Click Install (5 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 13 Final Hardening + Release (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 1 Security & Secrets (14 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 2 Repo Hygiene (10 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 3 Container & Runtime Hardening (11 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 4 Dependencies (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 5 Networking (5 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 6 Testing (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 7 Documentation (12 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 8 Operational Readiness (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Phase 9 Legal & IP (7 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[v1.0.0 Fortress — Ship-Ready Public Release (116 items)]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_multi_host_test.py]]
-- 5 edges to [[_COMMUNITY_main]]
-- 4 edges to [[_COMMUNITY_MultiHostResult]]
-- 3 edges to [[_COMMUNITY_classify]]
-- 2 edges to [[_COMMUNITY_run_multi_host]]
-- 1 edge to [[_COMMUNITY_parse_hosts]]
-- 1 edge to [[_COMMUNITY_tail]]
+- 1 edge to [[_COMMUNITY_AgentShroud™ — Trademark Prior Use Record]]
 
 ## Top bridge nodes
-- [[multi_host_test.py]] - degree 15, connects to 7 communities
-- [[HostStatus]] - degree 10, connects to 4 communities
-- [[build_ssh_argv()]] - degree 7, connects to 1 community
-- [[_dry_run_report()]] - degree 4, connects to 1 community
-- [[TestBuildSshArgv]] - degree 3, connects to 1 community
+- [[v1.0.0 Fortress — Ship-Ready Public Release (116 items)]] - degree 14, connects to 1 community

@@ -8,93 +8,93 @@ members: 87
 **Members:** 87 nodes
 
 ## Members
-- [[dot-_make_state_with_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bot_dict_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bot_id_augments_result_with_image_scan()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bot_id_calls_compute_bot_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bot_id_returns_per_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bots_backward_compat_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bots_no_config_returns_synthetic_entry()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bots_returns_correct_structure()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_bots_returns_default_true_on_default_bot()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_clean_image_score_100()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_config_none_returns_empty_dict()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_domains_has_vuln_and_egress()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_egress_filter_exception_defaults_denials_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_activity_by_bot_id_in_source()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_egress_log_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_events_by_exact_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_history_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_pending_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_filters_services_by_bot_image()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_formula_combined_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_formula_critical_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_formula_egress_denials_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_formula_high_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_formula_medium_penalty()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_known_bot_returns_cve_summary()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_missing_bot_returns_empty_image()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_calls_global_scorecard()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_defaults_to_openclaw()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_omits_bot_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_returns_all_events()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_returns_all_pending()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_returns_all_services()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_returns_full_history()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_bot_id_returns_global_config()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_no_scan_data_defaults_zeros()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_result_structure_has_required_keys()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_returns_default_when_config_is_none()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_returns_default_when_no_bots_config()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_returns_registered_bots()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_risk_level_red_below_50()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_risk_level_yellow_50_to_79()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_score_clamped_to_hundred()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_score_clamped_to_zero()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_security_events_filters_by_bot_id()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_security_events_nonexistent_bot_returns_empty_not_404()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_single_bot_returns_list_of_one()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_unknown_bot_id_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[dot-test_unknown_bot_returns_error()]] - code - gateway/tests/test_soc_bots.py
-- [[Backward-compat config attr absent → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Backward-compat no bots section → return single OpenClaw default.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot not in config → image='', scan skipped, score based on egress only.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Bot with no image scan data should default criticalhighmedium to 0.]] - rationale - gateway/tests/test_soc_bots.py
-- [[Build an SCLCaller with OWNER role — no FastAPI dependency resolution.]] - rationale - gateway/tests/test_soc_bots.py
-- [[If egress_filter.get_stats raises, denials defaults to 0 (no crash).]] - rationale - gateway/tests/test_soc_bots.py
-- [[Per-bot scorecard scoped to a single bot's image scan and egress stats. Scoring…]] - rationale - gateway/security/scanner_integration.py
-- [[Return the list of registered bots. Falls back to backward-compat OpenClaw…]] - rationale - gateway/soc/router.py
-- [[Return the tracked advisory registry for the wrapped AI agent. When bot_id is…]] - rationale - gateway/soc/router.py
-- [[TestAgentCvesBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestBotSelectorFrontend]] - code - gateway/tests/test_soc_bots.py
-- [[TestCollaboratorActivityBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestComputeBotScorecard_1]] - code - gateway/tests/test_soc_bots.py
-- [[TestConfigBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressHistoryBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressLogBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestEgressPendingBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestListBots]] - code - gateway/tests/test_soc_bots.py
-- [[TestScannersBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestScorecardBotId]] - code - gateway/tests/test_soc_bots.py
-- [[TestSecurityEventsBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[TestServicesBotFilter]] - code - gateway/tests/test_soc_bots.py
-- [[Tests for M5 per-bot SOC backend. Covers - GET bots list endpoint (with and…]] - rationale - gateway/tests/test_soc_bots.py
-- [[Unit tests for the M6 bot selector backend — socv1bots + bot_id filtering.]] - rationale - gateway/tests/test_soc_bots.py
-- [[When app_state.config is None, return empty dict (backward-compat).]] - rationale - gateway/tests/test_soc_bots.py
-- [[When bot_id is given, services whose image matches the bot's image are…]] - rationale - gateway/tests/test_soc_bots.py
-- [[_make_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_app_state()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_bot_config()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_m6_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[_make_owner_caller()]] - code - gateway/tests/test_soc_bots.py
-- [[asyncio_49]] - code
-- [[compute_bot_scorecard()]] - code - gateway/security/scanner_integration.py
-- [[get_agent_cves()]] - code - gateway/soc/router.py
-- [[get_config()_1]] - code - gateway/soc/router.py
-- [[get_security_events()]] - code - gateway/soc/router.py
-- [[list_bots()]] - code - gateway/soc/router.py
-- [[test_soc_bots.py]] - code - gateway/tests/test_soc_bots.py
+- [[.__post_init__()]] - code - gateway/proxy/mcp_proxy.py
+- [[.get_stats()_5]] - code - gateway/proxy/mcp_proxy.py
+- [[.highest_threat()]] - code - gateway/proxy/mcp_inspector.py
+- [[.mcp_proxy_with_approval()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.set_event_bus()]] - code - gateway/proxy/mcp_proxy.py
+- [[.test_audit_entry_created()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_blocked_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_includes_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_chain_valid_after_calls()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_clean_call_allowed()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_disabled_server_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_egress_allows_non_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_egress_denied_blocks_url_tool_call()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_elevated_agent_can_execute()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_execute_none_content_result_does_not_unbind()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_execute_with_content_still_inspects()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_failed_entries()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_agent()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_server()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_filter_by_tool()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_basic()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_defaults()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_from_dict_http_transport()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_gateway_data_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_generate_report()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_heavy_url_encoding_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_highest_threat_high()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_highest_threat_none()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_injection_blocked()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_inspection_result_threat_level()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_large_base64_flagged()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_low_risk_tool_allowed()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_mixed_allowed_blocked_chain()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_owner_bypass()]] - code - gateway/tests/test_enhanced_approval.py
+- [[.test_passthrough_allows_everything()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_passthrough_still_audits()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_pii_redacted_in_params()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_private_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_private_tool_violation_emits_event()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_processing_time_recorded()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_rate_limit_enforced()_2]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_read_only_agent_can_read()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_read_only_agent_denied_execute()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_result_processing_time()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_session_store_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_small_base64_ok()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_stats_blocked_counted()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_stats_tracking()]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_unknown_server_default_allow()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[.test_workspace_contributor_parameter_violation_blocks_non_owner()]] - code - gateway/tests/test_mcp_proxy.py
+- [[Create an MCP proxy with approval queue.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[FindingType]] - code - gateway/proxy/mcp_inspector.py
+- [[Get proxy statistics.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[MCPProxy]] - code - gateway/proxy/mcp_proxy.py
+- [[MCPToolCall]] - code - gateway/proxy/mcp_proxy.py
+- [[Main MCP proxy that intercepts tool calls and routes through security.      Tran]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Mix of allowed, blocked, and result entries all in one chain.]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Regression result_inspection was possibly-unbound when the executed tool     re]] - rationale - gateway/tests/test_mcp_proxy.py
+- [[Represents an MCP tool_use request.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[Return the highest threat level from all findings.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Test owner bypass for high-tier tools.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[Test that low-risk tools are allowed without approval.]] - rationale - gateway/tests/test_enhanced_approval.py
+- [[TestAllowDenyList]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestAuditQueries]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestChainIntegrityMultiple]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestConfigParsing]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestExecuteResultInspectionBinding]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestHashChainIntegration]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPassthroughMode]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestPrivacyPolicyEvents]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProcessingTime]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyInterception]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyPermissions]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyRateLimiting]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestProxyStats]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestSuspiciousEncoding]] - code - gateway/tests/test_mcp_proxy.py
+- [[TestThreatLevelCalc]] - code - gateway/tests/test_mcp_proxy.py
+- [[Threat level classification.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[ThreatLevel]] - code - gateway/proxy/mcp_inspector.py
+- [[Type of security finding.]] - rationale - gateway/proxy/mcp_inspector.py
+- [[Wire optional event bus for privacysecurity telemetry.]] - rationale - gateway/proxy/mcp_proxy.py
+- [[audit()]] - code - gateway/tests/test_mcp_proxy.py
+- [[inspector()]] - code - gateway/tests/test_mcp_proxy.py
+- [[passthrough_proxy()]] - code - gateway/tests/test_mcp_proxy.py
+- [[proxy()_1]] - code - gateway/tests/test_mcp_proxy.py
+- [[strict_inspector()]] - code - gateway/tests/test_mcp_proxy.py
+- [[test_mcp_proxy.py]] - code - gateway/tests/test_mcp_proxy.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -104,21 +104,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_socrouter.py]]
-- 10 edges to [[_COMMUNITY_socmodels.py]]
-- 9 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_ServiceManager]]
-- 4 edges to [[_COMMUNITY_Role]]
-- 2 edges to [[_COMMUNITY_RBACConfig]]
-- 2 edges to [[_COMMUNITY_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_test_agent_cve_registry.py]]
-- 1 edge to [[_COMMUNITY_test_scanner_integration.py]]
-- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
-- 1 edge to [[_COMMUNITY_test_soc_realtime_coverage.py]]
+- 122 edges to [[_COMMUNITY_TestRunningImageResolution]]
+- 31 edges to [[_COMMUNITY_Community 1256]]
+- 27 edges to [[_COMMUNITY_TestProductionCompose]]
+- 26 edges to [[_COMMUNITY_CredentialValidator]]
+- 15 edges to [[_COMMUNITY_Path]]
+- 14 edges to [[_COMMUNITY__wrap_response()]]
+- 13 edges to [[_COMMUNITY_TestProcScans]]
+- 12 edges to [[_COMMUNITY_TeamsConfig]]
+- 5 edges to [[_COMMUNITY_AgentShroud Gateway (holds 1Password service acc]]
+- 5 edges to [[_COMMUNITY_test_runtime_engines.py]]
+- 5 edges to [[_COMMUNITY_SECTION 7 FILING CHECKLIST]]
+- 5 edges to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester]]
+- 4 edges to [[_COMMUNITY_WebhookReceiver]]
+- 2 edges to [[_COMMUNITY_Telegram Formatting Rule (bold only, no headers]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_DeniedRequest]]
 
 ## Top bridge nodes
-- [[test_soc_bots.py]] - degree 43, connects to 7 communities
-- [[_make_owner_caller()]] - degree 30, connects to 3 communities
-- [[compute_bot_scorecard()]] - degree 21, connects to 3 communities
-- [[dot-test_filters_egress_log_by_bot_id()]] - degree 7, connects to 3 communities
-- [[list_bots()]] - degree 18, connects to 2 communities
+- [[MCPProxy]] - degree 81, connects to 14 communities
+- [[MCPToolCall]] - degree 96, connects to 13 communities
+- [[ThreatLevel]] - degree 26, connects to 9 communities
+- [[FindingType]] - degree 25, connects to 9 communities
+- [[test_mcp_proxy.py]] - degree 28, connects to 8 communities

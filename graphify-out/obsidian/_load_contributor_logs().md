@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 298"
+community: "Skill: Project Management (PM)"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Skill_Project_Management_PM
 ---
 
 # _load_contributor_logs()
@@ -16,9 +16,7 @@ tags:
 - [[Path_4]] - `references` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[get_collaborators()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_report()]] - `calls` [EXTRACTED]
-- [[test_dashboard.py]] - `imports` [EXTRACTED]
 - [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/Skill_Project_Management_PM

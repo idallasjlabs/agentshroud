@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/falco_monitor.py"
 type: "code"
-community: "Community 57"
+community: "DNSFilterConfig"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/DNSFilterConfig
 ---
 
 # configure_rules()
@@ -15,4 +15,4 @@ tags:
 - [[Extend AGENTSHROUD_RULES with bot-specific name prefixes.      Called at gateway]] - `rationale_for` [EXTRACTED]
 - [[falco_monitor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/DNSFilterConfig

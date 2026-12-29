@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # emergency-rollback.sh
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[emergency-rollback.sh]] - code - scripts/emergency-rollback.sh
-- [[emergency-rollback.sh script]] - code - scripts/emergency-rollback.sh
+- [[6. Tailscale — secure ESP→Hermes link ✅ LIVE (see docsintegrationsvoice-terminal-esp32-s3.md)]] - document - firmware/voice-terminal/SETUP.md
+- [[6a. marvin is your tailnet host]] - document - firmware/voice-terminal/SETUP.md
+- [[6b. Generate an auth key for the device]] - document - firmware/voice-terminal/SETUP.md
+- [[6c. Add MicroLink to the firmware (SUPERSEDED — production uses Tailscale Funnel, no on-device client)]] - document - firmware/voice-terminal/SETUP.md
+- [[6d. Expose the Voice Gateway on marvin ✅ LIVE (`tailscale serve --bg 8765`)]] - document - firmware/voice-terminal/SETUP.md
+- [[6e. ACL lock-down (recommended)]] - document - firmware/voice-terminal/SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/emergency-rollbacksh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_wazuh_client.py]]
+
+## Top bridge nodes
+- [[6. Tailscale — secure ESP→Hermes link ✅ LIVE (see docsintegrationsvoice-terminal-esp32-s3.md)]] - degree 6, connects to 1 community

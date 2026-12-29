@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_hermes_mcp_reconciliation.sh"
 type: "code"
-community: "Community 1538"
+community: "remind_proposal_review.sh"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1538
+  - community/remind_proposal_reviewsh
 ---
 
 # count_key()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_hermes_mcp_reconciliation.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1538
+#graphify/code #graphify/EXTRACTED #community/remind_proposal_reviewsh

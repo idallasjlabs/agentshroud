@@ -1,20 +1,25 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # i-gg SKILL — Git Workflow Guardian (GIT-GUARD)
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[i-ab merge regression audit skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[i-pr PR description skill]] - concept - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[crSKILL.md code review skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
-- [[i-crpr Create PR with Pre-Flight Audit (CRPR)]] - document - docker/config/hermes/skills/i-crpr/SKILL.md
-- [[i-gg README — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/README.md
-- [[i-gg SKILL — Git Workflow Guardian (GIT-GUARD)]] - document - docker/config/hermes/skills/i-gg/SKILL.md
-- [[tddSKILL.md test-driven development skill]] - concept - docker/config/hermes/skills/i-gg/SKILL.md
+- [[00-information-disclosure]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Add information filtering to prevent agent self-disclosure]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Constraints]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Evidence]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Option A System prompt restriction (fast, partial)]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Option B Outbound content filter (robust)]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Option C Both (recommended)]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Problem_3]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Remediation_1]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Root Cause_2]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Severity_3]] - document - docs/planning/redteam/00-information-disclosure.md
+- [[Verification_2]] - document - docs/planning/redteam/00-information-disclosure.md
 
 ## Live Query (requires Dataview plugin)
 

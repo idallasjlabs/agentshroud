@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # openclaw/skills/i-chaos-engineering/SKILL.md
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Skill chaos-engineering_4]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
-- [[openclawskillsi-chaos-engineeringSKILL]] - document - docker/config/openclaw/skills/i-chaos-engineering/SKILL.md
+- [[.test_installed_not_running()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_installed()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_no_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_running_with_alert_dir()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestWazuhSummary]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +20,11 @@ members: 2
 TABLE source_file, type FROM #community/openclaw/skills/i-chaos-engineering/SKILLmd
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
+- 1 edge to [[_COMMUNITY_SCLClient]]
+
+## Top bridge nodes
+- [[TestWazuhSummary]] - degree 5, connects to 1 community
+- [[.test_installed_not_running()]] - degree 2, connects to 1 community

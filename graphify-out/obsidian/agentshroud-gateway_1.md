@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/06 - Containers & Services/agentshroud-gateway.md"
 type: "document"
-community: "Community 698"
+community: "Feature: Global Monitor-Only Mode (\"Observatory "
 location: "L9"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_698
+  - community/Feature_Global_Monitor-Only_Mode_Observatory_
 ---
 
 # agentshroud-gateway
@@ -23,9 +23,9 @@ tags:
 - [[Resource Limits_1]] - `contains` [EXTRACTED]
 - [[Secrets_3]] - `contains` [EXTRACTED]
 - [[Security Hardening_4]] - `contains` [EXTRACTED]
-- [[Summary_47]] - `contains` [EXTRACTED]
+- [[Summary_23]] - `contains` [EXTRACTED]
 - [[Volumes_2]] - `contains` [EXTRACTED]
 - [[agentshroud-gateway]] - `contains` [EXTRACTED]
 - [[tmpfs Mounts_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_698
+#graphify/document #graphify/EXTRACTED #community/Feature_Global_Monitor-Only_Mode_Observatory_

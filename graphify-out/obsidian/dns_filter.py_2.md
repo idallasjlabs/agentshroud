@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/02 - Modules/Security Modules/dns_filter.py.md"
 type: "document"
-community: "Community 717"
+community: "AgentShroud Blue Team Security Auditor"
 location: "L10"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_717
+  - community/AgentShroud_Blue_Team_Security_Auditor
 ---
 
 # dns_filter.py
@@ -19,10 +19,10 @@ tags:
 - [[Function Details_32]] - `contains` [EXTRACTED]
 - [[Key Classes  Functions_35]] - `contains` [EXTRACTED]
 - [[Mode Enforce vs Monitor_4]] - `contains` [EXTRACTED]
-- [[Purpose_153]] - `contains` [EXTRACTED]
-- [[Related_39]] - `contains` [EXTRACTED]
+- [[Purpose_42]] - `contains` [EXTRACTED]
+- [[Related_44]] - `contains` [EXTRACTED]
 - [[Responsibilities_37]] - `contains` [EXTRACTED]
 - [[Threat Model_8]] - `contains` [EXTRACTED]
 - [[dns_filter.py_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_717
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Blue_Team_Security_Auditor

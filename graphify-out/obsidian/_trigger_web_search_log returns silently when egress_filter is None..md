@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "rationale"
-community: "Community 51"
+community: "asyncio"
 location: "L3719"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/asyncio
 ---
 
 # _trigger_web_search_log returns silently when egress_filter is None.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_web_search_no_egress_filter()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_51
+#graphify/rationale #graphify/EXTRACTED #community/asyncio

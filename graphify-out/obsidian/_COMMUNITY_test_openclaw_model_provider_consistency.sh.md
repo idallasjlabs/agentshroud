@@ -1,16 +1,18 @@
 ---
 type: community
-members: 3
+members: 5
 ---
 
 # test_openclaw_model_provider_consistency.sh
 
-**Members:** 3 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[extract_default()]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
-- [[test_openclaw_model_provider_consistency.sh]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
-- [[test_openclaw_model_provider_consistency.sh script]] - code - tests/startup_smoke/test_openclaw_model_provider_consistency.sh
+- [[check_fail()_1]] - code - docker/scripts/verify-security.sh
+- [[check_pass()_1]] - code - docker/scripts/verify-security.sh
+- [[check_warn()]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh]] - code - docker/scripts/verify-security.sh
+- [[verify-security.sh script]] - code - docker/scripts/verify-security.sh
 
 ## Live Query (requires Dataview plugin)
 

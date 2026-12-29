@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # 🎨 Customize Skill Page (Optional)
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Add Long Description]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Add Screenshots]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[Add Security Badge]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
-- [[🎨 Customize Skill Page (Optional)]] - document - docs/reference/PUBLISH-TO-CLAWHUB.md
+- [[.test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[HTML-entity encoded domains in leaked JSON should normalize before approval.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Publish SecureBrowser to ClawHub - Step-by-Step Guide]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[🎨 Customize Skill Page (Optional)]] - degree 4, connects to 1 community
+- [[.test_raw_web_fetch_json_url_with_html_entity_domain_still_queues_approval()]] - degree 4, connects to 3 communities

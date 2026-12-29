@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # init-openclaw-config.sh
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[_oc_config_set()]] - code - docker/scripts/init-openclaw-config.sh
-- [[_sha256()_2]] - code - docker/scripts/init-openclaw-config.sh
-- [[init-openclaw-config.sh]] - code - docker/scripts/init-openclaw-config.sh
-- [[init-openclaw-config.sh script]] - code - docker/scripts/init-openclaw-config.sh
+- [[.test_anthropic_default_strips_x_api_key()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_credential_injected_into_request()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_credential_not_injected_for_unknown_domain()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_has_credential_false_for_missing()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_has_credential_true_for_loaded()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_injection_disabled()]] - code - gateway/tests/test_credential_injector.py
+- [[.test_strip_headers_removes_conflicting_header()]] - code - gateway/tests/test_credential_injector.py
+- [[Default Anthropic mapping must strip x-api-key (regression guard).]] - rationale - gateway/tests/test_credential_injector.py
+- [[TestCredentialInjection]] - code - gateway/tests/test_credential_injector.py
+- [[strip_headers must remove x-api-key before injecting Authorization Bearer.]] - rationale - gateway/tests/test_credential_injector.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +25,13 @@ members: 4
 TABLE source_file, type FROM #community/init-openclaw-configsh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_mcp-proxy-wrapper.js]]
+- 1 edge to [[_COMMUNITY_Sprint Cadence Decision]]
+
+## Top bridge nodes
+- [[TestCredentialInjection]] - degree 8, connects to 1 community
+- [[.test_strip_headers_removes_conflicting_header()]] - degree 3, connects to 1 community
+- [[.test_anthropic_default_strips_x_api_key()]] - degree 3, connects to 1 community
+- [[.test_injection_disabled()]] - degree 2, connects to 1 community

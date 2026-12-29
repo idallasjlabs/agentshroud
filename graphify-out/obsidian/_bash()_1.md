@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: ".send()"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/send
 ---
 
 # _bash()
@@ -29,4 +29,4 @@ tags:
 - [[test_only_this_accounts_lazydocker_is_considered()]] - `calls` [EXTRACTED]
 - [[test_pre_build_scan_records_critical_ids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/send

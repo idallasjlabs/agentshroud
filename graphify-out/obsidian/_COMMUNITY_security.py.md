@@ -1,27 +1,15 @@
 ---
 type: community
-members: 14
+members: 2
 ---
 
 # security.py
 
-**Members:** 14 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Configuration  Environment Variables_29]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Function Details_48]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Key Classes  Functions_51]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Purpose_185]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Related_55]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Responsibilities_55]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[Security Feature Registry]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[_validate_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_features_for_runtime(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[get_security_options(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py_2]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[security.py_1]] - document - docs/vault/02 - Modules/Runtime/security.py.md
-- [[warn_missing_features(runtime)]] - document - docs/vault/02 - Modules/Runtime/security.py.md
+- [[.remove_role()]] - code - gateway/security/group_rbac.py
+- [[Remove a user's role entry from a group (falls back to READ_ONLY).]] - rationale - gateway/security/group_rbac.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +17,9 @@ members: 14
 TABLE source_file, type FROM #community/securitypy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_setup-https-proxy.js]]
+
+## Top bridge nodes
+- [[.remove_role()]] - degree 2, connects to 1 community

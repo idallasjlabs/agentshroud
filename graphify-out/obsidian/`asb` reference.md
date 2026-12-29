@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 1331"
+community: "system-requirements.md"
 location: "L370"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1331
+  - community/system-requirementsmd
 ---
 
 # `asb` reference
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Quickstart]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1331
+#graphify/document #graphify/EXTRACTED #community/system-requirementsmd

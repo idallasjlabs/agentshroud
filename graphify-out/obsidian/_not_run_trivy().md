@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scorecard_integrity.py"
 type: "code"
-community: "Community 155"
+community: "TestPromptProtection"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/TestPromptProtection
 ---
 
 # _not_run_trivy()
@@ -16,4 +16,4 @@ tags:
 - [[test_scorecard_integrity.py]] - `contains` [EXTRACTED]
 - [[test_vuln_not_run_scores_1()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/TestPromptProtection

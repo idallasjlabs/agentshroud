@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_forward_stream.py"
 type: "code"
-community: "Community 93"
+community: "_make_proxy()"
 location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/_make_proxy
 ---
 
 # _post_forward()
@@ -16,4 +16,4 @@ tags:
 - [[test_forward_stream.py]] - `contains` [EXTRACTED]
 - [[test_forward_undelivered_returns_502_and_still_records_ledger()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/_make_proxy

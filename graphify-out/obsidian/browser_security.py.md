@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/browser_security.py"
 type: "code"
-community: "Community 0"
+community: "TestEgressApprovalQueue"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/TestEgressApprovalQueue
 ---
 
 # browser_security.py
@@ -17,7 +17,6 @@ tags:
 - [[Enum]] - `imports_from` [EXTRACTED]
 - [[ThreatAssessment]] - `contains` [EXTRACTED]
 - [[ThreatLevel_1]] - `contains` [EXTRACTED]
-- [[test_browser_security.py]] - `imports_from` [EXTRACTED]
 - [[web_proxy.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/TestEgressApprovalQueue

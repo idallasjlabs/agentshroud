@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-bot-conversations.py"
 type: "code"
-community: "Community 502"
+community: "check_upstream_cves()"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_502
+  - community/check_upstream_cves
 ---
 
 # _docker_read_file()
@@ -19,4 +19,4 @@ tags:
 - [[export_hermes()]] - `calls` [EXTRACTED]
 - [[export_openclaw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_502
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

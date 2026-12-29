@@ -1,22 +1,22 @@
 ---
-source_file: ".agents/skills/browser/scripts/browse.py"
+source_file: "skills/custom/securebrowser/scripts/browse.py"
 type: "code"
-community: "Community 125"
+community: "SlackSocketClient"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/SlackSocketClient
 ---
 
 # browse.py
 
 ## Connections
 - [[Enum]] - `imports_from` [EXTRACTED]
-- [[RiskLevel]] - `contains` [EXTRACTED]
+- [[RiskLevel_3]] - `contains` [EXTRACTED]
 - [[SecureBrowser]] - `contains` [EXTRACTED]
-- [[SecurityConfig]] - `contains` [EXTRACTED]
+- [[SecurityConfig_1]] - `contains` [EXTRACTED]
 - [[SecurityError]] - `contains` [EXTRACTED]
-- [[main()]] - `contains` [EXTRACTED]
+- [[main()_28]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/SlackSocketClient

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/migrate-cve-registry-ghsa.py"
 type: "code"
-community: "Community 292"
+community: "KeyRotationConfig"
 location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/KeyRotationConfig
 ---
 
 # build_id_plan()
@@ -16,8 +16,8 @@ tags:
 - [[Compute the per-entry rewrite plan and manual-review buckets.      Returns]] - `rationale_for` [EXTRACTED]
 - [[Counter]] - `calls` [EXTRACTED]
 - [[_advisory_text_tokens()]] - `calls` [EXTRACTED]
-- [[main()_27]] - `calls` [EXTRACTED]
+- [[main()_24]] - `calls` [EXTRACTED]
 - [[match_entry()]] - `calls` [EXTRACTED]
 - [[migrate-cve-registry-ghsa.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/KeyRotationConfig

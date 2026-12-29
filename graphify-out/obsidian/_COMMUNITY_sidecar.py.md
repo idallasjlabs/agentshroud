@@ -1,24 +1,15 @@
 ---
 type: community
-members: 11
+members: 2
 ---
 
 # sidecar.py
 
-**Members:** 11 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Configuration  Environment Variables_6]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Function Details_7]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Key Classes  Functions_8]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Purpose_11]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Related_9]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Responsibilities_9]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[Security Limitation Warning]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[SidecarScanner.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[SidecarScanner.scan(request)]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[sidecar.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
-- [[sidecar.py]] - document - docs/vault/02 - Modules/Proxy Layer/sidecar.py.md
+- [[sunday-upgrade-approve.sh]] - code - scripts/sunday-upgrade-approve.sh
+- [[sunday-upgrade-approve.sh script]] - code - scripts/sunday-upgrade-approve.sh
 
 ## Live Query (requires Dataview plugin)
 

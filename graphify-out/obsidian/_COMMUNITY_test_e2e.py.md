@@ -1,33 +1,44 @@
 ---
 type: community
-members: 20
+members: 31
 ---
 
 # test_e2e.py
 
-**Members:** 20 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[End-to-end integration tests for the full gateway stack. Tests the complete…]] - rationale - gateway/tests/test_e2e.py
-- [[Forward content → PII sanitized → ledger entry created → event bus fired.]] - rationale - gateway/tests/test_e2e.py
-- [[Forward without auth returns 401403.]] - rationale - gateway/tests/test_e2e.py
-- [[Fully initialized async client with lifespan.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboard with valid cookie auth returns HTML.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboard without auth returns 403.]] - rationale - gateway/tests/test_e2e.py
-- [[GET dashboardstats returns JSON stats.]] - rationale - gateway/tests/test_e2e.py
-- [[GET status returns service info.]] - rationale - gateway/tests/test_e2e.py
-- [[Submit SSH command → approval queued.]] - rationale - gateway/tests/test_e2e.py
-- [[asyncio_83]] - code
-- [[client()_17]] - code - gateway/tests/test_e2e.py
-- [[fixture_129]] - code
-- [[test_dashboard_requires_auth()_1]] - code - gateway/tests/test_e2e.py
-- [[test_dashboard_returns_html()]] - code - gateway/tests/test_e2e.py
-- [[test_dashboard_stats_returns_json()]] - code - gateway/tests/test_e2e.py
-- [[test_e2e.py]] - code - gateway/tests/test_e2e.py
-- [[test_forward_pii_sanitized_and_ledger_entry()]] - code - gateway/tests/test_e2e.py
-- [[test_forward_without_auth_rejected()]] - code - gateway/tests/test_e2e.py
-- [[test_ssh_submit_queues_approval()]] - code - gateway/tests/test_e2e.py
-- [[test_status_endpoint()]] - code - gateway/tests/test_e2e.py
+- [[Dashboard HTML uses data attributes instead of onclick for approvals]] - rationale - gateway/tests/test_dashboard.py
+- [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[Fallback activity summary when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
+- [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboard with valid cookie serves HTML]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
+- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
+- [[Sync TestClient for WebSocket tests]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsactivity rejects bad auth during handshake]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsegress should forward auth_ events for SOC visibility.]] - rationale - gateway/tests/test_dashboard.py
+- [[WebSocket wsegress should forward scanner_result events.]] - rationale - gateway/tests/test_dashboard.py
+- [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[_build_activity_summary_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
+- [[client()_4]] - code - gateway/tests/test_dashboard.py
+- [[sync_client()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_activity_summary_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
+- [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - code - gateway/tests/test_dashboard.py
+- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard.py]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[test_dashboard_xss_prevention()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_activity_requires_auth()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_egress_receives_auth_event()]] - code - gateway/tests/test_dashboard.py
+- [[test_ws_egress_receives_scanner_event()]] - code - gateway/tests/test_dashboard.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +48,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_make_event]]
-- 2 edges to [[_COMMUNITY_TrustLevel]]
-- 2 edges to [[_COMMUNITY_Role]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 8 edges to [[_COMMUNITY_AgentShroud Phase 3 - Quick Start Guide]]
+- 4 edges to [[_COMMUNITY_TrustManager]]
+- 4 edges to [[_COMMUNITY_Skill Project Management (PM)]]
+- 1 edge to [[_COMMUNITY_check_command()]]
 
 ## Top bridge nodes
-- [[test_e2e.py]] - degree 15, connects to 5 communities
-- [[test_forward_pii_sanitized_and_ledger_entry()]] - degree 6, connects to 3 communities
-- [[client()_17]] - degree 5, connects to 2 communities
+- [[test_dashboard.py]] - degree 23, connects to 3 communities
+- [[_build_activity_summary_from_contributor_logs()]] - degree 6, connects to 3 communities
+- [[_build_activity_entries_from_contributor_logs()]] - degree 6, connects to 3 communities
+- [[test_ws_egress_receives_scanner_event()]] - degree 4, connects to 2 communities
+- [[test_ws_egress_receives_auth_event()]] - degree 4, connects to 2 communities

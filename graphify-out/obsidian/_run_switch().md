@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "code"
-community: "Community 117"
+community: "falco_monitor.py"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/falco_monitorpy
 ---
 
 # _run_switch()
@@ -20,4 +20,4 @@ tags:
 - [[Run switch_model.sh with mocked external commands.]] - `rationale_for` [EXTRACTED]
 - [[test_switch_model_idempotent.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/falco_monitorpy

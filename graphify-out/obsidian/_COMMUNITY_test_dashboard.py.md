@@ -1,89 +1,66 @@
 ---
 type: community
-members: 76
+members: 53
 ---
 
 # test_dashboard.py
 
-**Members:** 76 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-test_scoped_ws_token_is_single_use()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_accepts_scoped_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_rejects_empty_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_activity_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_approvals_accepts_valid_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_approvals_rejects_bad_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_approvals_rejects_master_token()]] - code - gateway/tests/test_security_fixes.py
-- [[dot-test_ws_approvals_rejects_no_token()]] - code - gateway/tests/test_security_fixes.py
-- [[Create a short-lived WebSocket-only token.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[Dashboard HTML uses data attributes instead of onclick for approvals]] - rationale - gateway/tests/test_dashboard.py
-- [[Fallback activity entries when tracker data is unavailableempty.]] - rationale - gateway/ingest_api/routes/dashboard.py
-- [[GET dashboard includes Content-Security-Policy header]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboard with valid cookie serves HTML_1]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboard without auth returns 403]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboardstats returns JSON stats]] - rationale - gateway/tests/test_dashboard.py
-- [[GET dashboardstats without auth returns 401]] - rationale - gateway/tests/test_dashboard.py
-- [[Management WebSocket endpoints should use scoped tokens, not master auth.]] - rationale - gateway/tests/test_security_fixes.py
-- [[Scoped WS token should be consumed after first use (single-use)]] - rationale - gateway/tests/test_security_fixes.py
-- [[Sync TestClient for WebSocket tests_1]] - rationale - gateway/tests/test_dashboard.py
-- [[TestManagementWSTokenScoping]] - code - gateway/tests/test_security_fixes.py
-- [[TestWebSocketHandshakeAuth]] - code - gateway/tests/test_security_fixes.py
-- [[Tests for Dashboard endpoints and WebSocket activity feed]] - rationale - gateway/tests/test_dashboard.py
-- [[WS wsactivity accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should accept scoped ws_ token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject empty token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsactivity should reject master auth token (R3-L4)]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals accepts valid scoped WS token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes immediately without token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals closes with bad token]] - rationale - gateway/tests/test_security_fixes.py
-- [[WS wsapprovals rejects the master auth token -- R3-L4 removed the master-…]] - rationale - gateway/tests/test_security_fixes.py
-- [[WebSocket wsactivity connects and authenticates via scoped WS token]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsactivity receives emitted events]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsactivity rejects bad auth during handshake]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress connects and emits egress snapshot.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward auth_ events for SOC visibility.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward privacy_ events.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket wsegress should forward scanner_result events.]] - rationale - gateway/tests/test_dashboard.py
-- [[WebSocket endpoints must validate token during handshake, not first message]] - rationale - gateway/tests/test_security_fixes.py
-- [[_build_activity_entries_from_contributor_logs()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_create_ws_token()]] - code - gateway/ingest_api/routes/dashboard.py
-- [[_get_recent()]] - code - gateway/tests/test_dashboard.py
-- [[asyncio_70]] - code
-- [[client()_15]] - code - gateway/tests/test_dashboard.py
-- [[fixture_111]] - code
-- [[get_emergency_status()]] - code - gateway/tests/test_dashboard.py
-- [[get_log()]] - code - gateway/tests/test_dashboard.py
-- [[get_pending_requests()_1]] - code - gateway/tests/test_dashboard.py
-- [[get_stats()]] - code - gateway/tests/test_dashboard.py
-- [[sync_client()_1]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_entries_from_contributor_logs_accepts_non_bullet_and_zulu_time()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_summary_from_contributor_logs()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - code - gateway/tests/test_dashboard.py
-- [[test_build_egress_live_snapshot_enriches_pending_metrics()]] - code - gateway/tests/test_dashboard.py
-- [[test_collaborators_endpoint_reads_configured_contributor_sources()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard.py]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_has_csp_header()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_serves_html()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_endpoint()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_stats_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_dashboard_xss_prevention()]] - code - gateway/tests/test_dashboard.py
-- [[test_load_contributor_logs_reads_multiple_dirs_and_dedupes()]] - code - gateway/tests/test_dashboard.py
-- [[test_parse_collaborator_log_dirs_dedupes_and_preserves_order()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_connects()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_receives_events()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_activity_requires_auth()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_connects_and_snapshot()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_auth_event()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_privacy_event()]] - code - gateway/tests/test_dashboard.py
-- [[test_ws_egress_receives_scanner_event()]] - code - gateway/tests/test_dashboard.py
+- [[.__init__()_25]] - code - gateway/ingest_api/auth.py
+- [[.check()]] - code - gateway/ingest_api/auth.py
+- [[.test_bot_command_with_username_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_bot_command_without_username_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_caption_entities_supported()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_channel_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_falls_back_without_markdown()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_includes_retry_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_is_sent_for_each_limited_message()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_notice_retries_next_message_when_send_fails()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_resets_after_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_retry_after_seconds_uses_window()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_collaborator_rate_limit_uses_user_id_when_chat_id_differs()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_direct_mention_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_empty_bot_username_never_matches()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_group_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_mention_case_insensitive()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_mention_different_bot_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_missing_chat_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_no_entities_not_matched()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_empty_or_non_string()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_numeric_input_as_non_command()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_handles_uppercase_bot_mention()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_keeps_allowed_chars_only()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_lowercases_and_preserves_command_shape()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_normalizes_fullwidth_and_zero_width()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_normalizes_fullwidth_mention_punctuation()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_preserves_hyphen_and_underscore()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_strips_leading_noise_before_symbol_filter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_normalize_command_token_strips_mention_and_punctuation()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_owner_unaffected_by_collaborator_rate_limiter()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_private_is_not_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[.test_supergroup_is_group()]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[After the rate-limit window expires, collaborator messages go through normally.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Args             max_requests Maximum requests allowed in the time window]] - rationale - gateway/ingest_api/auth.py
+- [[Check if client is within rate limit          Args             client_id Usual]] - rationale - gateway/ingest_api/auth.py
+- [[If notice send fails, cooldown should not suppress the next retry attempt.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Media messages use caption + caption_entities.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Messages within the window are blocked; after the window passes they succeed.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Owner messages are never rate-limited by the collaborator limiter.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice path should key retry window by user_id, not chat_id.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limit notice should retry without Markdown when parse-mode send fails.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Rate-limited collaborators should receive a deterministic retry-window notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[RateLimiter]] - code - gateway/ingest_api/auth.py
+- [[Repeated rate-limited messages should each receive a deterministic notice.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Simple token-bucket rate limiter      Limits requests per client IP to prevent r]] - rationale - gateway/ingest_api/auth.py
+- [[TestBotIsMentioned]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestCollaboratorRateLimitRecovery]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestCommandTokenNormalization]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[TestIsGroupMessage]] - code - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for TelegramAPIProxy._bot_is_mentioned().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for TelegramAPIProxy._is_group_message().]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
+- [[Unit tests for command token normalization used by local inbound handlers.]] - rationale - gateway/tests/test_telegram_proxy_inbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,15 +70,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 6 edges to [[_COMMUNITY_make_event]]
-- 2 edges to [[_COMMUNITY_app]]
-- 1 edge to [[_COMMUNITY_lifespan.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
+- 37 edges to [[_COMMUNITY_TelegramAPIProxy]]
+- 15 edges to [[_COMMUNITY_MemoryIntegrityMonitor]]
+- 5 edges to [[_COMMUNITY_AWS Cloud Management & FinOps Agent]]
+- 5 edges to [[_COMMUNITY_scanner_integration.py]]
+- 4 edges to [[_COMMUNITY_Canvas Skill]]
+- 3 edges to [[_COMMUNITY_voice_task]]
+- 2 edges to [[_COMMUNITY_SOCWebSocketHandler]]
+- 1 edge to [[_COMMUNITY_TestCheckCommandExecution]]
+- 1 edge to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
+- 1 edge to [[_COMMUNITY_.mcp.json]]
+- 1 edge to [[_COMMUNITY_test_scorecard_integrity.py]]
+- 1 edge to [[_COMMUNITY_EncryptedStore]]
+- 1 edge to [[_COMMUNITY_Distributed OpenClaw Node Architecture — Raspber]]
+- 1 edge to [[_COMMUNITY_Himalaya Configuration Reference]]
+- 1 edge to [[_COMMUNITY_Athena — Knowledge Distiller]]
+- 1 edge to [[_COMMUNITY_TestLoadFromText]]
 
 ## Top bridge nodes
-- [[test_dashboard.py]] - degree 36, connects to 3 communities
-- [[client()_15]] - degree 4, connects to 2 communities
-- [[_create_ws_token()]] - degree 15, connects to 1 community
-- [[TestWebSocketHandshakeAuth]] - degree 9, connects to 1 community
-- [[_build_activity_entries_from_contributor_logs()]] - degree 8, connects to 1 community
+- [[RateLimiter]] - degree 43, connects to 16 communities
+- [[TestCommandTokenNormalization]] - degree 15, connects to 3 communities
+- [[TestBotIsMentioned]] - degree 13, connects to 3 communities
+- [[TestIsGroupMessage]] - degree 10, connects to 3 communities
+- [[TestCollaboratorRateLimitRecovery]] - degree 7, connects to 3 communities

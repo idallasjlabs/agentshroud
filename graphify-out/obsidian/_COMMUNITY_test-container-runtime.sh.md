@@ -1,18 +1,14 @@
 ---
 type: community
-members: 5
+members: 1
 ---
 
 # test-container-runtime.sh
 
-**Members:** 5 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[check()_3]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[make_fake_bin()]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[run_detect()]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[test-container-runtime.sh]] - code - scripts/smoke.d/test-container-runtime.sh
-- [[test-container-runtime.sh script]] - code - scripts/smoke.d/test-container-runtime.sh
+- [[__init__.py_5]] - code - gateway/inbound_edge/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

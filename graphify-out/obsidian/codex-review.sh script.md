@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/codex-review.sh"
 type: "code"
-community: "Community 2327"
+community: "GSDE&G Development Master Checklist"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2327
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # codex-review.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[codex-review.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2327
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

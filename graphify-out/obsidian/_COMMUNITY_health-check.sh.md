@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # health-check.sh
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[check_fail()_1]] - code - docker/scripts/health-check.sh
-- [[check_pass()_1]] - code - docker/scripts/health-check.sh
-- [[health-check.sh]] - code - docker/scripts/health-check.sh
-- [[health-check.sh script]] - code - docker/scripts/health-check.sh
+- [[Additional Dev Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Docker & Docker Compose]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Git Configuration]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Node.js (for OpenClaw & AgentShroud)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Phase 2 Development Tools]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
+- [[Python (for testing tools)]] - document - docs/setup/BOT_DEVELOPMENT_TEAM_RPI_SETUP.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +21,9 @@ members: 4
 TABLE source_file, type FROM #community/health-checksh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_TestBenchmarkRegression]]
+
+## Top bridge nodes
+- [[Phase 2 Development Tools]] - degree 6, connects to 1 community

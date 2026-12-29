@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/agentshroud-manage.sh"
 type: "code"
-community: "Community 1772"
+community: "docker-compose.sidecar.yml — Sidecar Mode Deploy"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1772
+  - community/docker-composesidecaryml__Sidecar_Mode_Deploy
 ---
 
 # api_call()
@@ -15,4 +15,4 @@ tags:
 - [[agentshroud-manage.sh]] - `defines` [EXTRACTED]
 - [[agentshroud-manage.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1772
+#graphify/code #graphify/EXTRACTED #community/docker-composesidecaryml__Sidecar_Mode_Deploy

@@ -1,55 +1,72 @@
 ---
 type: community
-members: 42
+members: 59
 ---
 
 # openclaw/skills/i-cr/SKILL.md
 
-**Members:** 42 nodes
+**Members:** 59 nodes
 
 ## Members
-- [[Feedback Guidelines_3]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[GSDE&G Development Master Checklist (MC)]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Hermes — Reference Verifier_7]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Input Requirements_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[MCP Tools Usage (MCPM)]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Output Format_57]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Output Format_58]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Persona_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Production-Specific Review Checks_3]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Purpose_34]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Purpose_35]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Purpose_36]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Quality Checklist_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Related Skills_2]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Related Skills_3]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Related Skills_4]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[Review Principles_3]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Role_98]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Role_99]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Skill Code Review (CR)_3]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[Skill cd_1]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
-- [[Skill ci_1]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
-- [[Skill devsecops]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[Skill gitops_1]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
-- [[Skill kaizen]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
-- [[Skill kanban]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
-- [[System Prompt_47]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[Usage_7]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[Usage_8]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[Usage_9]] - document - docker/config/openclaw/skills/i-mcpm/README.md
-- [[macOS System Administrator (MAC)]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[openclawskillsi-cdSKILL]] - document - docker/config/openclaw/skills/i-cd/SKILL.md
-- [[openclawskillsi-ciSKILL]] - document - docker/config/openclaw/skills/i-ci/SKILL.md
-- [[openclawskillsi-crSKILL]] - document - docker/config/openclaw/skills/i-cr/SKILL.md
-- [[openclawskillsi-devsecopsSKILL]] - document - docker/config/openclaw/skills/i-devsecops/SKILL.md
-- [[openclawskillsi-gitopsSKILL]] - document - docker/config/openclaw/skills/i-gitops/SKILL.md
-- [[openclawskillsi-hermesSKILL]] - document - docker/config/openclaw/skills/i-hermes/SKILL.md
-- [[openclawskillsi-kaizenSKILL]] - document - docker/config/openclaw/skills/i-kaizen/SKILL.md
-- [[openclawskillsi-kanbanSKILL]] - document - docker/config/openclaw/skills/i-kanban/SKILL.md
-- [[openclawskillsi-macREADME]] - document - docker/config/openclaw/skills/i-mac/README.md
-- [[openclawskillsi-mcREADME]] - document - docker/config/openclaw/skills/i-mc/README.md
-- [[openclawskillsi-mcpmREADME]] - document - docker/config/openclaw/skills/i-mcpm/README.md
+- [[._results()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_all_mapped_layers_exist_in_registry()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_apply_writes_registry_and_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_classification_is_deterministic()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_confidence_is_bounded()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_dry_run_writes_nothing()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gap_report_reflects_full_registry_not_just_this_runs_delta()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gap_report_renders_and_lists_gaps()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gaps_are_honest_not_mitigated_or_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_gaps_include_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_low_confidence_partial_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_mitigation_narrative_nonempty_when_applied()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_multiline_parenthesised_value_consumed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_full_class_is_fully_mitigated_without_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_newer()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_not_source_fixed_partial_class_is_partially_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_non_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_none_and_empty()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_parse_numeric()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_priority_rce_before_generic_injection()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_proactive_only_layers_have_real_gateway_implementation()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_representative_titles()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_is_idempotent()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_never_touches_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_sets_status_and_layers()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_rewrite_untargeted_id_unchanged()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_running_version_matches_pinned_openclaw_version()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_equal()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_full_class_is_fully_mitigated()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_older()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_source_fixed_partial_class_upgrades_to_fully()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_summary_counts_sum_to_total()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_does_not_read_hermes()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_full_covers_every_entry_regardless_of_status()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_full_is_a_pure_report_view_not_a_mutation()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_triage_agent_openclaw_all_under_review_processed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_not_source_fixed_is_gap()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_uncovered_class_source_fixed_uses_source_fix()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unknown_agent_errors()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unknown_class_not_source_fixed_stays_under_review()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unmatched_is_unknown()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unparseable_is_not_source_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[.test_unterminated_field_returns_end()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[A version guaranteed newer than the real pinned RUNNING_VERSION, for     tests t]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Every layer the engine can emit must already be used by a mitigated         entr]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Every name in _PROACTIVE_ONLY_LAYERS must be independently proven         wired]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[Regression guard for the 2026-07-29 staleness incident.          RUNNING_VERSION]] - rationale - gateway/tests/test_triage_cve_mitigations.py
+- [[TestClassify_2]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestConsumeFieldEdge]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestDefenseLayerVocabulary]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestDriverIsolation]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestMain_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestRewrite]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestTriageEntry]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[TestVersion]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_entry()_1]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_not_yet_fixed()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[_t()]] - code - gateway/tests/test_triage_cve_mitigations.py
+- [[test_triage_cve_mitigations.py]] - code - gateway/tests/test_triage_cve_mitigations.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,35 +76,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Required ≥ 4.5 for text, ≥ 3.0 for UI elements_4]]
-- 2 edges to [[_COMMUNITY_Mac App Discovery Skill]]
-- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator_4]]
-- 1 edge to [[_COMMUNITY_Skill Data Validation (DATA-VAL)_4]]
-- 1 edge to [[_COMMUNITY_Skill MCP Tools Usage (MCP-TOOLS)]]
-- 1 edge to [[_COMMUNITY_Skill Git Workflow Guardian (GIT-GUARD)_4]]
-- 1 edge to [[_COMMUNITY_Skill Pull Request (PR) Generator_4]]
-- 1 edge to [[_COMMUNITY_Skill CICD Pipeline Advisor (CICD)_3]]
-- 1 edge to [[_COMMUNITY_Skill Audit Branch (AB) — Merge Regression Detection_4]]
-- 1 edge to [[_COMMUNITY_Technical Specification_4]]
-- 1 edge to [[_COMMUNITY_Atlas — Curriculum Architect_7]]
-- 1 edge to [[_COMMUNITY_AWS Cloud Management & FinOps Agent_4]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation_2]]
-- 1 edge to [[_COMMUNITY_Browser — Secure Browser Automation_7]]
-- 1 edge to [[_COMMUNITY_Branding Specialist (BS)_1]]
-- 1 edge to [[_COMMUNITY_Code Review (CR)_1]]
-- 1 edge to [[_COMMUNITY_Skill Create PR with Pre-Flight Audit (CRPR)_4]]
-- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator_10]]
-- 1 edge to [[_COMMUNITY_Data Validation (DATA-VAL)]]
-- 1 edge to [[_COMMUNITY_Git Workflow Guardian (GIT-GUARD)]]
-- 1 edge to [[_COMMUNITY_Hermes — Podcast Production Orchestrator_1]]
-- 1 edge to [[_COMMUNITY_iCloud Data Manager (ICLOUD)_2]]
-- 1 edge to [[_COMMUNITY_iCloud Services_4]]
-- 1 edge to [[_COMMUNITY_Skill MCP Doctor (MCPM-DOCTOR)_4]]
-- 1 edge to [[_COMMUNITY_Production Testing Procedures  ⚠️  NO SEPARATE DEV ENVIRONMENT_4]]
-- 1 edge to [[_COMMUNITY_AgentShroud Blue Team Security Auditor_4]]
-- 1 edge to [[_COMMUNITY_AgentShroud Red Team Adversarial Tester_4]]
-- 1 edge to [[_COMMUNITY_Skill Test-Driven Development (TDD)_7]]
-- 1 edge to [[_COMMUNITY_Skill Technical Illustrator (TI)_4]]
+- 8 edges to [[_COMMUNITY_EgressAction]]
 
 ## Top bridge nodes
-- [[openclawskillsi-crSKILL]] - degree 43, connects to 29 communities
+- [[TestTriageEntry]] - degree 12, connects to 1 community
+- [[TestVersion]] - degree 10, connects to 1 community
+- [[TestDriverIsolation]] - degree 10, connects to 1 community
+- [[TestRewrite]] - degree 7, connects to 1 community
+- [[TestClassify_2]] - degree 6, connects to 1 community

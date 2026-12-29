@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # killswitch.sh
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[confirm()]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh]] - code - docker/scripts/killswitch.sh
-- [[killswitch.sh script]] - code - docker/scripts/killswitch.sh
-- [[usage()_4]] - code - docker/scripts/killswitch.sh
+- [[Roadmap  Timeline — Development Phases]] - concept - docs/diagrams/07-team-planning.md
 
 ## Live Query (requires Dataview plugin)
 

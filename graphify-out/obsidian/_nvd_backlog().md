@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sync-cve-registry.py"
 type: "code"
-community: "Community 64"
-location: "L663"
+community: "agentshroud-bot"
+location: "L727"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/agentshroud-bot
 ---
 
 # _nvd_backlog()
@@ -16,4 +16,4 @@ tags:
 - [[_run_nvd_sync()]] - `calls` [EXTRACTED]
 - [[sync-cve-registry.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/agentshroud-bot

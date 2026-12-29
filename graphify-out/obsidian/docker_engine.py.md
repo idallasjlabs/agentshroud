@@ -1,21 +1,19 @@
 ---
 source_file: "gateway/runtime/docker_engine.py"
 type: "code"
-community: "Community 106"
+community: "UserSession"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/UserSession
 ---
 
 # docker_engine.py
 
 ## Connections
-- [[ContainerEngine_2]] - `imports` [EXTRACTED]
-- [[ContainerInfo_2]] - `imports` [EXTRACTED]
 - [[DockerEngine]] - `contains` [EXTRACTED]
-- [[__init__.py_9]] - `re_exports` [EXTRACTED]
+- [[__init__.py_9]] - `imports_from` [EXTRACTED]
 - [[engine.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/UserSession

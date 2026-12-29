@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/check-status.sh"
 type: "code"
-community: "Community 1927"
+community: "Skill: Security Review (SEC)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1927
+  - community/Skill_Security_Review_SEC
 ---
 
 # check-status.sh
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check-status.sh script]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1927
+#graphify/code #graphify/EXTRACTED #community/Skill_Security_Review_SEC

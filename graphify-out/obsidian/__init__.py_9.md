@@ -1,26 +1,22 @@
 ---
 source_file: "gateway/runtime/__init__.py"
 type: "code"
-community: "Community 106"
+community: "UserSession"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/UserSession
 ---
 
 # __init__.py
 
 ## Connections
-- [[AppleContainerEngine]] - `imports` [EXTRACTED]
-- [[ContainerEngine_2]] - `imports` [EXTRACTED]
-- [[DockerEngine]] - `imports` [EXTRACTED]
-- [[PodmanEngine]] - `imports` [EXTRACTED]
-- [[apple_engine.py]] - `re_exports` [EXTRACTED]
+- [[apple_engine.py]] - `imports_from` [EXTRACTED]
 - [[detect_runtime()]] - `contains` [EXTRACTED]
-- [[docker_engine.py]] - `re_exports` [EXTRACTED]
-- [[engine.py]] - `re_exports` [EXTRACTED]
+- [[docker_engine.py]] - `imports_from` [EXTRACTED]
+- [[engine.py]] - `imports_from` [EXTRACTED]
 - [[get_engine()]] - `contains` [EXTRACTED]
-- [[podman_engine.py]] - `re_exports` [EXTRACTED]
+- [[podman_engine.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/UserSession

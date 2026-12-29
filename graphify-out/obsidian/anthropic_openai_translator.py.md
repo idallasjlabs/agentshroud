@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/anthropic_openai_translator.py"
 type: "code"
-community: "Community 69"
+community: "ProgressiveLockdown"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/ProgressiveLockdown
 ---
 
 # anthropic_openai_translator.py
@@ -21,4 +21,4 @@ tags:
 - [[openai_to_anthropic_request()]] - `contains` [EXTRACTED]
 - [[openai_to_anthropic_response()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/ProgressiveLockdown

@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # hermes/skills/i-devsecops/SKILL.md
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Skill devsecops_4]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
-- [[hermesskillsi-devsecopsSKILL]] - document - docker/config/hermes/skills/i-devsecops/SKILL.md
+- [[AgentShroud Sequence Diagrams (doc)]] - document - docs/flows/sequence-diagrams.md
+- [[Diagram 15 Sequence — Telegram]] - image - docs/diagrams/images/diagram-15-sequence-telegram.svg
+- [[Kill Switch Activation Flow (SOFT_KILL, HARD_KILL, PANIC)]] - concept - docs/flows/sequence-diagrams.md
+- [[Normal Message Flow (User - Gateway - Sanitizer - Audit - OpenClaw - Audit - User)]] - concept - docs/flows/sequence-diagrams.md
+- [[SSH Command Flow (injection check, approval queue, executor, audit)]] - concept - docs/flows/sequence-diagrams.md
+- [[Web Fetch Flow (URL analysis, SSRF protection, content scanning)]] - concept - docs/flows/sequence-diagrams.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,25 +1,28 @@
 ---
 type: community
-members: 12
+members: 15
 ---
 
 # init_skill.py
 
-**Members:** 12 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[TODO Add actual script logic here]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[Convert hyphenated skill name to Title Case for display.]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[Initialize a new skill directory with template SKILL.md. Args skill_name Name…]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[Normalize a skill name to lowercase hyphen-case.]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[Skill Initializer - Creates a new skill from template Usage init_skill.py…]] - rationale - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[create_resource_dirs()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[init_skill()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[init_skill.py]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[main()_2]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[normalize_skill_name()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[parse_resources()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
-- [[title_case_skill_name()]] - code - skills/openclaw/skill-creator/scripts/init_skill.py
+- [[Advanced Integrations]] - document - docs/planning/RELEASE-PLAN.md
+- [[Browser Extension_2]] - document - docs/planning/RELEASE-PLAN.md
+- [[Command Center — CLITUI (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Full Configuration System]] - document - docs/planning/RELEASE-PLAN.md
+- [[Infrastructure (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Integration Hub]] - document - docs/planning/RELEASE-PLAN.md
+- [[Mac Mini Onboarding]] - document - docs/planning/RELEASE-PLAN.md
+- [[Multi-Host Deployment_1]] - document - docs/planning/RELEASE-PLAN.md
+- [[Multi-Platform Container Support_1]] - document - docs/planning/RELEASE-PLAN.md
+- [[Personal Infrastructure Monitor]] - document - docs/planning/RELEASE-PLAN.md
+- [[SSH Chat Interface (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Secure Voice (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
+- [[Security Hardening_1]] - document - docs/planning/RELEASE-PLAN.md
+- [[iOSmacOS Shortcuts_1]] - document - docs/planning/RELEASE-PLAN.md
+- [[v1.3.0 — Platform Expansion (53 items)]] - document - docs/planning/RELEASE-PLAN.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +30,9 @@ members: 12
 TABLE source_file, type FROM #community/init_skillpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud™ — Trademark Prior Use Record]]
+
+## Top bridge nodes
+- [[v1.3.0 — Platform Expansion (53 items)]] - degree 15, connects to 1 community

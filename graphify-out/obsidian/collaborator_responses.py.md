@@ -1,20 +1,17 @@
 ---
 source_file: "gateway/proxy/collaborator_responses.py"
 type: "code"
-community: "Community 54"
+community: "ResourceGuard"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/ResourceGuard
 ---
 
 # collaborator_responses.py
 
 ## Connections
-- [[GroupConfig]] - `imports` [EXTRACTED]
-- [[ProjectConfig]] - `imports` [EXTRACTED]
-- [[TeamsConfig]] - `imports` [EXTRACTED]
 - [[build_project_context_injection()]] - `contains` [EXTRACTED]
 - [[format_addtogroup_success()]] - `contains` [EXTRACTED]
 - [[format_already_member()]] - `contains` [EXTRACTED]
@@ -28,4 +25,4 @@ tags:
 - [[format_unknown_group()]] - `contains` [EXTRACTED]
 - [[group_config.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/ResourceGuard

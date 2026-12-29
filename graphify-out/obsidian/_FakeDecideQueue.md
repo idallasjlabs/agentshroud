@@ -1,18 +1,18 @@
 ---
 source_file: "gateway/tests/test_soc_router_coverage.py"
 type: "code"
-community: "Community 10"
+community: "ApprovalRequest"
 location: "L1504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/ApprovalRequest
 ---
 
 # _FakeDecideQueue
 
 ## Connections
-- [[.__init__()_220]] - `method` [EXTRACTED]
+- [[.__init__()_217]] - `method` [EXTRACTED]
 - [[.get_pending()_2]] - `method` [EXTRACTED]
 - [[ApprovalMode]] - `uses` [INFERRED]
 - [[ApprovalQueueItem_3]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[test_approvals_unknown_id_is_404()]] - `calls` [EXTRACTED]
 - [[test_soc_router_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/ApprovalRequest
