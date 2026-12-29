@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/workspace.sh"
 type: "code"
-community: "Community 972"
+community: "Vulcan — Subject Matter Auditor"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_972
+  - community/Vulcan__Subject_Matter_Auditor
 ---
 
 # cmd_mkdir()
@@ -16,4 +16,4 @@ tags:
 - [[workspace.sh]] - `defines` [EXTRACTED]
 - [[workspace.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_972
+#graphify/code #graphify/EXTRACTED #community/Vulcan__Subject_Matter_Auditor

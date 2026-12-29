@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration_coverage.py"
 type: "code"
-community: "Community 667"
+community: "mcp-proxy-wrapper.js"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_667
+  - community/mcp-proxy-wrapperjs
 ---
 
 # _age()
@@ -20,4 +20,4 @@ tags:
 - [[Set a file's mtime to `hours` hours in the past.]] - `rationale_for` [EXTRACTED]
 - [[test_scanner_integration_coverage.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_667
+#graphify/code #graphify/EXTRACTED #community/mcp-proxy-wrapperjs

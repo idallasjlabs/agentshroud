@@ -1,14 +1,14 @@
 ---
 source_file: "chatbot/__init__.py"
 type: "code"
-community: "Community 2447"
+community: "Browser Fetch Skill"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2447
+  - community/Browser_Fetch_Skill
 ---
 
 # __init__.py
 
-#graphify/code #graphify/EXTRACTED #community/Community_2447
+#graphify/code #graphify/EXTRACTED #community/Browser_Fetch_Skill

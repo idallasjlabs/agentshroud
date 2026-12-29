@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/activate-lockdown.sh"
 type: "code"
-community: "Community 2324"
+community: "ADR-003: Two-Network Container Isolation"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2324
+  - community/ADR-003_Two-Network_Container_Isolation
 ---
 
 # activate-lockdown.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[activate-lockdown.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2324
+#graphify/code #graphify/EXTRACTED #community/ADR-003_Two-Network_Container_Isolation

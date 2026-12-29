@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # switch_model.sh
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[ensure_local_model_available()]] - code - scripts/switch_model.sh
-- [[normalize_cloud_ref()]] - code - scripts/switch_model.sh
-- [[preflight_local()]] - code - scripts/switch_model.sh
-- [[switch_model.sh]] - code - scripts/switch_model.sh
-- [[switch_model.sh script]] - code - scripts/switch_model.sh
-- [[upsert_env_value()]] - code - scripts/switch_model.sh
-- [[usage()_1]] - code - scripts/switch_model.sh
-- [[verify_both_bots_healthy()]] - code - scripts/switch_model.sh
-- [[wait_for_local_model()]] - code - scripts/switch_model.sh
+- [[ActionFeed Component (Live Action Stream)]] - concept - dashboard/README.md
 
 ## Live Query (requires Dataview plugin)
 

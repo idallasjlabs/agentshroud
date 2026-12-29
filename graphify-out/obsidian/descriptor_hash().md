@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/descriptors.py"
 type: "code"
-community: "Community 88"
+community: "PrivacyPolicyEnforcer"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/PrivacyPolicyEnforcer
 ---
 
 # descriptor_hash()
@@ -18,4 +18,4 @@ tags:
 - [[descriptors.py]] - `contains` [EXTRACTED]
 - [[verify_descriptors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/PrivacyPolicyEnforcer

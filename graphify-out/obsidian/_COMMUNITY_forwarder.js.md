@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # forwarder.js
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[F]] - code - browser-extension/lib/forwarder.test.js
-- [[GOOD_CONFIG]] - code - browser-extension/lib/forwarder.test.js
-- [[buildClipPayload()]] - code - browser-extension/lib/forwarder.js
-- [[buildClipTarget()]] - code - browser-extension/lib/forwarder.js
-- [[buildUrlPayload()]] - code - browser-extension/lib/forwarder.js
-- [[cleanExtractedText()]] - code - browser-extension/lib/forwarder.js
-- [[forwarder.js]] - code - browser-extension/lib/forwarder.js
-- [[forwarder.test.js]] - code - browser-extension/lib/forwarder.test.js
-- [[mockFetchOk()]] - code - browser-extension/lib/forwarder.test.js
-- [[normalizeGatewayUrl()]] - code - browser-extension/lib/forwarder.js
-- [[postForward()]] - code - browser-extension/lib/forwarder.js
-- [[truncateContent()]] - code - browser-extension/lib/forwarder.js
-- [[validateConfig()]] - code - browser-extension/lib/forwarder.js
+- [[Alert Actions]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Configuration  Environment Variables_21]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Default Thresholds]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.check_anomalies(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.daily_summary(agent_id)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.get_events(agent_id, channel)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[EgressMonitor.record(event)]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Function Details_36]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Key Classes  Functions_39]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Purpose_46]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Related_48]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Responsibilities_41]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[Threat Model_12]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[egress_monitor.py_2]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
+- [[egress_monitor.py_1]] - document - docs/vault/02 - Modules/Security Modules/egress_monitor.py.md
 
 ## Live Query (requires Dataview plugin)
 

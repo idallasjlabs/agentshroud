@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/export-email-reports.py"
 type: "code"
-community: "Community 973"
+community: "check_upstream_cves()"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_973
+  - community/check_upstream_cves
 ---
 
 # _parse_since()
@@ -17,6 +17,6 @@ tags:
 - [[_parse_since()_2]] - `semantically_similar_to` [INFERRED]
 - [[datetime_8]] - `references` [EXTRACTED]
 - [[export-email-reports.py]] - `contains` [EXTRACTED]
-- [[main()_21]] - `calls` [EXTRACTED]
+- [[main()_18]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_973
+#graphify/code #graphify/EXTRACTED #community/check_upstream_cves

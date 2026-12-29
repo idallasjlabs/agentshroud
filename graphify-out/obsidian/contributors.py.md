@@ -1,24 +1,19 @@
 ---
 source_file: "gateway/soc/contributors.py"
 type: "code"
-community: "Community 7"
+community: "Telegram Formatting Rule (bold only, no headers "
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Telegram_Formatting_Rule_bold_only_no_headers_
 ---
 
 # contributors.py
 
 ## Connections
 - [[ContributorManager]] - `contains` [EXTRACTED]
-- [[ContributorRecord_1]] - `imports` [EXTRACTED]
-- [[Platform]] - `imports` [EXTRACTED]
-- [[RBACConfig_1]] - `imports` [EXTRACTED]
-- [[UserRole_1]] - `imports` [EXTRACTED]
 - [[_role_enum()]] - `contains` [EXTRACTED]
-- [[load_paused_collaborator_ids()]] - `imports` [EXTRACTED]
 - [[models.py_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Telegram_Formatting_Rule_bold_only_no_headers_

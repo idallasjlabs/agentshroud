@@ -1,15 +1,19 @@
 ---
 type: community
-members: 2
+members: 6
 ---
 
 # graphify.serve MCP stdio Server
 
-**Members:** 2 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[God Nodes Analysis]] - concept - docker/config/openclaw/skills/graphify/SKILL.md
-- [[graphify.serve MCP stdio Server]] - concept - docker/config/openclaw/skills/graphify/references/exports.md
+- [[AGENTSHROUD standard character mark]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 42 — Software as a Service (SaaS)]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 9 — Computer Software]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Class 9 — Downloadable Computer Software]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[Filing Basis (Section 1(a) Use in Commerce  1(b) Intent to Use)]] - concept - docs/USPTO_TRADEMARK_APPLICATION.md
+- [[SECTION 3 GOODS AND SERVICES]] - document - docs/USPTO_TRADEMARK_APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +21,9 @@ members: 2
 TABLE source_file, type FROM #community/graphifyserve_MCP_stdio_Server
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Daedalus — Concept Illustrator]]
+
+## Top bridge nodes
+- [[SECTION 3 GOODS AND SERVICES]] - degree 3, connects to 1 community

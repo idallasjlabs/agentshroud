@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/url_analyzer.py"
 type: "code"
-community: "Community 35"
+community: "test_e2e_proxy.py"
 location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/test_e2e_proxypy
 ---
 
 # _looks_like_base64()
@@ -18,7 +18,6 @@ tags:
 - [[.test_non_base64_chars()]] - `calls` [EXTRACTED]
 - [[.test_short_string_not_base64()]] - `calls` [EXTRACTED]
 - [[Heuristic does this string look like base64-encoded data]] - `rationale_for` [EXTRACTED]
-- [[test_url_analyzer.py]] - `imports` [EXTRACTED]
 - [[url_analyzer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/test_e2e_proxypy

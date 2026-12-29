@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_update_conduit_push.py"
 type: "code"
-community: "Community 590"
+community: "ANTHROPIC_BASE_URL"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_590
+  - community/ANTHROPIC_BASE_URL
 ---
 
 # _run()
@@ -24,4 +24,4 @@ tags:
 - [[_versions_file()]] - `calls` [EXTRACTED]
 - [[test_update_conduit_push.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_590
+#graphify/code #graphify/EXTRACTED #community/ANTHROPIC_BASE_URL

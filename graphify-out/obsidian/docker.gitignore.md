@@ -1,12 +1,12 @@
 ---
 source_file: "docs/security/SECURITY_VERIFICATION.md"
 type: "document"
-community: "Community 821"
+community: "Browser — Secure Browser Automation"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_821
+  - community/Browser__Secure_Browser_Automation
 ---
 
 # docker/.gitignore
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Gitignore Protection (Multi-Layer)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_821
+#graphify/document #graphify/EXTRACTED #community/Browser__Secure_Browser_Automation

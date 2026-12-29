@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # telegram_proxy.py
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Configuration  Environment Variables_21]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Function Details_35]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Key Classes  Functions_38]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Methods Filtered (Inbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Methods Filtered (Outbound)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Purpose_171]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Related_42]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[Responsibilities_42]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._filter_inbound_updates(response_data)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._filter_outbound(body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy._forward_to_telegram(url, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy.get_stats()]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[TelegramAPIProxy.proxy_request(bot_token, method, body, content_type)]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[telegram_proxy.py_2]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
-- [[telegram_proxy.py_1]] - document - docs/vault/02 - Modules/Proxy Layer/telegram_proxy.py.md
+- [[._cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_does_not_claim_registration()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_says_when_no_fix_is_published()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_shows_fixed_in_version()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_alert_titled_for_agent_label()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_cve_id()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_severity_icon()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_contains_total_count()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_handles_missing_optional_fields()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_no_more_indicator_when_under_item_limit()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_plural_header_for_multiple_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_singular_header_for_one_cve()]] - code - gateway/tests/test_daily_cve_report.py
+- [[.test_summary_under_telegram_limit_for_100_cves()]] - code - gateway/tests/test_daily_cve_report.py
+- [[Format a Telegram alert for newly detected upstream CVEs.      The alert is titl]] - rationale - gateway/security/daily_cve_report.py
+- [[TestFormatUpstreamCveAlert]] - code - gateway/tests/test_daily_cve_report.py
+- [[The gateway never writes the registry, so the alert must not say it did.]] - rationale - gateway/tests/test_daily_cve_report.py
+- [[format_upstream_cve_alert()]] - code - gateway/security/daily_cve_report.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,3 +32,11 @@ members: 15
 TABLE source_file, type FROM #community/telegram_proxypy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_triage-cve-mitigations.py]]
+- 1 edge to [[_COMMUNITY_TestLogSanitizer]]
+
+## Top bridge nodes
+- [[format_upstream_cve_alert()]] - degree 16, connects to 1 community
+- [[TestFormatUpstreamCveAlert]] - degree 14, connects to 1 community

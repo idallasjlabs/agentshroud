@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/daily_cve_report.py"
 type: "code"
-community: "Community 342"
+community: "iCloud Services"
 location: "L491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/iCloud_Services
 ---
 
 # datetime
@@ -27,4 +27,4 @@ tags:
 - [[_already_sent_today()]] - `references` [EXTRACTED]
 - [[daily_cve_report.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/iCloud_Services

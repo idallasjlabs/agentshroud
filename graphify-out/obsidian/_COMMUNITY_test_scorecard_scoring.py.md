@@ -1,24 +1,19 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # test_scorecard_scoring.py
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Tests verifying each scorecard domain scorer can reach its maximum score (55).…]] - rationale - gateway/tests/test_scorecard_scoring.py
-- [[clean_clamav()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[clean_falco()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[clean_openscap_with_zero_fails()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[clean_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[fixture_11]] - code
-- [[not_run_clamav()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[not_run_falco()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[not_run_openscap()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[not_run_trivy()]] - code - gateway/tests/test_scorecard_scoring.py
-- [[test_scorecard_scoring.py]] - code - gateway/tests/test_scorecard_scoring.py
+- [[.__aenter__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__aexit__()_6]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.__init__()_196]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[.stream()_1]] - code - gateway/tests/test_llm_proxy_local_parity.py
+- [[Stands in for httpx.AsyncClient inside LLMProxy._stream().]] - rationale - gateway/tests/test_llm_proxy_local_parity.py
+- [[_FakeStreamClient]] - code - gateway/tests/test_llm_proxy_local_parity.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,20 +23,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY__mock_dir_with_files]]
-- 2 edges to [[_COMMUNITY__mock_dir_with_fresh_files]]
-- 2 edges to [[_COMMUNITY_TestIsFresh]]
-- 1 edge to [[_COMMUNITY_TestScoreVulnerabilityManagement]]
-- 1 edge to [[_COMMUNITY_TestScoreIncidentResponse]]
-- 1 edge to [[_COMMUNITY_TestScoreMalwareDefense]]
-- 1 edge to [[_COMMUNITY_TestScoreRuntimeProtection]]
-- 1 edge to [[_COMMUNITY_TestScoreContainerHardening]]
-- 1 edge to [[_COMMUNITY_TestScoreLoggingMonitoring]]
-- 1 edge to [[_COMMUNITY_TestScoreNetworkSegmentation]]
-- 1 edge to [[_COMMUNITY_TestScoreSecretsManagement]]
-- 1 edge to [[_COMMUNITY_TestAppStateHas]]
-- 1 edge to [[_COMMUNITY_TestScoreSecureDevelopment]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 3 edges to [[_COMMUNITY_ProxyDashboard]]
+- 1 edge to [[_COMMUNITY_WebProxyConfig]]
+- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
 
 ## Top bridge nodes
-- [[test_scorecard_scoring.py]] - degree 28, connects to 14 communities
+- [[_FakeStreamClient]] - degree 10, connects to 3 communities

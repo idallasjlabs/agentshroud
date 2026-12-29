@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/scanner_integration.py"
 type: "code"
-community: "Community 254"
+community: "AgentShroud: Enterprise Governance for Autonomou"
 location: "L999"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/AgentShroud_Enterprise_Governance_for_Autonomou
 ---
 
 # _score_supply_chain()
@@ -20,6 +20,5 @@ tags:
 - [[get_sbom()]] - `calls` [EXTRACTED]
 - [[get_trivy_summary()]] - `calls` [EXTRACTED]
 - [[scanner_integration.py]] - `contains` [EXTRACTED]
-- [[test_scanner_integration.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Enterprise_Governance_for_Autonomou

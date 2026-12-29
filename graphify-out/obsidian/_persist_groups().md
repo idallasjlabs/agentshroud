@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/rbac_config.py"
 type: "code"
-community: "Community 54"
+community: "_make_cve()"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/_make_cve
 ---
 
 # _persist_groups()
@@ -19,6 +19,5 @@ tags:
 - [[Group]] - `references` [EXTRACTED]
 - [[Write only custom groups to disk (auto-groups are derived at runtime).]] - `rationale_for` [EXTRACTED]
 - [[rbac_config.py]] - `contains` [EXTRACTED]
-- [[telegram_proxy.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/_make_cve

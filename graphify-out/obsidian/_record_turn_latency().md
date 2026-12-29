@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # _record_turn_latency()
@@ -21,6 +21,5 @@ tags:
 - [[test_record_turn_latency_normal_not_outlier()]] - `calls` [EXTRACTED]
 - [[test_record_turn_latency_outlier_logs_warning()]] - `calls` [EXTRACTED]
 - [[test_record_turn_latency_over_threshold_is_outlier()]] - `calls` [EXTRACTED]
-- [[test_voice_latency_guard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser_Skill

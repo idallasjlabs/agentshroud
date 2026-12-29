@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy_local_parity.py"
 type: "code"
-community: "Community 2065"
+community: "test_scorecard_scoring.py"
 location: "L1440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2065
+  - community/test_scorecard_scoringpy
 ---
 
 # _FakeStreamClient
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[.__aenter__()_6]] - `method` [EXTRACTED]
 - [[.__aexit__()_6]] - `method` [EXTRACTED]
-- [[.__init__()_199]] - `method` [EXTRACTED]
+- [[.__init__()_196]] - `method` [EXTRACTED]
 - [[.stream()_1]] - `method` [EXTRACTED]
 - [[LLMProxy]] - `uses` [INFERRED]
 - [[ResourceGuard]] - `uses` [INFERRED]
@@ -23,4 +23,4 @@ tags:
 - [[VRAMHeadroomError]] - `uses` [INFERRED]
 - [[test_llm_proxy_local_parity.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2065
+#graphify/code #graphify/EXTRACTED #community/test_scorecard_scoringpy

@@ -1,17 +1,17 @@
 ---
-source_file: "docker/config/hermes/skills/i-browser/package.json"
+source_file: "skills/custom/browser-fetch/skill.json"
 type: "code"
-community: "Community 1051"
-location: "L10"
+community: "config.py"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1051
+  - community/configpy
 ---
 
 # author
 
 ## Connections
-- [[package.json_2]] - `contains` [EXTRACTED]
+- [[skill.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1051
+#graphify/code #graphify/EXTRACTED #community/configpy

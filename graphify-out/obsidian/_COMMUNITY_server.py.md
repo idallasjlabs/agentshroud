@@ -1,54 +1,75 @@
 ---
 type: community
-members: 41
+members: 62
 ---
 
 # server.py
 
-**Members:** 41 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[Best-effort model warm-up. Preloading the STT model and TTS pipeline at startup…]] - rationale - voice_gateway/server.py
-- [[Build a system message with the current datetime for voice context.]] - rationale - voice_gateway/server.py
-- [[Build the per-device OTA token allowlist (SCRUM-58). Owner-gated rollout only…]] - rationale - voice_gateway/server.py
-- [[Constant-time allowlist check for an OTA ``token=`` value. Returns True when…]] - rationale - voice_gateway/server.py
-- [[Enum_12]] - code
-- [[FastAPI_3]] - code
-- [[Parse a spoken usetellaskswitch to modelagent command. Returns (kind,…]] - rationale - voice_gateway/server.py
-- [[Request_5]] - code
-- [[Response_1]] - code
-- [[Return the requested volume (0-100, clamped) for a spoken set the volume…]] - rationale - voice_gateway/server.py
-- [[Send a heartbeat every 4 s to keep Tailscale Funnel relay and hotspot NAT alive.]] - rationale - voice_gateway/server.py
-- [[Serve the current ESP32 firmware binary for OTA (SCRUM-58). Contract expected…]] - rationale - voice_gateway/server.py
-- [[Spoken answer for a volume READ query the tracked level, or a calibration hint…]] - rationale - voice_gateway/server.py
-- [[True for a spoken READ of the current volume (what's the volume, current…]] - rationale - voice_gateway/server.py
-- [[Voice Gateway — FastAPI app exposing GET health and WebSocket voice. Per-…]] - rationale - voice_gateway/server.py
-- [[WebSocket_4]] - code
-- [[_State]] - code - voice_gateway/server.py
-- [[__main__.py]] - code - voice_gateway/__main__.py
-- [[_answer_volume_query()]] - code - voice_gateway/server.py
-- [[_effective_voice_model()]] - code - voice_gateway/server.py
-- [[_get_firmware_etag()]] - code - voice_gateway/server.py
-- [[_is_volume_query()]] - code - voice_gateway/server.py
-- [[_keepalive()]] - code - voice_gateway/server.py
-- [[_lifespan()]] - code - voice_gateway/server.py
-- [[_load_ota_tokens()]] - code - voice_gateway/server.py
-- [[_ota_token_ok()]] - code - voice_gateway/server.py
-- [[_parse_model_switch_command()]] - code - voice_gateway/server.py
-- [[_parse_volume_command()]] - code - voice_gateway/server.py
-- [[_raw_text_chunks()]] - code - voice_gateway/server.py
-- [[_send_state()]] - code - voice_gateway/server.py
-- [[_synthesize_all()]] - code - voice_gateway/server.py
-- [[_voice_system_message()]] - code - voice_gateway/server.py
-- [[_warm()]] - code - voice_gateway/server.py
-- [[_watch_for_stop()]] - code - voice_gateway/server.py
-- [[api_route]] - code
-- [[firmware_bin()]] - code - voice_gateway/server.py
-- [[health()]] - code - voice_gateway/server.py
-- [[server.py]] - code - voice_gateway/server.py
-- [[switch_model.sh main flow]] - code - scripts/switch_model.sh
-- [[voice_endpoint()]] - code - voice_gateway/server.py
-- [[voice_gateway__init__.py]] - code - voice_gateway/__init__.py
+- [[._day()]] - code - gateway/tests/test_edge_pipeline.py
+- [[._wire()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_api_key_scrubbed()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_approved_write_executes_once()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_auth_denial_is_audited_and_counted()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_bad_ticket_does_not_execute()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_benign_read_call_dispatches()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_canary_blocks_and_suspends()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_concurrency_cap()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_call_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_delegation_budget()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_daily_vault_write_budget_is_separate()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_gets_nothing()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_disabled_vendor_listing_is_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_each_write_needs_an_approval_ticket()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_encoded_injection_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_escalation_ladder()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_extra_argument_rejected()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_garbage_token()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_injection_in_arguments_blocked()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_killed_vendor_listing_is_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_lists_only_profile_tools()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_local_agent_tools_hidden_without_local_agent()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_monitor_mode_logs_but_allows_injection()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_oversized_response_denied()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_client_rate_limit()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_per_vendor_rate_limit_spans_clients()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_blocks_in_block_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_pii_redacted_in_redact_mode()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_principal_is_never_the_owner()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_rate_window_slides()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_reads_need_no_ticket()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_recent_call_carries_vendor_and_timestamp()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_record_has_fr9_fields()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_successful_listing_writes_no_audit_row()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_tool_not_in_vendor_profile()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_traversal_and_bad_slug_denied_by_schema()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unknown_budget_fails_closed()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unknown_tool_denied_and_audited()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_unverifiable_token_listing_is_audited_without_identity()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vault_tools_hidden_without_facade()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_denial_names_the_vendor()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_vendor_kill_switch()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_write_without_approval_never_executes()]] - code - gateway/tests/test_edge_pipeline.py
+- [[.test_writes_disabled_at_escalated()]] - code - gateway/tests/test_edge_pipeline.py
+- [[Edge calls must not inherit the pipeline's owner exemption.]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[TestObsidianVaultWrites]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT1ToolAbuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT2Exfiltration]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT3Writes]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT4AuthN]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestT9Abuse]] - code - gateway/tests/test_edge_pipeline.py
+- [[TestToolListing]] - code - gateway/tests/test_edge_pipeline.py
+- [[The real ObsidianVault facade behind the real pipeline (fake REST API, no networ]] - rationale - gateway/tests/test_edge_pipeline.py
+- [[_pct()]] - code - gateway/tests/test_edge_benchmark.py
+- [[_profile()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[_text()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[_token()_1]] - code - gateway/tests/test_edge_pipeline.py
+- [[test_edge_benchmark.py]] - code - gateway/tests/test_edge_benchmark.py
+- [[test_edge_pipeline.py]] - code - gateway/tests/test_edge_pipeline.py
+- [[test_edge_read_call_latency()]] - code - gateway/tests/test_edge_benchmark.py
+- [[throttle → writes disabled → token revoked → vendor disabled, each audited.]] - rationale - gateway/tests/test_edge_pipeline.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,16 +79,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_test_voice_latency_guard.py]]
-- 3 edges to [[_COMMUNITY__call_llm_stream]]
-- 1 edge to [[_COMMUNITY_hermes_dashboard_ws_proxy]]
-- 1 edge to [[_COMMUNITY_test_voice_stt_model_ab.py]]
-- 1 edge to [[_COMMUNITY_AgentTarget]]
-- 1 edge to [[_COMMUNITY_test_voice_gateway.py]]
-- 1 edge to [[_COMMUNITY_tts.py]]
+- 41 edges to [[_COMMUNITY__t()]]
+- 32 edges to [[_COMMUNITY_TestProcScans]]
+- 15 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 8 edges to [[_COMMUNITY_test_a2a_policy.py]]
+- 7 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 7 edges to [[_COMMUNITY_The 8D Investigation Process]]
+- 7 edges to [[_COMMUNITY_SessionManager]]
+- 7 edges to [[_COMMUNITY_MCPInspector]]
+- 7 edges to [[_COMMUNITY_test_trust_manager.py]]
+- 7 edges to [[_COMMUNITY_climain.py]]
+- 7 edges to [[_COMMUNITY_.mcp.json]]
 
 ## Top bridge nodes
-- [[server.py]] - degree 31, connects to 6 communities
-- [[voice_endpoint()]] - degree 15, connects to 2 communities
-- [[_effective_voice_model()]] - degree 4, connects to 1 community
-- [[health()]] - degree 3, connects to 1 community
+- [[TestObsidianVaultWrites]] - degree 29, connects to 11 communities
+- [[TestToolListing]] - degree 28, connects to 11 communities
+- [[TestT1ToolAbuse]] - degree 27, connects to 11 communities
+- [[TestT9Abuse]] - degree 27, connects to 11 communities
+- [[TestT2Exfiltration]] - degree 25, connects to 11 communities

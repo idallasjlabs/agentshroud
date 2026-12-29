@@ -1,86 +1,108 @@
 ---
 type: community
-members: 73
+members: 95
 ---
 
 # main.rs
 
-**Members:** 73 nodes
+**Members:** 95 nodes
 
 ## Members
-- [[dot-fmt()]] - code - cli/src/main.rs
-- [[dot-get()_3]] - code - cli/src/main.rs
-- [[dot-get()_4]] - code - cli/src/main.rs
-- [[dot-new()_1]] - code - cli/src/main.rs
-- [[dot-new()_2]] - code - cli/src/main.rs
-- [[dot-post()_1]] - code - cli/src/main.rs
-- [[dot-post()_2]] - code - cli/src/main.rs
-- [[dot-request()_2]] - code - cli/src/main.rs
-- [[dot-request()_3]] - code - cli/src/main.rs
-- [[dot-request()_4]] - code - cli/src/main.rs
-- [[AddResource]] - code - cli/src/main.rs
-- [[ApprovalAction]] - code - cli/src/main.rs
-- [[Cli_1]] - code - cli/src/main.rs
-- [[Client]] - code
-- [[CollabMode]] - code - cli/src/main.rs
-- [[Commands_3]] - code - cli/src/main.rs
-- [[Display]] - code
-- [[FakeTransport]] - code - cli/src/main.rs
-- [[Formatter]] - code
-- [[GatewayClient_1]] - code - cli/src/main.rs
-- [[GatewayClientT]] - code - cli/src/main.rs
-- [[GetResource]] - code - cli/src/main.rs
-- [[HttpResponse]] - code - cli/src/main.rs
-- [[HttpTransport]] - code - cli/src/main.rs
-- [[Method_1]] - code - cli/src/main.rs
-- [[Option]] - code
-- [[OutputFormat]] - code - cli/src/main.rs
-- [[RefCell]] - code
-- [[ReqwestTransport]] - code - cli/src/main.rs
-- [[Result]] - code
-- [[SclClient_1]] - code - cli/src/main.rs
-- [[ServiceTarget]] - code - cli/src/main.rs
-- [[SetTarget]] - code - cli/src/main.rs
-- [[String]] - code
-- [[T_1]] - code
-- [[Value_3]] - code
-- [[Vec]] - code
-- [[build_url()]] - code - cli/src/main.rs
-- [[build_url_trims_slashes()]] - code - cli/src/main.rs
-- [[deploy_status_formats_version_and_services()]] - code - cli/src/main.rs
-- [[deploy_status_no_services()]] - code - cli/src/main.rs
-- [[encode_path_component()]] - code - cli/src/main.rs
-- [[encode_path_component_encodes_dots_and_dashes()]] - code - cli/src/main.rs
-- [[encode_path_component_encodes_special_chars()]] - code - cli/src/main.rs
-- [[encode_path_component_passes_simple()]] - code - cli/src/main.rs
-- [[format_approvals()]] - code - cli/src/main.rs
-- [[format_approvals_single_object()]] - code - cli/src/main.rs
-- [[format_decision()]] - code - cli/src/main.rs
-- [[format_deploy_status()]] - code - cli/src/main.rs
-- [[format_status()]] - code - cli/src/main.rs
-- [[format_status_handles_missing_fields()]] - code - cli/src/main.rs
-- [[json_str()]] - code - cli/src/main.rs
-- [[main()_40]] - code - cli/src/main.rs
-- [[main.rs]] - code - cli/src/main.rs
-- [[map_http_error()]] - code - cli/src/main.rs
-- [[map_http_error_401_message()]] - code - cli/src/main.rs
-- [[map_http_error_generic_status()]] - code - cli/src/main.rs
-- [[map_http_error_includes_detail()]] - code - cli/src/main.rs
-- [[map_http_error_none_on_success()]] - code - cli/src/main.rs
-- [[print_output()]] - code - cli/src/main.rs
-- [[render_output_json_is_still_pretty_json()]] - code - cli/src/main.rs
-- [[render_output_lines()]] - code - cli/src/main.rs
-- [[render_output_table_array_matches_prior_per_item_plus_separator_shape()]] - code - cli/src/main.rs
-- [[render_output_table_empty_array_produces_no_lines()]] - code - cli/src/main.rs
-- [[render_output_yaml_produces_real_yaml_not_json()]] - code - cli/src/main.rs
-- [[resolve_token()]] - code - cli/src/main.rs
-- [[resolve_token_empty_when_none()]] - code - cli/src/main.rs
-- [[resolve_token_falls_back_to_env()]] - code - cli/src/main.rs
-- [[resolve_token_prefers_cli()]] - code - cli/src/main.rs
-- [[run_approvals_decide()]] - code - cli/src/main.rs
-- [[run_approvals_list()]] - code - cli/src/main.rs
-- [[run_deploy_status()]] - code - cli/src/main.rs
-- [[run_status()]] - code - cli/src/main.rs
+- [[.__getattr__()]] - code - gateway/tests/test_edge_service_routes.py
+- [[.__init__()_10]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_11]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_12]] - code - gateway/inbound_edge/edge_app.py
+- [[.__init__()_175]] - code - gateway/tests/test_edge_service_routes.py
+- [[._oauth_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[._record()_3]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[._token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.aclose()]] - code - gateway/inbound_edge/edge_app.py
+- [[.authorize()]] - code - gateway/inbound_edge/edge_app.py
+- [[.call()]] - code - gateway/inbound_edge/edge_app.py
+- [[.ensure_keys()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_identity_assertion()]] - code - gateway/inbound_edge/edge_app.py
+- [[.exchange_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.filter()]] - code - gateway/inbound_edge/edge_app.py
+- [[.get_client()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_access_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_authorization_code()]] - code - gateway/inbound_edge/edge_app.py
+- [[.load_refresh_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.register_client()]] - code - gateway/inbound_edge/edge_app.py
+- [[.resource()]] - code - gateway/inbound_edge/edge_app.py
+- [[.revoke_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[.test_create_app_installs_the_filter()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.test_mcp_error_denial_becomes_one_info_line()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[.test_unexpected_errors_keep_their_traceback()]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[A correctly signed manifest in a temp dir, wired in place of the committed one.]] - rationale - gateway/tests/test_edge_service_routes.py
+- [[AccessToken]] - code - gateway/inbound_edge/edge_app.py
+- [[Any_8]] - code - gateway/inbound_edge/edge_app.py
+- [[AsyncBaseTransport]] - code - gateway/inbound_edge/edge_app.py
+- [[AuthorizationCode]] - code - gateway/inbound_edge/edge_app.py
+- [[AuthorizationParams]] - code - gateway/inbound_edge/edge_app.py
+- [[Cheap local pre-screen; the gateway re-verifies on every tools call.]] - rationale - gateway/inbound_edge/edge_app.py
+- [[EdgeSettings]] - code - gateway/inbound_edge/edge_app.py
+- [[ExpectedDenialFilter]] - code - gateway/inbound_edge/edge_app.py
+- [[GatewayBackedProvider]] - code - gateway/inbound_edge/edge_app.py
+- [[GatewayClient_1]] - code - gateway/inbound_edge/edge_app.py
+- [[GatewayError]] - code - gateway/inbound_edge/edge_app.py
+- [[K1 final on prod the SDK's Mcp-Param check lists tools internally and logs the]] - rationale - gateway/tests/test_edge_e2e_sdk.py
+- [[LogRecord]] - code - gateway/inbound_edge/edge_app.py
+- [[OAuthClientInformationFull]] - code - gateway/inbound_edge/edge_app.py
+- [[OAuthToken]] - code - gateway/inbound_edge/edge_app.py
+- [[Raises]] - code - gateway/tests/test_edge_service_routes.py
+- [[Raw TCP forwarder host 127.0.0.1port (published by compose) → edge container]] - rationale - gateway/inbound_edge/routes.py
+- [[RefreshToken]] - code - gateway/inbound_edge/edge_app.py
+- [[Route]] - code - gateway/inbound_edge/edge_app.py
+- [[Server]] - code - gateway/inbound_edge/edge_app.py
+- [[TestExpectedDenialLogging]] - code - gateway/tests/test_edge_e2e_sdk.py
+- [[The SDK's Mcp-Param check lists tools internally and logs a refused listing]] - rationale - gateway/inbound_edge/edge_app.py
+- [[The bearer token the SDK's auth middleware accepted for this request.      State]] - rationale - gateway/inbound_edge/edge_app.py
+- [[The edge's only client the gateway's edgev1rpc door.]] - rationale - gateway/inbound_edge/edge_app.py
+- [[_app_state()_1]] - code - gateway/tests/test_edge_service_routes.py
+- [[_build_server()]] - code - gateway/inbound_edge/edge_app.py
+- [[_consent_routes()]] - code - gateway/inbound_edge/edge_app.py
+- [[_edge_facades()]] - code - gateway/tests/test_edge_service_routes.py
+- [[_err()]] - code - gateway/tests/test_edge_service_routes.py
+- [[_post()_1]] - code - gateway/tests/test_edge_service_routes.py
+- [[_provider()]] - code - gateway/tests/test_edge_service_routes.py
+- [[_request_token()]] - code - gateway/inbound_edge/edge_app.py
+- [[_rpc_app()]] - code - gateway/tests/test_edge_service_routes.py
+- [[``OAuthAuthorizationServerProvider`` whose every decision is made by the gateway]] - rationale - gateway/inbound_edge/edge_app.py
+- [[create_app()]] - code - gateway/inbound_edge/edge_app.py
+- [[edge_app.py]] - code - gateway/inbound_edge/edge_app.py
+- [[main()_10]] - code - gateway/inbound_edge/edge_app.py
+- [[settings_from_env()]] - code - gateway/inbound_edge/edge_app.py
+- [[signed_descriptors()]] - code - gateway/tests/test_edge_service_routes.py
+- [[start_edge_forwarder()]] - code - gateway/inbound_edge/routes.py
+- [[test_builds_with_everything_enabled()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_cli_verify_ok_and_bad_stdin()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_consent_route_error_paths()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_disabled_by_default()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_edge_service_routes.py]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_enabled_without_secrets_refuses()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_forwarder_answers_502_when_edge_down()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_forwarder_relays_bytes_both_ways()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_gateway_client_non_json_is_error()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_http_public_url_refused()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_issuer_mismatch_refuses_keys()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_loaders_return_none_and_revoke_passes_token()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_no_audit_store_refuses()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_obsidian_today_uses_gateway_tz_and_falls_back()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_obsidian_url_is_pinned_to_local_hosts()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_register_and_authorize_errors_map_to_oauth_codes()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_rpc_error_mapping()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_rpc_params_must_be_object()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_rpc_too_large_and_disabled()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_settings_from_env()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_telegram_send_posts_card()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_token_errors_and_foreign_resource()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_unreadable_public_key_refuses()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_unsigned_descriptors_refuse()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_vault_key_from_env_is_ignored()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_vault_public_url_refused()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_vault_tools_hidden_unless_url_and_key()]] - code - gateway/tests/test_edge_service_routes.py
+- [[test_vault_tools_offered_with_secret_key()]] - code - gateway/tests/test_edge_service_routes.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,17 +112,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_dot-new]]
-- 3 edges to [[_COMMUNITY_app_main.c]]
-- 2 edges to [[_COMMUNITY_wakeword.c]]
-- 2 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-- 1 edge to [[_COMMUNITY_ota.c]]
-- 1 edge to [[_COMMUNITY_test_playback_state.c]]
-- 1 edge to [[_COMMUNITY_ws_client.c]]
+- 21 edges to [[_COMMUNITY__t()]]
+- 10 edges to [[_COMMUNITY_A2APolicyEngine]]
+- 4 edges to [[_COMMUNITY_TestProcScans]]
+- 4 edges to [[_COMMUNITY_AgentShroud™ CVE Mitigation Matrix]]
+- 3 edges to [[_COMMUNITY_Production Safety Checklist (SKILL)]]
+- 3 edges to [[_COMMUNITY_.mcp.json]]
+- 2 edges to [[_COMMUNITY__w()]]
+- 2 edges to [[_COMMUNITY_Quick Reference Commands]]
+- 1 edge to [[_COMMUNITY_PrivacyPolicyEnforcer]]
+- 1 edge to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
+- 1 edge to [[_COMMUNITY_gen.py]]
+- 1 edge to [[_COMMUNITY_The 8D Investigation Process]]
+- 1 edge to [[_COMMUNITY_SessionManager]]
+- 1 edge to [[_COMMUNITY_MCPInspector]]
+- 1 edge to [[_COMMUNITY_test_trust_manager.py]]
+- 1 edge to [[_COMMUNITY_climain.py]]
 
 ## Top bridge nodes
-- [[String]] - degree 37, connects to 7 communities
-- [[main.rs]] - degree 74, connects to 1 community
-- [[Value_3]] - degree 16, connects to 1 community
-- [[Result]] - degree 15, connects to 1 community
-- [[dot-get()_4]] - degree 13, connects to 1 community
+- [[TestExpectedDenialLogging]] - degree 26, connects to 11 communities
+- [[Raises]] - degree 12, connects to 4 communities
+- [[EdgeSettings]] - degree 15, connects to 2 communities
+- [[create_app()]] - degree 13, connects to 2 communities
+- [[ExpectedDenialFilter]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_edge_network_isolation.py"
 type: "code"
-community: "Community 76"
+community: "patch"
 location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/patch
 ---
 
 # check_funnel_unprivileged()
@@ -15,4 +15,4 @@ tags:
 - [[_environment()]] - `calls` [EXTRACTED]
 - [[test_edge_network_isolation.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/patch

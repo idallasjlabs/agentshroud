@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/apply-patches.js"
 type: "code"
-community: "Community 215"
+community: "test_observatory_mode.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/test_observatory_modepy
 ---
 
 # apply-patches.js
@@ -31,17 +31,17 @@ tags:
 - [[desiredAllowFrom]] - `contains` [EXTRACTED]
 - [[desiredProvider]] - `contains` [EXTRACTED]
 - [[extraOrigins]] - `contains` [EXTRACTED]
-- [[fs_2]] - `contains` [EXTRACTED]
+- [[fs]] - `contains` [EXTRACTED]
 - [[gpIdx]] - `contains` [EXTRACTED]
 - [[hasChannelWideFallback]] - `contains` [EXTRACTED]
 - [[hasMain]] - `contains` [EXTRACTED]
 - [[hasOwnerBinding]] - `contains` [EXTRACTED]
 - [[missingOrigins]] - `contains` [EXTRACTED]
 - [[missingProxies]] - `contains` [EXTRACTED]
-- [[path_2]] - `contains` [EXTRACTED]
+- [[path]] - `contains` [EXTRACTED]
 - [[providerModels]] - `contains` [EXTRACTED]
 - [[staleGroupBindings]] - `contains` [EXTRACTED]
 - [[trustedProxies]] - `contains` [EXTRACTED]
 - [[{ profile _genericProfile, deny _genericCollabDeny }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/test_observatory_modepy

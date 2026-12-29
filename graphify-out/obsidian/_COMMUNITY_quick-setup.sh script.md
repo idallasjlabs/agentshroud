@@ -1,21 +1,14 @@
 ---
 type: community
-members: 8
+members: 1
 ---
 
 # quick-setup.sh script
 
-**Members:** 8 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[quick-setup.sh]] - code - .llm_settings/scripts/security/quick-setup.sh
-- [[quick-setup.sh script]] - code - .llm_settings/scripts/security/quick-setup.sh
-- [[security-audit.sh]] - code - .llm_settings/scripts/security/security-audit.sh
-- [[security-audit.sh script]] - code - .llm_settings/scripts/security/security-audit.sh
-- [[setup-direnv.sh]] - code - .llm_settings/scripts/security/setup-direnv.sh
-- [[setup-direnv.sh script]] - code - .llm_settings/scripts/security/setup-direnv.sh
-- [[setup-pgpass.sh]] - code - .llm_settings/scripts/security/setup-pgpass.sh
-- [[setup-pgpass.sh script]] - code - .llm_settings/scripts/security/setup-pgpass.sh
+- [[Browser-Fetch Audit Logging]] - concept - docs/reference/BROWSER_FETCH_SKILL.md
 
 ## Live Query (requires Dataview plugin)
 

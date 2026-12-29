@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[PATH_25]] - code - scripts/sunday-upgrade.sh
-- [[SUNDAY_SESSION_ID]] - code - scripts/sunday-upgrade.sh
-- [[_check_dialog()]] - code - scripts/sunday-upgrade.sh
-- [[_notify_on_exit()]] - code - scripts/sunday-upgrade.sh
-- [[_other_run_live()]] - code - scripts/sunday-upgrade.sh
-- [[_return_to_main()]] - code - scripts/sunday-upgrade.sh
-- [[_session_guard()]] - code - scripts/sunday-upgrade.sh
-- [[_switch_to_main()]] - code - scripts/sunday-upgrade.sh
-- [[sunday-upgrade.sh]] - code - scripts/sunday-upgrade.sh
-- [[sunday-upgrade.sh script]] - code - scripts/sunday-upgrade.sh
+- [[bsp_iot_button_create()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[button_cb_t]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[button_event_t]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[button_handle_t]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[button_handle_t_1]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[esp-bsp.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[esp_err_t_4]] - code - firmware/voice-terminal/test/test_playback_state/stubs/bsp/esp-bsp.h
+- [[iot_button.h]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[iot_button_delete()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
+- [[iot_button_register_cb()]] - code - firmware/voice-terminal/test/test_playback_state/stubs/iot_button.h
 
 ## Live Query (requires Dataview plugin)
 

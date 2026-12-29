@@ -1,12 +1,12 @@
 ---
 source_file: "docs/vault/05 - Dependencies/aiosqlite.md"
 type: "document"
-community: "Community 1279"
+community: "AgentShroud Data Flow Diagrams"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1279
+  - community/AgentShroud_Data_Flow_Diagrams
 ---
 
 # aiosqlite.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[aiosqlite_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1279
+#graphify/document #graphify/EXTRACTED #community/AgentShroud_Data_Flow_Diagrams

@@ -1,19 +1,14 @@
 ---
 type: community
-members: 6
+members: 1
 ---
 
 # text_control_center.py / agentshroud_manager.py
 
-**Members:** 6 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Key Operations (Inferred)]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
-- [[Purpose_39]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
-- [[Related Notes_52]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
-- [[Relationship to Web API]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
-- [[text_control_center.py  agentshroud_manager.py]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
-- [[text_control_center.py]] - document - docs/vault/02 - Modules/Other/text_control_center.py.md
+- [[__init__.py_6]] - code - gateway/ingest_api/__init__.py
 
 ## Live Query (requires Dataview plugin)
 

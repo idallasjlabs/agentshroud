@@ -1,115 +1,85 @@
 ---
 type: community
-members: 102
+members: 72
 ---
 
 # test_soc_realtime_coverage.py
 
-**Members:** 102 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[dot-__init__()_228]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-setup_method()_35]] - code - gateway/tests/test_soc_auth.py
-- [[dot-setup_method()_36]] - code - gateway/tests/test_soc_auth.py
-- [[dot-subscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_bearer_header_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_bearer_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_conversion_error_path()_3]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_conversion_error_path()_4]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_cookie_raw_bearer_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_dict_form()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_different_keys_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_different_owners_produce_different_tokens()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_empty_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_empty_token_or_config()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_empty_token_rejected()_1]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_expired_token_rejected()_1]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_explicit_env_wins()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_fan_out_filters_and_forwards()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_fan_out_survives_coerce_exception()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_full_dict()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_get_caller_passthrough()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_handler_exception_is_swallowed()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_invalid_token_closes_4003()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_invalid_token_rejected()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_issue_and_redeem()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_issue_returns_hex_string()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_issue_session_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_issue_ws_token_prunes_expired()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_keepalive_sends_pings()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_legacy_env_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_match()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_minimal_dict_uses_fallbacks()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_mismatch()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_missing_first_file_falls_to_second()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_multiple_tokens_independent()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_no_credentials_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_no_sources_returns_empty()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_none_bus_returns_immediately()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_object_form_with_defaults()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_raw_gateway_password_fallback()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_redeem_expired_ws_token_returns_none()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_session_cookie_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_single_use()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_token_file_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_unauthorized_closes_4003()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_valid_ws_token_accepts()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_verify_after_clear_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_verify_expired_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_verify_unknown_token_returns_none()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_verify_valid_token()]] - code - gateway/tests/test_soc_auth.py
-- [[dot-test_wrong_bearer_raises_401()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-test_x_soc_token_header_valid()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[dot-unsubscribe()_1]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[Clear token store before each test.]] - rationale - gateway/tests/test_soc_auth.py
-- [[Constant-time comparison against the gateway shared secret.]] - rationale - gateway/soc/auth.py
-- [[Consume a WS token and return the user_id, or None if invalidexpired.]] - rationale - gateway/soc/auth.py
-- [[Coverage tests for gatewaysocwebsocket.py, event_adapter.py and auth.py.…]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Derive an HMAC session token and register it in the session store.]] - rationale - gateway/soc/auth.py
-- [[FastAPI WebSocket route handler for wssoc.]] - rationale - gateway/soc/websocket.py
-- [[FastAPI dependency resolve Bearercookie token → user_id → role.]] - rationale - gateway/soc/auth.py
-- [[Issue a short-lived, single-use WebSocket token for a user.]] - rationale - gateway/soc/auth.py
-- [[Make runsecrets reads deterministic (raise OSError) on any host.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Public FastAPI dependency injected by SCL route handlers.]] - rationale - gateway/soc/auth.py
-- [[Read the gateway auth token from envsecret. Resolution order (matches…]] - rationale - gateway/soc/auth.py
-- [[Remove all gateway-password env vars and clear token stores.]] - rationale - gateway/tests/test_soc_realtime_coverage.py
-- [[Return user_id if token is a valid unexpired session token, else None.]] - rationale - gateway/soc/auth.py
-- [[SCL authentication and authorization helpers. Supports three auth methods for…]] - rationale - gateway/soc/auth.py
-- [[TestEventFanOut]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromAnomalyAlert]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestFromDict]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestGetConfigToken]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestResolveCaller]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestSessionTokens]] - code - gateway/tests/test_soc_auth.py
-- [[TestTokenStorePruning]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestVerifyBearer]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSSOCEndpoint]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[TestWSTokens]] - code - gateway/tests/test_soc_auth.py
-- [[Tests for gatewaysocauth.py — SCL authentication and WS token issuance.]] - rationale - gateway/tests/test_soc_auth.py
-- [[_FakeBus]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_block_run_secrets()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_get_config_token()]] - code - gateway/soc/auth.py
-- [[_get_rbac_manager()]] - code - gateway/soc/auth.py
-- [[_make_ws()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_resolve_caller()]] - code - gateway/soc/auth.py
-- [[_spin()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[_verify_bearer()]] - code - gateway/soc/auth.py
-- [[_verify_session_token()]] - code - gateway/soc/auth.py
-- [[clean_auth_env()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[fixture_141]] - code
-- [[fragile()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[get_caller()]] - code - gateway/soc/auth.py
-- [[guarded_open()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[issue_session_token()]] - code - gateway/soc/auth.py
-- [[issue_ws_token()]] - code - gateway/soc/auth.py
-- [[redeem_ws_token()]] - code - gateway/soc/auth.py
-- [[socauth.py]] - code - gateway/soc/auth.py
-- [[soc_websocket()]] - code - gateway/soc/router.py
-- [[test_soc_auth.py]] - code - gateway/tests/test_soc_auth.py
-- [[test_soc_realtime_coverage.py]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[title()]] - code - gateway/tests/test_soc_realtime_coverage.py
-- [[websocket_7]] - code
-- [[ws_soc_endpoint()]] - code - gateway/soc/websocket.py
+- [[.test_output_json()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_caps_columns_at_eight()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_dict()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_empty_list()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_list_of_dicts()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_list_of_scalars()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_table_scalar()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_yaml()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_output_yaml_falls_back_to_json_without_pyyaml()]] - code - gateway/tests/test_cli_coverage.py
+- [[.test_print_table_empty_rows_is_noop()]] - code - gateway/tests/test_cli_coverage.py
+- [[Add a collaborator by Telegram user ID.]] - rationale - gateway/cli/main.py
+- [[Add a user to a group.]] - rationale - gateway/cli/main.py
+- [[Aggregate health report.]] - rationale - gateway/cli/main.py
+- [[Any_4]] - code - gateway/cli/main.py
+- [[Approve an egress request by ID.]] - rationale - gateway/cli/main.py
+- [[Deny an egress request by ID.]] - rationale - gateway/cli/main.py
+- [[Emergency freeze pause all bot containers.]] - rationale - gateway/cli/main.py
+- [[Get container logs for a service.]] - rationale - gateway/cli/main.py
+- [[Inbound MCP Edge status, killunkill, enrollment.]] - rationale - gateway/cli/main.py
+- [[List all contributors with roles and groups.]] - rationale - gateway/cli/main.py
+- [[List all service containers with status.]] - rationale - gateway/cli/main.py
+- [[Open a one-time enrollment window; prints the code once.]] - rationale - gateway/cli/main.py
+- [[Print a write result; a refusal or an unconfirmed no-op never exits 0.]] - rationale - gateway/cli/main.py
+- [[Print data in the requested format.]] - rationale - gateway/cli/main.py
+- [[Query recent security events.]] - rationale - gateway/cli/main.py
+- [[Restart a service container.]] - rationale - gateway/cli/main.py
+- [[Revoke a vendor, client or token (takes effect on the next request).]] - rationale - gateway/cli/main.py
+- [[Set collaboration mode for a group.]] - rationale - gateway/cli/main.py
+- [[Set configuration values.]] - rationale - gateway/cli/main.py
+- [[Show SOC correlation summary.]] - rationale - gateway/cli/main.py
+- [[Show current risk score and level.]] - rationale - gateway/cli/main.py
+- [[Show edge state, per-vendor counters, kills and recent calls.]] - rationale - gateway/cli/main.py
+- [[Show pending egress approval requests.]] - rationale - gateway/cli/main.py
+- [[Stop a service container.]] - rationale - gateway/cli/main.py
+- [[Stream real-time events or logs via WebSocket.]] - rationale - gateway/cli/main.py
+- [[TestOutputHelpers]] - code - gateway/tests/test_cli_coverage.py
+- [[Trigger a security scan.]] - rationale - gateway/cli/main.py
+- [[_edge_result()]] - code - gateway/cli/main.py
+- [[_edge_target()]] - code - gateway/cli/main.py
+- [[_edge_target_options()]] - code - gateway/cli/main.py
+- [[_output()]] - code - gateway/cli/main.py
+- [[_print_table()]] - code - gateway/cli/main.py
+- [[_tail_ws()]] - code - gateway/cli/main.py
+- [[add_collaborator()]] - code - gateway/cli/main.py
+- [[add_group_member()]] - code - gateway/cli/main.py
+- [[approve()]] - code - gateway/cli/main.py
+- [[deny()]] - code - gateway/cli/main.py
+- [[edge()]] - code - gateway/cli/main.py
+- [[edge_enroll()]] - code - gateway/cli/main.py
+- [[edge_kill()]] - code - gateway/cli/main.py
+- [[edge_status()]] - code - gateway/cli/main.py
+- [[edge_unkill()]] - code - gateway/cli/main.py
+- [[freeze()]] - code - gateway/cli/main.py
+- [[get()]] - code - gateway/cli/main.py
+- [[get_correlation()]] - code - gateway/cli/main.py
+- [[get_egress_pending()]] - code - gateway/cli/main.py
+- [[get_events()]] - code - gateway/cli/main.py
+- [[get_groups()]] - code - gateway/cli/main.py
+- [[get_health()]] - code - gateway/cli/main.py
+- [[get_logs()]] - code - gateway/cli/main.py
+- [[get_risk()]] - code - gateway/cli/main.py
+- [[get_services()]] - code - gateway/cli/main.py
+- [[get_users()]] - code - gateway/cli/main.py
+- [[main.py_1]] - code - gateway/cli/main.py
+- [[restart()]] - code - gateway/cli/main.py
+- [[restart_service()]] - code - gateway/cli/main.py
+- [[scan()]] - code - gateway/cli/main.py
+- [[set()]] - code - gateway/cli/main.py
+- [[set_mode()]] - code - gateway/cli/main.py
+- [[stop()]] - code - gateway/cli/main.py
+- [[stop_service()]] - code - gateway/cli/main.py
+- [[tail()]] - code - gateway/cli/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -119,25 +89,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_socrouter.py]]
-- 13 edges to [[_COMMUNITY_socmodels.py]]
-- 11 edges to [[_COMMUNITY_Role]]
-- 6 edges to [[_COMMUNITY_SOCWebSocketHandler]]
-- 6 edges to [[_COMMUNITY_AsyncMock]]
-- 6 edges to [[_COMMUNITY_RBACConfig]]
-- 5 edges to [[_COMMUNITY_make_event]]
-- 4 edges to [[_COMMUNITY__FakeRBAC]]
-- 2 edges to [[_COMMUNITY__audit_entry]]
-- 2 edges to [[_COMMUNITY_test_soc_edge.py]]
-- 2 edges to [[_COMMUNITY_test_soc_router_coverage.py]]
-- 2 edges to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_TestFromPipelineResult]]
-- 1 edge to [[_COMMUNITY_EdgeStore]]
-- 1 edge to [[_COMMUNITY_test_soc_bots.py]]
+- 7 edges to [[_COMMUNITY_Test-Driven Development README]]
+- 4 edges to [[_COMMUNITY_AgentShroud v0.7.0 Blue Team Security Audit Repo]]
+- 3 edges to [[_COMMUNITY_A2AMessage]]
+- 1 edge to [[_COMMUNITY_Function Details]]
+- 1 edge to [[_COMMUNITY_TrustManager]]
 
 ## Top bridge nodes
-- [[test_soc_realtime_coverage.py]] - degree 54, connects to 11 communities
-- [[socauth.py]] - degree 27, connects to 9 communities
-- [[ws_soc_endpoint()]] - degree 16, connects to 4 communities
-- [[TestResolveCaller]] - degree 11, connects to 3 communities
-- [[get_caller()]] - degree 8, connects to 3 communities
+- [[main.py_1]] - degree 40, connects to 3 communities
+- [[TestOutputHelpers]] - degree 14, connects to 3 communities
+- [[get()]] - degree 11, connects to 1 community
+- [[_tail_ws()]] - degree 6, connects to 1 community
+- [[tail()]] - degree 5, connects to 1 community

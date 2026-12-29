@@ -1,31 +1,15 @@
 ---
 type: community
-members: 18
+members: 2
 ---
 
 # tmux Session Control
 
-**Members:** 18 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Approve Claude Code Prompt]] - document - skills/openclaw/tmux/SKILL.md
-- [[Capture Output]] - document - skills/openclaw/tmux/SKILL.md
-- [[Check All Sessions Status]] - document - skills/openclaw/tmux/SKILL.md
-- [[Check if Session Needs Input]] - document - skills/openclaw/tmux/SKILL.md
-- [[Claude Code Session Patterns]] - document - skills/openclaw/tmux/SKILL.md
-- [[Common Commands_1]] - document - skills/openclaw/tmux/SKILL.md
-- [[Example Sessions]] - document - skills/openclaw/tmux/SKILL.md
-- [[List Sessions]] - document - skills/openclaw/tmux/SKILL.md
-- [[Notes_11]] - document - skills/openclaw/tmux/SKILL.md
-- [[Send Keys]] - document - skills/openclaw/tmux/SKILL.md
-- [[Send Task to Session]] - document - skills/openclaw/tmux/SKILL.md
-- [[Sending Input Safely]] - document - skills/openclaw/tmux/SKILL.md
-- [[Session Management]] - document - skills/openclaw/tmux/SKILL.md
-- [[When NOT to Use_1]] - document - skills/openclaw/tmux/SKILL.md
-- [[When to Use_2]] - document - skills/openclaw/tmux/SKILL.md
-- [[WindowPane Navigation]] - document - skills/openclaw/tmux/SKILL.md
-- [[tmux Session Control]] - document - skills/openclaw/tmux/SKILL.md
-- [[tmuxSKILL]] - document - skills/openclaw/tmux/SKILL.md
+- [[First Use in Commerce (Feb 20, 2026)]] - concept - docs/project/legal/PRIOR-USE.md
+- [[USPTO Class 042 Filing (ScientificTechnological Services)]] - concept - docs/project/legal/USPTO-APPLICATION.md
 
 ## Live Query (requires Dataview plugin)
 

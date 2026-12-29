@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # sanitizer.py
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Config Keys Read_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Environment Variables Used_8]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Function Details_25]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Imports From  Exports To_6]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Key Classes  Functions_28]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Known Issues  Notes_7]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Purpose_149]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Related_32]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[Responsibilities_32]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[_sanitize_presidio(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[_sanitize_regex(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[block_credentials(content, source)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[filter_xml_blocks(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitize(content)]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitizer.py_2]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
-- [[sanitizer.py_1]] - document - docs/vault/02 - Modules/Gateway Core/sanitizer.py.md
+- [[1. Code Audit]] - document - docs/claude-security-audit-prompt.md
+- [[2. Verify Open Findings]] - document - docs/claude-security-audit-prompt.md
+- [[3. Test Each Module]] - document - docs/claude-security-audit-prompt.md
+- [[4. Collaborator Isolation]] - document - docs/claude-security-audit-prompt.md
+- [[5. Update the Module Matrix]] - document - docs/claude-security-audit-prompt.md
+- [[Additional Security Components]] - document - docs/claude-security-audit-prompt.md
+- [[AgentShroud v0.8.0 — Full Security & Functionality Audit]] - document - docs/claude-security-audit-prompt.md
+- [[Architecture_4]] - document - docs/claude-security-audit-prompt.md
+- [[Collaborator Access Control Tests]] - document - docs/claude-security-audit-prompt.md
+- [[Context for Claude]] - document - docs/claude-security-audit-prompt.md
+- [[Fixed Findings]] - document - docs/claude-security-audit-prompt.md
+- [[Key Files to Review]] - document - docs/claude-security-audit-prompt.md
+- [[Known Findings (Blue Team Assessment + Steve Hay's Review)]] - document - docs/claude-security-audit-prompt.md
+- [[Open Findings]] - document - docs/claude-security-audit-prompt.md
+- [[Output Format]] - document - docs/claude-security-audit-prompt.md
+- [[Steve Hay's Specific Findings]] - document - docs/claude-security-audit-prompt.md
+- [[The 34 Security Modules]] - document - docs/claude-security-audit-prompt.md
+- [[What is AgentShroud_1]] - document - docs/claude-security-audit-prompt.md
+- [[Your Tasks]] - document - docs/claude-security-audit-prompt.md
+- [[claude-security-audit-prompt]] - document - docs/claude-security-audit-prompt.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +35,3 @@ members: 16
 TABLE source_file, type FROM #community/sanitizerpy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[sanitizer.py_1]] - degree 2, connects to 1 community

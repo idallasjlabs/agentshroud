@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_outbound_filter.py"
 type: "rationale"
-community: "Community 309"
+community: "EgressApprovalQueue"
 location: "L537"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/EgressApprovalQueue
 ---
 
 # blocking' continuous form.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_progressive_tense()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_309
+#graphify/rationale #graphify/EXTRACTED #community/EgressApprovalQueue

@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # /i-crpr skill
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[i-crpr skill]] - concept - docker/config/hermes/skills/i-ab/SKILL.md
+- [[BOT_CONTAINER]] - code - scripts/update-bot-agents.sh
+- [[BOT_DEFAULTS_DIR]] - code - scripts/update-bot-agents.sh
+- [[BOT_LIVE_SKILLS_DIR]] - code - scripts/update-bot-agents.sh
+- [[update-bot-agents.sh]] - code - scripts/update-bot-agents.sh
+- [[update-bot-agents.sh script]] - code - scripts/update-bot-agents.sh
 
 ## Live Query (requires Dataview plugin)
 

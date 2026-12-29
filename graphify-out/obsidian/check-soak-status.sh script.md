@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/check-soak-status.sh"
 type: "code"
-community: "Community 351"
+community: "ADR-008-progressive-trust-levels.md"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_351
+  - community/ADR-008-progressive-trust-levelsmd
 ---
 
 # check-soak-status.sh script
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[check-soak-status.sh]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_351
+#graphify/code #graphify/EXTRACTED #community/ADR-008-progressive-trust-levelsmd

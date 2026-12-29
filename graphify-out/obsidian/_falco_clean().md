@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_scanner_integration.py"
 type: "code"
-community: "Community 233"
+community: "ADR-006: Multi-Runtime Container Support"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/ADR-006_Multi-Runtime_Container_Support
 ---
 
 # _falco_clean()
@@ -20,4 +20,4 @@ tags:
 - [[Any_78]] - `references` [EXTRACTED]
 - [[test_scanner_integration.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/ADR-006_Multi-Runtime_Container_Support

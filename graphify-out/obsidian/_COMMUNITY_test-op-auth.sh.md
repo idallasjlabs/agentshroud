@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # test-op-auth.sh
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[fail()_4]] - code - docker/tests/test-op-auth.sh
-- [[pass()_3]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh]] - code - docker/tests/test-op-auth.sh
-- [[test-op-auth.sh script]] - code - docker/tests/test-op-auth.sh
+- [[AgentShroud — Vault Home]] - document - docs/vault/00 - START HERE/Home.md
+- [[Configuration & Infrastructure]] - document - docs/vault/00 - START HERE/Home.md
+- [[Diagrams]] - document - docs/vault/00 - START HERE/Home.md
+- [[Home]] - document - docs/vault/00 - START HERE/Home.md
+- [[Module Index]] - document - docs/vault/00 - START HERE/Home.md
+- [[Navigate This Vault]] - document - docs/vault/00 - START HERE/Home.md
+- [[Operations]] - document - docs/vault/00 - START HERE/Home.md
 
 ## Live Query (requires Dataview plugin)
 

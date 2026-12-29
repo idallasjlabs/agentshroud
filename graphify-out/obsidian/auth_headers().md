@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/conftest.py"
 type: "code"
-community: "Community 26"
+community: "KillSwitchMonitor"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/KillSwitchMonitor
 ---
 
 # auth_headers()
@@ -15,4 +15,4 @@ tags:
 - [[Return Authorization headers with test token]] - `rationale_for` [EXTRACTED]
 - [[conftest.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/KillSwitchMonitor

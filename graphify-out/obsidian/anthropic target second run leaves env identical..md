@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_switch_model_idempotent.py"
 type: "rationale"
-community: "Community 117"
+community: "falco_monitor.py"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/falco_monitorpy
 ---
 
 # anthropic target: second run leaves env identical.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[.test_cloud_anthropic_idempotent()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_117
+#graphify/rationale #graphify/EXTRACTED #community/falco_monitorpy

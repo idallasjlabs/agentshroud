@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/tests/test_cron_state_monitor.py"
 type: "code"
-community: "Community 84"
+community: "GroupApprovalRouter"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/GroupApprovalRouter
 ---
 
 # _DispatchSpy
 
 ## Connections
 - [[.__call__()_5]] - `method` [EXTRACTED]
-- [[.__init__()_161]] - `method` [EXTRACTED]
+- [[.__init__()_158]] - `method` [EXTRACTED]
 - [[._mon()]] - `calls` [EXTRACTED]
 - [[.test_alert_ids_stable_per_job_episode()]] - `calls` [EXTRACTED]
 - [[.test_bot_name_cannot_escape_history_dir()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[test_cron_state_monitor.py]] - `contains` [EXTRACTED]
 - [[test_poll_loop_runs_and_stops()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/GroupApprovalRouter

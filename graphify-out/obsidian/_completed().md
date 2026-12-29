@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_gmail_credential_retrieval.py"
 type: "code"
-community: "Community 429"
+community: "browser-extension/manifest.json"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_429
+  - community/browser-extension/manifestjson
 ---
 
 # _completed()
@@ -16,4 +16,4 @@ tags:
 - [[CompletedProcess_6]] - `references` [EXTRACTED]
 - [[test_gmail_credential_retrieval.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_429
+#graphify/code #graphify/EXTRACTED #community/browser-extension/manifestjson

@@ -1,48 +1,51 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # test_skill_guard.py
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-_run_sync()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-client()_2]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_cli_allows_clean_tree_zero()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_cli_blocks_dangerous_tree_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_cli_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_cli_missing_source_nonzero()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_clean_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_dangerous_tree_returns_blocked()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_empty_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_flag_only_tree_returns_ok()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_missing_source_returns_usage()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_main_unreadable_file_fails_closed()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reload_allows_clean_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reload_blocks_dangerous_skill()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_reload_fails_closed_on_unreadable_file()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_sync_aborts_on_dangerous_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_sync_allows_clean_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[dot-test_sync_dry_run_does_not_write_but_still_scans()]] - code - gateway/tests/test_skill_guard.py
-- [[CompletedProcess_4]] - code
-- [[Exercise ``gateway.skills.scan.main`` directly for exit-code coverage.]] - rationale - gateway/tests/test_skill_guard.py
-- [[Path_32]] - code
-- [[TestClient_1]] - code
-- [[TestReloadIntegration]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypoint]] - code - gateway/tests/test_skill_guard.py
-- [[TestScanEntrypointInProcess]] - code - gateway/tests/test_skill_guard.py
-- [[TestSyncScriptPreflight]] - code - gateway/tests/test_skill_guard.py
-- [[Tests for SkillGuard — skill supply-chain scanning (SCRUM-97). Coverage -…]] - rationale - gateway/tests/test_skill_guard.py
-- [[The parallel bash sync path must invoke SkillGuard before copying.]] - rationale - gateway/tests/test_skill_guard.py
-- [[_run_scan_cli()]] - code - gateway/tests/test_skill_guard.py
-- [[_write_tree()]] - code - gateway/tests/test_skill_guard.py
-- [[boom()_4]] - code - gateway/tests/test_skill_guard.py
-- [[boom()_5]] - code - gateway/tests/test_skill_guard.py
-- [[fixture_56]] - code
-- [[guard()_2]] - code - gateway/tests/test_skill_guard.py
-- [[test_skill_guard.py]] - code - gateway/tests/test_skill_guard.py
+- [[.__enter__()_2]] - code - gateway/tests/test_gateway_email_service.py
+- [[.__exit__()_2]] - code - gateway/tests/test_gateway_email_service.py
+- [[.__init__()_26]] - code - gateway/ingest_api/email_service.py
+- [[.__init__()_180]] - code - gateway/tests/test_gateway_email_service.py
+- [[.build_message()]] - code - gateway/ingest_api/email_service.py
+- [[.login()]] - code - gateway/ingest_api/email_service.py
+- [[.login()_1]] - code - gateway/tests/test_gateway_email_service.py
+- [[.send()]] - code - gateway/ingest_api/email_service.py
+- [[.sender()]] - code - gateway/ingest_api/email_service.py
+- [[.sendmail()]] - code - gateway/ingest_api/email_service.py
+- [[.sendmail()_1]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_default_transport_is_smtp_ssl()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_email_send_routes_through_injectable_service()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_html_message_has_plain_fallback_then_html()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_plain_message_has_single_plain_part()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_send_html_uses_html_payload()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_send_logs_in_and_sendmails_over_injected_transport()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_send_propagates_auth_error()]] - code - gateway/tests/test_gateway_email_service.py
+- [[.test_send_propagates_generic_smtp_error()]] - code - gateway/tests/test_gateway_email_service.py
+- [[Build the MIME message string (multipartalternative).          For HTML mail th]] - rationale - gateway/ingest_api/email_service.py
+- [[GatewayEmailService]] - code - gateway/ingest_api/email_service.py
+- [[GatewayEmailService_1]] - code - gateway/tests/test_gateway_email_service.py
+- [[POST emailsend to the owner sends via forward._email_service — proving]] - rationale - gateway/tests/test_gateway_email_service.py
+- [[Protocol]] - code
+- [[Records loginsendmail; usable as a context manager like SMTP_SSL.]] - rationale - gateway/tests/test_gateway_email_service.py
+- [[Send one email synchronously.  Blocking — call in an executor.          Raises t]] - rationale - gateway/ingest_api/email_service.py
+- [[Sends owner-comms email over an injectable SMTP transport.]] - rationale - gateway/ingest_api/email_service.py
+- [[SmtpLike]] - code - gateway/ingest_api/email_service.py
+- [[TestBuildMessage]] - code - gateway/tests/test_gateway_email_service.py
+- [[TestEndpointUsesService]] - code - gateway/tests/test_gateway_email_service.py
+- [[TestSend]] - code - gateway/tests/test_gateway_email_service.py
+- [[The subset of ``smtplib.SMTP_SSL`` the service uses.]] - rationale - gateway/ingest_api/email_service.py
+- [[TransportFactory]] - code - gateway/ingest_api/email_service.py
+- [[_FakeSmtp]] - code - gateway/tests/test_gateway_email_service.py
+- [[_service()]] - code - gateway/tests/test_gateway_email_service.py
+- [[email_service.py]] - code - gateway/ingest_api/email_service.py
+- [[test_gateway_email_service.py]] - code - gateway/tests/test_gateway_email_service.py
+- [[test_sender_property()]] - code - gateway/tests/test_gateway_email_service.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,12 +55,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_SkillGuard]]
-- 5 edges to [[_COMMUNITY_ScanResult]]
-- 1 edge to [[_COMMUNITY_test_web_api_coverage.py]]
-- 1 edge to [[_COMMUNITY_ingest_apimain.py]]
-- 1 edge to [[_COMMUNITY_api.py]]
+- 1 edge to [[_COMMUNITY__t()]]
+- 1 edge to [[_COMMUNITY_SecurityConfig]]
 
 ## Top bridge nodes
-- [[test_skill_guard.py]] - degree 29, connects to 5 communities
-- [[guard()_2]] - degree 3, connects to 1 community
+- [[email_service.py]] - degree 3, connects to 1 community
+- [[Protocol]] - degree 2, connects to 1 community

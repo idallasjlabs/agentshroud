@@ -1,48 +1,42 @@
 ---
 type: community
-members: 35
+members: 29
 ---
 
 # test_scanner_integration_coverage.py
 
-**Members:** 35 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-test_bare_environment()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_baseline_only()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_clamd_running_true_with_connectable_socket()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_clean_when_installed_without_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_fluent_bit_running_false_without_pidfile()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_fluent_bit_running_true_with_live_pid()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_full_attestation_chain()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_full_stack()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_full_stack()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_full_stack()_2]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_import_failure_returns_false()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_missing_auth_module_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_no_sbom_zero()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_not_run_without_binary_or_report()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_rich_environment()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_timestamp_falls_back_to_file_mtime()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[dot-test_true_and_false_against_real_app_state()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[Coverage tests for gatewaysecurityscanner_integration.py. Exercises the…]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Redirect every Path(...) constructed inside the module into a sandbox. Absolute…]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace _app_state_has with a controllable membership set.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[Replace shutil.which with a controllable name → path mapping.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAiModelSupplyChain]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestAppStateHas_1]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestComputeScorecard]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestDataConfidentiality]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIdentityAuth]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestIncidentResponse]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestSocketAndPidProbes]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[TestTrivySummary]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fake_path()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fixture_54]] - code
-- [[flags()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[fs()]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[test_scanner_integration_coverage.py]] - code - gateway/tests/test_scanner_integration_coverage.py
-- [[tools()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.__call__()_13]] - code - gateway/tests/test_jira_weekly_review.py
+- [[.__init__()_189]] - code - gateway/tests/test_jira_weekly_review.py
+- [[Records POSTs; returns op-proxy secrets then a 201 for the comment.]] - rationale - gateway/tests/test_jira_weekly_review.py
+- [[_MockTransport_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_get_fn_stub()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[_load_module()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_is_base64_email_colon_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_basic_auth_header_rejects_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_is_valid_adf_doc()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_payload_never_empty()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_rejects_empty_cloud_id()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_comment_url_targets_scrum_81_rest_v3()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_extract_scrum_items_from_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_jira_weekly_review.py]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_proxy_request_has_bearer_and_system_header()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_op_refs_target_the_atlassian_item()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_parses_response()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_on_non_200()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_resolve_cloud_id_raises_when_field_missing()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_aborts_without_gateway_token()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_posts_comment_with_basic_auth()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_on_jira_rejection()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_run_returns_1_when_op_proxy_denies()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_old_activity_flags_stale_even_with_commits()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_commits_flags_active()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_summary_with_no_commits_flags_stale()]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_accepts_full_https_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_rejects_empty_domain()_1]] - code - gateway/tests/test_jira_weekly_review.py
+- [[test_tenant_info_url_targets_edge_endpoint()_1]] - code - gateway/tests/test_jira_weekly_review.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,34 +44,3 @@ members: 35
 TABLE source_file, type FROM #community/test_scanner_integration_coveragepy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 17 edges to [[_COMMUNITY__w]]
-- 4 edges to [[_COMMUNITY__age]]
-- 3 edges to [[_COMMUNITY_TestIsContainerRunning]]
-- 2 edges to [[_COMMUNITY_TestAggregateResults]]
-- 1 edge to [[_COMMUNITY_TestComplianceMaths]]
-- 1 edge to [[_COMMUNITY_TestComputeBotScorecard]]
-- 1 edge to [[_COMMUNITY_TestRegistrySecurity]]
-- 1 edge to [[_COMMUNITY_TestFalcoSummary]]
-- 1 edge to [[_COMMUNITY_TestGetSbom]]
-- 1 edge to [[_COMMUNITY_TestTrivyImageSummaries]]
-- 1 edge to [[_COMMUNITY_TestWazuhSummary]]
-- 1 edge to [[_COMMUNITY_TestAgenticScorers]]
-- 1 edge to [[_COMMUNITY_TestFluentBitSummary]]
-- 1 edge to [[_COMMUNITY_TestLoadLatestJson]]
-- 1 edge to [[_COMMUNITY_TestResourceAvailability]]
-- 1 edge to [[_COMMUNITY_TestImageSigningProvenance]]
-- 1 edge to [[_COMMUNITY_TestClamavSummary]]
-- 1 edge to [[_COMMUNITY_TestIsFresh_1]]
-- 1 edge to [[_COMMUNITY_TestTextReaders]]
-- 1 edge to [[_COMMUNITY_TestAccessControl]]
-- 1 edge to [[_COMMUNITY_TestLoggingMonitoring]]
-- 1 edge to [[_COMMUNITY_scanner_integration.py]]
-
-## Top bridge nodes
-- [[test_scanner_integration_coverage.py]] - degree 49, connects to 22 communities
-- [[dot-test_full_attestation_chain()]] - degree 2, connects to 1 community
-- [[dot-test_rich_environment()]] - degree 2, connects to 1 community
-- [[dot-test_full_stack()]] - degree 2, connects to 1 community
-- [[dot-test_full_stack()_1]] - degree 2, connects to 1 community

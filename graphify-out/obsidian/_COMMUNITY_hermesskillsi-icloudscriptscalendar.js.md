@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # hermes/skills/i-icloud/scripts/calendar.js
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[CONFIG_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[args_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[createEvent()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[getCredentials()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[hermesskillsi-icloudscriptscalendar.js]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[https_2]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[listEvents()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[makeRequest()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[parseCalendarData()_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
-- [[{ execSync }_1]] - code - docker/config/hermes/skills/i-icloud/scripts/calendar.js
+- [[ARM64 Seccomp Profile Requirement]] - rationale - docs/operations/raspberry-pi.md
+- [[Seccomp Profile Conflict (x86_64)]] - rationale - docs/project/TELEGRAM_ISSUES.md
 
 ## Live Query (requires Dataview plugin)
 

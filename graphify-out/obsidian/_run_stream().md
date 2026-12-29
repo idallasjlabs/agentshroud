@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_llm_proxy.py"
 type: "code"
-community: "Community 30"
+community: "WebProxyConfig"
 location: "L856"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/WebProxyConfig
 ---
 
 # _run_stream()
@@ -21,4 +21,4 @@ tags:
 - [[test_streaming_with_head_reports_200_then_chunks()]] - `calls` [EXTRACTED]
 - [[test_streaming_with_head_reports_upstream_400_and_body()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/WebProxyConfig

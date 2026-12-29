@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # §5 — Trivy Container Scan Results
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[Gateway container (8 CRITICAL CVEs)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[Hermes container — Not scanned]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[OpenClaw container (17 CRITICAL CVEs)]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
-- [[§5 — Trivy Container Scan Results]] - document - docs/planning/v1.2/blue-team-assessment-v1.2.0.md
+- [[.test_generic_sessions_spawn_json_is_rewritten()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Generic session spawn JSON should be rewritten, not shown raw.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud v1.2.0 — Blue Team Security Assessment]]
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
 
 ## Top bridge nodes
-- [[§5 — Trivy Container Scan Results]] - degree 4, connects to 1 community
+- [[.test_generic_sessions_spawn_json_is_rewritten()]] - degree 4, connects to 3 communities

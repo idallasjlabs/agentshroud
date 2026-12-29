@@ -1,25 +1,19 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # iMessage Integration Status
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[BlueBubbles (native macOS iMessage relay)]] - concept - docs/setup/IMESSAGE_STATUS.md
-- [[Current Configuration]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Current State Partially Working]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Current Status Summary]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[IMESSAGE_STATUS]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Next Steps_1]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Option 1 Grant Permissions (NOT RECOMMENDED - Won't Work from Container)]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Option 2 Use BlueBubbles (RECOMMENDED ✅)]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[Solutions]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[The Error]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[What This Means]] - document - docs/setup/IMESSAGE_STATUS.md
-- [[iMessage Integration Status]] - document - docs/setup/IMESSAGE_STATUS.md
+- [[Common Scenarios]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 1 New BrowserComputer]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 2 Safari Private Window]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 3 Multiple Computers]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 4 LostStolen Device]] - document - docs/setup/DEVICE_PAIRING.md
+- [[Scenario 5 Clear All Devices (Nuclear Option)]] - document - docs/setup/DEVICE_PAIRING.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,3 +21,9 @@ members: 12
 TABLE source_file, type FROM #community/iMessage_Integration_Status
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_AgentShroud Project Terminology]]
+
+## Top bridge nodes
+- [[Common Scenarios]] - degree 6, connects to 1 community

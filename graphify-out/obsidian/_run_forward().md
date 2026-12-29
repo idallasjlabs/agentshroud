@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_telegram_proxy_outbound.py"
 type: "code"
-community: "Community 19"
+community: "KeyVault"
 location: "L5425"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/KeyVault
 ---
 
 # _run_forward()
@@ -20,4 +20,4 @@ tags:
 - [[_proxy_for_forward()]] - `calls` [EXTRACTED]
 - [[test_telegram_proxy_outbound.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/KeyVault

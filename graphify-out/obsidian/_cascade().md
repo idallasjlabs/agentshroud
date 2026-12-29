@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_setup_store_one_cli.py"
 type: "code"
-community: "Community 1110"
+community: "OKE Channel — CPA Exam Context"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1110
+  - community/OKE_Channel__CPA_Exam_Context
 ---
 
 # _cascade()
@@ -21,4 +21,4 @@ tags:
 - [[test_setup_store_one_cli.py]] - `contains` [EXTRACTED]
 - [[test_unmapped_secret_still_reads_keychain_first()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1110
+#graphify/code #graphify/EXTRACTED #community/OKE_Channel__CPA_Exam_Context

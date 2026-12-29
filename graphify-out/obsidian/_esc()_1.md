@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/static/soc.js"
 type: "code"
-community: "Community 1148"
+community: "gh-issues/SKILL.md"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1148
+  - community/gh-issues/SKILLmd
 ---
 
 # _esc()
@@ -24,4 +24,4 @@ tags:
 - [[_statusBadge()]] - `calls` [EXTRACTED]
 - [[soc.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1148
+#graphify/code #graphify/EXTRACTED #community/gh-issues/SKILLmd

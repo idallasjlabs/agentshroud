@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/collaborator_tracker.py"
 type: "code"
-community: "Community 97"
+community: "KeyVault"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/KeyVault
 ---
 
 # _is_fixture_uid()
@@ -16,10 +16,8 @@ tags:
 - [[Return True when uid looks like a test fixture that should be silently dropped.]] - `rationale_for` [EXTRACTED]
 - [[_prune_fixture_markdown()]] - `calls` [EXTRACTED]
 - [[collaborator_tracker.py]] - `contains` [EXTRACTED]
-- [[lifespan.py]] - `imports` [EXTRACTED]
 - [[test_is_fixture_uid_blocks_short_numeric()]] - `calls` [EXTRACTED]
 - [[test_is_fixture_uid_blocks_test_user_prefix()]] - `calls` [EXTRACTED]
 - [[test_is_fixture_uid_passes_real_uids()]] - `calls` [EXTRACTED]
-- [[test_lifespan_prune.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/KeyVault

@@ -1,30 +1,34 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # models.py
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AgentTarget_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Config Keys Read_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[EmailSendRequest_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Environment Variables Used_5]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[ForwardRequest_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[ForwardResponse_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Imports From  Exports To_3]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Key Classes  Functions_19]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Known Issues  Notes_4]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Model Details]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Purpose_139]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[RedactionDetail_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Related_23]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[Responsibilities_23]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[SSHExecRequest  SSHExecResponse]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[models.py_1]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
-- [[models.py]] - document - docs/vault/02 - Modules/Gateway Core/models.py.md
+- [[Agent Isolation Module Badge Icon]] - image - branding/icons/modules/agent-isolation-256x256.png
+- [[AgentShroud App Icon (64x64)]] - image - branding/icons/app/icon-64x64.png
+- [[AgentShroud BadgeAvatar Logo Variant (120x120)]] - image - branding/logos/variants/badge-120x120.png
+- [[AgentShroud Brand Collateral Mockup]] - image - branding/logos/png/logo-mockup.png
+- [[AgentShroud Logo (SVG Wrapper, Embedded Raster)]] - image - branding/logos/svg/logo.svg
+- [[AgentShroud Logo - GlowTransparent Variant]] - image - branding/logos/png/logo-transparent.png
+- [[AgentShroud Primary Logo Lockup]] - image - branding/logos/png/logo.png
+- [[AgentShroud macOS App Icon (1024x1024, Rounded Squircle)]] - image - branding/icons/app/icon-macos-rounded-1024x1024.png
+- [[Approval Queue Module Badge Icon]] - image - branding/icons/modules/approval-queue-256x256.png
+- [[Audit Ledger Module Badge Icon]] - image - branding/icons/modules/audit-ledger-256x256.png
+- [[Credential Isolation Module Badge Icon]] - image - branding/icons/modules/credential-iso-256x256.png
+- [[Drift Detector Module Badge Icon]] - image - branding/icons/modules/drift-detector-256x256.png
+- [[Egress Filter Module Badge Icon]] - image - branding/icons/modules/egress-filter-256x256.png
+- [[Encrypted Store Module Badge Icon]] - image - branding/icons/modules/encrypted-store-256x256.png
+- [[HTTP Proxy Module Badge Icon]] - image - branding/icons/modules/http-proxy-256x256.png
+- [[Kill Switch Module Badge Icon]] - image - branding/icons/modules/kill-switch-256x256.png
+- [[Live Dashboard Module Badge Icon]] - image - branding/icons/modules/live-dashboard-256x256.png
+- [[PII Sanitizer Module Badge Icon]] - image - branding/icons/modules/pii-sanitizer-256x256.png
+- [[Prompt Guard Module Badge Icon]] - image - branding/icons/modules/prompt-guard-256x256.png
+- [[SSH Proxy Module Badge Icon]] - image - branding/icons/modules/ssh-proxy-256x256.png
+- [[Trust Manager Module Badge Icon]] - image - branding/icons/modules/trust-manager-256x256.png
 
 ## Live Query (requires Dataview plugin)
 

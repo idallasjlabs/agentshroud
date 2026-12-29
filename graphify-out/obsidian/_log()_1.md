@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/heartbeat.sh"
 type: "code"
-community: "Community 1735"
+community: "AgentShroud Logo on Brand Blue Background"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1735
+  - community/AgentShroud_Logo_on_Brand_Blue_Background
 ---
 
 # _log()
@@ -15,4 +15,4 @@ tags:
 - [[heartbeat.sh]] - `defines` [EXTRACTED]
 - [[heartbeat.sh script]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1735
+#graphify/code #graphify/EXTRACTED #community/AgentShroud_Logo_on_Brand_Blue_Background

@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[Any_69]] - code
-- [[ModelCost]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[Summarize CodexBar local cost usage by model. Defaults to current model (most…]] - rationale - skills/openclaw/model-usage/scripts/model_usage.py
-- [[aggregate_costs()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[build_json_all()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[build_json_current()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[date_1]] - code
-- [[eprint()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[filter_by_days()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[latest_day_cost()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[load_payload()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[main()_32]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[model_usage.py]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[parse_daily_entries()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[parse_date()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[pick_current_model()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[render_text_all()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[render_text_current()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[run_codexbar_cost()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
-- [[usd()]] - code - skills/openclaw/model-usage/scripts/model_usage.py
+- [[Auto-Restart_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Diagnosis]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Recovery_2]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Crash Recovery_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Data Recovery]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Immediate Assessment]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Ledger Database_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[OOM Kill (Exit Code 137)_1]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 1 Simple Restart (most common fix)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 2 Full Stop and Start]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 3 Rebuild and Restart]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 4 Volume-Safe Reset]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Option 5 Nuclear Reset (DATA LOSS WARNING)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Pending Approvals]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Post-Recovery Verification]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Python Exception (Exit Code 1)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Recovery Procedures]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Recurring Crashes]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Related Notes_65]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
+- [[Segfault (Exit Code 139)]] - document - docs/vault/08 - Runbooks/Crash Recovery.md
 
 ## Live Query (requires Dataview plugin)
 

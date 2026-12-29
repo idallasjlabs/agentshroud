@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/inbound_edge/approvals.py"
 type: "code"
-community: "Community 198"
+community: "_t()"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/_t
 ---
 
 # args_sha256()
@@ -23,6 +23,5 @@ tags:
 - [[Hash of the canonical arguments, excluding the ticket itself.]] - `rationale_for` [EXTRACTED]
 - [[approvals.py]] - `contains` [EXTRACTED]
 - [[canonical_bytes()]] - `calls` [EXTRACTED]
-- [[test_edge_approvals.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/_t

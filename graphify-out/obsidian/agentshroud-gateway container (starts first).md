@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-22-dependency-graph.svg"
 type: "concept"
-community: "Community 1556"
+community: "hermes/skills/i-incident-response/SKILL.md"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_1556
+  - community/hermes/skills/i-incident-response/SKILLmd
 ---
 
 # agentshroud-gateway container (starts first)
@@ -16,4 +16,4 @@ tags:
 - [[docker-gateway image (FROM python3.11-slim, gatewayDockerfile)]] - `calls` [EXTRACTED]
 - [[gateway_password.txt Docker secret]] - `shares_data_with` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_1556
+#graphify/concept #graphify/EXTRACTED #community/hermes/skills/i-incident-response/SKILLmd

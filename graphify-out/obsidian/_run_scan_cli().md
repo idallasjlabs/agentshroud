@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_skill_guard.py"
 type: "code"
-community: "Community 109"
+community: "IEC 62443 Compliance Matrix — AgentShroud"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/IEC_62443_Compliance_Matrix__AgentShroud
 ---
 
 # _run_scan_cli()
@@ -20,4 +20,4 @@ tags:
 - [[Path_47]] - `references` [EXTRACTED]
 - [[test_skill_guard.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/IEC_62443_Compliance_Matrix__AgentShroud

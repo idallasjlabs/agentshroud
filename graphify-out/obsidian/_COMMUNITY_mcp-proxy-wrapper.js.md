@@ -1,27 +1,32 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # mcp-proxy-wrapper.js
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[command, ...commandArgs]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[auditResult()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[child]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[dashDash]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[gatewayPost()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[http_1]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[https_5]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[inboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[inspectCall()]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[mcp-proxy-wrapper.js]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[outboundRl]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[pendingCalls]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[readline]] - code - docker/scripts/mcp-proxy-wrapper.js
-- [[{ spawn }]] - code - docker/scripts/mcp-proxy-wrapper.js
+- [[.test_clean_fresh_and_stale_reports()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_clean_no_report_three()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_critical_high_medium_branches()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_failures_score_two()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_fresh_clean_is_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_malware_30h_old_scan_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_malware_fresh_scan_optimizing()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_malware_running_but_nothing_scanned()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_not_run_no_binary()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_oscap_binary_present_not_run()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_runtime_noncritical_findings_scores_four()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_stale_report_caps_at_one()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_two_day_old_clean_is_measured()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Path_45]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[Set a file's mtime to `hours` hours in the past.]] - rationale - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComplianceAuditing]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestRuntimeProtectionAndMalware]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestVulnerabilityManagement]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[_age()_1]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +34,15 @@ members: 14
 TABLE source_file, type FROM #community/mcp-proxy-wrapperjs
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_SCLClient]]
+- 4 edges to [[_COMMUNITY_is_overloaded()]]
+- 1 edge to [[_COMMUNITY_openclawskillsgraphifyreferencesextraction-s]]
+
+## Top bridge nodes
+- [[_age()_1]] - degree 7, connects to 2 communities
+- [[TestComplianceAuditing]] - degree 6, connects to 1 community
+- [[TestVulnerabilityManagement]] - degree 5, connects to 1 community
+- [[TestRuntimeProtectionAndMalware]] - degree 5, connects to 1 community
+- [[.test_two_day_old_clean_is_measured()]] - degree 3, connects to 1 community

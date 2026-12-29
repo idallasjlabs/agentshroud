@@ -1,12 +1,12 @@
 ---
 source_file: "docker/config/openclaw/cron/scripts/cve_prefetch.py"
 type: "code"
-community: "Community 1671"
+community: "BDD Skill (stub)"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1671
+  - community/BDD_Skill_stub
 ---
 
 # cve_prefetch.py
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[curl_json()]] - `contains` [EXTRACTED]
 - [[known_ghsa_ids()]] - `contains` [EXTRACTED]
-- [[main()_7]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1671
+#graphify/code #graphify/EXTRACTED #community/BDD_Skill_stub

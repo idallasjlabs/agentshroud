@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/security/differential_pii_detector.py"
 type: "code"
-community: "Community 34"
+community: "TestCollaboratorPromptClassifiers"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/TestCollaboratorPromptClassifiers
 ---
 
 # differential_pii_detector.py
@@ -20,4 +20,4 @@ tags:
 - [[ToolResultPIIReport]] - `contains` [EXTRACTED]
 - [[_normalize_adversarial()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/TestCollaboratorPromptClassifiers

@@ -1,59 +1,57 @@
 ---
 type: community
-members: 46
+members: 44
 ---
 
 # test_gemini_openai_translator.py
 
-**Members:** 46 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[Extract the system instruction as plain text (camelCase or snake_case key).]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Flatten a Gemini parts list to plain text (text parts only).]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Flatten an OpenAI message's content (string or content-block list) to Gemini…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Google Gemini generateContent API ↔ Ollama OpenAI-compat translator. Pure…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Return a reason string if this Gemini request cannot be failed over. Returns…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Tests for gatewayproxygemini_openai_translator.py.]] - rationale - gateway/tests/test_gemini_openai_translator.py
-- [[Translate a Gemini generateContent request body to OpenAI chat format. Returns…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Translate a Gemini generateContent response to OpenAI chatcompletions shape.…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Translate an Ollama OpenAI-compat response to Gemini candidates format. The…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[Translate an OpenAI chatcompletions request body to Gemini's generateContent…]] - rationale - gateway/proxy/gemini_openai_translator.py
-- [[_openai_content_to_parts()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[_parts_to_text()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[_system_instruction_text()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[gemini_failover_unsupported_reason()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[gemini_openai_translator.py]] - code - gateway/proxy/gemini_openai_translator.py
-- [[gemini_to_openai_request()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[gemini_to_openai_response()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[openai_to_gemini_request()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[openai_to_gemini_response (existing failover direction) and…]] - rationale - gateway/tests/test_gemini_openai_translator.py
-- [[openai_to_gemini_response()]] - code - gateway/proxy/gemini_openai_translator.py
-- [[test_gemini_basic_text_request()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_generation_config_top_p_and_stop_sequences()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_missing_role_defaults_to_user()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_missing_system_instruction_omits_system_message()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_multi_part_contents_joined()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_non_text_parts_skipped()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_openai_translator.py]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_role_mapping_model_to_assistant()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_system_instruction_snake_case_and_string()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_to_openai_response_empty_candidates_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_to_openai_response_envelope()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_to_openai_response_max_tokens_finish_reason()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_gemini_to_openai_roundtrip_with_openai_to_gemini_response()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_response_empty_choices_yields_empty_text()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_response_length_maps_to_max_tokens()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_response_to_gemini_candidates()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_assistant_role_becomes_model()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_basic_request()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_content_block_list_flattened()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_no_generation_config_keys_omits_block()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_no_system_message_omits_system_instruction()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_openai_to_gemini_stop_sequences_normalized_to_list()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_unsupported_reason_function_call_parts()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_unsupported_reason_none_for_plain_text()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_unsupported_reason_streaming_path()]] - code - gateway/tests/test_gemini_openai_translator.py
-- [[test_unsupported_reason_tools_in_body()]] - code - gateway/tests/test_gemini_openai_translator.py
+- [[1. Changes in This Diff]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[1. Changes in This Diff (Summary)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[2. Findings]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[2. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2a. Owner Bypass (`OWNER_USER_IDS`) — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2b. Telegram SDK Patch Removal — ⚠️ WARNING]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2c. Telegram Proxy Auth Added — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2d. Credential Reference Fixes — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[2e. Gateway Auth Simplification — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3. Code Quality]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3. Security Analysis]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3a. Enforcement Mode Flip — ✅ EXCELLENT]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3a. IEEE Paper]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3b. ContextGuard Pipeline Integration — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3b. Restore Script Simplification]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3c. Deleted Files]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[3c. Observatory Mode API — ✅ GOOD with note]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3d. 20 New Prompt Injection Patterns — ✅ GOOD]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[3e. Docker Hardening — ✅ GOOD (minus YAML bugs)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[4. Test Coverage Assessment]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[4. Test Results Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[5. Errors & Warnings Summary]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[5. Errors & Warnings Summary_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[6. Verdict]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[6. Verdict_2]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[7. Post-Fix Verification]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[Action Items Before Merge]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[AgentShroud Phase Review — 2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[AgentShroud Phase Review — 2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[E1 YAML indentation error in `docker-compose.pi.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[E2 YAML indentation error in `docker-compose.trillian.yml`]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[Fix Status]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I1 Pipeline encoding detector API change]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I2 f-string in logger call]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I3 Owner ID still hardcoded (improved)]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[I4 Copyright headers added consistently]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W1 `if True  keep indentation` anti-pattern in tests]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W2 Stale compose snapshot committed to tree]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[W3 Empty test file placeholder]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[phase-review-2026-03-04]] - document - docs/planning/reviews/phase-review-2026-03-04.md
+- [[phase-review-2026-03-05]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🔴 ERRORS (must fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟡 WARNINGS (should fix)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
+- [[🟢 INFO (nice to have)_1]] - document - docs/planning/reviews/phase-review-2026-03-05.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,14 +59,3 @@ members: 46
 TABLE source_file, type FROM #community/test_gemini_openai_translatorpy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 6 edges to [[_COMMUNITY_LLMProxy]]
-- 6 edges to [[_COMMUNITY_test_anthropic_openai_translator.py]]
-
-## Top bridge nodes
-- [[gemini_to_openai_request()]] - degree 15, connects to 2 communities
-- [[openai_to_gemini_request()]] - degree 12, connects to 2 communities
-- [[gemini_failover_unsupported_reason()]] - degree 10, connects to 2 communities
-- [[gemini_to_openai_response()]] - degree 10, connects to 2 communities
-- [[openai_to_gemini_response()]] - degree 9, connects to 2 communities

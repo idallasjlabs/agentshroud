@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # 📱 Required Accounts & Services
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[1. Phone Number (Separate from Main)]] - document - docs/reference/PREREQUISITES.md
-- [[1Password (Optional — Teams  Shared Credentials)]] - document - docs/reference/PREREQUISITES.md
-- [[2. Gmail Account (Dedicated for Bot)]] - document - docs/reference/PREREQUISITES.md
-- [[3. Telegram Account (Bot Communication)]] - document - docs/reference/PREREQUISITES.md
-- [[4. Secrets Backend (Credential Management)]] - document - docs/reference/PREREQUISITES.md
-- [[5. OpenAI Account (LLM API)]] - document - docs/reference/PREREQUISITES.md
-- [[6. Anthropic Account (Claude API)]] - document - docs/reference/PREREQUISITES.md
-- [[macOS Keychain (Default)]] - document - docs/reference/PREREQUISITES.md
-- [[📱 Required Accounts & Services]] - document - docs/reference/PREREQUISITES.md
+- [[After Config Change]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[After Secret Rotation]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Bot Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Full Stack Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Gateway Only Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Related Notes_69]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Procedure_2]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Procedure_1]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Restart Verification]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[When to Restart]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
+- [[Zero-Downtime Restart (Advanced)]] - document - docs/vault/08 - Runbooks/Restart Procedure.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +26,3 @@ members: 9
 TABLE source_file, type FROM #community/_Required_Accounts__Services
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_AgentShroud Prerequisites]]
-
-## Top bridge nodes
-- [[📱 Required Accounts & Services]] - degree 7, connects to 1 community

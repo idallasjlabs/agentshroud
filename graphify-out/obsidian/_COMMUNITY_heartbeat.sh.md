@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # heartbeat.sh
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[_log()_1]] - code - docker/bots/hermes/heartbeat.sh
-- [[heartbeat.sh]] - code - docker/bots/hermes/heartbeat.sh
-- [[heartbeat.sh script]] - code - docker/bots/hermes/heartbeat.sh
+- [[1. Normal Message Flow]] - document - docs/flows/sequence-diagrams.md
+- [[2. MCP Tool Call Flow]] - document - docs/flows/sequence-diagrams.md
+- [[3. Kill Switch Activation Flow]] - document - docs/flows/sequence-diagrams.md
+- [[4. SSH Command Flow]] - document - docs/flows/sequence-diagrams.md
+- [[5. Web Fetch Flow]] - document - docs/flows/sequence-diagrams.md
+- [[AgentShroud Sequence Diagrams]] - document - docs/flows/sequence-diagrams.md
+- [[sequence-diagrams]] - document - docs/flows/sequence-diagrams.md
 
 ## Live Query (requires Dataview plugin)
 

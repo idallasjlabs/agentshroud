@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_sanitizer.py"
 type: "code"
-community: "Community 19"
+community: "soc/router.py"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/soc/routerpy
 ---
 
 # _regex_sanitizer()
@@ -24,4 +24,4 @@ tags:
 - [[test_redact_action_unchanged_and_not_blocked()]] - `calls` [EXTRACTED]
 - [[test_sanitizer.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/soc/routerpy

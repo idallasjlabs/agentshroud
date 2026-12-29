@@ -1,12 +1,12 @@
 ---
 source_file: "firmware/voice-terminal/main/ui_face.c"
 type: "code"
-community: "Community 173"
+community: "test_jira_dev_ticket.py"
 location: "L172"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_173
+  - community/test_jira_dev_ticketpy
 ---
 
 # _touch_pressed()
@@ -21,4 +21,4 @@ tags:
 - [[wakeword_triggered()]] - `calls` [INFERRED]
 - [[wakeword_tts_stop_request()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_173
+#graphify/code #graphify/INFERRED #community/test_jira_dev_ticketpy

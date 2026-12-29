@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # ota.c
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[_http_event_handler()]] - code - firmware/voice-terminal/main/ota.c
-- [[_nvs_get_etag()]] - code - firmware/voice-terminal/main/ota.c
-- [[_nvs_set_etag()]] - code - firmware/voice-terminal/main/ota.c
-- [[_ws_to_https_base()]] - code - firmware/voice-terminal/main/ota.c
-- [[esp_err_t_2]] - code
-- [[esp_http_client_event_t]] - code
-- [[ota.c]] - code - firmware/voice-terminal/main/ota.c
-- [[ota.h]] - code - firmware/voice-terminal/main/ota.h
-- [[ota_check()]] - code - firmware/voice-terminal/main/ota.c
+- [[Advanced 1Password Access]] - document - docker/bot-capabilities.md
+- [[Available Commands]] - document - docker/bot-capabilities.md
+- [[Credential Management - 1Password Integration]] - document - docker/bot-capabilities.md
+- [[Security Decision Tree]] - document - docker/bot-capabilities.md
+- [[Security Rules (Ultra-Conservative)]] - document - docker/bot-capabilities.md
+- [[Troubleshooting_2]] - document - docker/bot-capabilities.md
+- [[Usage Examples]] - document - docker/bot-capabilities.md
+- [[Vault Access]] - document - docker/bot-capabilities.md
+- [[Why Ultra-Conservative]] - document - docker/bot-capabilities.md
+- [[🔴 Chat Interfaces (NEVER display credentials)]] - document - docker/bot-capabilities.md
+- [[🟢 Console Commands (ALWAYS display)]] - document - docker/bot-capabilities.md
+- [[🟢 Internal Use (ALWAYS allowed)]] - document - docker/bot-capabilities.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_app_main.c]]
-- 1 edge to [[_COMMUNITY_main.rs]]
+- 1 edge to [[_COMMUNITY_SECTION 3 DRAWINGS]]
 
 ## Top bridge nodes
-- [[ota.c]] - degree 7, connects to 1 community
-- [[ota_check()]] - degree 6, connects to 1 community
-- [[ota.h]] - degree 2, connects to 1 community
+- [[Credential Management - 1Password Integration]] - degree 9, connects to 1 community

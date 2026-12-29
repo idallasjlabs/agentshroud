@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # iCloud Services Skill
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[1Password item Apple ID - therealidallasj]] - concept - docker/config/openclaw/skills/i-icloud/SKILL.md
-- [[calendar.js (iCloud CalDAV script)]] - code - docker/config/openclaw/skills/i-icloud/scripts/calendar.js
-- [[i-icloud README (ICLOUD Data Manager)]] - document - docker/config/openclaw/skills/i-icloud/README.md
-- [[iCloud Services Skill]] - document - docker/config/openclaw/skills/i-icloud/SKILL.md
+- [[AgentShroud — Diagram Library]] - document - docs/diagrams/README.md
+- [[Diagrams Not Yet Implemented]] - document - docs/diagrams/README.md
+- [[Index]] - document - docs/diagrams/README.md
+- [[Priority Reading Order]] - document - docs/diagrams/README.md
+- [[README_10]] - document - docs/diagrams/README.md
 
 ## Live Query (requires Dataview plugin)
 

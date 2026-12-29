@@ -1,12 +1,12 @@
 ---
 source_file: "docker/bots/hermes/start.sh"
 type: "code"
-community: "Community 885"
+community: "GSDE&G Development Master Checklist"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_885
+  - community/GSDEG_Development_Master_Checklist
 ---
 
 # _release_telegram_lock()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[start.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_885
+#graphify/code #graphify/EXTRACTED #community/GSDEG_Development_Master_Checklist

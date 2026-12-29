@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_wazuh_watchdog.py"
 type: "code"
-community: "Community 349"
+community: "record_decision"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/record_decision
 ---
 
 # _all()
@@ -21,4 +21,4 @@ tags:
 - [[.test_single_miss_within_grace_does_not_restart()]] - `calls` [EXTRACTED]
 - [[test_wazuh_watchdog.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/record_decision

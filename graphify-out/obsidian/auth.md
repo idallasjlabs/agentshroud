@@ -1,12 +1,12 @@
 ---
 source_file: "config/inbound-edge/schema.json"
 type: "code"
-community: "Community 812"
+community: "Local LLM Support — Implementation Review"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_812
+  - community/Local_LLM_Support__Implementation_Review
 ---
 
 # auth
@@ -18,4 +18,4 @@ tags:
 - [[required_1]] - `contains` [EXTRACTED]
 - [[type_7]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_812
+#graphify/code #graphify/EXTRACTED #community/Local_LLM_Support__Implementation_Review

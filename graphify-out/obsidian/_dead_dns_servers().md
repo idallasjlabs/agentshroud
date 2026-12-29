@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/colima-health-check.sh"
 type: "code"
-community: "Community 673"
+community: "mcp_audit.py"
 location: "L587"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_673
+  - community/mcp_auditpy
 ---
 
 # _dead_dns_servers()
@@ -15,4 +15,4 @@ tags:
 - [[colima-health-check.sh]] - `defines` [EXTRACTED]
 - [[docker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_673
+#graphify/code #graphify/EXTRACTED #community/mcp_auditpy

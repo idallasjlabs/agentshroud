@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # v1.3.0 — Platform Expansion (53 items)
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Advanced Integrations]] - document - docs/planning/RELEASE-PLAN.md
-- [[Browser Extension_2]] - document - docs/planning/RELEASE-PLAN.md
-- [[Command Center — CLITUI (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Full Configuration System]] - document - docs/planning/RELEASE-PLAN.md
-- [[Infrastructure (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Integration Hub]] - document - docs/planning/RELEASE-PLAN.md
-- [[Mac Mini Onboarding]] - document - docs/planning/RELEASE-PLAN.md
-- [[Multi-Host Deployment_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[Multi-Platform Container Support_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[Personal Infrastructure Monitor]] - document - docs/planning/RELEASE-PLAN.md
-- [[SSH Chat Interface (moved from v1.0.0 on 2026-03-20)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Secure Voice (moved from v0.9.0 on 2026-03-04)]] - document - docs/planning/RELEASE-PLAN.md
-- [[Security Hardening_4]] - document - docs/planning/RELEASE-PLAN.md
-- [[iOSmacOS Shortcuts_1]] - document - docs/planning/RELEASE-PLAN.md
-- [[v1.3.0 — Platform Expansion (53 items)]] - document - docs/planning/RELEASE-PLAN.md
+- [[.__aenter__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__aexit__()_1]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_162]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.__init__()_163]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.request()_3]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_dns_blocklist_import_failure_sets_none()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[.test_lifespan_startup_shutdown()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[Provision a gateway password file and return the password.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[Stands in for httpx.AsyncClient; records request kwargs.]] - rationale - gateway/tests/test_dns_canvas_coverage.py
+- [[TestCanvasLifespan]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[TestImportFallback]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeAsyncClient]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[_FakeUpstreamResponse]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[fake_httpx_client()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[gateway_password()]] - code - gateway/tests/test_dns_canvas_coverage.py
+- [[test_dns_canvas_coverage.py]] - code - gateway/tests/test_dns_canvas_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +33,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_🛡️ AgentShroud Release Plan]]
+- 8 edges to [[_COMMUNITY_AgentShroud Phase Review — 2026-02-23]]
+- 8 edges to [[_COMMUNITY_TestLooksLikeSafeCollaboratorInfoQuery]]
+- 5 edges to [[_COMMUNITY_test_egress_callback_stale.py]]
+- 3 edges to [[_COMMUNITY_oracle — best use]]
+- 2 edges to [[_COMMUNITY__any_detector_fires()]]
+- 2 edges to [[_COMMUNITY_start-agentshroud.sh]]
+- 1 edge to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
+- 1 edge to [[_COMMUNITY_AgentShroud Recovery Plan v0.4.0]]
 
 ## Top bridge nodes
-- [[v1.3.0 — Platform Expansion (53 items)]] - degree 15, connects to 1 community
+- [[test_dns_canvas_coverage.py]] - degree 27, connects to 8 communities
+- [[_FakeAsyncClient]] - degree 8, connects to 2 communities
+- [[_FakeUpstreamResponse]] - degree 5, connects to 2 communities
+- [[TestImportFallback]] - degree 4, connects to 2 communities
+- [[TestCanvasLifespan]] - degree 4, connects to 2 communities

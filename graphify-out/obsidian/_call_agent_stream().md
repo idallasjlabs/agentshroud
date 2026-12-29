@@ -1,12 +1,12 @@
 ---
 source_file: "voice_gateway/server.py"
 type: "code"
-community: "Community 167"
+community: "SecureBrowser Skill"
 location: "L815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/SecureBrowser_Skill
 ---
 
 # _call_agent_stream()
@@ -27,8 +27,6 @@ tags:
 - [[test_call_agent_stream_non_streaming_agent_returns_telegram_notice()]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_skips_blank_and_comment_lines()]] - `calls` [EXTRACTED]
 - [[test_call_agent_stream_yields_sentences_in_order()]] - `calls` [EXTRACTED]
-- [[test_voice_gateway.py]] - `imports` [EXTRACTED]
-- [[test_voice_latency_guard.py]] - `imports` [EXTRACTED]
 - [[voice_endpoint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser_Skill

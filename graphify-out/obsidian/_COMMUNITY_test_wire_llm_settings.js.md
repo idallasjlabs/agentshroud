@@ -1,28 +1,31 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # test_wire_llm_settings.js
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[HERMES_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[OC_INIT]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[REPO]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[assert()_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[fs_6]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[os_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[path_77]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[read()_12]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[readHermesMcpServers()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[runHermesInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[runOpenClawInit()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[stageDefaults()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[test_wire_llm_settings.js]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[writeStub()]] - code - tests/startup_smoke/test_wire_llm_settings.js
-- [[{ spawnSync }_1]] - code - tests/startup_smoke/test_wire_llm_settings.js
+- [[AgentShroud Schema Documentation]] - document - docs/data/schema-documentation.md
+- [[Approval Queue Schema]] - document - docs/data/schema-documentation.md
+- [[Audit Chain State]] - document - docs/data/schema-documentation.md
+- [[Configuration File Schemas]] - document - docs/data/schema-documentation.md
+- [[Database Connection Configuration]] - document - docs/data/schema-documentation.md
+- [[Docker Secrets Structure]] - document - docs/data/schema-documentation.md
+- [[Egress Configuration (egress-config.yml)]] - document - docs/data/schema-documentation.md
+- [[In-Memory Data Structures]] - document - docs/data/schema-documentation.md
+- [[MCP Configuration (mcp-config.yml)]] - document - docs/data/schema-documentation.md
+- [[Main Configuration (agentshroud.yaml)]] - document - docs/data/schema-documentation.md
+- [[Rate Limiter State]] - document - docs/data/schema-documentation.md
+- [[SQLite Database Schema]] - document - docs/data/schema-documentation.md
+- [[Secret Content Examples]] - document - docs/data/schema-documentation.md
+- [[Secret Definitions (docker-compose.yml)]] - document - docs/data/schema-documentation.md
+- [[Secret File Structure]] - document - docs/data/schema-documentation.md
+- [[Secret Rotation Script]] - document - docs/data/schema-documentation.md
+- [[Trust Level Cache]] - document - docs/data/schema-documentation.md
+- [[schema-documentation]] - document - docs/data/schema-documentation.md
 
 ## Live Query (requires Dataview plugin)
 

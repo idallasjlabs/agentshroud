@@ -1,12 +1,12 @@
 ---
 source_file: "tests/startup_smoke/test_bot_boot_static.sh"
 type: "code"
-community: "Community 1749"
+community: "v1.0.0 \"Fortress\""
 location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1749
+  - community/v100_Fortress
 ---
 
 # _s26_mode()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_bot_boot_static.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1749
+#graphify/code #graphify/EXTRACTED #community/v100_Fortress

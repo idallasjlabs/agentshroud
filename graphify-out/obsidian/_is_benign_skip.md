@@ -1,11 +1,11 @@
 ---
 source_file: "scripts/soak_status.py"
 type: "code"
-community: "Community 1288"
+community: "translate_openai_sse_to_anthropic()"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1288
+  - community/translate_openai_sse_to_anthropic
 ---
 
 # _is_benign_skip
@@ -14,4 +14,4 @@ tags:
 - [[OpenClaw isHeartbeatContentEffectivelyEmpty benign skip]] - `references` [EXTRACTED]
 - [[classify()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1288
+#graphify/code #graphify/EXTRACTED #community/translate_openai_sse_to_anthropic

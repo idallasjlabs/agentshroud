@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # hermes/skills/i-observability/SKILL.md
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Skill observability_3]] - document - docker/config/hermes/skills/i-observability/SKILL.md
-- [[hermesskillsi-observabilitySKILL]] - document - docker/config/hermes/skills/i-observability/SKILL.md
+- [[.test_compliance_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_iec_sl_levels()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_weighted_subscore_empty_map()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[.test_weighted_subscore_partial()]] - code - gateway/tests/test_scanner_integration_coverage.py
+- [[TestComplianceMaths]] - code - gateway/tests/test_scanner_integration_coverage.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +20,9 @@ members: 2
 TABLE source_file, type FROM #community/hermes/skills/i-observability/SKILLmd
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_is_overloaded()]]
+
+## Top bridge nodes
+- [[TestComplianceMaths]] - degree 5, connects to 1 community

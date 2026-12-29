@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/cli/main.py"
 type: "code"
-community: "Community 915"
+community: "Test-Driven Development README"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_915
+  - community/Test-Driven_Development_README
 ---
 
 # _is_tty()
@@ -16,6 +16,5 @@ tags:
 - [[.test_is_tty_and_default_format_for_tty()]] - `calls` [EXTRACTED]
 - [[_default_format()]] - `calls` [EXTRACTED]
 - [[main.py_1]] - `contains` [EXTRACTED]
-- [[test_cli_coverage.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_915
+#graphify/code #graphify/EXTRACTED #community/Test-Driven_Development_README

@@ -1,36 +1,29 @@
 ---
 type: community
-members: 23
+members: 16
 ---
 
 # mcp_oauth_preflight.py
 
-**Members:** 23 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-do_GET()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[dot-log_message()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[BaseHTTPRequestHandler]] - code
-- [[HTTPServer]] - code
-- [[OAuthResult]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[Read response body. - max_bytes=None - read all bytes - max_bytes=int - read…]] - rationale - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_CallbackHandler]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_dns_lookup()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_http_request()_1]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_normalize_url()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_pkce_pair()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_read_body()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_start_callback_server()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_tls_probe()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[_wait_for_callback()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[cmd_oauth()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[cmd_reachability()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[getenv_required()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[main()_22]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[mcp_oauth_preflight.py]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[mcp_oauth_preflight.py Enterprise-safe OAuth + MCP connectivity preflight.…]] - rationale - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[oauth_atlassian()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
-- [[oauth_github()]] - code - .llm_settings/scripts/mcp_oauth_preflight.py
+- [[._allowed_networks()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[._mock_request()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_client_disconnect_returns_499()]] - code - gateway/tests/test_security_fixes.py
+- [[.test_miss_debounced_within_rebuild_interval()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_miss_rebuilds_and_recovers_when_secret_becomes_available()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[.test_miss_still_rejected_after_rebuild_if_truly_unknown()]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[A genuinely-unregistered token must not be falsely accepted by the         rebui]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[A token missing from a stale cached registry is picked up on retry         once]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[Build the Telegram bot-token → bot_id registry from configured secrets.]] - rationale - gateway/ingest_api/main.py
+- [[Proxy Telegram Bot API calls through security pipeline.]] - rationale - gateway/ingest_api/main.py
+- [[Repeated misses within the debounce window must not re-read secrets         on e]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[TestTelegramTokenRegistryRebuildOnMiss]] - code - gateway/tests/test_telegram_proxy_multibot.py
+- [[The token registry is built lazily on the first telegram-api{path} request]] - rationale - gateway/tests/test_telegram_proxy_multibot.py
+- [[When body() raises ClientDisconnect the handler returns 499 without crashing.]] - rationale - gateway/tests/test_security_fixes.py
+- [[_build_telegram_token_registry()]] - code - gateway/ingest_api/main.py
+- [[telegram_api_proxy()]] - code - gateway/ingest_api/main.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +33,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_EdgeStore]]
+- 3 edges to [[_COMMUNITY_TrustManager]]
+- 2 edges to [[_COMMUNITY_AgentTarget]]
+- 2 edges to [[_COMMUNITY_EncryptedStore]]
+- 1 edge to [[_COMMUNITY_AgentShroud Device Pairing Management]]
+- 1 edge to [[_COMMUNITY_scanner_integration.py]]
+- 1 edge to [[_COMMUNITY_HTTPConnectProxy]]
+- 1 edge to [[_COMMUNITY_Skill Project Management (PM)]]
 
 ## Top bridge nodes
-- [[mcp_oauth_preflight.py]] - degree 18, connects to 1 community
+- [[TestTelegramTokenRegistryRebuildOnMiss]] - degree 9, connects to 3 communities
+- [[telegram_api_proxy()]] - degree 10, connects to 2 communities
+- [[.test_client_disconnect_returns_499()]] - degree 4, connects to 2 communities
+- [[._mock_request()]] - degree 5, connects to 1 community
+- [[_build_telegram_token_registry()]] - degree 3, connects to 1 community

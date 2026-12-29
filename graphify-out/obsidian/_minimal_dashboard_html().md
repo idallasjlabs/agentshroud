@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/soc/router.py"
 type: "code"
-community: "Community 2058"
+community: "Skill: Create PR with Pre-Flight Audit (CRPR)"
 location: "L3266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2058
+  - community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR
 ---
 
 # _minimal_dashboard_html()
@@ -16,4 +16,4 @@ tags:
 - [[router.py_1]] - `contains` [EXTRACTED]
 - [[soc_dashboard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2058
+#graphify/code #graphify/EXTRACTED #community/Skill_Create_PR_with_Pre-Flight_Audit_CRPR

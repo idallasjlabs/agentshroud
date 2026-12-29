@@ -1,12 +1,12 @@
 ---
 source_file: "docs/architecture/agentic-os.md"
 type: "document"
-community: "Community 1363"
+community: "Brand Identity"
 location: "L287"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_1363
+  - community/Brand_Identity
 ---
 
 # `/tdd` — Test-Driven Development Coach
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Key Skills in Detail]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_1363
+#graphify/document #graphify/EXTRACTED #community/Brand_Identity

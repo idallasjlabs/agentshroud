@@ -1,22 +1,14 @@
 ---
 type: community
-members: 9
+members: 1
 ---
 
 # ssh_proxy.py
 
-**Members:** 9 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[Configured Hosts]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Key Class `SSHProxy`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Purpose_15]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Related Notes_19]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Responsibilities_11]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[Security Notes]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[`execute(host str, command str, session_id str) → SSHExecResult`]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[ssh_proxy.py_1]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
-- [[ssh_proxy.py]] - document - docs/vault/02 - Modules/Other/ssh_proxy.py.md
+- [[Data Dictionary  Catalog Map]] - concept - docs/diagrams/03-data.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_generate_cve_page.py"
 type: "code"
-community: "Community 139"
+community: "SecureBrowser"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/SecureBrowser
 ---
 
 # _make_cve()
@@ -34,4 +34,4 @@ tags:
 - [[.test_under_review_none_cvss_renders_dash()]] - `calls` [EXTRACTED]
 - [[test_generate_cve_page.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/SecureBrowser

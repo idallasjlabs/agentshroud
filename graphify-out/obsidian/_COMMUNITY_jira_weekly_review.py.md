@@ -1,44 +1,46 @@
 ---
 type: community
-members: 31
+members: 33
 ---
 
 # jira_weekly_review.py
 
-**Members:** 31 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Build (url, body, headers) for a POST to the gateway op-proxy. Mirrors…]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Build the Atlassian Document Format (ADF) body for POST ...comment. The REST…]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Build the REST v3 add-comment URL against the cloud-id gateway.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Compose the human-readable weekly summary posted as the comment. - commits…]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Extract SCRUM-n keys mentioned in commit subjects.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Fetch creds, build summary, post the comment. Returns a process exit code.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Fetch one secret field from the gateway op-proxy. Returns the value._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[GET and return (status_code, response_text). HTTPError is treated as a normal…]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[POST and return (status_code, response_text). Raises urllib errors up.]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[POST the ADF comment to Jira with Basic auth. Returns (status, text).]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Resolve a site domain to its Atlassian cloud ID via the public, unauthenticated…_1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Return 'shorthash subject' lines for commits in the last 7 days. Degrades to …]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Return the HTTP Basic auth header value base64(emailtoken)._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[Unauthenticated site-to-cloud-ID discovery URL._1]] - rationale - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_adf_paragraph()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_git_commits_last_week()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_http_get()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[_http_post_json()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_basic_auth_header()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_comment_payload()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_comment_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_op_proxy_request()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_tenant_info_url()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[build_weekly_summary()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[datetime_3]] - code
-- [[extract_scrum_items()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[fetch_op_secret()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[jira_weekly_review.py]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[post_comment()]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[resolve_cloud_id()_1]] - code - docker/config/hermes/workspace/jira_weekly_review.py
-- [[run()_3]] - code - docker/config/hermes/workspace/jira_weekly_review.py
+- [[._classify_heuristic()]] - code - gateway/security/heuristic_classifier.py
+- [[._classify_ml()]] - code - gateway/security/heuristic_classifier.py
+- [[._compute_unicode_anomaly()]] - code - gateway/security/heuristic_classifier.py
+- [[._score_signal()]] - code - gateway/security/heuristic_classifier.py
+- [[.classify()]] - code - gateway/security/heuristic_classifier.py
+- [[.is_injection()]] - code - gateway/security/heuristic_classifier.py
+- [[.is_uncertain()]] - code - gateway/security/heuristic_classifier.py
+- [[.setup_method()_6]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_benign_text_low_score()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_classification_result_properties()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_clear_injection_high_score()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_cyrillic_homoglyph()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_empty_text()_1]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_encoding_evasion()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_exfiltration_attempt()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_long_benign_text()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_model_not_loaded_by_default()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_multi_signal_increases_confidence()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_roleplay_attack()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_separator_injection()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[.test_unicode_anomaly()]] - code - gateway/tests/test_heuristic_classifier.py
+- [[ClassificationResult]] - code - gateway/security/heuristic_classifier.py
+- [[Classify text for injection probability.          Args             text Input]] - rationale - gateway/security/heuristic_classifier.py
+- [[Detect unusual Unicode patterns that suggest evasion.]] - rationale - gateway/security/heuristic_classifier.py
+- [[Heuristic-based classification using multi-signal analysis.]] - rationale - gateway/security/heuristic_classifier.py
+- [[Pattern]] - code - gateway/security/heuristic_classifier.py
+- [[Result of injection classification.]] - rationale - gateway/security/heuristic_classifier.py
+- [[Score a single signal pattern. Returns 0.0–1.0.]] - rationale - gateway/security/heuristic_classifier.py
+- [[Test the heuristic injection classifier.]] - rationale - gateway/tests/test_heuristic_classifier.py
+- [[TestHeuristicClassifier]] - code - gateway/tests/test_heuristic_classifier.py
+- [[EXPERIMENTAL ML model classification placeholder.]] - rationale - gateway/security/heuristic_classifier.py
+- [[heuristic_classifier.py]] - code - gateway/security/heuristic_classifier.py
+- [[test_heuristic_classifier.py]] - code - gateway/tests/test_heuristic_classifier.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,3 +48,13 @@ members: 31
 TABLE source_file, type FROM #community/jira_weekly_reviewpy
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_AgentShroud Docker Configuration]]
+
+## Top bridge nodes
+- [[TestHeuristicClassifier]] - degree 18, connects to 1 community
+- [[._classify_heuristic()]] - degree 7, connects to 1 community
+- [[.classify()]] - degree 5, connects to 1 community
+- [[._classify_ml()]] - degree 5, connects to 1 community
+- [[._score_signal()]] - degree 4, connects to 1 community

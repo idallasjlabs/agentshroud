@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/proxy/llm_proxy.py"
 type: "code"
-community: "Community 105"
+community: "PHASE 4: CLEANUP & v0.4.0 RELEASE"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/PHASE_4_CLEANUP__v040_RELEASE
 ---
 
 # _openai_error()
@@ -15,4 +15,4 @@ tags:
 - [[.proxy_image_generation()]] - `calls` [EXTRACTED]
 - [[llm_proxy.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/PHASE_4_CLEANUP__v040_RELEASE

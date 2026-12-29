@@ -1,23 +1,21 @@
 ---
 source_file: "scripts/sunday-upgrade-apply.sh"
 type: "code"
-community: "Community 77"
+community: "BaseModel"
 location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/BaseModel
 ---
 
 # _build_one_service()
 
 ## Connections
 - [[COMPOSE_CMD]] - `shares_data_with` [EXTRACTED]
-- [[SUNDAY_BUILD_VIA_VM=1 detached in-VM build]] - `rationale_for` [EXTRACTED]
 - [[UPGRADE_LOCK]] - `shares_data_with` [EXTRACTED]
 - [[log()_9]] - `calls` [EXTRACTED]
 - [[phase_apply()]] - `calls` [EXTRACTED]
 - [[sunday-upgrade-apply.sh]] - `defines` [EXTRACTED]
-- [[upgrade-2026-09-23-20260923-1400]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/BaseModel

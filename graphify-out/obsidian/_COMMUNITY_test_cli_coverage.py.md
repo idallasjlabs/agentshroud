@@ -1,49 +1,43 @@
 ---
 type: community
-members: 36
+members: 30
 ---
 
 # test_cli_coverage.py
 
-**Members:** 36 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-__aenter__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__aexit__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__aiter__()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__anext__()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__call__()_4]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__init__()_85]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-__init__()_86]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-send()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_default_format_for_pipe()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_env_token_and_url_used()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_explicit_args_win()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_gateway_password_fallback()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_is_tty_and_default_format_for_tty()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_missing_token_raises_value_error()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_tail_ws_events_stream()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_tail_ws_logs_stream_uses_wss_and_log_filter()]] - code - gateway/tests/test_cli_coverage.py
-- [[dot-test_tail_ws_missing_websockets_package()]] - code - gateway/tests/test_cli_coverage.py
-- [[Async-iterable WebSocket double.]] - rationale - gateway/tests/test_cli_coverage.py
-- [[Build SCLClient from args or environment variables.]] - rationale - gateway/cli/client.py
-- [[HTTP client for the AgentShroud SCL REST API (socv1).]] - rationale - gateway/cli/client.py
-- [[TestClientFromEnv]] - code - gateway/tests/test_cli_coverage.py
-- [[TestTailWS]] - code - gateway/tests/test_cli_coverage.py
-- [[Unit tests for the SOC CLI gatewayclimain.py + gatewaycliclient.py. All…]] - rationale - gateway/tests/test_cli_coverage.py
-- [[_FakeConnect]] - code - gateway/tests/test_cli_coverage.py
-- [[_FakeWS]] - code - gateway/tests/test_cli_coverage.py
-- [[_default_format()]] - code - gateway/cli/main.py
-- [[_install_fake_websockets()]] - code - gateway/tests/test_cli_coverage.py
-- [[_is_tty()]] - code - gateway/cli/main.py
-- [[_tail_ws()]] - code - gateway/cli/main.py
-- [[`asb edge ...` runs the SOC CLI inside the gateway container, passing only a…]] - rationale - gateway/tests/test_cli_coverage.py
-- [[client.py]] - code - gateway/cli/client.py
-- [[client_from_env()]] - code - gateway/cli/client.py
-- [[main()_20]] - code - gateway/cli/main.py
-- [[test_asb_edge_delegates_to_cli_in_gateway_without_secret_in_argv()]] - code - gateway/tests/test_cli_coverage.py
-- [[test_cli_coverage.py]] - code - gateway/tests/test_cli_coverage.py
-- [[test_main_entrypoint_runs_cli_group()]] - code - gateway/tests/test_cli_coverage.py
+- [[1. Re-enable Seccomp Profiles]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[2. Enable Read-Only Filesystem]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[3. Remove NET_RAW Capability]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[4. Disable mDNSBonjour Broadcasting]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[5. Set DM Policy to Allowlist]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[AgentShroud Security Value Proposition - REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[AgentShroud Security Value Proposition - Revised]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Bottom Line (Corrected)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Create scan.sh Script]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Critical Context (What I Missed)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Immediate Action Plan (Phase 3A - Completion)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Immediate Next Steps (This Session)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[NOTHING is over-engineered. Everything has a purpose.]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[OpenSCAP & IEC 62443 Compliance - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 1 Fix Broken Security (CRITICAL)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 2 Add OpenSCAP Scanning (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 3 Create IEC 62443 Compliance Matrix (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Priority 4 Create Security Verification Script (HIGH)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Read-Only Filesystem - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Revised Assessment Nothing is Over-Engineered]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Revised Threat Model]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[SECURITY_VALUE_PROPOSITION_REVISED]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 1 Multi-User Bot Access]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 2 External Hosting (AWSGCP)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 3 Prompt Injection → System Compromise]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Scenario 4 Supply Chain Attack (Malicious Skill)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Seccomp Profiles - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[This is NOT a Personal Tool]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[Ultra-Conservative Credential Policy - CRITICAL ✅]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
+- [[What's Actually Over-Engineered (Revised Answer)]] - document - docs/security/SECURITY_VALUE_PROPOSITION_REVISED.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +45,3 @@ members: 36
 TABLE source_file, type FROM #community/test_cli_coveragepy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY__stub_client]]
-- 7 edges to [[_COMMUNITY_climain.py]]
-- 5 edges to [[_COMMUNITY__output]]
-- 4 edges to [[_COMMUNITY__patch_urlopen]]
-- 3 edges to [[_COMMUNITY_SCLClient]]
-
-## Top bridge nodes
-- [[test_cli_coverage.py]] - degree 31, connects to 5 communities
-- [[_default_format()]] - degree 6, connects to 2 communities
-- [[client.py]] - degree 5, connects to 2 communities
-- [[main()_20]] - degree 3, connects to 2 communities
-- [[client_from_env()]] - degree 8, connects to 1 community

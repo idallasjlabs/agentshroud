@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/smoke.d/test-edge-keygen.sh"
 type: "code"
-community: "Community 1237"
+community: "TestErrorHandling"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1237
+  - community/TestErrorHandling
 ---
 
 # _mode()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test-edge-keygen.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1237
+#graphify/code #graphify/EXTRACTED #community/TestErrorHandling

@@ -1,17 +1,16 @@
 ---
 source_file: "scripts/triage-cve-mitigations.py"
 type: "code"
-community: "Community 108"
+community: "browser-extension/package.json"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_108
+  - graphify/EXTRACTED
+  - community/browser-extension/packagejson
 ---
 
 # _read_running_version_str
 
 ## Connections
-- [[check-version-pins-parity.sh]] - `semantically_similar_to` [INFERRED]
 - [[versions.env]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/browser-extension/packagejson

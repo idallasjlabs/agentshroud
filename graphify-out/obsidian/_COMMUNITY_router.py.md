@@ -1,26 +1,22 @@
 ---
 type: community
-members: 13
+members: 9
 ---
 
 # router.py
 
-**Members:** 13 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[Config Keys Read]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Environment Variables Used]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Function Details]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Imports From  Exports To]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Key Classes  Functions]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Known Issues  Notes]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Purpose]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Related]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[Responsibilities]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[forward_to_agent(target, sanitized_content, ledger_id, metadata)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[health_check(target)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[resolve_target(request)]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
-- [[router.py]] - document - docs/vault/02 - Modules/Gateway Core/router.py.md
+- [[2. Network Isolation]] - document - docs/security/container-policy.md
+- [[2.1 Docker Networks]] - document - docs/security/container-policy.md
+- [[2.2 Exposed Ports]] - document - docs/security/container-policy.md
+- [[2.3 Tailscale Network]] - document - docs/security/container-policy.md
+- [[5. Network Isolation]] - document - docs/security/security-architecture.md
+- [[6. DNS Filter]] - document - docs/security/security-architecture.md
+- [[7. TLS Termination and Inspection]] - document - docs/security/security-architecture.md
+- [[8. Network Rate Limiter]] - document - docs/security/security-architecture.md
+- [[Layer 2 Network Security (4 Modules)]] - document - docs/security/security-architecture.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
+- 1 edge to [[_COMMUNITY_mcp_inspector.py]]
+- 1 edge to [[_COMMUNITY_Goal Codex is a secondarytertiary agent used f]]
+- 1 edge to [[_COMMUNITY_AgentShroud Branding Assets Index]]
 
 ## Top bridge nodes
-- [[router.py]] - degree 10, connects to 1 community
+- [[2. Network Isolation]] - degree 6, connects to 2 communities
+- [[Layer 2 Network Security (4 Modules)]] - degree 6, connects to 1 community

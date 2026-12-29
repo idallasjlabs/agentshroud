@@ -1,11 +1,11 @@
 ---
 source_file: "docs/diagrams/images/diagram-04-infrastructure-hosting.svg"
 type: "image"
-community: "Community 1454"
+community: "xTaskGetTickCount()"
 tags:
   - graphify/image
   - graphify/EXTRACTED
-  - community/Community_1454
+  - community/xTaskGetTickCount
 ---
 
 # agentshroud-isolated network (172.21.0.0/16)
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Docker Compose (infra diagram)]] - `shares_data_with` [EXTRACTED]
 
-#graphify/image #graphify/EXTRACTED #community/Community_1454
+#graphify/image #graphify/EXTRACTED #community/xTaskGetTickCount

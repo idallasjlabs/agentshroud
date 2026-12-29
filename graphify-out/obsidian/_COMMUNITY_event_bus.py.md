@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # event_bus.py
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Config Keys Read_8]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Environment Variables Used_10]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Event Types Emitted by main.py]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[EventBus.emit(event)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Function Details_45]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Imports From  Exports To_8]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Key Classes  Functions_48]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Known Issues  Notes_9]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Purpose_181]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Related_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[Responsibilities_52]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[event_bus.py_2]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[event_bus.py_1]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
-- [[make_event(event_type, summary, details, severity)]] - document - docs/vault/02 - Modules/Gateway Core/event_bus.py.md
+- [[After Pairing]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Alternative Auto-Pairing URL]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Cannot save token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Get Token Again]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[OpenClaw Control UI Pairing Instructions]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[PAIRING_INSTRUCTIONS]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Security Note]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 1 Open the Control UI]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 2 Open Settings]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 3 Enter the Gateway Token]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Step 4 Verify Connection]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Still shows pairing required]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Token field not visible]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[Troubleshooting_18]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
+- [[✅ Step-by-Step Pairing Process]] - document - docs/setup/PAIRING_INSTRUCTIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +30,3 @@ members: 14
 TABLE source_file, type FROM #community/event_buspy
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Architecture Overview_1]]
-
-## Top bridge nodes
-- [[event_bus.py_1]] - degree 2, connects to 1 community

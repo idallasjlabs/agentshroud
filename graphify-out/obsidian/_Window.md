@@ -1,19 +1,19 @@
 ---
 source_file: "gateway/inbound_edge/call_pipeline.py"
 type: "code"
-community: "Community 198"
+community: "_t()"
 location: "L136"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_198
+  - community/_t
 ---
 
 # _Window
 
 ## Connections
-- [[.__init__()_12]] - `calls` [EXTRACTED]
-- [[.__init__()_11]] - `method` [EXTRACTED]
+- [[.__init__()_9]] - `calls` [EXTRACTED]
+- [[.__init__()_8]] - `method` [EXTRACTED]
 - [[.hit()]] - `method` [EXTRACTED]
 - [[ApprovalContext]] - `uses` [INFERRED]
 - [[ApprovalDenied]] - `uses` [INFERRED]
@@ -27,4 +27,4 @@ tags:
 - [[VendorProfile_2]] - `uses` [INFERRED]
 - [[call_pipeline.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_198
+#graphify/code #graphify/INFERRED #community/_t

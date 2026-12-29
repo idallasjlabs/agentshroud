@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # kaizen Skill (stub)
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[incident-response Skill (stub)]] - document - .agents/skills/i-incident-response/SKILL.md
-- [[kaizen Skill (stub)]] - document - .agents/skills/i-kaizen/SKILL.md
-- [[kanban Skill (stub)]] - document - .agents/skills/i-kanban/SKILL.md
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Form payload timeout rewrites should also map to protected unavailable notice fo]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,3 +17,11 @@ members: 3
 TABLE source_file, type FROM #community/kaizen_Skill_stub
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_collaborator_llm_timeout_error_is_normalized_to_protected_unavailable_form()]] - degree 4, connects to 3 communities

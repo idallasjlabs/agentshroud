@@ -1,23 +1,15 @@
 ---
 type: community
-members: 10
+members: 2
 ---
 
 # test_apply_patches.js
 
-**Members:** 10 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[PATCHES_FILE]] - code - tests/startup_smoke/test_apply_patches.js
-- [[ROSTER_ENV]] - code - tests/startup_smoke/test_apply_patches.js
-- [[assert()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[baseConfig()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[fs]] - code - tests/startup_smoke/test_apply_patches.js
-- [[os]] - code - tests/startup_smoke/test_apply_patches.js
-- [[path_16]] - code - tests/startup_smoke/test_apply_patches.js
-- [[runPatches()]] - code - tests/startup_smoke/test_apply_patches.js
-- [[test_apply_patches.js]] - code - tests/startup_smoke/test_apply_patches.js
-- [[{ spawnSync }]] - code - tests/startup_smoke/test_apply_patches.js
+- [[.test_infrastructure_redaction()]] - code - gateway/tests/test_prompt_protection.py
+- [[Test redaction of targeted infrastructure details.          Generic hostnames (e]] - rationale - gateway/tests/test_prompt_protection.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,3 +17,9 @@ members: 10
 TABLE source_file, type FROM #community/test_apply_patchesjs
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_plan_remediation()]]
+
+## Top bridge nodes
+- [[.test_infrastructure_redaction()]] - degree 2, connects to 1 community

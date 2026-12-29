@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # launch-instance.sh
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[DOCKER_HOST]] - code - scripts/launch-instance.sh
-- [[PATH_28]] - code - scripts/launch-instance.sh
-- [[find_port()]] - code - scripts/launch-instance.sh
-- [[launch-instance.sh]] - code - scripts/launch-instance.sh
-- [[launch-instance.sh script]] - code - scripts/launch-instance.sh
+- [[.test_urlencoded_without_content_type_draft_is_still_filtered()]] - code - gateway/tests/test_telegram_proxy_outbound.py
+- [[Missing content-type must not bypass form draft leak filtering.]] - rationale - gateway/tests/test_telegram_proxy_outbound.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +17,11 @@ members: 5
 TABLE source_file, type FROM #community/launch-instancesh
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_asyncio]]
+- 1 edge to [[_COMMUNITY_GroupRoleResolver]]
+- 1 edge to [[_COMMUNITY_SlackAPIProxy]]
+
+## Top bridge nodes
+- [[.test_urlencoded_without_content_type_draft_is_still_filtered()]] - degree 4, connects to 3 communities

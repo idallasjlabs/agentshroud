@@ -1,12 +1,12 @@
 ---
 source_file: "docker/scripts/start-agentshroud.sh"
 type: "code"
-community: "Community 509"
+community: "test_image_verifier.py"
 location: "L769"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_509
+  - community/test_image_verifierpy
 ---
 
 # _model_runtime_ready()
@@ -15,4 +15,4 @@ tags:
 - [[_poll_openclaw_ready()]] - `calls` [EXTRACTED]
 - [[start-agentshroud.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_509
+#graphify/code #graphify/EXTRACTED #community/test_image_verifierpy

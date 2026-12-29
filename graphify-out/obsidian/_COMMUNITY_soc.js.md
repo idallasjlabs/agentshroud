@@ -1,95 +1,53 @@
 ---
 type: community
-members: 82
+members: 40
 ---
 
 # soc.js
 
-**Members:** 82 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[MATURITY_DESC]] - code - gateway/soc/static/soc.js
-- [[MATURITY_LEVELS]] - code - gateway/soc/static/soc.js
-- [[SCANNER_INFO]] - code - gateway/soc/static/soc.js
-- [[_AGENT_STATUS_BADGE]] - code - gateway/soc/static/soc.js
-- [[_DEPLOYMENT_LABEL]] - code - gateway/soc/static/soc.js
-- [[_LOCKDOWN_BADGE]] - code - gateway/soc/static/soc.js
-- [[_ago()]] - code - gateway/soc/static/soc.js
-- [[_allGroups]] - code - gateway/soc/static/soc.js
-- [[_api()]] - code - gateway/soc/static/soc.js
-- [[_appendLogLine()]] - code - gateway/soc/static/soc.js
-- [[_applyAndRenderSbom()]] - code - gateway/soc/static/soc.js
-- [[_botContainerName()]] - code - gateway/soc/static/soc.js
-- [[_botParam()]] - code - gateway/soc/static/soc.js
-- [[_confirm()]] - code - gateway/soc/static/soc.js
-- [[_connectWS()]] - code - gateway/soc/static/soc.js
-- [[_connectionHtml()]] - code - gateway/soc/static/soc.js
-- [[_delete()]] - code - gateway/soc/static/soc.js
-- [[_denialsText()]] - code - gateway/soc/static/soc.js
-- [[_deploymentHtml()]] - code - gateway/soc/static/soc.js
-- [[_edgeError()]] - code - gateway/soc/static/soc.js
-- [[_edgeKillBtn()]] - code - gateway/soc/static/soc.js
-- [[_edgeLiveEvent()]] - code - gateway/soc/static/soc.js
-- [[_edgeRecent]] - code - gateway/soc/static/soc.js
-- [[_edgeTime()]] - code - gateway/soc/static/soc.js
-- [[_edgeUnkillBtn()]] - code - gateway/soc/static/soc.js
-- [[_esc()_1]] - code - gateway/soc/static/soc.js
-- [[_eventFeed]] - code - gateway/soc/static/soc.js
-- [[_get()]] - code - gateway/soc/static/soc.js
-- [[_handleWSEvent()]] - code - gateway/soc/static/soc.js
-- [[_initBotSelector()]] - code - gateway/soc/static/soc.js
-- [[_initTheme()]] - code - gateway/soc/static/soc.js
-- [[_loadAgentCves()]] - code - gateway/soc/static/soc.js
-- [[_loadAgents()]] - code - gateway/soc/static/soc.js
-- [[_loadApprovals()]] - code - gateway/soc/static/soc.js
-- [[_loadConfig()]] - code - gateway/soc/static/soc.js
-- [[_loadContributors()]] - code - gateway/soc/static/soc.js
-- [[_loadEdge()]] - code - gateway/soc/static/soc.js
-- [[_loadEgress()]] - code - gateway/soc/static/soc.js
-- [[_loadLogs()]] - code - gateway/soc/static/soc.js
-- [[_loadOverview()]] - code - gateway/soc/static/soc.js
-- [[_loadScanners()]] - code - gateway/soc/static/soc.js
-- [[_loadScorecard()]] - code - gateway/soc/static/soc.js
-- [[_loadSecurity()]] - code - gateway/soc/static/soc.js
-- [[_loadServices()]] - code - gateway/soc/static/soc.js
-- [[_post()]] - code - gateway/soc/static/soc.js
-- [[_put()]] - code - gateway/soc/static/soc.js
-- [[_registerTab()]] - code - gateway/soc/static/soc.js
-- [[_renderActivityLog()]] - code - gateway/soc/static/soc.js
-- [[_renderAgentCveTable()]] - code - gateway/soc/static/soc.js
-- [[_renderComplianceBadges()]] - code - gateway/soc/static/soc.js
-- [[_renderCorrelation()]] - code - gateway/soc/static/soc.js
-- [[_renderEdgeRecent()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressHistory()]] - code - gateway/soc/static/soc.js
-- [[_renderEgressRules()]] - code - gateway/soc/static/soc.js
-- [[_renderGroupMembers()]] - code - gateway/soc/static/soc.js
-- [[_renderGroups()]] - code - gateway/soc/static/soc.js
-- [[_renderOverviewFeed()]] - code - gateway/soc/static/soc.js
-- [[_renderPendingEgress()]] - code - gateway/soc/static/soc.js
-- [[_renderSbom()]] - code - gateway/soc/static/soc.js
-- [[_renderSbomPackageTable()]] - code - gateway/soc/static/soc.js
-- [[_renderScanners()]] - code - gateway/soc/static/soc.js
-- [[_renderScorecard()]] - code - gateway/soc/static/soc.js
-- [[_renderSecurityTable()]] - code - gateway/soc/static/soc.js
-- [[_renderServices()]] - code - gateway/soc/static/soc.js
-- [[_renderTrivyCveTable()]] - code - gateway/soc/static/soc.js
-- [[_renderUsers()]] - code - gateway/soc/static/soc.js
-- [[_replayLogsTab()]] - code - gateway/soc/static/soc.js
-- [[_sbomGetVal()]] - code - gateway/soc/static/soc.js
-- [[_sbomPackagesAll]] - code - gateway/soc/static/soc.js
-- [[_setText()]] - code - gateway/soc/static/soc.js
-- [[_setWSStatus()]] - code - gateway/soc/static/soc.js
-- [[_sevBadge()]] - code - gateway/soc/static/soc.js
-- [[_showDeviceTokenAlert()]] - code - gateway/soc/static/soc.js
-- [[_showLoginModal()]] - code - gateway/soc/static/soc.js
-- [[_showTab()]] - code - gateway/soc/static/soc.js
-- [[_statusBadge()]] - code - gateway/soc/static/soc.js
-- [[_tabLoaders]] - code - gateway/soc/static/soc.js
-- [[_toast()]] - code - gateway/soc/static/soc.js
-- [[_token]] - code - gateway/soc/static/soc.js
-- [[_ts()]] - code - gateway/soc/static/soc.js
-- [[_uptime()]] - code - gateway/soc/static/soc.js
-- [[soc.js]] - code - gateway/soc/static/soc.js
+- [[.config()_4]] - code - gateway/tests/test_path_isolation.py
+- [[.manager()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.temp_dir()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_allow_own_namespace_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_already_isolated_paths_not_rewritten()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_base_directory_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_block_cross_user_access()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_cleanup_abandoned_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_dont_cleanup_active_user_directories()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_end_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_active_users()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_stats()_1]] - code - gateway/tests/test_path_isolation.py
+- [[.test_get_user_temp_path()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_initialization()_2]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_nested_paths()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_no_rewrite_needed()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_path_rewriting_temp_files()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_register_user_session()]] - code - gateway/tests/test_path_isolation.py
+- [[.test_user_id_sanitization()]] - code - gateway/tests/test_path_isolation.py
+- [[Create path isolation manager for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create temporary directory for testing.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Create test configuration._1]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test allowing access to own namespace.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking cross-user namespace access.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test blocking direct access to base agentshroud directory.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test cleanup of abandoned user directories.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test ending user session.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting active users.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting statistics.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test getting user temp path.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test manager initialization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path isolation manager.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for tmp files.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test path rewriting for nested tmp paths.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test paths that don't need rewriting.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that active user directories are not cleaned up.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test that already isolated paths are not double-rewritten.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user ID sanitization.]] - rationale - gateway/tests/test_path_isolation.py
+- [[Test user session registration.]] - rationale - gateway/tests/test_path_isolation.py
+- [[TestPathIsolationManager]] - code - gateway/tests/test_path_isolation.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,3 +55,11 @@ members: 82
 TABLE source_file, type FROM #community/socjs
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 6 edges to [[_COMMUNITY_Canvas Skill]]
+
+## Top bridge nodes
+- [[TestPathIsolationManager]] - degree 24, connects to 1 community
+- [[.config()_4]] - degree 3, connects to 1 community
+- [[.manager()_1]] - degree 3, connects to 1 community

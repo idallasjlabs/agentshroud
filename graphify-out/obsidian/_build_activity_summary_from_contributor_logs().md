@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/ingest_api/routes/dashboard.py"
 type: "code"
-community: "Community 298"
+community: "test_e2e.py"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/test_e2epy
 ---
 
 # _build_activity_summary_from_contributor_logs()
@@ -15,10 +15,8 @@ tags:
 - [[Fallback activity summary when tracker data is unavailableempty.]] - `rationale_for` [EXTRACTED]
 - [[dashboard.py]] - `contains` [EXTRACTED]
 - [[get_collaborators()]] - `calls` [EXTRACTED]
-- [[main.py_2]] - `imports` [EXTRACTED]
 - [[soc_report()]] - `calls` [EXTRACTED]
 - [[test_build_activity_summary_from_contributor_logs()]] - `calls` [EXTRACTED]
 - [[test_build_activity_summary_from_contributor_logs_accepts_non_bullet_lines()]] - `calls` [EXTRACTED]
-- [[test_dashboard.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/test_e2epy

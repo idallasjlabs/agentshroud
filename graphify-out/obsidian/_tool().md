@@ -1,12 +1,12 @@
 ---
 source_file: "gateway/tests/test_docker_overload_guards.py"
 type: "code"
-community: "Community 939"
+community: ".send()"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_939
+  - community/send
 ---
 
 # _tool()
@@ -20,4 +20,4 @@ tags:
 - [[test_docker_overload_guards.py]] - `contains` [EXTRACTED]
 - [[test_hung_docker_call_is_stopped()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_939
+#graphify/code #graphify/EXTRACTED #community/send

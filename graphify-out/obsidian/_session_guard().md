@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/sunday-upgrade.sh"
 type: "code"
-community: "Community 1569"
+community: "curriculum.md (input requirement)"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1569
+  - community/curriculummd_input_requirement
 ---
 
 # _session_guard()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sunday-upgrade.sh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1569
+#graphify/code #graphify/EXTRACTED #community/curriculummd_input_requirement

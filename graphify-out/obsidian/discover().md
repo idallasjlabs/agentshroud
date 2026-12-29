@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/discover_upstream_versions.py"
 type: "code"
-community: "Community 589"
+community: "Shutdown & Recovery"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_589
+  - community/Shutdown__Recovery
 ---
 
 # discover()
@@ -23,9 +23,9 @@ tags:
 - [[_guarded_fetch()]] - `calls` [EXTRACTED]
 - [[_retry()]] - `calls` [EXTRACTED]
 - [[discover_upstream_versions.py]] - `contains` [EXTRACTED]
-- [[main()_19]] - `calls` [EXTRACTED]
+- [[main()_16]] - `calls` [EXTRACTED]
 - [[pick_latest_hermes_tag()]] - `calls` [EXTRACTED]
 - [[pick_latest_stable()]] - `calls` [EXTRACTED]
 - [[run_inventory()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_589
+#graphify/code #graphify/EXTRACTED #community/Shutdown__Recovery
