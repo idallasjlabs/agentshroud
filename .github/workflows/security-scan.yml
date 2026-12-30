@@ -22,14 +22,16 @@ jobs:
       contents: read
       id-token: write
       packages: write
+    # Every action is pinned by commit SHA and nothing is piped from curl into a
+    # shell: this job can push and sign images (SCRUM-879, SUP-S-001).
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Install cosign
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4 (no floating v4 tag exists)
 
       - name: Log in to GitHub Container Registry
-        uses: docker/login-action@v4
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
@@ -46,11 +48,14 @@ jobs:
           cosign sign --yes \
             ghcr.io/${{ github.repository_owner }}/agentshroud-gateway:${{ github.sha }}
 
-      - name: Generate SBOM with syft
-        run: |
-          curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh | sh -s -- -b /usr/local/bin
-          syft ghcr.io/${{ github.repository_owner }}/agentshroud-gateway:${{ github.sha }} \
-            -o spdx-json > sbom-gateway.json
+      - name: Generate SBOM with syft (pinned sbom-action, same pin as release.yml)
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
+        with:
+          image: ghcr.io/${{ github.repository_owner }}/agentshroud-gateway:${{ github.sha }}
+          format: spdx-json
+          output-file: sbom-gateway.json
+          upload-artifact: false
+          upload-release-assets: false
 
       - name: Attest SBOM with cosign
         run: |
