@@ -6027,7 +6027,7 @@ idf.py -p /dev/cu.usbmodem* flash
   <div class="container">
     <div class="section-label">CVE Registry — Hermes Agent</div>
     <!-- HERMES_CVE_HEADING_START -->
-    <h2>18 Hermes Agent CVEs — 16 mitigated, 1 partial, 1 under review</h2>
+    <h2>23 Hermes Agent CVEs — 16 mitigated, 1 partial, 6 under review</h2>
     <p class="section-sub">All CVEs disclosed in Hermes Agent (March–December 2026) are documented and tracked by AgentShroud’s defense-in-depth architecture.</p>
     <!-- HERMES_CVE_HEADING_END -->
     <!-- HERMES_CVE_TABLE_START -->
@@ -6070,9 +6070,39 @@ idf.py -p /dev/cu.usbmodem* flash
           <td class="badge-partial">⚠ Partial</td>
         </tr>
         <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-hg2m-hp4w-q3cf" target="_blank" rel="noopener">ASH-HERMES-021</a></td>
+          <td class="badge-high">8.8 HIGH</td>
+          <td>Dashboard /chat?learn= query parameter auto-submits cross-site input into the live embedde</td>
+          <td class="badge-review">◷ Under Review</td>
+        </tr>
+        <tr>
           <td class="cve-id"><a href="https://github.com/advisories/GHSA-jhq9-2fj9-wjvq" target="_blank" rel="noopener">ASH-HERMES-018</a></td>
           <td class="badge-high">7.1 HIGH</td>
           <td>Dashboard git review routes pass the `base`/`ref` query value to git as an option, allowin</td>
+          <td class="badge-review">◷ Under Review</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-2x44-5wj9-476c" target="_blank" rel="noopener">ASH-HERMES-019</a></td>
+          <td class="badge-high">7.0 HIGH</td>
+          <td>`hermes sessions recover --allow-partial` runs shell commands and SQL embedded in the data</td>
+          <td class="badge-review">◷ Under Review</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-48fj-w457-wgp8" target="_blank" rel="noopener">ASH-HERMES-023</a></td>
+          <td class="badge-high">7.0 HIGH</td>
+          <td>Kanban worker imports Python from the task workspace: a repository used as a `dir:` worksp</td>
+          <td class="badge-review">◷ Under Review</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-wcx8-m8xm-m9hm" target="_blank" rel="noopener">ASH-HERMES-020</a></td>
+          <td class="badge-med">6.7 MEDIUM</td>
+          <td>Declined plugin activation is bypassed by the reserved model-providers name</td>
+          <td class="badge-review">◷ Under Review</td>
+        </tr>
+        <tr>
+          <td class="cve-id"><a href="https://github.com/advisories/GHSA-frvx-mmpx-494p" target="_blank" rel="noopener">ASH-HERMES-022</a></td>
+          <td class="badge-med">6.7 MEDIUM</td>
+          <td>A model-provider plugin can load into the Hermes process under plugins.isolation: host, on</td>
           <td class="badge-review">◷ Under Review</td>
         </tr>
         <tr>
