@@ -629,7 +629,45 @@ cmd_edge_ensure() {
         echo "  [generated] ${name} → ${out} (file only, value not shown; run edge-init to store it)"
     done
     edge_ensure_optional_file obsidian_api_key || rc=1
+    # Same pre-compose contract (compose lists it for the gateway and the
+    # agents in every mode), so every edge-ensure caller (scripts/asb,
+    # sunday-upgrade-apply.sh) also guarantees the agent credential.
+    cmd_agent_token_ensure || rc=1
     return "$rc"
+}
+
+# ── gateway_agent_token (SCRUM-869) ────────────────────────────────────────────
+# The agent-scoped gateway credential, mounted into the agent containers in
+# place of gateway_password. The gateway accepts it only on the agent route
+# allowlist (gateway/ingest_api/auth.py AGENT_ROUTE_ALLOWLIST). Generated
+# locally like gateway_password: 32 random bytes, hex, written under umask 077,
+# mode 600, never printed. An existing non-empty file is never overwritten, and
+# a value identical to gateway_password is replaced (the gateway would refuse it).
+AGENT_TOKEN_NAME="gateway_agent_token"
+
+cmd_agent_token_ensure() {
+    mkdir -p "${SECRETS_DIR}"
+    local out="${SECRETS_DIR}/${AGENT_TOKEN_NAME}.txt"
+    local owner="${SECRETS_DIR}/gateway_password.txt"
+    local tmp
+    if [[ -s "$out" ]]; then
+        if [[ -s "$owner" ]] && cmp -s "$out" "$owner"; then
+            echo "  [invalid] ${AGENT_TOKEN_NAME} equals gateway_password — generating a new one" >&2
+        else
+            echo "  [ok] ${AGENT_TOKEN_NAME}"
+            return 0
+        fi
+    fi
+    tmp="$(mktemp "${out}.XXXXXX")"
+    chmod 600 "$tmp"
+    ( umask 077; generate_gateway_password > "$tmp" ) || { rm -f "$tmp"; return 1; }
+    if [[ "$(tr -d ' \r\n' < "$tmp" | wc -c | tr -d ' ')" -lt 32 ]]; then
+        rm -f "$tmp"
+        echo "  [FAILED] ${AGENT_TOKEN_NAME} — generated value too short" >&2
+        return 1
+    fi
+    mv -f "$tmp" "$out"
+    echo "  [generated] ${AGENT_TOKEN_NAME} → ${out} (mode 600, value not shown)"
 }
 
 # An optional gateway secret compose mounts from ./secrets/<name>.txt: the file
@@ -848,6 +886,7 @@ cmd_interactive() {
     generate_gateway_password > gateway_password.txt
     chmod 600 gateway_password.txt
     echo "  [ok] gateway_password.txt (auto-generated)"
+    cmd_agent_token_ensure
 
     echo ""
     echo "── Required secrets ──"
@@ -961,6 +1000,10 @@ Usage:
                                              (edge_signing_key EC P-256 PEM, edge_gateway_token)
                                              into secrets/ (mode 600) and the backend; existing
                                              ones are never overwritten; values are never shown
+                                             (also runs agent-token-ensure)
+  ./setup-secrets.sh agent-token-ensure      Pre-compose: generate secrets/gateway_agent_token.txt
+                                             (agent-scoped gateway credential, SCRUM-869) if
+                                             missing; never overwrites, never shows the value
   ./setup-secrets.sh help                    Show this message
 
 Bot values for --bot flag:
@@ -1040,6 +1083,7 @@ if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
         migrate) cmd_migrate ;;
         edge-init) cmd_edge_init ;;
         edge-ensure) cmd_edge_ensure ;;
+        agent-token-ensure) cmd_agent_token_ensure ;;
         dump-op-refs) cmd_dump_op_refs ;;
         help|--help|-h) cmd_help ;;
         "")      cmd_interactive ;;

@@ -23,7 +23,7 @@ from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field
 
 from ...proxy.webhook_receiver import WebhookReceiver
-from ..auth import create_auth_dependency
+from ..auth import create_auth_dependency, is_agent_principal
 from ..email_service import GatewayEmailService
 from ..event_bus import make_event
 from ..models import (
@@ -436,7 +436,15 @@ async def _process_inbound(request: ForwardRequest, req: Request) -> _InboundRes
     _body_user_id = getattr(request, "user_id", None)
     if _owner_id and _body_user_id is not None and str(_body_user_id) == str(_owner_id):
         _trusted_header = (req.headers.get("x-agentshroud-user-id") or "").strip()
-        if str(_trusted_header) != str(_owner_id):
+        # SCRUM-869 (SECP-001): the header is caller-set, so it corroborates an
+        # owner claim only for the owner credential, never the agent credential.
+        if is_agent_principal(req):
+            logger.warning(
+                "Owner-identity claim rejected on /forward: agent principal (source=%s)",
+                request.source,
+            )
+            request.user_id = None
+        elif str(_trusted_header) != str(_owner_id):
             logger.warning(
                 "Owner-identity spoof rejected on /forward: body user_id claimed owner "
                 "without a matching X-AgentShroud-User-Id header (source=%s)",

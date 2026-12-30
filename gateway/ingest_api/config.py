@@ -300,6 +300,9 @@ class GatewayConfig(BaseModel):
     port: int = 8080
     auth_method: str = "shared_secret"
     auth_token: str = ""
+    # SCRUM-869: agent-scoped credential (Docker secret gateway_agent_token).
+    # Empty = agent authentication disabled; there is no fallback to auth_token.
+    agent_token: str = ""
     cors_origins: list[str] = Field(default_factory=list)
     ledger: LedgerConfig = Field(default_factory=LedgerConfig)
     router: RouterConfig = Field(default_factory=RouterConfig)
@@ -401,6 +404,48 @@ def resolve_config_path(config_path: Optional[Path] = None) -> Path:
         "No agentshroud.yaml found. Searched: "
         "./agentshroud.yaml, ../agentshroud.yaml, $AGENTSHROUD_CONFIG"
     )
+
+
+AGENT_TOKEN_SECRET_NAME = "gateway_agent_token"
+_DEFAULT_AGENT_TOKEN_FILE = os.path.join("/run/secrets", AGENT_TOKEN_SECRET_NAME)
+
+
+def _load_agent_token(owner_token: str) -> str:
+    """Read the agent-scoped bearer token (SCRUM-869, SEC-001).
+
+    Source: the file named by GATEWAY_AGENT_TOKEN_FILE (default: the Docker
+    secret gateway_agent_token). Never generated here and never derived from
+    the owner token: a missing, empty or owner-identical secret DISABLES agent
+    authentication (agents get 401) and logs an error naming the secret.
+    """
+    path = os.environ.get("GATEWAY_AGENT_TOKEN_FILE", "") or _DEFAULT_AGENT_TOKEN_FILE
+    token = ""
+    try:
+        # Operator-set path to a Docker secret file (same trust as
+        # GATEWAY_AUTH_TOKEN_FILE); the value is never logged.
+        token = Path(path).read_text().strip()
+    except OSError as e:
+        logger.debug(f"Agent credential file {path} not readable: {e}")
+    name = AGENT_TOKEN_SECRET_NAME
+    if not token:
+        msg = (
+            f"Agent credential secret '{name}' is missing or empty "
+            f"(GATEWAY_AGENT_TOKEN_FILE={path}). Agent-principal authentication is DISABLED: "
+            f"agent containers will get 401 until the secret exists "
+            f"(docker/setup-secrets.sh agent-token-ensure). There is no fallback to "
+            f"gateway_password."
+        )
+        logger.error(msg)
+        return ""
+    if owner_token and token == owner_token:
+        msg = (
+            f"Agent credential secret '{name}' must differ from gateway_password. "
+            f"Agent-principal authentication is DISABLED until a distinct value is created."
+        )
+        logger.error(msg)
+        return ""
+    logger.info("Loaded agent_token from secret file.")
+    return token
 
 
 def load_config(config_path: Optional[Path] = None) -> GatewayConfig:
@@ -542,6 +587,8 @@ def load_config(config_path: Optional[Path] = None) -> GatewayConfig:
             + "=" * 80
         )
 
+    agent_token = _load_agent_token(auth_token)
+
     # Map channels configuration
     channels_raw = raw_config.get("channels", {})
     email_raw = channels_raw.get("email", {}) if isinstance(channels_raw, dict) else {}
@@ -650,6 +697,7 @@ def load_config(config_path: Optional[Path] = None) -> GatewayConfig:
         port=_port,
         auth_method=gateway.get("auth_method", "shared_secret"),
         auth_token=auth_token,
+        agent_token=agent_token,
         cors_origins=_cors_origins,
         ledger=ledger_config,
         router=router_config,
@@ -714,6 +762,7 @@ STARTUP_ONLY_FIELDS: tuple[str, ...] = (
     "port",
     "auth_method",
     "auth_token",
+    "agent_token",
     "ledger",
     "ssh",
     "mcp_proxy_data",

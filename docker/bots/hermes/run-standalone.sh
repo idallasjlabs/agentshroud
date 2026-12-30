@@ -137,7 +137,7 @@ HERMES_SECRET_KEYS=(
   hermes_api_key
   github_pat
   hermes_healthchecks_url
-  gateway_password
+  gateway_agent_token
   podcastindex_api_key
   podcastindex_api_secret
 )
