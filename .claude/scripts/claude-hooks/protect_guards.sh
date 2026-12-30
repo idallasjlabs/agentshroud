@@ -66,16 +66,39 @@ guard_re='\.claude/(scripts|settings(\.local)?\.json|hooks)|(^|[[:space:]/"'"'"'
 if [[ "$cg" =~ $guard_re ]]; then
     hit="${BASH_REMATCH[0]}"
     mutating=false
-    stripped="$(printf '%s' "$cg" | sed -E 's/[0-9]*>&[0-9]+//g; s#[0-9&]*>>?[[:space:]]*/dev/null##g')"
+    # LLMS-90: judge read-only-ness on a copy whose quoted text is blanked, so a
+    # "|", "(" or ">" inside a jq filter or grep pattern is not read as a pipe,
+    # subshell or redirect. A double-quoted string holding "$" or a backtick is
+    # kept (command substitution runs). The copy is not made, and the command is
+    # judged as written, when it has a newline, a heredoc, $'…' quoting or an
+    # unbalanced quote: there the quote boundaries are not certain.
+    cq="$(printf '%s' "$cg" | perl -0777 -ne '
+        if (/\n|<<|\$\x27/) { print; exit }
+        my $o = "";
+        while (1) {
+            if    (/\G\\./gcs)                 { $o .= "Q" }
+            elsif (/\G\x27[^\x27]*\x27/gc)     { $o .= "\x27Q\x27" }
+            elsif (/\G("(?:[^"\\]|\\.)*")/gcs) { my $d = $1; $o .= ($d =~ /[\$`]/) ? $d : "\"Q\"" }
+            elsif (/\G[^\\\x27"]+/gc)          { $o .= $& }
+            elsif (/\G\z/gc)                   { last }
+            else                               { print $_; exit }
+        }
+        print $o;
+    ' 2>/dev/null)" || cq="$cg"
+    [[ -n "$cq" ]] || cq="$cg"
+    stripped="$(printf '%s' "$cq" | sed -E 's/[0-9]*>&[0-9]+//g; s#[0-9&]*>>?[[:space:]]*/dev/null##g')"
     [[ "$stripped" == *">"* ]] && mutating=true
     if ! $mutating; then
         while IFS= read -r seg; do
             w="$(guard_first_word "$seg")"
             [[ -n "$w" ]] || continue
             case "${w##*/}" in
-                cat|head|tail|less|more|grep|egrep|fgrep|rg|ls|stat|wc|diff|cmp|file|shellcheck|jq|yq|echo|printf|test|'['|true|cd|pwd|realpath|readlink|basename|dirname|sha256sum|shasum|md5|md5sum|sort|uniq|cut|tr|column|bat|which|type) ;;
+                cat|head|tail|less|more|grep|egrep|fgrep|ls|stat|wc|diff|cmp|file|shellcheck|jq|echo|printf|test|'['|true|cd|pwd|realpath|readlink|basename|dirname|sha256sum|shasum|md5|md5sum|uniq|cut|tr|column|bat|which|type) ;;
+                sort) [[ " $seg " =~ [[:space:]](-[A-Za-z]*o|--output) ]] && mutating=true ;;
+                yq) [[ " $seg " =~ [[:space:]](-[A-Za-z]*i|--inplace) ]] && mutating=true ;;
+                rg) [[ " $seg " =~ [[:space:]]--pre ]] && mutating=true ;;
                 sed) [[ " $seg " =~ [[:space:]]-[A-Za-z]*i|--in-place ]] && mutating=true ;;
-                find) [[ " $seg " =~ [[:space:]]-(exec|execdir|ok|delete|fprint) ]] && mutating=true ;;
+                find) [[ " $seg " =~ [[:space:]]-(exec|execdir|ok|okdir|delete|fprint|fls) ]] && mutating=true ;;
                 git)
                     sub="$(guard_git_calls "$seg" | head -1 | cut -f2)"
                     case "$sub" in
@@ -85,7 +108,7 @@ if [[ "$cg" =~ $guard_re ]]; then
                 *) mutating=true ;;
             esac
             $mutating && break
-        done < <(guard_segments "$cg")
+        done < <(guard_segments "$cq")
     fi
     $mutating && why+=("changes a guard file, a settings file or a git hook (${hit})")
 fi
