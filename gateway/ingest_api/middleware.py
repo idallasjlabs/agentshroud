@@ -1132,33 +1132,34 @@ class MiddlewareManager:
             return True
 
         try:
-            # Convert to absolute paths for comparison
-            file_path_abs = str(Path(file_path).resolve())
-            user_workspace_abs = str(Path(user_workspace).resolve())
+            # Resolve both sides, then compare by path component (SCRUM-871):
+            # a string prefix lets /users/123 match /users/1234/...
+            file_p = Path(file_path).resolve()
+            workspace_p = Path(user_workspace).resolve()
 
-            # Normalize macOS /private prefix
-            for prefix in ["/private"]:
-                if file_path_abs.startswith(prefix) and not user_workspace_abs.startswith(prefix):
-                    file_path_abs = file_path_abs[len(prefix) :]
-                elif user_workspace_abs.startswith(prefix) and not file_path_abs.startswith(prefix):
-                    user_workspace_abs = user_workspace_abs[len(prefix) :]
+            # Normalize the macOS /private prefix when only one side carries it.
+            private = Path("/private")
+            if file_p.is_relative_to(private) and not workspace_p.is_relative_to(private):
+                file_p = Path("/") / file_p.relative_to(private)
+            elif workspace_p.is_relative_to(private) and not file_p.is_relative_to(private):
+                workspace_p = Path("/") / workspace_p.relative_to(private)
 
-            # Allow access to user's own workspace
-            if file_path_abs.startswith(user_workspace_abs):
+            # The user's own workspace, which includes their private tmp/.
+            if file_p.is_relative_to(workspace_p):
                 return True
 
-            # Allow access to shared resources (read-only)
-            shared_path = str(Path(self.bot_workspace_path + "/shared").resolve())
-            if file_path_abs.startswith(shared_path):
+            # Shared resources (read-only).
+            shared_p = Path(self.bot_workspace_path + "/shared").resolve()
+            if file_p.is_relative_to(shared_p):
                 return True
 
-            # Allow access to common system paths (read-only)
-            allowed_system_paths = ["/tmp", "/proc/meminfo", "/proc/cpuinfo", "/etc/os-release"]
-
-            for allowed_path in allowed_system_paths:
+            # A few read-only system files, matched exactly. /tmp is not here:
+            # it is shared by every user (SCRUM-871); each user has workspace/tmp.
+            for allowed_file in ("/proc/meminfo", "/proc/cpuinfo", "/etc/os-release"):
                 try:
-                    allowed_path_abs = str(Path(allowed_path).resolve())
-                    if file_path_abs.startswith(allowed_path_abs):
+                    # Either spelling: macOS resolves /etc to /private/etc, and
+                    # file_p may have had /private stripped above.
+                    if file_p in (Path(allowed_file), Path(allowed_file).resolve()):
                         return True
                 except Exception:
                     continue
@@ -1166,25 +1167,22 @@ class MiddlewareManager:
             # Explicitly check and deny access to other users' workspaces
             _users_dir = self.bot_workspace_path + "/users"
             users_base = (
-                str(Path(_users_dir).resolve()) if Path(_users_dir).exists() else "/workspace/users"
+                Path(_users_dir).resolve()
+                if Path(_users_dir).exists()
+                else Path("/workspace/users")
             )
-            if file_path_abs.startswith(users_base) and not file_path_abs.startswith(
-                user_workspace_abs
-            ):
+            if file_p.is_relative_to(users_base):
                 logger.warning(f"User {user_id} attempted cross-session access to: {file_path}")
                 return False
 
-            # For temporary directories in tests, check if it's another user's directory
-            if "/users/" in file_path_abs:
-                # Extract the user part from the path
-                parts = file_path_abs.split("/users/")
-                if len(parts) > 1:
-                    other_user_part = parts[1].split("/")[0]  # Get the user ID part
-                    if other_user_part != user_id:
-                        logger.warning(
-                            f"User {user_id} attempted cross-session access to user {other_user_part}: {file_path}"
-                        )
-                        return False
+            # Any other .../users/<id>/... path that is not this user's.
+            parts = file_p.parts
+            for i, part in enumerate(parts[:-1]):
+                if part == "users" and parts[i + 1] != user_id:
+                    logger.warning(
+                        f"User {user_id} attempted cross-session access to user {parts[i + 1]}: {file_path}"
+                    )
+                    return False
 
             # Default deny — paths not explicitly allowed are blocked
             return False
