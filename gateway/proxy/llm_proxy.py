@@ -285,6 +285,244 @@ class StreamHead:
     content_type: str = "application/json"
 
 
+# ── Streamed response filtering (SCRUM-873) ────────────────────────────────
+# Streamed text arrives as many small deltas, so a credential is usually split
+# across events. Each text block's raw text is kept whole and re-filtered; only
+# filtered text older than the last _STREAM_HOLD_CHARS characters is released,
+# so a match still arriving is never sent before it can be seen. Residual: a
+# single match longer than the hold (e.g. a >512-char secret literal) can be
+# partly released before its end arrives.
+_STREAM_HOLD_CHARS = 512
+_STREAM_REFILTER_STEP = 64
+_THINK_BLOCK_RE = re.compile(r"<think>[\s\S]*?</think>\s*|<think>[\s\S]*$")
+_STREAM_WITHHELD_NOTICE = (
+    "\n\n[AgentShroud] The rest of this reply was withheld: it contained "
+    "content that cannot be displayed."
+)
+
+
+class _HeldText:
+    """One streamed text block: full raw text and the filtered prefix already sent."""
+
+    __slots__ = ("raw", "sent", "withheld", "filtered_at")
+
+    def __init__(self) -> None:
+        self.raw = ""
+        self.sent = ""
+        self.withheld = False
+        self.filtered_at = 0
+
+
+class _SSEResponseFilter:
+    """Re-frames an SSE byte stream and applies LLMProxy's response filter and
+    ToolACL per event (Anthropic messages and OpenAI chat completions).
+
+    Errors propagate to the caller, which fails closed.
+    """
+
+    def __init__(self, proxy: "LLMProxy", user_id: str) -> None:
+        import codecs
+
+        self._proxy = proxy
+        self._user_id = user_id
+        self._decoder = codecs.getincrementaldecoder("utf-8")()
+        self._buf = ""
+        self._texts: dict[tuple[str, int], _HeldText] = {}
+        self._denied: set[int] = set()
+        self._oai_template: dict[str, Any] | None = None
+        self._named = False
+
+    async def feed(self, chunk: bytes) -> list[bytes]:
+        self._buf += self._decoder.decode(chunk).replace("\r\n", "\n")
+        out: list[bytes] = []
+        while "\n\n" in self._buf:
+            frame, self._buf = self._buf.split("\n\n", 1)
+            out.extend(await self._frame(frame))
+        return out
+
+    async def finish(self) -> list[bytes]:
+        out: list[bytes] = []
+        tail = self._buf + self._decoder.decode(b"", final=True)
+        self._buf = ""
+        if tail.strip():
+            out.extend(await self._frame(tail.rstrip("\n")))
+        # Upstream ended without closing its blocks: release what is held.
+        for (kind, idx), held in list(self._texts.items()):
+            rest = await self._release(held, final=True)
+            if rest:
+                out.append(self._held_event(kind, idx, rest))
+        self._texts.clear()
+        return out
+
+    # ── framing helpers ──
+    def _emit(self, obj: dict[str, Any], event_name: str | None) -> bytes:
+        data = json.dumps(obj, separators=(",", ":"))
+        if event_name:
+            return f"event: {event_name}\ndata: {data}\n\n".encode()
+        return f"data: {data}\n\n".encode()
+
+    def _held_event(self, kind: str, idx: int, text: str) -> bytes:
+        if kind == "a":
+            return self._emit(
+                {
+                    "type": "content_block_delta",
+                    "index": idx,
+                    "delta": {"type": "text_delta", "text": text},
+                },
+                "content_block_delta" if self._named else None,
+            )
+        tmpl = self._oai_template or {}
+        obj = {k: v for k, v in tmpl.items() if k != "choices"}
+        obj["choices"] = [{"index": idx, "delta": {"content": text}, "finish_reason": None}]
+        return self._emit(obj, None)
+
+    # ── text hold-back ──
+    async def _filter_text(self, text: str) -> str:
+        text = _THINK_BLOCK_RE.sub("", text)
+        filtered, _ = await self._proxy._apply_filters(text)
+        return filtered
+
+    async def _push(self, key: tuple[str, int], text: str) -> str:
+        held = self._texts.setdefault(key, _HeldText())
+        if held.withheld:
+            return ""
+        held.raw += text
+        if len(held.raw) - held.filtered_at < _STREAM_REFILTER_STEP:
+            return ""
+        return await self._release(held, final=False)
+
+    async def _release(self, held: _HeldText, final: bool) -> str:
+        if held.withheld:
+            return ""
+        held.filtered_at = len(held.raw)
+        filtered = await self._filter_text(held.raw)
+        if not filtered.startswith(held.sent):
+            # The filter rewrote text already sent (credential block replaces
+            # the whole text). What was sent held no match; stop here.
+            held.withheld = True
+            logger.warning(
+                "LLMProxy streaming: withheld the rest of a text block for user=%s",
+                self._user_id,
+            )
+            return _STREAM_WITHHELD_NOTICE
+        upto = len(filtered) if final else len(filtered) - _STREAM_HOLD_CHARS
+        if upto <= len(held.sent):
+            return ""
+        out = filtered[len(held.sent) : upto]
+        held.sent += out
+        return out
+
+    # ── per-frame dispatch ──
+    async def _frame(self, frame: str) -> list[bytes]:
+        lines = frame.split("\n")
+        data_lines = [ln[5:].lstrip() for ln in lines if ln.startswith("data:")]
+        event_line = next((ln for ln in lines if ln.startswith("event:")), None)
+        if not data_lines:
+            return [(frame + "\n\n").encode()]
+        payload = "\n".join(data_lines)
+        event_name = event_line[6:].strip() if event_line else None
+        if event_name:
+            self._named = True
+        if payload.strip() == "[DONE]":
+            out = []
+            for (kind, idx), held in list(self._texts.items()):
+                if kind == "o":
+                    rest = await self._release(held, final=True)
+                    if rest:
+                        out.append(self._held_event(kind, idx, rest))
+                    del self._texts[(kind, idx)]
+            return out + [(frame + "\n\n").encode()]
+        try:
+            event = json.loads(payload)
+        except json.JSONDecodeError:
+            # Fail closed: an unparseable data frame is not forwarded.
+            logger.warning("LLMProxy streaming: dropped a non-JSON data frame")
+            return []
+        if not isinstance(event, dict):
+            return []
+        if isinstance(event.get("choices"), list):
+            return await self._openai_event(event, event_name)
+        return await self._anthropic_event(event, event_name)
+
+    async def _anthropic_event(self, event: dict[str, Any], name: str | None) -> list[bytes]:
+        etype = event.get("type")
+        idx = event.get("index", 0)
+        if etype == "content_block_start":
+            cb = event.get("content_block") or {}
+            if isinstance(cb, dict) and cb.get("type") == "tool_use":
+                checked = await self._proxy._filter_streaming_event(event, user_id=self._user_id)
+                if checked is not event:
+                    self._denied.add(idx)
+                return [self._emit(checked, name)]
+            if isinstance(cb, dict) and cb.get("type") == "text":
+                first = cb.get("text") or ""
+                start = dict(event)
+                start["content_block"] = {**cb, "text": ""}
+                out = [self._emit(start, name)]
+                released = await self._push(("a", idx), first) if first else ""
+                if released:
+                    out.append(self._held_event("a", idx, released))
+                return out
+            return [self._emit(event, name)]
+        if etype == "content_block_delta":
+            if idx in self._denied:
+                return []
+            delta = event.get("delta") or {}
+            if isinstance(delta, dict) and delta.get("type") == "text_delta":
+                released = await self._push(("a", idx), str(delta.get("text") or ""))
+                if not released:
+                    return []
+                ev = dict(event)
+                ev["delta"] = {**delta, "text": released}
+                return [self._emit(ev, name)]
+            return [self._emit(event, name)]
+        if etype == "content_block_stop":
+            out = []
+            held = self._texts.pop(("a", idx), None)
+            if held is not None:
+                rest = await self._release(held, final=True)
+                if rest:
+                    out.append(self._held_event("a", idx, rest))
+            self._denied.discard(idx)
+            return out + [self._emit(event, name)]
+        checked = await self._proxy._filter_streaming_event(event, user_id=self._user_id)
+        return [self._emit(checked, name)]
+
+    async def _openai_event(self, event: dict[str, Any], name: str | None) -> list[bytes]:
+        self._oai_template = event
+        ev = dict(event)
+        new_choices = []
+        for choice in event["choices"]:
+            if not isinstance(choice, dict):
+                new_choices.append(choice)
+                continue
+            ch = dict(choice)
+            idx = ch.get("index", 0)
+            delta = ch.get("delta")
+            if isinstance(delta, dict):
+                delta = dict(delta)
+                reasoning = delta.pop("reasoning_content", None)
+                if isinstance(reasoning, str) and reasoning and not delta.get("content"):
+                    delta["content"] = reasoning
+                content = delta.get("content")
+                if isinstance(content, str):
+                    delta["content"] = await self._push(("o", idx), content)
+                if ch.get("finish_reason"):
+                    held = self._texts.pop(("o", idx), None)
+                    if held is not None:
+                        rest = await self._release(held, final=True)
+                        delta["content"] = (delta.get("content") or "") + rest
+                ch["delta"] = delta
+            message = ch.get("message")
+            if isinstance(message, dict) and isinstance(message.get("content"), str):
+                message = dict(message)
+                message["content"] = await self._filter_text(message["content"])
+                ch["message"] = message
+            new_choices.append(ch)
+        ev["choices"] = new_choices
+        return [self._emit(ev, name)]
+
+
 # Per-backend operator hints returned in the structured 503 body when a local
 # backend (mlx_lm / Ollama / LM Studio / Turbo Fieldflare) is unreachable at
 # connect time.
@@ -1873,11 +2111,51 @@ class LLMProxy:
                 )
                 yield f"data: {err}\n\n".encode()
 
+        async def _filtered() -> AsyncIterator[Any]:
+            # SCRUM-873: every streamed body passes the response filter and
+            # ToolACL. Event streams are filtered per event; any other 200
+            # body is buffered and filtered like a non-streaming response.
+            # Upstream error bodies (non-200, non-SSE) pass through as before.
+            sse_filter = _SSEResponseFilter(self, user_id)
+            sse, status, plain = True, 200, []
+            try:
+                async for item in _stream():
+                    if isinstance(item, StreamHead):
+                        status = item.status
+                        sse = "text/event-stream" in (item.content_type or "")
+                        yield item
+                        continue
+                    if sse:
+                        for out in await sse_filter.feed(item):
+                            yield out
+                    elif status == 200:
+                        plain.append(item)
+                    else:
+                        yield item
+                if sse:
+                    for out in await sse_filter.finish():
+                        yield out
+                elif plain:
+                    body_out = await self._filter_outbound(b"".join(plain))
+                    if self.tool_acl_enforcer and user_id != "unknown":
+                        body_out = self._enforce_tool_acl(body_out, user_id)
+                    yield body_out
+            except Exception as exc:
+                # Fail closed: never fall back to forwarding unfiltered bytes.
+                logger.error("LLM proxy streaming filter error: %s", exc)
+                err = json.dumps(
+                    {
+                        "type": "error",
+                        "error": {"type": "api_error", "message": "response filter error"},
+                    }
+                )
+                yield f"data: {err}\n\n".encode()
+
         if with_head:
-            return _stream()
+            return _filtered()
 
         async def _bytes_only() -> AsyncIterator[bytes]:
-            async for item in _stream():
+            async for item in _filtered():
                 if isinstance(item, StreamHead):
                     continue
                 yield item
