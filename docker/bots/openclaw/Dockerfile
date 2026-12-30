@@ -265,6 +265,11 @@ RUN sh /usr/local/bin/patch-slack-sdk.sh
 # Disk-level patch ensures the proxy routing is baked into the compiled bytecode.
 COPY docker/scripts/patch-ws-proxy.sh /usr/local/bin/patch-ws-proxy.sh
 RUN sh /usr/local/bin/patch-ws-proxy.sh
+# LOCAL-ONLY MEDIA (SCRUM-851): no automatic cloud fallback after the configured
+# image model (local FLUX) fails. `openclaw infer image generate` otherwise adds
+# google/openai even with mediaModels.image.fallbacks: []. Fails the build on drift.
+COPY docker/scripts/patch-openclaw-media-fallback.sh /usr/local/bin/patch-openclaw-media-fallback.sh
+RUN sh /usr/local/bin/patch-openclaw-media-fallback.sh
 # 1Password CLI floor (2026-12-01): `op` 2.42.0 was built with golang.org/x/net
 # 0.61.0 (CVE-2026-78661, fixed 0.62.0); 2.43.0 (stable channel, apt Packages
 # 2.43.0-1, published 2026-12-01) clears it in the rescan. The apt install stays

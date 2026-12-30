@@ -392,9 +392,11 @@ if (ROSTER_KEYED) {
 // explicit false) and only honours the GLOBAL browser.ssrfPolicy switch, which
 // would open every private host to the browser tool. Never set that switch.
 //
-// fallbacks: [] — an explicit empty list stops OpenClaw auto-detecting cloud image
-// providers (it tried google/gemini and openai/gpt-image-2 after a FLUX failure on
-// dev, 2026-12-26). "local" is FLUX's placeholder key, not a credential.
+// fallbacks: [] — no configured cloud fallback. This alone does NOT stop OpenClaw
+// adding keyed cloud providers (google, openai) after a FLUX failure: the
+// `openclaw infer image generate` path still did on prod 2026-12-27 (SCRUM-851).
+// docker/scripts/patch-openclaw-media-fallback.sh (image build) closes that.
+// "local" is FLUX's placeholder key, not a credential.
 {
   const IMAGE_BASE_URL = (process.env.AGENTSHROUD_IMAGE_GEN_BASE_URL || 'http://gateway:8080/v1').replace(/\/+$/, '');
   const desiredImageProvider = {

@@ -147,8 +147,14 @@ jobs:
       - name: Run Sunday-upgrade unattended-prompt guard
         run: bash tests/startup_smoke/test_sunday_prompt_unattended.sh
 
+      - name: security-scan.sh never passes when nothing was scanned (SCRUM-880)
+        run: bash tests/startup_smoke/test_security_scan_nothing_scanned.sh
+
       - name: Managed run logs (SCRUM-860)
         run: bash tests/startup_smoke/test_run_logs.sh
+
+      - name: OpenClaw image auto-fallback patch (SCRUM-851)
+        run: bash tests/startup_smoke/test_openclaw_image_fallback_patch.sh
 
       - name: Run Hermes image-gen (local FLUX) init block test
         run: |

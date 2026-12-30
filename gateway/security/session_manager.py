@@ -304,6 +304,9 @@ class UserSessionManager:
 
             workspace_dir.mkdir(exist_ok=True)
             logs_dir.mkdir(exist_ok=True)
+            # Private temp dir (SCRUM-871): /tmp is shared by every user and is
+            # no longer allowed by the per-user path check.
+            (workspace_dir / "tmp").mkdir(exist_ok=True)
 
             # Lazy migration from legacy path (users/{user_id}/MEMORY.md → new location)
             if not memory_file.exists() and bot_id == "openclaw":
