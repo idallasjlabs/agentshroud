@@ -499,70 +499,41 @@ def _env(svc: dict) -> dict:
 
 AGENT_SERVICES = ("openclaw", "hermes")
 
+# HELD until the SCRUM-869 going-live (owner yes, after the 2027-01-03 Sunday
+# run; PM order 2026-12-30-agentshroud-sunday-ready, decision 98, option b).
+# The gateway code above ships; the container wiring stays on the owner
+# credential, so an unattended Sunday run cannot half-enable it: a generated
+# agent token plus recreated agents while the live agentshroud.yaml still says
+# api_key_secret: gateway_password would 401 every gateway -> OpenClaw call.
+# The going-live PR flips each of these assertions back.
+
 
 @pytest.mark.parametrize("svc", AGENT_SERVICES)
-def test_agent_services_do_not_mount_owner_secret(svc):
+def test_held_agent_services_keep_current_credential(svc):
     s = _compose()["services"][svc]
-    assert "gateway_password" not in _secret_names(s)
-    assert "gateway_agent_token" in _secret_names(s)
-    assert not any("gateway_password" in str(v) for v in _env(s).values())
+    assert "gateway_agent_token" not in _secret_names(s)
+    assert "gateway_password" in _secret_names(s)
 
 
-def test_openclaw_vendor_env_points_at_agent_token():
+def test_held_openclaw_vendor_env_matches_router_secret():
     env = _env(_compose()["services"]["openclaw"])
-    assert env["OPENCLAW_GATEWAY_PASSWORD_FILE"] == "/run/secrets/gateway_agent_token"
-
-
-def test_gateway_mounts_both_credentials():
-    compose = _compose()
-    gw = compose["services"]["gateway"]
-    assert {"gateway_password", "gateway_agent_token"} <= set(_secret_names(gw))
-    assert _env(gw)["GATEWAY_AGENT_TOKEN_FILE"] == "/run/secrets/gateway_agent_token"
-    assert compose["secrets"]["gateway_agent_token"]["file"] == "./secrets/gateway_agent_token.txt"
-
-
-def test_asb_stages_agent_token():
-    asb = (REPO_ROOT / "scripts/asb").read_text()
-    assert asb.count("  gateway_agent_token:\n    file: ${tmpdir}/gateway_agent_token.txt") == 2
-    placeholders = asb.split("for name in gateway_password", 1)[1].split("; do", 1)[0]
-    assert "gateway_agent_token" in placeholders
-
-
-def test_setup_secrets_generates_agent_token():
-    s = (REPO_ROOT / "docker/setup-secrets.sh").read_text()
-    assert "agent-token-ensure) cmd_agent_token_ensure" in s
-    assert "cmd_agent_token_ensure" in s.split("cmd_edge_ensure() {", 1)[1].split("\n}\n", 1)[0]
-
-
-def test_hermes_standalone_and_secret_injection_use_agent_token():
-    rs = (REPO_ROOT / "docker/bots/hermes/run-standalone.sh").read_text()
-    keys = rs.split("HERMES_SECRET_KEYS=(", 1)[1].split(")", 1)[0].split()
-    assert "gateway_agent_token" in keys and "gateway_password" not in keys
-    inj = (REPO_ROOT / "docker/bots/hermes/agentshroud-secrets.sh").read_text()
-    assert "inject GATEWAY_AUTH_TOKEN   /run/secrets/gateway_agent_token" in inj
-    assert "/run/secrets/gateway_password" not in inj
-
-
-def test_openclaw_start_reads_agent_token():
-    s = (REPO_ROOT / "docker/scripts/start-agentshroud.sh").read_text()
-    assert "/run/secrets/gateway_password" not in s
-    assert "gateway_agent_token" in s
-
-
-@pytest.mark.parametrize(
-    "rel",
-    [
-        "docker/config/openclaw/cron/jobs.json",
-        "docker/bots/openclaw/config/cron/jobs.json",
-        "docker/scripts/agentshroud-ssh-exec.sh",
-        "docker/scripts/agentshroud-ssh-write-file.sh",
-    ],
-)
-def test_agent_side_files_never_read_owner_secret(rel):
-    assert "/run/secrets/gateway_password" not in (REPO_ROOT / rel).read_text()
-
-
-def test_openclaw_router_secret_is_agent_token():
     ex = yaml.safe_load((REPO_ROOT / "agentshroud.yaml.example").read_text())
-    oc = ex["bots"]["openclaw"]
-    assert oc["api_key_secret"] == "gateway_agent_token"  # pragma: allowlist secret
+    secret = env["OPENCLAW_GATEWAY_PASSWORD_FILE"].rsplit("/", 1)[1]
+    # The gateway sends bots.openclaw.api_key_secret as the bearer; OpenClaw
+    # must expect that same secret, or every forwarded call is refused.
+    assert (
+        secret == ex["bots"]["openclaw"]["api_key_secret"] == "gateway_password"
+    )  # pragma: allowlist secret
+
+
+def test_held_no_service_requires_agent_token_file():
+    compose = _compose()
+    for name, svc in compose["services"].items():
+        assert "gateway_agent_token" not in _secret_names(svc), name
+    assert "GATEWAY_AGENT_TOKEN_FILE" not in _env(compose["services"]["gateway"])
+
+
+def test_held_edge_ensure_does_not_generate_agent_token():
+    s = (REPO_ROOT / "docker/setup-secrets.sh").read_text()
+    assert "agent-token-ensure) cmd_agent_token_ensure" in s  # command kept for going-live
+    assert "cmd_agent_token_ensure" not in s.split("cmd_edge_ensure() {", 1)[1].split("\n}\n", 1)[0]

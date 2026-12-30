@@ -108,6 +108,29 @@ pass "guard hooks" "$(printf '%s\n' "$hooks" | wc -l | tr -d ' ') wired hooks pr
 [ ! -e .impact-analysis-required ] || fail "impact gate" ".impact-analysis-required exists: require_impact_analysis.sh will block the run's git push and gh pr create"
 pass "impact gate" "no .impact-analysis-required marker"
 
+# 6b. Half-live credential wiring (SCRUM-869, 2026-12-30): the gateway sends
+#     bots.openclaw.api_key_secret (live agentshroud.yaml) as the bearer to
+#     OpenClaw's HTTP API; OpenClaw expects the secret file its compose
+#     OPENCLAW_GATEWAY_PASSWORD_FILE names. If the two differ, the recreate the
+#     run does breaks every gateway -> OpenClaw call. Checked when both exist.
+compose_file="docker/docker-compose.yml"
+live_yaml="${SUNDAY_PREFLIGHT_LIVE_YAML:-agentshroud.yaml}"
+if [ -f "$compose_file" ] && [ -f "$live_yaml" ]; then
+  oc_compose="$(sed -nE 's#^[[:space:]]*-?[[:space:]]*OPENCLAW_GATEWAY_PASSWORD_FILE[=:][[:space:]]*"?([^"[:space:]]+)"?.*#\1#p' "$compose_file" | head -1)"
+  oc_compose="${oc_compose##*/}"
+  oc_yaml="$(awk '
+    /^[^[:space:]#]/ { inbots = ($0 ~ /^bots:/); inoc = 0; next }
+    inbots && /^  [A-Za-z0-9_-]+:/ { inoc = ($0 ~ /^  openclaw:/); next }
+    inbots && inoc && /^[[:space:]]+api_key_secret:/ {
+      v = $0; sub(/^[^:]*:[[:space:]]*/, "", v); sub(/[[:space:]]*#.*/, "", v); gsub(/["\047]/, "", v); print v; exit }
+  ' "$live_yaml")"
+  if [ -n "$oc_compose" ]; then
+    [ "$oc_compose" = "${oc_yaml:-openclaw_api_key}" ] \
+      || fail "credential wiring" "compose gives OpenClaw secret '$oc_compose' but $live_yaml bots.openclaw.api_key_secret is '${oc_yaml:-<unset>}': the recreate would refuse every gateway -> OpenClaw call; finish or hold the going-live first"
+    pass "credential wiring" "OpenClaw compose secret and live api_key_secret agree ($oc_compose)"
+  fi
+fi
+
 # 7. Permissions the session needs when --allowedTools is not passed.
 if [ "${SUNDAY_UPGRADE_AUTON:-0}" = 1 ]; then
   pass "permissions" "SUNDAY_UPGRADE_AUTON=1: the launcher passes --allowedTools Bash,Read,Edit,Write,Glob,Grep"

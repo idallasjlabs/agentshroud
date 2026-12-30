@@ -162,7 +162,7 @@ bots:
     port: 18789
     health_path: /health
     chat_path: /v1/chat/completions      # OpenClaw's OpenAI-compatible API (enabled by apply-patches.js)
-    api_key_secret: gateway_agent_token  # OpenClaw's gateway token = the agent-scoped credential (SCRUM-869); never gateway_password
+    api_key_secret: gateway_password     # OpenClaw's gateway token (operator authority; isolated network only)
     chat_model: openclaw/main            # owner agent; bare openclaw/default is 400 with >1 agent
     webhook_path: /webhook
     workspace_path: /home/node/.openclaw/workspace
