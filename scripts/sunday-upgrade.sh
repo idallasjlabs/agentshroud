@@ -32,6 +32,8 @@
 #   8    the session ended ABORTED, without a status, or with an unknown one
 #   9    the session reported BLOCKED (<gate>); nothing applied
 #   10   a Claude Code dialog was waiting for input at boot; session killed
+#   11   preflight failed (scripts/sunday-preflight.sh): a need of the run is
+#        not met; nothing was built and no session was started
 #   126  colima start failed;  127  a required binary is missing
 # Only 0 writes the day's sentinel; every other exit leaves the next fire to
 # retry.
@@ -248,6 +250,10 @@ HANDOFF_DIR="${SUNDAY_HANDOFF_DIR:-/Users/Shared/agentshroud-sunday}"
 # from "fired and died at the branch guard"). The other account can read it.
 LAUNCHER_STAGE=start
 LAUNCHER_NOTE=""
+# Result-file fields (sunday_write_launcher_status): when this run started and
+# where its report goes, so the record alone says how long it ran and where to read.
+SUNDAY_RESULT_STARTED="$(date +%s)"
+SUNDAY_RESULT_REPORT="${REPORT_MD#"$REPO"/}"
 _notify_on_exit() {
   local rc=$? note msg open
   sunday_write_launcher_status "$HANDOFF_DIR" "$TODAY" "${LAUNCHER_STAGE:-unknown}" "$rc" "${LAUNCHER_NOTE:-}" 1
@@ -576,6 +582,20 @@ LAUNCHER_STAGE=vm-network
 _vm_restart=0
 [ "$(whoami)" = "agentshroud-bot" ] && _vm_restart=1
 echo "[sunday-upgrade] $(date '+%H:%M:%S') VM outbound network: $(sunday_ensure_vm_network "$_vm_restart")"
+
+# Every need of the run, checked in seconds before anything is built or a
+# session is started (PM order 2026-12-30-agentshroud-sunday-ready, item 7).
+# A missing guard file, an unapproved MCP server, a missing trust, too little
+# disk: each used to surface 80-170 minutes later as a TIMED OUT run.
+LAUNCHER_STAGE=preflight
+if ! _pf_out="$(bash "$REPO/scripts/sunday-preflight.sh" --repo "$REPO" --handoff "$HANDOFF_DIR" 2>&1)"; then
+  printf '%s\n' "$_pf_out" | sed 's/^/[sunday-upgrade] preflight: /'
+  LAUNCHER_NOTE="$(printf '%s\n' "$_pf_out" | grep -m1 '^FAIL' | cut -c1-280)"
+  FINISH_STATUS="${LAUNCHER_NOTE:-a preflight check failed}"
+  echo "[sunday-upgrade] $(date '+%H:%M:%S') FATAL: preflight failed — nothing started. ${LAUNCHER_NOTE}" >&2
+  exit 11
+fi
+printf '%s\n' "$_pf_out" | sed 's/^/[sunday-upgrade] preflight: /'
 
 # Dev: every mechanical bump is committed on chore/upgrade-<today> BEFORE the
 # session starts, so none of it depends on the session's time budget
