@@ -19,6 +19,22 @@ from .ledger import DataLedger
 from .router import MultiAgentRouter
 from .sanitizer import PIISanitizer
 
+# SCRUM-876 (code review DEAD-P-001): modules that are constructed at startup
+# but have no production call site. They are reported as "not_wired" by
+# /manage/modules and earn no maturity score until a real call site exists.
+# Remove a name from this set in the same change that wires it, with a test.
+NOT_WIRED_MODULES = frozenset(
+    {
+        "token_validator",
+        "consent_framework",
+        "subagent_monitor",
+        "approval_hardening",
+        "drift_detector",
+        "key_rotation",
+        "encrypted_store",
+    }
+)
+
 
 class AppState:
     """Container for application-wide state"""

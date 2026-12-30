@@ -420,6 +420,7 @@ class TestScoreSecretsManagement:
             m = MagicMock()
             m.exists.return_value = True
             m.iterdir.return_value = [MagicMock()]
+            m.stat.return_value.st_size = 42  # non-empty rotation evidence
             return m
 
         with (
