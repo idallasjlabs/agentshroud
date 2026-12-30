@@ -136,6 +136,7 @@ class ApprovalQueue:
         approved: bool,
         reason: str = "",
         mfa_code: str | None = None,
+        decided_by: str = "unattributed",
     ) -> ApprovalQueueItem:
         """Process an approval decision
 
@@ -143,6 +144,8 @@ class ApprovalQueue:
             request_id: Request UUID
             approved: Whether to approve or reject
             reason: Optional reason for decision
+            decided_by: Authenticated principal that made the decision
+                (SCRUM-869, SEC-006); recorded in the log and audit event.
             mfa_code: Second-factor (TOTP) code supplied by the owner. Required
                 to APPROVE a high-risk action when MFA is enabled
                 (IEC 62443 FR1). Ignored when rejecting or when MFA is disabled.
@@ -200,7 +203,8 @@ class ApprovalQueue:
             self._persist_pending_store()
 
             logger.info(
-                f"Approval request {request_id} {item.status} " f"(reason: {reason or 'none'})"
+                f"Approval request {request_id} {item.status} by {decided_by} "
+                f"(reason: {reason or 'none'})"
             )
             self._append_audit_event(
                 {
@@ -210,6 +214,7 @@ class ApprovalQueue:
                     "agent_id": item.agent_id,
                     "status": item.status,
                     "reason": reason,
+                    "decided_by": decided_by,
                 }
             )
 

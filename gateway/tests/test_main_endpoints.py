@@ -167,11 +167,15 @@ class TestApprovalEndpoints:
 
             client = TestClient(app)
 
-            # Mock auth dependency
+            # Mock auth dependency. SCRUM-869: decide requires the owner
+            # principal, which the real auth dependency sets on request.state.
+            async def _owner_auth(request):
+                request.state.agentshroud_principal = "owner"
+
             with patch(
                 "gateway.ingest_api.routes.approval.create_auth_dependency"
             ) as mock_auth_dep:
-                mock_auth_dep.return_value = AsyncMock()
+                mock_auth_dep.return_value = _owner_auth
 
                 response = client.post(
                     "/approve/test-id/decide",

@@ -9,11 +9,50 @@ set -euo pipefail
 # when the host Docker CLI is newer than the Docker Engine inside the Colima VM.
 export DOCKER_API_VERSION="${DOCKER_API_VERSION:-1.53}"
 
-# Ensure the Colima Docker socket is group-writable (required on macOS with Colima).
+# BEGIN lock-down-docker-sock
+# Keep the Colima Docker socket owner-only (SCRUM-882). asb used to run
+# `chmod g+rw` on it; on macOS the group is staff, which every local account is
+# in, so any account could drive prod Docker. Each user runs their own Colima
+# VM, so nobody else needs it by default. An account that does is listed in
+# $HOME/.agentshroud/docker-sock-readers (one per line, # comments ok) and gets
+# a per-user read/write ACL, never a group or everyone, re-applied every run.
+# Invalid or unknown names are reported and skipped.
+_lock_colima_sock() {
+  local sock="$1" readers_file="$HOME/.agentshroud/docker-sock-readers" line u
+  [ -S "$sock" ] || return 0
+  chmod go-rwx "$sock" || echo "  WARN: could not make $sock owner-only" >&2
+  [ -f "$readers_file" ] || return 0
+  while IFS= read -r line || [ -n "$line" ]; do
+    u="${line%%#*}"
+    u="${u//[[:space:]]/}"
+    [ -n "$u" ] || continue
+    if [[ ! "$u" =~ ^[a-z_][a-z0-9._-]{0,31}$ ]]; then
+      echo "  WARN: docker-sock-readers: skipped invalid reader name" >&2
+      continue
+    fi
+    if ! id -u "$u" >/dev/null 2>&1; then
+      echo "  WARN: docker-sock-readers: skipped unknown reader '$u'" >&2
+      continue
+    fi
+    if [ "$(uname -s)" = "Darwin" ]; then
+      # Remove before add so repeated runs never stack duplicate entries.
+      chmod -a "user:$u allow read,write" "$sock" 2>/dev/null || true
+      chmod +a "user:$u allow read,write" "$sock" \
+        || echo "  WARN: docker-sock-readers: could not grant '$u' on $sock" >&2
+    elif command -v setfacl >/dev/null 2>&1; then
+      setfacl -m "u:$u:rw" "$sock" \
+        || echo "  WARN: docker-sock-readers: could not grant '$u' on $sock" >&2
+    else
+      echo "  WARN: setfacl not found — docker-sock-readers grant for '$u' not applied" >&2
+    fi
+  done <"$readers_file"
+}
+# END lock-down-docker-sock
+
 # Each user runs their own Colima VM; DOCKER_HOST selects the correct socket.
 _COLIMA_SOCK="$HOME/.colima/default/docker.sock"
 if [ -S "$_COLIMA_SOCK" ]; then
-  chmod g+rw "$_COLIMA_SOCK" 2>/dev/null || true
+  _lock_colima_sock "$_COLIMA_SOCK"
   export DOCKER_HOST="unix://$_COLIMA_SOCK"
 fi
 
@@ -231,7 +270,7 @@ setup_ephemeral_secrets() {
   # compose override. This must happen BEFORE extract so Docker Compose always
   # has valid bind-mount source paths even when a secret was never stored.
   # Real values from the credential backend overwrite these in Step 3.
-  for name in gateway_password anthropic_oauth_token openai_api_key google_api_key \
+  for name in gateway_password gateway_agent_token anthropic_oauth_token openai_api_key google_api_key \
               1password_bot_email 1password_bot_master_password 1password_bot_secret_key \
               telegram_bot_token_production telegram_bot_token_marvin \
               telegram_bot_token_trillian telegram_bot_token_rpi \
@@ -257,7 +296,10 @@ setup_ephemeral_secrets() {
     || echo "  WARN: edge-ensure failed — compose will refuse to start the gateway" >&2
   # obsidian_api_key may live only in docker/secrets/ (owner-written); seed it the
   # same way so a backend without the item cannot blank a working vault key.
-  for _edge_secret in edge_signing_key edge_gateway_token obsidian_api_key; do
+  # gateway_agent_token (SCRUM-869, the agents' gateway credential) is generated
+  # into docker/secrets/ by edge-ensure above and is never in a backend, so the
+  # canonical file is its only source; extract does not touch it.
+  for _edge_secret in edge_signing_key edge_gateway_token obsidian_api_key gateway_agent_token; do
     if [ -s "$REPO_DIR/docker/secrets/${_edge_secret}.txt" ]; then
       cat "$REPO_DIR/docker/secrets/${_edge_secret}.txt" > "$tmpdir/${_edge_secret}.txt"
     fi
@@ -335,6 +377,8 @@ setup_ephemeral_secrets() {
 secrets:
   gateway_password:
     file: ${tmpdir}/gateway_password.txt
+  gateway_agent_token:
+    file: ${tmpdir}/gateway_agent_token.txt
   anthropic_oauth_token:
     file: ${tmpdir}/anthropic_oauth_token.txt
   openai_api_key:
@@ -412,6 +456,8 @@ YAML
 secrets:
   gateway_password:
     file: ${tmpdir}/gateway_password.txt
+  gateway_agent_token:
+    file: ${tmpdir}/gateway_agent_token.txt
   anthropic_oauth_token:
     file: ${tmpdir}/anthropic_oauth_token.txt
   openai_api_key:

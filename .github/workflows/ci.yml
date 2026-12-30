@@ -147,6 +147,9 @@ jobs:
       - name: Run Sunday-upgrade unattended-prompt guard
         run: bash tests/startup_smoke/test_sunday_prompt_unattended.sh
 
+      - name: security-scan.sh never passes when nothing was scanned (SCRUM-880)
+        run: bash tests/startup_smoke/test_security_scan_nothing_scanned.sh
+
       - name: Managed run logs (SCRUM-860)
         run: bash tests/startup_smoke/test_run_logs.sh
 

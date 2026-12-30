@@ -116,7 +116,7 @@
       "wakeMode": "now",
       "payload": {
         "kind": "agentTurn",
-        "message": "Send the morning competitive analysis email. DO NOT ask questions — execute all steps silently.\n\n1) Get today date as YYYY-MM-DD.\n2) Read the first 4000 characters of the report at /home/node/.openclaw/workspace/reports/competitive-report-[DATE].html using maxChars=4000. If missing, try competitive-report-pm-[DATE].html or competitive-report-[DATE].md (same limit).\n3) Get gateway token: exec `cat /run/secrets/gateway_password`\n4) Write /tmp/ep.json: {\"subject\":\"AgentShroud Competitive Intelligence AM [DATE]\",\"body\":\"[EXCERPT]\",\"is_html\":true}\n5) Send: exec `curl -sf -X POST http://gateway:8080/email/send-owner -H \"Content-Type: application/json\" -H \"Authorization: Bearer [TOKEN]\" -d @/tmp/ep.json`\n6) Report: sent ok or error."
+        "message": "Send the morning competitive analysis email. DO NOT ask questions — execute all steps silently.\n\n1) Get today date as YYYY-MM-DD.\n2) Read the first 4000 characters of the report at /home/node/.openclaw/workspace/reports/competitive-report-[DATE].html using maxChars=4000. If missing, try competitive-report-pm-[DATE].html or competitive-report-[DATE].md (same limit).\n3) Get gateway token: exec `cat /run/secrets/gateway_agent_token`\n4) Write /tmp/ep.json: {\"subject\":\"AgentShroud Competitive Intelligence AM [DATE]\",\"body\":\"[EXCERPT]\",\"is_html\":true}\n5) Send: exec `curl -sf -X POST http://gateway:8080/email/send-owner -H \"Content-Type: application/json\" -H \"Authorization: Bearer [TOKEN]\" -d @/tmp/ep.json`\n6) Report: sent ok or error."
       },
       "state": {
         "nextRunAtMs": 1771848000000,
@@ -270,7 +270,7 @@
       "wakeMode": "now",
       "payload": {
         "kind": "agentTurn",
-        "message": "Send the afternoon competitive analysis email. DO NOT ask questions — execute all steps silently.\n\n1) Get today date as YYYY-MM-DD.\n2) Read the first 4000 characters of the best available report: competitive-report-pm-[DATE].html, then competitive-report-[DATE].html, then .md (maxChars=4000).\n3) Get gateway token: exec `cat /run/secrets/gateway_password`\n4) Write /tmp/ep.json: {\"subject\":\"AgentShroud Competitive Intelligence PM [DATE]\",\"body\":\"[EXCERPT]\",\"is_html\":true}\n5) Send: exec `curl -sf -X POST http://gateway:8080/email/send-owner -H \"Content-Type: application/json\" -H \"Authorization: Bearer [TOKEN]\" -d @/tmp/ep.json`\n6) Report: sent ok or error."
+        "message": "Send the afternoon competitive analysis email. DO NOT ask questions — execute all steps silently.\n\n1) Get today date as YYYY-MM-DD.\n2) Read the first 4000 characters of the best available report: competitive-report-pm-[DATE].html, then competitive-report-[DATE].html, then .md (maxChars=4000).\n3) Get gateway token: exec `cat /run/secrets/gateway_agent_token`\n4) Write /tmp/ep.json: {\"subject\":\"AgentShroud Competitive Intelligence PM [DATE]\",\"body\":\"[EXCERPT]\",\"is_html\":true}\n5) Send: exec `curl -sf -X POST http://gateway:8080/email/send-owner -H \"Content-Type: application/json\" -H \"Authorization: Bearer [TOKEN]\" -d @/tmp/ep.json`\n6) Report: sent ok or error."
       },
       "state": {
         "nextRunAtMs": 1771794000000,

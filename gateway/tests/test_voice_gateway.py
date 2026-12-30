@@ -36,6 +36,17 @@ from fastapi.testclient import TestClient
 
 from voice_gateway.server import _call_llm_stream, app
 
+# SCRUM-881: /voice refuses every connection when no token is configured, so
+# tests that exercise the voice pipeline authenticate with this token.
+_TEST_WS_TOKEN = "test-voice-token"
+
+
+@pytest.fixture(autouse=True)
+def _voice_ws_token(monkeypatch):
+    import voice_gateway.server as srv
+
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
+
 
 def _fake_kokoro_pipeline(audio, captured_text=None):
     """Stand-in for kokoro.KPipeline: a callable yielding (graphemes, phonemes,
@@ -693,7 +704,7 @@ async def test_ws_direct_agent_streams_tts_before_full_reply(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "direct")
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "tell me something")
 
@@ -943,7 +954,7 @@ def test_ws_full_utterance_state_sequence(monkeypatch):
 
     with patch("httpx.AsyncClient.stream", new=mock_stream):
         with TestClient(app) as client:
-            with client.websocket_connect("/voice") as ws:
+            with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
                 state_msg = ws.receive_text()
                 assert json.loads(state_msg)["state"] == "idle"
 
@@ -991,7 +1002,7 @@ def test_ws_full_utterance_state_sequence(monkeypatch):
 def test_ws_connect_sends_idle_first():
     """The very first frame after WS accept must be idle, not listening."""
     with TestClient(app) as client:
-        with client.websocket_connect("/voice") as ws:
+        with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
             first = ws.receive_text()
             assert json.loads(first) == {
                 "state": "idle"
@@ -1009,7 +1020,7 @@ def test_ws_empty_transcript_goes_idle(monkeypatch):
 
     with patch("httpx.AsyncClient.post", new=AsyncMock(side_effect=Exception("should not call"))):
         with TestClient(app) as client:
-            with client.websocket_connect("/voice") as ws:
+            with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
                 ws.receive_text()  # initial idle
 
                 ws.send_text("LISTEN")
@@ -1073,20 +1084,34 @@ def test_ws_rejects_missing_token(monkeypatch):
 
     with TestClient(app) as client:
         with pytest.raises(Exception):
-            with client.websocket_connect("/voice") as ws:
+            with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
                 ws.receive_text()
 
 
-def test_ws_accepts_when_auth_not_configured(monkeypatch):
-    """When _VG_AUTH_TOKEN is empty, any connection is accepted (dev / backward compat)."""
+def test_ws_rejects_everyone_when_auth_not_configured(monkeypatch):
+    """SCRUM-881: /voice is public (Funnel) and speaks to Hermes as the owner.
+    An empty token must refuse every connection, never accept everyone."""
+    from fastapi.websockets import WebSocketDisconnect
+
     import voice_gateway.server as srv
 
     monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
 
     with TestClient(app) as client:
-        with client.websocket_connect("/voice") as ws:
-            first = ws.receive_text()
-            assert json.loads(first) == {"state": "idle"}
+        for url in ("/voice", "/voice?token=", "/voice?token=anything"):
+            with pytest.raises(WebSocketDisconnect) as exc:
+                with client.websocket_connect(url) as ws:
+                    ws.receive_text()
+            assert exc.value.code == 1008, url
+
+
+def test_ota_rejects_everyone_when_no_tokens_configured(monkeypatch):
+    """SCRUM-881: an empty OTA allowlist must deny, not un-gate, firmware pulls."""
+    import voice_gateway.server as srv
+
+    monkeypatch.setattr(srv, "_OTA_TOKENS", set())
+    assert srv._ota_token_ok("") is False
+    assert srv._ota_token_ok("anything") is False
 
 
 def test_ws_token_check_uses_constant_time_comparison():
@@ -1356,7 +1381,7 @@ def test_ws_sentence_chunked_tts_calls_synthesize_per_sentence(monkeypatch):
 
     with patch("httpx.AsyncClient.stream", new=mock_stream):
         with TestClient(app) as client:
-            with client.websocket_connect("/voice") as ws:
+            with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
                 ws.receive_text()  # initial idle
 
                 ws.send_text("LISTEN")
@@ -1431,7 +1456,7 @@ def test_ws_one_sentence_reply_unchanged(monkeypatch):
 
     with patch("httpx.AsyncClient.stream", new=mock_stream):
         with TestClient(app) as client:
-            with client.websocket_connect("/voice") as ws:
+            with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
                 ws.receive_text()  # initial idle
                 ws.send_text("LISTEN")
                 ws.receive_text()  # listening
@@ -1528,7 +1553,7 @@ async def test_ws_direct_agent_calls_call_llm(monkeypatch):
 
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "hello")
     monkeypatch.setattr(tts_mod, "synthesize", lambda t: _pcm_bytes(20))
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "direct")
 
     llm_called = []
@@ -1546,7 +1571,7 @@ async def test_ws_direct_agent_calls_call_llm(monkeypatch):
     monkeypatch.setattr(srv, "_call_agent_stream", _mock_agent)
 
     with TestClient(app) as client:
-        with client.websocket_connect("/voice?agent=direct") as ws:
+        with client.websocket_connect(f"/voice?agent=direct&token={_TEST_WS_TOKEN}") as ws:
             ws.receive_text()  # idle
             ws.send_text("LISTEN")
             ws.receive_text()  # listening
@@ -1579,7 +1604,7 @@ async def test_ws_hermes_agent_calls_call_agent(monkeypatch):
 
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "hello hermes")
     monkeypatch.setattr(tts_mod, "synthesize", lambda t: _pcm_bytes(20))
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     llm_called = []
     agent_called = []
@@ -1596,7 +1621,7 @@ async def test_ws_hermes_agent_calls_call_agent(monkeypatch):
     monkeypatch.setattr(srv, "_call_agent_stream", _mock_agent)
 
     with TestClient(app) as client:
-        with client.websocket_connect("/voice?agent=hermes") as ws:
+        with client.websocket_connect(f"/voice?agent=hermes&token={_TEST_WS_TOKEN}") as ws:
             ws.receive_text()  # idle
             ws.send_text("LISTEN")
             ws.receive_text()  # listening
@@ -1636,11 +1661,11 @@ def test_ws_agent_query_param_absent_uses_default(monkeypatch):
     import voice_gateway.server as srv
 
     # We just verify the server connects and sends idle (doesn't crash with unknown agent).
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "hermes")
 
     with TestClient(app) as client:
-        with client.websocket_connect("/voice") as ws:
+        with client.websocket_connect(f"/voice?token={_TEST_WS_TOKEN}") as ws:
             first = ws.receive_text()
             assert json.loads(first) == {"state": "idle"}
 
@@ -1675,7 +1700,7 @@ async def _run_disconnect_test(exc_to_raise, monkeypatch, caplog):
     ws.client.__str__ = lambda s: "127.0.0.1:9999"
     params = {}
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": params.get(k, d)
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (params.get(k, d)))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_text = AsyncMock()
@@ -1690,7 +1715,7 @@ async def _run_disconnect_test(exc_to_raise, monkeypatch, caplog):
     )
 
     original_token = srv._VG_AUTH_TOKEN
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")  # disable auth
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     with caplog.at_level(logging.DEBUG, logger="voice_gateway.server"):
         # voice_endpoint is an ASGI WebSocket handler; call it directly.
@@ -1768,7 +1793,9 @@ async def test_ws_pipeline_error_logs_and_recovers_to_idle(monkeypatch, caplog):
     ws.client = MagicMock()
     ws.client.__str__ = lambda s: "127.0.0.1:8888"
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": "hermes" if k == "agent" else d
+    ws.query_params.get = lambda k, d="": (
+        _TEST_WS_TOKEN if k == "token" else ("hermes" if k == "agent" else d)
+    )
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_text = AsyncMock()
@@ -1792,7 +1819,7 @@ async def test_ws_pipeline_error_logs_and_recovers_to_idle(monkeypatch, caplog):
     def _failing_transcribe(raw):
         raise RuntimeError("synthetic STT failure for coverage")
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv._stt, "transcribe", _failing_transcribe)
 
     with caplog.at_level(logging.DEBUG, logger="voice_gateway.server"):
@@ -1861,7 +1888,7 @@ async def test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fai
     ws.client.__str__ = lambda s: "127.0.0.1:7777"
     ws.query_params = MagicMock()
     # ?agent is absent → default; we'll patch _DEFAULT_AGENT to "direct"
-    ws.query_params.get = lambda k, d="": d
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (d))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_bytes = AsyncMock()
@@ -1904,7 +1931,7 @@ async def test_ws_direct_agent_pipeline_error_pops_history_and_recovery_send_fai
 
     ws.receive = AsyncMock(side_effect=_receive_side_effect)
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "direct")
     # STT succeeds so a user message is appended to history before the LLM is called
     monkeypatch.setattr(srv._stt, "transcribe", lambda raw: "test utterance for history pop")
@@ -1953,7 +1980,7 @@ async def test_ws_dirty_close_before_initial_state_is_handled_cleanly(monkeypatc
     ws.client = MagicMock()
     ws.client.__str__ = lambda s: "10.0.0.1:55432"
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": d
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (d))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_bytes = AsyncMock()
@@ -1962,7 +1989,7 @@ async def test_ws_dirty_close_before_initial_state_is_handled_cleanly(monkeypatc
     # Before the fix, this exception escapes the function unhandled.
     ws.send_text = AsyncMock(side_effect=WebSocketDisconnect(code=1006))
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     with caplog.at_level(logging.DEBUG, logger="voice_gateway.server"):
         # Must not raise — pre-loop dirty-close must be caught by the existing
@@ -2090,7 +2117,7 @@ async def test_ws_tts_pipeline_sends_all_sentences(monkeypatch):
         lambda b: "First sentence here.  Second sentence here.  Third sentence here.",
     )
     monkeypatch.setattr(tts_mod, "synthesize", lambda t: sentence_pcm.get(t, b"\xff\x00" * 4))
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     async def _mock_agent(transcript, agent):
         yield "First sentence here.  Second sentence here.  Third sentence here."
@@ -2101,7 +2128,7 @@ async def test_ws_tts_pipeline_sends_all_sentences(monkeypatch):
     text_received: list[str] = []
 
     with TestClient(app) as client:
-        with client.websocket_connect("/voice?agent=hermes") as ws:
+        with client.websocket_connect(f"/voice?agent=hermes&token={_TEST_WS_TOKEN}") as ws:
             ws.receive_text()  # idle
             ws.send_text("LISTEN")
             ws.receive_text()  # listening
@@ -2159,13 +2186,13 @@ async def test_listen_without_end_times_out(monkeypatch):
 
     # Empty transcript → server goes THINKING → IDLE without needing TTS mock.
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "")
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     ws = MagicMock()
     ws.client = MagicMock()
     ws.client.__str__ = lambda s: "10.0.0.1:9999"
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": d
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (d))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_text = AsyncMock()
@@ -2218,7 +2245,7 @@ async def test_pcm_buffer_bounded(monkeypatch):
 
     cap = 200  # tiny cap so the test is fast; 200 bytes ≪ 1000 bytes streamed
     monkeypatch.setattr(srv, "_PCM_MAX_BYTES", cap)
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     received_bytes: list[int] = []
 
@@ -2235,7 +2262,7 @@ async def test_pcm_buffer_bounded(monkeypatch):
     ws.client = MagicMock()
     ws.client.__str__ = lambda s: "10.0.0.1:9998"
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": d
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (d))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_text = AsyncMock()
@@ -2289,7 +2316,7 @@ def _mock_ws(receive_frames):
     ws.client = MagicMock()
     ws.client.__str__ = lambda s: "10.0.0.1:9997"
     ws.query_params = MagicMock()
-    ws.query_params.get = lambda k, d="": d
+    ws.query_params.get = lambda k, d="": (_TEST_WS_TOKEN if k == "token" else (d))
     ws.accept = AsyncMock()
     ws.close = AsyncMock()
     ws.send_text = AsyncMock()
@@ -2338,7 +2365,7 @@ async def test_ws_stop_during_speaking_aborts_tts(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "hermes")
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "tell me a story")
 
@@ -2413,7 +2440,7 @@ async def test_ws_stale_stop_when_idle_is_ignored(monkeypatch):
 
     import voice_gateway.server as srv
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     ws = _mock_ws(
         [
@@ -2440,7 +2467,7 @@ async def test_ws_device_log_during_speaking_still_recorded(monkeypatch, caplog)
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "hello")
 
     async def _mock_agent(transcript, agent):
@@ -2481,7 +2508,7 @@ async def test_ws_hung_tts_synthesis_still_returns_idle(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "hermes")
     monkeypatch.setattr(srv, "_TTS_SENTENCE_TIMEOUT_S", 0.05)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "hello")
@@ -2555,7 +2582,7 @@ async def test_ws_volume_command_intercepted(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Set volume to 80%.")
 
     async def _agent_must_not_be_called(transcript, agent):
@@ -2608,7 +2635,7 @@ async def test_ws_volume_command_with_chained_question(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "hermes")
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Set volume 80. What time is it?")
 
@@ -2715,7 +2742,7 @@ async def test_ws_volume_query_intercepted_returns_tracked_level(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_last_set_volume", 80)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "What's the volume?")
 
@@ -2767,7 +2794,7 @@ async def test_ws_volume_query_unknown_state_intercepted(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_last_set_volume", None)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "what is the volume")
 
@@ -2810,7 +2837,7 @@ async def test_ws_set_then_query_reports_the_set_level(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_last_set_volume", None)
 
     async def _agent_must_not_be_called(transcript, agent):
@@ -2927,7 +2954,7 @@ async def test_ws_use_model_command_intercepted(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Use Claude.")
 
     async def _llm_must_not_be_called(history):
@@ -2985,7 +3012,7 @@ async def test_ws_use_local_command_confirms_with_model_name(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_agent_override", "hermes")
     monkeypatch.setattr(srv, "_model_override", "gpt-4o-mini")
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "use qwen")
@@ -3040,7 +3067,7 @@ async def test_ws_use_local_command_reflects_live_voice_model(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_VOICE_MODEL", "gemma-4-12B-it-4bit")
     monkeypatch.setattr(srv, "_agent_override", "hermes")
     monkeypatch.setattr(srv, "_model_override", "gpt-4o-mini")
@@ -3101,7 +3128,7 @@ async def test_ws_use_model_command_with_chained_question(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Use Claude. What's on my calendar?")
 
     llm_calls: list = []
@@ -3159,7 +3186,7 @@ async def test_ws_tell_agent_command_intercepted(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Tell Hermes.")
 
     async def _agent_must_not_be_called(transcript, agent):
@@ -3208,7 +3235,7 @@ async def test_ws_tell_agent_command_with_chained_instruction(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "Tell Hermes to check my email.")
 
     agent_calls: list = []
@@ -3269,7 +3296,7 @@ async def test_switch_overrides_persist_across_reconnect(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "direct")
 
     async def _agent_must_not_be_called(transcript, agent):
@@ -3349,7 +3376,7 @@ async def test_listen_offset_resumes_partial_upload(monkeypatch):
     import voice_gateway.server as srv
     import voice_gateway.stt as stt_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
 
     received: list = []
 
@@ -3401,7 +3428,7 @@ async def test_bare_listen_starts_fresh(monkeypatch):
     import voice_gateway.server as srv
     import voice_gateway.stt as stt_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     received: list = []
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: received.append(b) or "")
 
@@ -3431,7 +3458,7 @@ async def test_listen_offset_with_stale_cache_degrades_to_fresh(monkeypatch):
     import voice_gateway.server as srv
     import voice_gateway.stt as stt_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     received: list = []
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: received.append(b) or "")
 
@@ -3461,7 +3488,7 @@ async def test_tts_resume_after_mid_stream_disconnect(monkeypatch):
     import voice_gateway.stt as stt_mod
     import voice_gateway.tts as tts_mod
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     monkeypatch.setattr(srv, "_DEFAULT_AGENT", "hermes")
     monkeypatch.setattr(stt_mod, "transcribe", lambda b: "hello")
 
@@ -3513,7 +3540,7 @@ async def test_tts_resume_stale_cache_ignored(monkeypatch):
 
     import voice_gateway.server as srv
 
-    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
+    monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", _TEST_WS_TOKEN)
     srv._reply_resume = {
         "pcm": bytearray(b"\x01\x00" * 100),
         "sent": 0,
@@ -3669,14 +3696,13 @@ def test_firmware_bin_404_when_absent(tmp_path, monkeypatch):
     assert resp.status_code == 404, f"Expected 404 when no firmware present, got {resp.status_code}"
 
 
-def test_firmware_bin_ungated_when_allowlist_empty(tmp_path, monkeypatch):
-    """Empty allowlist = OTA un-gated: any non-empty token is accepted (200)."""
-    client, fake_bin = _fw_client(tmp_path, monkeypatch, tokens=())
+def test_firmware_bin_denied_when_allowlist_empty(tmp_path, monkeypatch):
+    """SCRUM-881: an empty allowlist denies every pull (403), never un-gates OTA."""
+    client, _fake_bin = _fw_client(tmp_path, monkeypatch, tokens=())
     resp = client.get("/firmware/bin?token=anything")
     assert (
-        resp.status_code == 200
-    ), f"empty allowlist should accept any token, got {resp.status_code}"
-    assert resp.content == fake_bin.read_bytes()
+        resp.status_code == 403
+    ), f"empty allowlist must refuse every token, got {resp.status_code}"
     # Still 401 on a truly missing token.
     assert client.get("/firmware/bin").status_code == 401
 
@@ -3698,7 +3724,7 @@ def test_load_ota_tokens_sources(tmp_path, monkeypatch):
     monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "ws-fallback")
     assert srv._load_ota_tokens() == {"ws-fallback"}
 
-    # Nothing configured at all → empty allowlist (un-gated).
+    # Nothing configured at all → empty allowlist (denies every pull, SCRUM-881).
     monkeypatch.setattr(srv, "_VG_AUTH_TOKEN", "")
     assert srv._load_ota_tokens() == set()
 

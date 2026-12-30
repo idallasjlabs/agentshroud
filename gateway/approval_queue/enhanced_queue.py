@@ -359,7 +359,9 @@ class EnhancedApprovalQueue:
         request_id: str,
         approved: bool,
         reason: str = "",
-        decided_by: str = "admin",
+        # SCRUM-869 (SEC-006): callers pass the authenticated principal; the
+        # default no longer claims "admin" for a decision nobody attributed.
+        decided_by: str = "unattributed",
         mfa_code: Optional[str] = None,
     ) -> ApprovalQueueItem:
         """Process an approval decision.

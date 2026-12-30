@@ -334,10 +334,16 @@ def _is_fresh(report_dir: Path, prefix: str = "", max_age_hours: int = 24) -> bo
 
 
 def _app_state_has(attr_name: str) -> bool:
-    """Return True if app_state has a non-None attribute with the given name."""
-    try:
-        from ..ingest_api.state import app_state
+    """Return True if app_state has a non-None attribute with the given name.
 
+    A module listed in NOT_WIRED_MODULES never counts: it is constructed but
+    never called, so it earns no maturity score (SCRUM-876).
+    """
+    try:
+        from ..ingest_api.state import NOT_WIRED_MODULES, app_state
+
+        if attr_name in NOT_WIRED_MODULES:
+            return False
         return getattr(app_state, attr_name, None) is not None
     except Exception:
         return False
@@ -1126,7 +1132,9 @@ def _score_secrets_management() -> int:
     """Score domain 8: Secrets Management (0-5).
 
     2=Docker secrets + key_vault baseline, 3=runtime secrets mounted (Defined),
-    4=key_rotation module present (Measured), 5=encrypted_store initialized (Optimizing).
+    4=non-empty key rotation evidence written by a real rotation (Measured; a
+    module file on disk is not evidence, SCRUM-876), 5=encrypted_store wired
+    (Optimizing).
     """
     score = 2
     # Runtime secrets mounted at /run/secrets
@@ -1137,12 +1145,13 @@ def _score_secrets_management() -> int:
                 score += 1
         except Exception:
             pass
-    # key_rotation module present
-    key_rotation_paths = [
-        Path("/app/gateway/security/key_rotation.py"),
-        Path("gateway/security/key_rotation.py"),
+    # Real rotation evidence (the same logs Domain 15 reads), not a file on disk.
+    rotation_paths = [
+        Path("/app/data/key_rotation.log"),
+        Path("/tmp/agentshroud-data/key_rotation.log"),
+        Path("/var/log/security/key_rotation.log"),
     ]
-    if any(p.exists() for p in key_rotation_paths):
+    if any(p.exists() and p.stat().st_size > 0 for p in rotation_paths):
         score += 1
     # encrypted_store initialized in app_state
     if _app_state_has("encrypted_store"):
