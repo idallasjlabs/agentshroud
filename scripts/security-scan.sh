@@ -70,9 +70,13 @@ SCAN_FAILURES=0
 
 info "=== Trivy CVE Scan ==="
 
+# A scan that did not happen is a failure, never a pass (CLAUDE.md 0.0;
+# SCRUM-880): trivy missing, trivy erroring, or a report that is unreadable or
+# not about the scanned image each count as a scan failure.
 if ! command -v trivy &>/dev/null; then
-    warn "trivy not found — skipping CVE scan"
-    warn "Install: nix profile install nixpkgs#trivy"
+    error "trivy not found — CVE scan cannot run, counting as a scan failure"
+    error "Install: nix profile install nixpkgs#trivy"
+    SCAN_FAILURES=$((SCAN_FAILURES + 1))
 else
     for image in "${GATEWAY_IMAGE}" "${BOT_IMAGE}"; do
         safe_name="${image//[:\/]/-}"
@@ -87,31 +91,45 @@ else
             --timeout 600s \
             --db-repository ghcr.io/aquasecurity/trivy-db \
             --output "${report}" \
-            "${image}" 2>/dev/null || true
+            "${image}" 2>"${report}.err" || trivy_rc=$?
 
-        if [[ -f "${report}" ]]; then
-            critical_count=$(python3 -c "
+        if [[ "${trivy_rc:-0}" -ne 0 ]] || [[ ! -s "${report}" ]]; then
+            error "Trivy did not scan ${image} (exit ${trivy_rc:-0}): $(tail -1 "${report}.err" 2>/dev/null)"
+            SCAN_FAILURES=$((SCAN_FAILURES + 1))
+            unset trivy_rc
+            continue
+        fi
+        unset trivy_rc
+
+        # Prints the CRITICAL count, or exits 3 when the report is unreadable or
+        # names another image (a report that proves nothing is not a clean scan).
+        if ! critical_count=$(python3 - "${report}" "${image}" <<'PY'
 import json, sys
 try:
-    data = json.load(open('${report}'))
-    total = sum(
-        1 for r in data.get('Results', [])
-        for v in r.get('Vulnerabilities', [])
-        if v.get('Severity') == 'CRITICAL'
-    )
-    print(total)
-except Exception as e:
-    print(0)
-" 2>/dev/null || echo "0")
+    data = json.load(open(sys.argv[1]))
+except Exception:
+    sys.exit(3)
+if not isinstance(data, dict) or data.get("ArtifactName") != sys.argv[2]:
+    sys.exit(3)
+print(sum(
+    1 for r in data.get("Results") or []
+    for v in r.get("Vulnerabilities") or []
+    if v.get("Severity") == "CRITICAL"
+))
+PY
+        ); then
+            error "Trivy report for ${image} is unreadable or not about that image: ${report}"
+            SCAN_FAILURES=$((SCAN_FAILURES + 1))
+            continue
+        fi
 
-            if [[ "${critical_count}" -gt 0 ]]; then
-                error "Trivy: ${critical_count} CRITICAL CVE(s) in ${image}"
-                if [[ "${FAIL_ON_CRITICAL}" == "1" ]]; then
-                    SCAN_FAILURES=$((SCAN_FAILURES + 1))
-                fi
-            else
-                success "Trivy: no CRITICAL CVEs in ${image}"
+        if [[ "${critical_count}" -gt 0 ]]; then
+            error "Trivy: ${critical_count} CRITICAL CVE(s) in ${image}"
+            if [[ "${FAIL_ON_CRITICAL}" == "1" ]]; then
+                SCAN_FAILURES=$((SCAN_FAILURES + 1))
             fi
+        else
+            success "Trivy: no CRITICAL CVEs in ${image}"
         fi
     done
 fi
@@ -276,16 +294,20 @@ else
         --quiet \
         gateway/ 2>/dev/null || semgrep_rc=$?
 
-    if [[ -f "${semgrep_report}" ]]; then
-        finding_count=$(python3 -c "
+    # No report, or one that is not semgrep JSON, means SAST did not run.
+    if ! finding_count=$(python3 - "${semgrep_report}" <<'PY'
 import json, sys
 try:
-    data = json.load(open('${semgrep_report}'))
-    print(len(data.get('results', [])))
+    data = json.load(open(sys.argv[1]))
+    results = data["results"]
 except Exception:
-    print(0)
-" 2>/dev/null || echo "0")
-
+    sys.exit(3)
+print(len(results))
+PY
+    ); then
+        error "Semgrep left no readable report (exit ${semgrep_rc:-0}) — counting as a scan failure"
+        SCAN_FAILURES=$((SCAN_FAILURES + 1))
+    else
         if [[ "${finding_count}" -gt 0 ]]; then
             warn "Semgrep: ${finding_count} finding(s) — review ${semgrep_report}"
         else
