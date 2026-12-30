@@ -1340,7 +1340,15 @@ _llm_init_graphify_post_merge_block() {
 # git pull and merges fire neither graphify hook: refresh the graph here (AST only,
 # no model calls, runs in the background). Added by llm-init (LLMS-63, LLMS-64).
 _gfy="$(command -v graphify 2>/dev/null || echo "$HOME/.local/bin/graphify")"
-if [ -f graphify-out/graph.json ] && [ -x "$_gfy" ]; then
+# LLMS-86: a tracked graph on the default branch can never be committed (commits
+# to it are blocked), so a rebuild there only leaves the checkout dirty: skip it,
+# writing nothing. Default branch: origin/HEAD, else main or master.
+_gfyskip=; _gfybr="$(git branch --show-current 2>/dev/null)"
+_gfydef="$(git symbolic-ref --quiet --short refs/remotes/origin/HEAD 2>/dev/null)"; _gfydef="${_gfydef#origin/}"
+if [ -n "$_gfybr" ] && git ls-files --error-unmatch graphify-out/graph.json >/dev/null 2>&1; then
+    if [ "$_gfybr" = "$_gfydef" ] || { [ -z "$_gfydef" ] && { [ "$_gfybr" = main ] || [ "$_gfybr" = master ]; }; }; then _gfyskip=1; fi
+fi
+if [ -z "$_gfyskip" ] && [ -f graphify-out/graph.json ] && [ -x "$_gfy" ]; then
     _gfylog=graphify-out/llm-init-post-merge.log
     if [ -f "$_gfylog" ] && [ "$(wc -c < "$_gfylog")" -gt 262144 ]; then mv -f "$_gfylog" "$_gfylog.1"; fi
     ( { printf '%s %s post-merge %s\n' "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$PWD" "$(git rev-parse --short HEAD 2>/dev/null)"
@@ -1361,13 +1369,14 @@ _llm_init_graphify_post_merge() {
     _dir="$(_llm_init_git_hooks_dir)" || return 1
     _hook="$_dir/post-merge"
     if grep -q 'llm-init-graphify-post-merge-start' "$_hook" 2>/dev/null; then
-        if grep -q 'llm-init-post-merge.log' "$_hook" && ! grep -q 'wc -c < "$_gfylog" 2>/dev/null' "$_hook"; then
+        if grep -q 'LLMS-86' "$_hook"; then
             echo "   ✅ post-merge hook refreshes the graph after git pull"
             return 0
         fi
-        # LLMS-63 block without the per-repo log: replace it in place (LLMS-64).
+        # An older block (LLMS-63 without the per-repo log, or LLMS-64 without the
+        # default-branch check): replace it in place.
         if $_dry; then
-            echo "   ℹ️  [dry-run] Would upgrade the graphify post-merge block in $_hook (per-repo log)"
+            echo "   ℹ️  [dry-run] Would upgrade the graphify post-merge block in $_hook"
             return 0
         fi
         local _tmp
@@ -1375,7 +1384,7 @@ _llm_init_graphify_post_merge() {
         awk '/llm-init-graphify-post-merge-start/{skip=1} !skip{print} /llm-init-graphify-post-merge-end/{skip=0}' "$_hook" > "$_tmp"
         _llm_init_graphify_post_merge_block >> "$_tmp"
         cat "$_tmp" > "$_hook"; rm -f "$_tmp"
-        echo "   ✅ post-merge hook upgraded: per-repo log graphify-out/llm-init-post-merge.log"
+        echo "   ✅ post-merge hook upgraded: per-repo log; no rebuild of a tracked graph on the default branch (LLMS-86)"
         return 0
     fi
     if $_dry; then
@@ -3758,6 +3767,9 @@ _llm_init_shell_bootstrap() {
     echo ""
     echo "⌨️  Vim mode defaults"
     _llm_init_vim_setup false claude agy
+    echo ""
+    echo "📊 Status line"
+    _llm_init_statusline_setup false "$(cd "$_src_dir/../.." 2>/dev/null && pwd)" claude agy grok
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -3964,6 +3976,170 @@ _llm_init_vim_defaults() {
         rm -f "$_tmp"
         echo "   ⚠️  $_label: could not update $_sf"
     fi
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_statusline_setup <dry_run> <llm_settings_root> <tool>...   (claude, agy, grok)
+#
+# One status line for every CLI that runs a status-line command (LLMS-85). Runs on
+# every deploy (claude always; agy and grok when selected) and from
+# --shell-bootstrap. Touches only $HOME, never the repo, writes no secrets:
+#   claude → ~/.claude/statusline.sh;  statusLine {type:command} in ~/.claude/settings.json
+#   agy    → ~/.gemini/antigravity-cli/statusline.sh;  statusLine {…, stack_with_default:true}
+#            and usageIndicators ["context","quota","reset"] in its settings.json
+#   grok   → ~/.grok/statusline.sh;  [ui.status_line] type="command" in ~/.grok/config.toml
+#            (Grok reads a command status line only from the user's own config)
+# The script (.llm_settings/statusline/statusline.sh) carries a marker line. A script
+# without it is the person's own: the first time it is kept as <file>.pre-llm-init and
+# replaced; once that backup exists, a markerless script is left alone. A setting is
+# added only when absent; a statusLine that already runs another command is kept.
+# Codex (MCP provider only), Gemini CLI, Pi, Oh My Pi (built-in footers), Copilot and
+# Crush have no status-line command, so they get nothing.
+# Idempotent; dry-run writes nothing. Failures warn and never abort the deploy.
+#   LLM_INIT_NO_STATUSLINE=1   skip all of it   (also: llm-init --no-statusline)
+# Rollback: delete the statusLine key / [ui.status_line] section and the script;
+# restore <file>.pre-llm-init if present.
+# ─────────────────────────────────────────────────────────────────────────────
+_LLM_INIT_STATUSLINE_MARKER="# llm-init statusline (LLMS-85)"
+
+_llm_init_statusline_setup() {
+    local _dry="${1:-false}" _root="${2:-}"; shift 2 || true
+    if [ "${LLM_INIT_NO_STATUSLINE:-}" = "1" ]; then
+        echo "   ⏭️  Status line: skipped (LLM_INIT_NO_STATUSLINE=1)"
+        return 0
+    fi
+    local _src="$_root/.llm_settings/statusline/statusline.sh"
+    [ -f "$_src" ] || _src="$_root/statusline/statusline.sh"
+    if [ ! -f "$_src" ]; then
+        echo "   ⚠️  Status line: script not found under $_root — skipped"
+        return 0
+    fi
+    local _t
+    for _t in "$@"; do
+        case "$_t" in
+            claude)
+                _llm_init_statusline_script "$_dry" "$_src" "$HOME/.claude/statusline.sh" "Claude Code" \
+                    && _llm_init_statusline_json "$_dry" "$HOME/.claude/settings.json" "Claude Code" \
+                        '{"type":"command","command":"~/.claude/statusline.sh"}' '{}' ;;
+            agy)
+                _llm_init_statusline_script "$_dry" "$_src" "$HOME/.gemini/antigravity-cli/statusline.sh" "agy" \
+                    && _llm_init_statusline_json "$_dry" "$HOME/.gemini/antigravity-cli/settings.json" "agy" \
+                        '{"type":"command","command":"~/.gemini/antigravity-cli/statusline.sh","stack_with_default":true}' \
+                        '{"usageIndicators":["context","quota","reset"]}' ;;
+            grok)
+                _llm_init_statusline_script "$_dry" "$_src" "$HOME/.grok/statusline.sh" "Grok" \
+                    && _llm_init_statusline_toml "$_dry" "$HOME/.grok/config.toml" ;;
+        esac
+    done
+}
+
+# _llm_init_statusline_script <dry_run> <src> <dest> <label> — rc 0 when <dest> is
+# llm-init's script after the call (or would be, in a dry run); rc 1 when kept as the
+# person's own.
+_llm_init_statusline_script() {
+    local _dry="$1" _src="$2" _dst="$3" _label="$4"
+    if [ -f "$_dst" ] && cmp -s "$_src" "$_dst"; then
+        echo "   ✅ $_label: status line script up to date ($_dst)"
+        return 0
+    fi
+    if [ -f "$_dst" ] && ! grep -qF "$_LLM_INIT_STATUSLINE_MARKER" "$_dst" 2>/dev/null; then
+        if [ -e "$_dst.pre-llm-init" ]; then
+            echo "   ℹ️  $_label: $_dst is your own script (backup $_dst.pre-llm-init exists) — left as is"
+            return 1
+        fi
+        if [ "$_dry" = true ]; then
+            echo "   [dry-run] $_label: would keep your $_dst as $_dst.pre-llm-init and install the llm-init status line"
+            return 0
+        fi
+        \cp -p "$_dst" "$_dst.pre-llm-init" || { echo "   ⚠️  $_label: could not back up $_dst — left as is"; return 1; }
+        echo "   📦 $_label: kept your previous script as $_dst.pre-llm-init"
+    fi
+    if [ "$_dry" = true ]; then
+        echo "   [dry-run] $_label: would install $_dst"
+        return 0
+    fi
+    mkdir -p "${_dst%/*}" && \cp -f "$_src" "$_dst" && chmod 755 "$_dst" \
+        && { echo "   ✅ $_label: status line script installed → $_dst"; return 0; }
+    echo "   ⚠️  $_label: could not write $_dst"
+    return 1
+}
+
+# _llm_init_statusline_json <dry_run> <settings> <label> <statusLine_json> <extra_defaults_json>
+# Sets statusLine when absent (kept when it already runs any command) and adds each
+# key of <extra_defaults_json> the file lacks. Every other key is kept.
+_llm_init_statusline_json() {
+    local _dry="$1" _sf="$2" _label="$3" _sl="$4" _extra="$5"
+    if ! command -v jq >/dev/null 2>&1; then
+        echo "   ⚠️  $_label: jq not found — add statusLine to $_sf yourself"
+        return 0
+    fi
+    local _cur='{}'
+    if [ -s "$_sf" ]; then
+        if ! jq -e 'type == "object"' "$_sf" >/dev/null 2>&1; then
+            echo "   ⚠️  $_label: $_sf is not valid JSON (or not an object) — left unchanged"
+            return 0
+        fi
+        _cur="$(cat "$_sf")"
+    fi
+    local _want _have
+    _want="$(jq -r '.command' <<<"$_sl")"
+    _have="$(jq -r '.statusLine.command // empty' <<<"$_cur" 2>/dev/null)"
+    local _filter='. as $o
+        | (if ($o | has("statusLine")) then . else . + {statusLine: $sl} end)
+        | . + ($x | with_entries(select(.key as $k | ($o | has($k)) | not)))'
+    local _new
+    _new="$(jq --argjson sl "$_sl" --argjson x "$_extra" "$_filter" <<<"$_cur" 2>/dev/null)" || _new=""
+    if [ -z "$_new" ]; then
+        echo "   ⚠️  $_label: could not update $_sf"
+        return 0
+    fi
+    if [ -n "$_have" ] && [ "$_have" != "$_want" ]; then
+        echo "   ℹ️  $_label: statusLine already runs '$_have' — left as is (llm-init's script: $_want)"
+    fi
+    if [ "$(jq -S . <<<"$_new")" = "$(jq -S . <<<"$_cur")" ]; then
+        [ "$_have" = "$_want" ] && echo "   ✅ $_label: statusLine already set in $_sf"
+        return 0
+    fi
+    if [ "$_dry" = true ]; then
+        echo "   [dry-run] $_label: would set the status line in $_sf"
+        return 0
+    fi
+    local _tmp="$_sf.llm-init.$$"
+    mkdir -p "${_sf%/*}"
+    if printf '%s\n' "$_new" > "$_tmp" && jq empty "$_tmp" >/dev/null 2>&1; then
+        \mv -f "$_tmp" "$_sf"
+        echo "   ✅ $_label: status line set → $_sf"
+    else
+        rm -f "$_tmp"
+        echo "   ⚠️  $_label: could not update $_sf"
+    fi
+}
+
+# _llm_init_statusline_toml <dry_run> <config.toml> — appends [ui.status_line] when the
+# file has no such section; an existing section (any type) is the person's choice.
+_llm_init_statusline_toml() {
+    local _dry="$1" _cf="$2"
+    if [ -f "$_cf" ] && grep -qE '^[[:space:]]*\[ui\.status_line\][[:space:]]*(#.*)?$' "$_cf"; then
+        if grep -qF '~/.grok/statusline.sh' "$_cf"; then
+            echo "   ✅ Grok: [ui.status_line] already set in $_cf"
+        else
+            echo "   ℹ️  Grok: $_cf already has its own [ui.status_line] — left as is"
+        fi
+        return 0
+    fi
+    if [ "$_dry" = true ]; then
+        echo "   [dry-run] Grok: would add [ui.status_line] to $_cf"
+        return 0
+    fi
+    mkdir -p "${_cf%/*}"
+    {
+        [ -s "$_cf" ] && [ -n "$(tail -c 1 "$_cf")" ] && echo
+        [ -s "$_cf" ] && echo
+        echo "# Added by llm-init (LLMS-85): shared status line script."
+        echo "[ui.status_line]"
+        echo 'type = "command"'
+        echo 'command = "~/.grok/statusline.sh"'
+    } >> "$_cf" && echo "   ✅ Grok: status line set → $_cf (restart grok to pick it up)"
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -4515,6 +4691,7 @@ llm-init() {
     local no_agy_setup=false
     local no_gemini_setup=false
     local no_vim=false
+    local no_statusline=false
     local want_ci=false   # --ci: deploy templates/ci.yml when the repo has no .github/workflows/ci.yml
     local _mcp_new=""
     # ── Subcommand dispatch (must precede flag parsing — the catch-all
@@ -4591,6 +4768,7 @@ llm-init() {
             --no-agy-setup) no_agy_setup=true; shift ;;
             --no-gemini-setup) no_gemini_setup=true; shift ;;
             --no-vim) no_vim=true; shift ;;
+            --no-statusline) no_statusline=true; shift ;;
             --ci) want_ci=true; shift ;;
             --mcp)
                 shift
@@ -4828,6 +5006,12 @@ llm-init() {
                 echo "                         (Jira-key check, code-review-evidence check, gitleaks) when"
                 echo "                         the repo has none. An existing ci.yml is never changed."
                 echo ""
+                echo "  --no-statusline        Don't install the shared status line (LLMS-85). Every deploy puts"
+                echo "                         .llm_settings/statusline/statusline.sh in ~/.claude, and in"
+                echo "                         ~/.gemini/antigravity-cli and ~/.grok when agy or grok is selected,"
+                echo "                         and points each CLI's status-line setting at it when unset"
+                echo "                         (same as LLM_INIT_NO_STATUSLINE=1). Other CLIs have no"
+                echo "                         status-line command."
                 echo "  --no-vim               Don't set vim mode as the default prompt editor. Every deploy"
                 echo "                         adds editorMode=vim (+ jj → Esc) to ~/.claude/settings.json and,"
                 echo "                         with agy selected, editorMode=vim + vimInsertFirst to"
@@ -6427,6 +6611,18 @@ llm-init() {
     fi
     echo ""
 
+    # Status line: user-level ($HOME only); CLIs that run a status-line command (LLMS-85)
+    echo "📊 Status line"
+    if $no_statusline; then
+        echo "   ⏭️  Status line: skipped (--no-statusline)"
+    else
+        local _sl_tools=(claude)
+        _llm_init_tool_enabled agy && _sl_tools+=(agy)
+        _llm_init_tool_enabled grok && _sl_tools+=(grok)
+        _llm_init_statusline_setup "$dry_run" "$source_dir" "${_sl_tools[@]}"
+    fi
+    echo ""
+
     # Security status
     echo "🔒 Security features installed:"
     if command -v pre-commit &> /dev/null && [ -f ".pre-commit-config.yaml" ]; then
@@ -6530,6 +6726,7 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
     export -f _llm_init_shell_bootstrap
     export -f _llm_init_agy_user_setup
     export -f _llm_init_vim_setup
+    export -f _llm_init_statusline_setup _llm_init_statusline_script _llm_init_statusline_json _llm_init_statusline_toml
     export -f _llm_init_vim_defaults
     export -f _llm_init_gemini_user_setup
     export -f _llm_init_mcp_canon
