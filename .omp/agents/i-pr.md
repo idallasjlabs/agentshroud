@@ -33,6 +33,8 @@ every PR must clearly state what could go wrong and how to fix it.
   - [ ] IAM policies / roles
   - [ ] Tailscale / network
 
+- **Impact:** where `graphify-out/graph.json` exists, the output of `graphify affected "<thing>"` for each shared function, script, job or config changed (LLMS-61); otherwise say there is no graph.
+
 ### Safety
 - **Security Considerations:** impact on security posture.
 - **Testing Evidence:**

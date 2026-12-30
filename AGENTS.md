@@ -29,20 +29,9 @@ You (ChatGPT Codex CLI) are used for:
 ## 1) REPOSITORY OVERVIEW
 ──────────────────────────────────────────────────────────────────────────────
 
-This repository implements a **Data Lakehouse platform** for extracting,
-processing, validating, and serving operational data from distributed
-energy storage systems.
-
-### Primary Focus
-
-**Data Lakehouse Pipelines**
-- Extract data from multiple Central DAS (Data Acquisition System) instances
-- Normalize, validate, and partition data
-- Persist data in an S3-based lakehouse (Parquet + Athena)
-
-### Supporting Integrations
-**CTA API Integration** (when explicitly requested)
-- Interactive extraction from Fluence Central Terminal Application (CTA) REST APIs
+This file is the same in every repository that llm-init manages. What this
+repository is, its key files and its commands are in **`CLAUDE.md`** (its
+project section). Read that before testing or validating anything.
 
 ──────────────────────────────────────────────────────────────────────────────
 ## 2) WHAT YOU SHOULD DO (YOUR JOBS)
@@ -110,16 +99,9 @@ Preferred commands:
 ## 5) ENVIRONMENT SETUP
 ──────────────────────────────────────────────────────────────────────────────
 
-### Conda Environment
-```bash
-conda env create -f environment/environment.yml
-conda activate gsdl
-```
-
-Platform-specific alternatives:
-- `environment/macos/conda_environment_macos.yml`
-- `environment/linux/conda_environment_linux.yml`
-- `environment/windows/conda_environment_windows.yml`
+Use the environment setup this repository documents in its own `CLAUDE.md` and README
+(toolchain, package manager, environment files). Do not create an environment the
+repository does not define.
 
 ──────────────────────────────────────────────────────────────────────────────
 ## 6) SECURITY & SAFETY REQUIREMENTS
@@ -152,27 +134,6 @@ Always assume **production impact**.
 - Validates changes
 - Safe, local refactors only
 - Reports results
-
-### Network-looking failures on marvin are NOT DNS until proven (owner rule, 2026-10-24)
-
-Applies to every agent (Claude, Gemini, Codex), dev and prod. Owner: *"There is
-nothing wrong with DNS. There is something wrong with the containers. Seems we see
-this every other rebuild."* This misdiagnosis has cost hours repeatedly.
-
-When a build or container fails with `Could not resolve host`, `server misbehaving`,
-`i/o timeout`, `Hash Sum mismatch` or similar, do NOT blame host DNS, mDNSResponder or
-the network, and do NOT alert the owner or the other environment about DNS. Triage:
-
-1. **Retry once.** Debian CDN index refreshes and one-off fetch errors are transient.
-2. **Docker/Colima side:** `docker ps -a` (restarts/exits), VM uptime
-   (`colima ssh -- uptime -s`), dockerd CPU, docker.sock connection count and stale
-   lazydocker (`colima ssh -- ss -x | grep -c docker.sock`), daemon errors
-   (`colima ssh -- sudo journalctl -u docker --since -30min`).
-3. **Test from inside a container:** `docker run --rm <image> getent hosts github.com`.
-   The Colima VM has no `nslookup`; a test using it proves nothing.
-4. **Only then** consider DNS, and only if a fresh healthy container still cannot
-   resolve while the daemon is healthy. Call it "suspected" and ask the owner before
-   alerting anyone.
 
 ### When to Defer to Claude Code
 - Architectural questions

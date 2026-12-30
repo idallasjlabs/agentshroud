@@ -1,19 +1,11 @@
 # >>> llm-init mcp >>>
 # Generated from .mcp.json by llm-init (change with: llm-init --mcp ...). Do not edit inside this block.
-[mcp_servers.github-labs]
-command = ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh"
-args = []
-
 [mcp_servers.github-agentshroud]
 command = ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh"
 args = []
 
 [mcp_servers.atlassian-agentshroud]
 command = ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh"
-args = []
-
-[mcp_servers.atlassian-labs]
-command = ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh"
 args = []
 
 [mcp_servers.xmind]
@@ -26,11 +18,8 @@ outputPath = "${HOME}/Desktop"
 autoOpenFile = "true"
 
 [mcp_servers.safari]
-command = "/opt/homebrew/bin/npx"
-args = ["-y","safari-mcp@2.25.0"]
-
-[mcp_servers.safari.env]
-PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+command = ".llm_settings/mcp-servers/safari/mcp-safari.sh"
+args = ["safari-mcp@2.25.0"]
 
 [mcp_servers.home-assistant]
 command = ".llm_settings/mcp-servers/home-assistant/mcp-ha.sh"
@@ -39,4 +28,8 @@ args = []
 [mcp_servers.devonthink]
 command = ".llm_settings/mcp-servers/devonthink/mcp-devonthink.sh"
 args = []
+
+[mcp_servers.gmail-personal]
+command = ".llm_settings/mcp-servers/gmail/mcp-gmail.sh"
+args = ["personal"]
 # <<< llm-init mcp <<<

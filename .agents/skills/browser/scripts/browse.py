@@ -12,21 +12,59 @@ Security Features:
 - No credential extraction
 """
 
-import argparse
 import asyncio
-import hashlib
 import json
 import sys
-from dataclasses import dataclass
-from datetime import datetime
-from enum import Enum
-from pathlib import Path
-from typing import Any
-
+import argparse
 import yaml
+import hashlib
+from pathlib import Path
+from datetime import datetime
+from typing import Dict, List, Optional, Any
+from dataclasses import dataclass
+from enum import Enum
+import ipaddress
+import socket
+
+
+def address_is_public(addr: str) -> bool:
+    """True when addr is a global unicast address (LLMS-65, HK-004)."""
+    try:
+        ip = ipaddress.ip_address(addr.strip("[]"))
+    except ValueError:
+        return False
+    if isinstance(ip, ipaddress.IPv6Address) and ip.ipv4_mapped:
+        ip = ip.ipv4_mapped
+    return not (
+        ip.is_private
+        or ip.is_loopback
+        or ip.is_link_local
+        or ip.is_multicast
+        or ip.is_reserved
+        or ip.is_unspecified
+        or getattr(ip, "is_site_local", False)
+        or (ip.version == 4 and ip in ipaddress.ip_network("100.64.0.0/10"))
+    )
+
+
+def host_is_public(host: str, resolver=socket.getaddrinfo) -> bool:
+    """True when host is a public address, or every address it resolves to is."""
+    bare = host.strip("[]")
+    try:
+        ipaddress.ip_address(bare)
+        return address_is_public(bare)
+    except ValueError:
+        pass
+    try:
+        infos = resolver(bare, None)
+    except (socket.gaierror, UnicodeError, OSError):
+        return False
+    addrs = {info[4][0] for info in infos}
+    return bool(addrs) and all(address_is_public(a) for a in addrs)
+
 
 try:
-    from playwright.async_api import Browser, BrowserContext, Page, async_playwright
+    from playwright.async_api import async_playwright, Browser, BrowserContext, Page
 except ImportError:
     print(
         "ERROR: Playwright not installed. Run: playwright install chromium",
@@ -48,12 +86,12 @@ class RiskLevel(Enum):
 class SecurityConfig:
     """Security configuration for browser automation"""
 
-    url_allowlist: list[str]
-    url_blocklist: list[str]
-    approval_required: list[dict]
-    rate_limits: dict[str, int]
-    audit: dict[str, Any]
-    browser: dict[str, Any]
+    url_allowlist: List[str]
+    url_blocklist: List[str]
+    approval_required: List[Dict]
+    rate_limits: Dict[str, int]
+    audit: Dict[str, Any]
+    browser: Dict[str, Any]
 
 
 class SecureBrowser:
@@ -69,13 +107,11 @@ class SecureBrowser:
     """
 
     def __init__(self, config_path: str = None):
-        self.config_path = (
-            config_path or "/home/node/.openclaw/skills/securebrowser/config.yaml"
-        )
+        self.config_path = config_path or "/home/node/.openclaw/skills/securebrowser/config.yaml"
         self.config = self._load_config()
-        self.browser: Browser | None = None
-        self.context: BrowserContext | None = None
-        self.page: Page | None = None
+        self.browser: Optional[Browser] = None
+        self.context: Optional[BrowserContext] = None
+        self.page: Optional[Page] = None
         self.audit_log = []
 
     def _load_config(self) -> SecurityConfig:
@@ -118,15 +154,40 @@ class SecureBrowser:
             sec = data.get("security", {})
             return SecurityConfig(**sec)
 
-    def _validate_url(self, url: str) -> bool:
+    def _validate_url(self, url: str, require_allowlist: bool = True) -> bool:
         """
         Validate URL against allowlist/blocklist
 
-        Security: This is the primary URL access control
+        Security: This is the primary URL access control. Same rules as
+        browse.js (LLMS-65, HK-004): http and https only, no credentials in
+        the URL, allowlisted host, and every resolved address public.
         """
         from urllib.parse import urlparse
 
-        domain = urlparse(url).netloc.lower()
+        parsed = urlparse(url)
+        if parsed.scheme not in ("http", "https"):
+            self._log_security_event(
+                "URL_DENIED",
+                url,
+                f"Scheme {parsed.scheme or 'none'} (http and https only)",
+            )
+            return False
+        if parsed.username or parsed.password:
+            self._log_security_event("URL_DENIED", url, "Credentials in the URL")
+            return False
+        domain = (parsed.hostname or "").lower()
+        if not domain:
+            self._log_security_event("URL_DENIED", url, "No host")
+            return False
+        if not host_is_public(domain):
+            self._log_security_event("URL_BLOCKED", url, "Private, local or unresolvable address")
+            return False
+        if not require_allowlist:
+            for pattern in self.config.url_blocklist:
+                if self._domain_matches(domain, pattern):
+                    self._log_security_event("URL_BLOCKED", url, "Blocklisted domain")
+                    return False
+            return True
 
         # Check blocklist first
         for pattern in self.config.url_blocklist:
@@ -146,7 +207,7 @@ class SecureBrowser:
         """Check if domain matches pattern (supports wildcards)"""
         if pattern.startswith("*."):
             suffix = pattern[2:]
-            return domain.endswith(suffix) or domain == suffix
+            return domain.endswith("." + suffix) or domain == suffix
         return domain == pattern
 
     def _classify_risk(self, action: str, **kwargs) -> RiskLevel:
@@ -162,17 +223,13 @@ class SecureBrowser:
         # HIGH: Password/credential fields
         if action == "fill_form" or action == "fill_field":
             field_name = kwargs.get("field", "").lower()
-            if any(
-                word in field_name for word in ["password", "credit_card", "ssn", "cvv"]
-            ):
+            if any(word in field_name for word in ["password", "credit_card", "ssn", "cvv"]):
                 return RiskLevel.HIGH
 
         # HIGH: Destructive actions
         if action == "click":
             selector = kwargs.get("selector", "").lower()
-            if any(
-                word in selector for word in ["delete", "remove", "cancel", "destroy"]
-            ):
+            if any(word in selector for word in ["delete", "remove", "cancel", "destroy"]):
                 return RiskLevel.HIGH
 
         # MEDIUM: Form submissions, clicks
@@ -252,9 +309,23 @@ class SecureBrowser:
                     Object.defineProperty(navigator, 'cookieEnabled', {get: () => false});
                 """)
 
+            # Security (LLMS-65): every request and redirect is checked; file: and
+            # other schemes and private addresses are aborted, navigations must be
+            # allowlisted.
+            async def _guard(route):
+                req = route.request
+                target = req.url
+                if target.startswith(("data:", "blob:")):
+                    return await route.continue_()
+                if self._validate_url(target, require_allowlist=req.is_navigation_request()):
+                    return await route.continue_()
+                return await route.abort("blockedbyclient")
+
+            await self.context.route("**/*", _guard)
+
             self.page = await self.context.new_page()
 
-    async def navigate(self, url: str, screenshot: bool = False) -> dict:
+    async def navigate(self, url: str, screenshot: bool = False) -> Dict:
         """
         Navigate to URL
 
@@ -299,8 +370,8 @@ class SecureBrowser:
         return str(filepath)
 
     async def fill_field(
-        self, selector: str, value: str, risk_override: str | None = None
-    ) -> dict:
+        self, selector: str, value: str, risk_override: Optional[str] = None
+    ) -> Dict:
         """
         Fill a single form field
 
@@ -319,25 +390,19 @@ class SecureBrowser:
         # Check approval requirement
         if self._requires_approval("fill_field", risk, field=selector):
             # In production, this would integrate with approval queue
-            self._log_security_event(
-                "APPROVAL_REQUIRED", f"Field: {selector}, Risk: {risk.value}"
-            )
+            self._log_security_event("APPROVAL_REQUIRED", f"Field: {selector}, Risk: {risk.value}")
             raise SecurityError(f"Approval required for field: {selector}")
 
         # Log action (redact sensitive values)
-        log_value = (
-            "[REDACTED]" if risk in [RiskLevel.HIGH, RiskLevel.CRITICAL] else value[:20]
-        )
-        self._log_action(
-            "fill_field", self.page.url, risk, selector=selector, value=log_value
-        )
+        log_value = "[REDACTED]" if risk in [RiskLevel.HIGH, RiskLevel.CRITICAL] else value[:20]
+        self._log_action("fill_field", self.page.url, risk, selector=selector, value=log_value)
 
         # Fill field
         await self.page.fill(selector, value)
 
         return {"success": True, "selector": selector, "risk_level": risk.value}
 
-    async def click(self, selector: str, wait_for: str | None = None) -> dict:
+    async def click(self, selector: str, wait_for: Optional[str] = None) -> Dict:
         """
         Click an element
 
@@ -351,9 +416,7 @@ class SecureBrowser:
 
         # Check approval
         if self._requires_approval("click", risk, selector=selector):
-            self._log_security_event(
-                "APPROVAL_REQUIRED", f"Click: {selector}, Risk: {risk.value}"
-            )
+            self._log_security_event("APPROVAL_REQUIRED", f"Click: {selector}, Risk: {risk.value}")
             raise SecurityError(f"Approval required to click: {selector}")
 
         # Log action
@@ -368,7 +431,7 @@ class SecureBrowser:
 
         return {"success": True, "selector": selector, "risk_level": risk.value}
 
-    async def extract(self, selector: str, attribute: str = "textContent") -> dict:
+    async def extract(self, selector: str, attribute: str = "textContent") -> Dict:
         """
         Extract data from page
 
@@ -378,10 +441,7 @@ class SecureBrowser:
             raise RuntimeError("Browser not initialized. Call navigate() first.")
 
         # Security: Block credential extraction
-        if any(
-            word in selector.lower()
-            for word in ["password", "secret", "token", "api_key"]
-        ):
+        if any(word in selector.lower() for word in ["password", "secret", "token", "api_key"]):
             self._log_security_event(
                 "EXTRACTION_BLOCKED", f"Attempted credential extraction: {selector}"
             )
@@ -389,9 +449,7 @@ class SecureBrowser:
 
         # Classify risk
         risk = RiskLevel.LOW
-        self._log_action(
-            "extract", self.page.url, risk, selector=selector, attribute=attribute
-        )
+        self._log_action("extract", self.page.url, risk, selector=selector, attribute=attribute)
 
         # Extract data
         element = await self.page.query_selector(selector)
@@ -447,13 +505,15 @@ class SecureBrowser:
         for risk, count in sorted(risk_counts.items()):
             print(f"  {risk}: {count}", file=sys.stderr)
 
-    def get_audit_log(self) -> list[dict]:
+    def get_audit_log(self) -> List[Dict]:
         """Return complete audit log"""
         return self.audit_log
 
 
 class SecurityError(Exception):
     """Raised when security policy is violated"""
+
+    pass
 
 
 async def main():
@@ -488,16 +548,12 @@ async def main():
     # Extract command
     extract_parser = subparsers.add_parser("extract", help="Extract data from page")
     extract_parser.add_argument("--selector", required=True, help="CSS selector")
-    extract_parser.add_argument(
-        "--attribute", default="textContent", help="Attribute to extract"
-    )
+    extract_parser.add_argument("--attribute", default="textContent", help="Attribute to extract")
 
     # Screenshot command
     screenshot_parser = subparsers.add_parser("screenshot", help="Take screenshot")
     screenshot_parser.add_argument("--output", help="Output path")
-    screenshot_parser.add_argument(
-        "--full-page", action="store_true", help="Full page screenshot"
-    )
+    screenshot_parser.add_argument("--full-page", action="store_true", help="Full page screenshot")
 
     args = parser.parse_args()
 
@@ -514,9 +570,7 @@ async def main():
 
         elif args.command == "fill-field":
             # First navigate (URL should be set previously or passed)
-            result = await browser.fill_field(
-                args.selector, args.value, risk_override=args.risk
-            )
+            result = await browser.fill_field(args.selector, args.value, risk_override=args.risk)
             print(json.dumps(result, indent=2))
 
         elif args.command == "click":

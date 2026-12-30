@@ -13,4 +13,4 @@ Invoke with `/i-mcpm-doctor` in Claude Code, or `@mcpm-doctor` in Gemini/Codex C
 
 ## Related Skills
 
-See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

@@ -21,7 +21,7 @@ description: "Pre-release system testing: end-to-end, load, stress, soak, spike,
 
 **Outputs:** Per-type results against targets, resilience and DR evidence, accessibility findings, upgrade-path proof.
 
-**Tools allowed:** Read, Bash against staging only; /i-chaos-engineering and /i-sre for experiments and SLOs.
+**Tools allowed:** Read, Bash against staging only; /i-sre for SLOs and error budgets; fault-injection experiments are run here, not in a separate skill.
 
 **Hard rules:**
 - Load, stress and chaos tests run only in staging with a documented blast radius.

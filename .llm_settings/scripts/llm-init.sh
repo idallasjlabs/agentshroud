@@ -1093,8 +1093,591 @@ _llm_init_persona_forbidden_paths() {
     esac
 }
 
+# _llm_init_llms_exempt — true when this repo's origin owner is a work org
+# (FluenceEnergy, FITDevOps, aeses): those repos use their own Jira key, not LLMS
+# (LLMS-54, Isaiah 2026-12-28). Origin only, on purpose: deployment is unchanged.
+_llm_init_llms_exempt() {
+    local _url _p
+    _url="$(git config --get remote.origin.url 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+    [ -n "$_url" ] || return 1
+    _p="${_url%.git}"; _p="${_p%/}"; _p="${_p//://}"; _p="${_p%/*}"
+    case "${_p##*/}" in fluenceenergy|fitdevops|aeses) return 0 ;; esac
+    return 1
+}
+
+# _llm_init_fanout_stamp <llm_settings_src> — print the branch/commit/PR line for the
+# PR that carries this llm-init refresh: LLMS key of the deployed llm_settings commit
+# (or $LLM_INIT_TICKET). Work repos get a note instead. Prints only.
+_llm_init_fanout_stamp() {
+    local _src="${1:-}" _line _sha _subj _key
+    if _llm_init_llms_exempt; then
+        echo "🏷️  Work repo (FluenceEnergy/FITDevOps/aeses): no LLMS key; use this repo's own Jira key."
+        return 0
+    fi
+    _line="$(git -C "$_src/.." log -1 --format='%h%x09%s' 2>/dev/null || true)"
+    _sha="${_line%%$'\t'*}"; _subj="${_line#*$'\t'}"
+    _key="${LLM_INIT_TICKET:-}"
+    if [ -z "$_key" ]; then
+        _key="$(printf '%s' "$_subj" | grep -oE 'LLMS-[0-9]+' | head -1 || true)"
+    fi
+    if [ -z "$_key" ]; then
+        echo "🏷️  Fan-out PR: no LLMS key on llm_settings ${_sha:-HEAD}; set LLM_INIT_TICKET=LLMS-<n> and re-run for the PR line."
+        return 0
+    fi
+    echo "🏷️  Fan-out PR (LLMS-54 rule): branch chore/${_key}-llm-init-refresh"
+    echo "    title/commit: chore(${_key}): llm-init refresh to llm_settings ${_sha:-HEAD}"
+}
+
 # _llm_init_persona_detect — prints work|labs|agentshroud and the source, from
 # git in the current directory, or nothing.
+# LLMS-58: put the installed pre-commit hook behind the managed run log
+# (.llm_settings/git-hooks/hook-runlog.sh; one line per run in
+# ~/Library/Logs/llm-init-git-hooks.log, capped at 1 MiB plus one older copy).
+_llm_init_hook_runlog_wrap() {
+    if [ -f ".llm_settings/git-hooks/runlog-wrap.sh" ] && [ -f ".llm_settings/git-hooks/hook-runlog.sh" ]; then
+        if bash .llm_settings/git-hooks/runlog-wrap.sh wrap pre-commit; then
+            echo "   📒 Hook run log: ${LLM_HOOK_RUNLOG:-~/Library/Logs/llm-init-git-hooks.log}"
+        else
+            echo "   ⚠️  Could not turn on the hook run log (hooks still run)"
+        fi
+    fi
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
+# LLMS-61: graphify always on, fresh and noise-cut (Isaiah, 2026-12-29, decision 52)
+#
+# _llm_init_graphify_section <src_claude_md> <tgt_claude_md>
+#   Copy the "## graphify" section (written by `graphify claude install` in
+#   llm_settings' own CLAUDE.md) into the target: replace the target's section
+#   in place, or append it. Same section bounds as graphify's installer (the
+#   heading line up to the next "## " heading or EOF), so either tool can
+#   refresh it later. Never touches the llm-init block. rc 1 if the source has
+#   no section.
+_llm_init_graphify_section() {
+    local _src="$1" _tgt="$2" _sec _tmp
+    _sec="$(awk '/^## graphify[[:space:]]*$/ {on=1; print; next}
+                 on && /^## / {exit}
+                 on {print}' "$_src" 2>/dev/null)"
+    [ -n "$_sec" ] || return 1
+    _tmp="$(mktemp "${_tgt}.graphify.XXXXXX")" || return 1
+    if grep -q '^## graphify[[:space:]]*$' "$_tgt"; then
+        SEC="$_sec" awk '
+            /^## graphify[[:space:]]*$/ && !done { printf "%s\n", ENVIRON["SEC"]; skip=1; done=1; next }
+            skip && /^## / { skip=0; print ""; }
+            !skip { print }' "$_tgt" > "$_tmp"
+    else
+        { cat "$_tgt"; [ -n "$(tail -c1 "$_tgt")" ] && printf '\n'; printf '\n%s\n' "$_sec"; } > "$_tmp"
+    fi
+    # Normalise trailing blank lines so re-runs are byte-identical.
+    awk '{ lines[NR]=$0 } END { n=NR; while (n>0 && lines[n] ~ /^[[:space:]]*$/) n--; for (i=1;i<=n;i++) print lines[i] }' "$_tmp" > "${_tmp}.n" \
+        && \mv -f "${_tmp}.n" "$_tmp"
+    if cmp -s "$_tmp" "$_tgt"; then
+        rm -f "$_tmp"; return 0
+    fi
+    \mv -f "$_tmp" "$_tgt"
+}
+
+# LLMS-63: paths of llm-init's deployed copies that every other repo's graph must
+# leave out. The starter .graphifyignore carries them; doctor checks both the
+# ignore file and graph.json against this list (dirs end in /, files are root files).
+_LLM_INIT_GRAPHIFY_IGNORES=".agents/ .agent/ .llm_settings/ .claude/skills/ .claude/agents/ .claude/commands/ .claude/scripts/ .opencode/ .omp/ .gemini/ .cursor/ .codex/ .grok/ .pi/ .github/agents/ .github/prompts/ .github/agent-prompts/ .github/copilot-instructions.md .github/COPILOT_CLI_SETUP.md .github/mcp.json .mcp.json .crush.json opencode.json AGENTS.md GEMINI.md CLAUDE.md"
+
+# Changelog rule (PM decision 55): case-insensitive CHANGELOG*, CHANGES*, HISTORY* at any
+# depth. Doctor checks these three lines and zero changelog nodes, in every repo
+# including llm_settings itself.
+_LLM_INIT_GRAPHIFY_CHANGELOG_IGNORES='[Cc][Hh][Aa][Nn][Gg][Ee][Ll][Oo][Gg]* [Cc][Hh][Aa][Nn][Gg][Ee][Ss]* [Hh][Ii][Ss][Tt][Oo][Rr][Yy]*'
+
+# _llm_init_git_hooks_dir — the folder git runs hooks from: core.hooksPath when
+# set (a Husky "_" folder resolves to its parent, as graphify does), else .git/hooks.
+_llm_init_git_hooks_dir() {
+    local _h
+    _h="$(git config --get core.hooksPath 2>/dev/null || true)"
+    if [ -n "$_h" ]; then
+        case "$_h" in "~"/*) _h="$HOME/${_h#\~/}" ;; /*) ;; *) _h="$(git rev-parse --show-toplevel)/$_h" ;; esac
+        [ "$(basename "$_h")" = "_" ] && _h="$(dirname "$_h")"
+        printf '%s\n' "$_h"
+    else
+        git rev-parse --path-format=absolute --git-path hooks 2>/dev/null || git rev-parse --git-path hooks
+    fi
+}
+
+# _llm_init_graphify_evict_ignored [dry_run]
+#   graphify 0.8.40 never drops the nodes of a file that .graphifyignore now covers:
+#   a full rebuild keeps every old node it did not re-extract, and only a rebuild
+#   that lists the file as changed evicts it (the cause behind UBW-19 and the
+#   changelog nodes that came back in llm_settings, LLMS-63). This asks graphify's
+#   own matcher which graphed files are now ignored and runs graphify's own
+#   changed-file rebuild for them. Never edits graphify-out by hand. AST only.
+_llm_init_graphify_evict_ignored() {
+    local _dry="${1:-false}" _py
+    [ -f graphify-out/graph.json ] || return 0
+    _py="$(cat graphify-out/.graphify_python 2>/dev/null | tr -d '[:space:]')"
+    if { [ -z "$_py" ] || [ ! -x "$_py" ]; } && command -v graphify >/dev/null 2>&1; then
+        # CLI-only repos have no .graphify_python: use the launcher's interpreter.
+        _py="$(head -1 "$(command -v graphify)" | sed 's/^#![[:space:]]*//' | awk '{print $1}')"
+    fi
+    if [ -z "$_py" ] || [ ! -x "$_py" ] || ! "$_py" -c 'import graphify' >/dev/null 2>&1; then
+        echo "   ℹ️  graphify interpreter not found: ignored-file nodes not checked"
+        return 0
+    fi
+    LLM_INIT_DRY="$_dry" "$_py" - <<'PY' 2>&1 | sed 's/^/   /'
+import json, os, sys
+from pathlib import Path
+try:
+    from graphify.detect import _load_graphifyignore, _is_ignored
+    from graphify.watch import _rebuild_code
+except Exception as e:  # API moved in another graphify version
+    print(f"ℹ️  graphify API not available ({e.__class__.__name__}): ignored-file nodes not checked"); sys.exit(0)
+root = Path(".").resolve()
+pats = _load_graphifyignore(root)
+g = json.loads(Path("graphify-out/graph.json").read_text(encoding="utf-8"))
+files = set()
+for n in g.get("nodes", []):
+    s = n.get("source_file") or ""
+    if not s:
+        continue
+    p = Path(s) if os.path.isabs(s) else root / s
+    try:
+        if pats and _is_ignored(p, root, pats):
+            files.add(os.path.relpath(p, root))
+    except Exception:
+        pass
+if not files:
+    print("✅ graph holds no nodes from ignored files"); sys.exit(0)
+if os.environ.get("LLM_INIT_DRY") == "true":
+    print(f"ℹ️  [dry-run] Would evict nodes of {len(files)} ignored file(s)"); sys.exit(0)
+before = len(g.get("nodes", []))
+_rebuild_code(Path("."), changed_paths=[Path(f) for f in sorted(files)], force=True)
+after = len(json.loads(Path("graphify-out/graph.json").read_text(encoding="utf-8")).get("nodes", []))
+print(f"✅ evicted nodes of {len(files)} ignored file(s): {before} → {after} nodes")
+PY
+}
+
+# _llm_init_guard_git_hooks [dry_run]
+#   LLMS-65: the default-branch and push rules of the Claude hooks, enforced a second
+#   time by git itself, so a command that gets past Claude (or runs outside it) still
+#   meets them. Inserts a marked block right after the shebang of pre-commit,
+#   pre-merge-commit and pre-push (creating the hook if absent) that runs
+#   .claude/scripts/claude-hooks/git_guard.sh; a missing guard blocks. The block goes
+#   first because pre-commit's own hook ends in exec. Idempotent: an existing block
+#   is replaced in place. Skipped where .claude/ has no git_guard.sh.
+_llm_init_guard_git_hooks() {
+    local _dry="${1:-false}" _dir _h _f _tmp _changed=0
+    [ -f .claude/scripts/claude-hooks/git_guard.sh ] || return 0
+    _dir="$(_llm_init_git_hooks_dir)" || return 0
+    for _h in pre-commit pre-merge-commit pre-push; do
+        _f="$_dir/$_h"
+        if [ -f "$_f" ] && grep -q "llm-init-guard-version: ${_LLM_INIT_GUARD_BLOCK_VERSION}" "$_f"; then
+            continue
+        fi
+        _changed=$((_changed + 1))
+        $_dry && continue
+        mkdir -p "$_dir"
+        _tmp="$(mktemp "${TMPDIR:-/tmp}/llm-init-guard.XXXXXX")" || return 1
+        if [ -f "$_f" ]; then
+            awk '/# llm-init-guard-start/{skip=1} !skip{print} /# llm-init-guard-end/{skip=0}' "$_f" > "$_tmp.body"
+        else
+            printf '#!/bin/sh\n' > "$_tmp.body"
+        fi
+        if head -1 "$_tmp.body" | grep -q '^#!'; then
+            head -1 "$_tmp.body" > "$_tmp"
+            _llm_init_guard_git_block "$_h" >> "$_tmp"
+            tail -n +2 "$_tmp.body" >> "$_tmp"
+        else
+            printf '#!/bin/sh\n' > "$_tmp"
+            _llm_init_guard_git_block "$_h" >> "$_tmp"
+            cat "$_tmp.body" >> "$_tmp"
+        fi
+        cat "$_tmp" > "$_f"
+        rm -f "$_tmp" "$_tmp.body"
+        chmod +x "$_f"
+    done
+    if [ "$_changed" -eq 0 ]; then
+        echo "   ✅ git hooks enforce the default-branch and push rules (llm-init guard)"
+    elif $_dry; then
+        echo "   ℹ️  [dry-run] Would add the llm-init guard to $_changed git hook(s) (pre-commit, pre-merge-commit, pre-push)"
+    else
+        echo "   🔒 git hooks now enforce the default-branch and push rules ($_changed hook(s); LLMS-65)"
+    fi
+}
+
+_LLM_INIT_GUARD_BLOCK_VERSION=2026123001
+
+# _llm_init_guard_git_block <hook> — the marked block (stdout).
+_llm_init_guard_git_block() {
+    local _h="$1"
+    printf '# llm-init-guard-start (LLMS-65) llm-init-guard-version: %s\n' "$_LLM_INIT_GUARD_BLOCK_VERSION"
+    printf '# The default-branch and push rules, enforced by git itself. Removing this block\n'
+    printf '# or skipping it (--no-verify) is for Isaiah alone; llm-init puts it back.\n'
+    # The guard comes from the main checkout first (the copy llm-init installed),
+    # then from the worktree's own checkout: a worktree whose branch predates the
+    # guard files must still commit (LLMS-80). It judges the branch being committed.
+    printf '_llm_guard=""\n'
+    printf '_llm_common="$(cd "$(git rev-parse --git-common-dir 2>/dev/null)" 2>/dev/null && pwd -P)"\n'
+    printf 'for _llm_d in "$_llm_common/.." "$(git rev-parse --show-toplevel 2>/dev/null)"; do\n'
+    printf '    if [ -f "$_llm_d/.claude/scripts/claude-hooks/git_guard.sh" ]; then _llm_guard="$_llm_d/.claude/scripts/claude-hooks/git_guard.sh"; break; fi\n'
+    printf 'done\n'
+    printf 'if [ -z "$_llm_guard" ]; then echo "BLOCKED: llm-init git guard missing (.claude/scripts/claude-hooks/git_guard.sh); re-run llm-init" >&2; exit 1; fi\n'
+    if [ "$_h" = "pre-push" ]; then
+        printf '_llm_in="$(mktemp "${TMPDIR:-/tmp}/llm-guard.XXXXXX")" || exit 1\n'
+        printf 'cat > "$_llm_in"\n'
+        printf 'bash "$_llm_guard" pre-push "$@" < "$_llm_in" || { rm -f "$_llm_in"; exit 1; }\n'
+        printf 'exec < "$_llm_in"; rm -f "$_llm_in"\n'
+    else
+        printf 'bash "$_llm_guard" %s "$@" || exit 1\n' "$_h"
+    fi
+    printf '# llm-init-guard-end\n'
+}
+
+# _llm_init_graphify_post_merge_block — the marked post-merge block (stdout).
+#   graphify 0.8.40's own hooks log every repo into one ~/.cache/graphify-rebuild.log
+#   with no repo name (LLMS-64, bug 4); that line is hard-coded in the hook files
+#   graphify owns, so llm-init leaves them alone and logs its own refresh per repo
+#   in graphify-out/llm-init-post-merge.log (date, repo, commit, output; 256 KiB + .1).
+_llm_init_graphify_post_merge_block() {
+    cat <<'HOOK'
+# llm-init-graphify-post-merge-start
+# git pull and merges fire neither graphify hook: refresh the graph here (AST only,
+# no model calls, runs in the background). Added by llm-init (LLMS-63, LLMS-64).
+_gfy="$(command -v graphify 2>/dev/null || echo "$HOME/.local/bin/graphify")"
+if [ -f graphify-out/graph.json ] && [ -x "$_gfy" ]; then
+    _gfylog=graphify-out/llm-init-post-merge.log
+    if [ -f "$_gfylog" ] && [ "$(wc -c < "$_gfylog")" -gt 262144 ]; then mv -f "$_gfylog" "$_gfylog.1"; fi
+    ( { printf '%s %s post-merge %s\n' "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$PWD" "$(git rev-parse --short HEAD 2>/dev/null)"
+        "$_gfy" update . 2>&1; } >> "$_gfylog" 2>&1 & )
+fi
+# llm-init-graphify-post-merge-end
+HOOK
+}
+
+# _llm_init_graphify_post_merge [dry_run]
+#   graphify's own hooks cover commit and checkout only; `git pull` and merges
+#   fire post-merge, so without this the graph goes stale after every pull
+#   (found in ubersicht-widgets, UBW-20). Appends a marked block to the
+#   post-merge hook (creating it if absent) that refreshes the graph in the
+#   background, AST only, no model calls. Idempotent; leaves other hook lines alone.
+_llm_init_graphify_post_merge() {
+    local _dry="${1:-false}" _dir _hook
+    _dir="$(_llm_init_git_hooks_dir)" || return 1
+    _hook="$_dir/post-merge"
+    if grep -q 'llm-init-graphify-post-merge-start' "$_hook" 2>/dev/null; then
+        if grep -q 'llm-init-post-merge.log' "$_hook" && ! grep -q 'wc -c < "$_gfylog" 2>/dev/null' "$_hook"; then
+            echo "   ✅ post-merge hook refreshes the graph after git pull"
+            return 0
+        fi
+        # LLMS-63 block without the per-repo log: replace it in place (LLMS-64).
+        if $_dry; then
+            echo "   ℹ️  [dry-run] Would upgrade the graphify post-merge block in $_hook (per-repo log)"
+            return 0
+        fi
+        local _tmp
+        _tmp="$(mktemp "${TMPDIR:-/tmp}/llm-init-pm.XXXXXX")" || return 1
+        awk '/llm-init-graphify-post-merge-start/{skip=1} !skip{print} /llm-init-graphify-post-merge-end/{skip=0}' "$_hook" > "$_tmp"
+        _llm_init_graphify_post_merge_block >> "$_tmp"
+        cat "$_tmp" > "$_hook"; rm -f "$_tmp"
+        echo "   ✅ post-merge hook upgraded: per-repo log graphify-out/llm-init-post-merge.log"
+        return 0
+    fi
+    if $_dry; then
+        echo "   ℹ️  [dry-run] Would add the graphify refresh to $_hook"
+        return 0
+    fi
+    mkdir -p "$_dir" || return 1
+    if [ ! -s "$_hook" ]; then
+        printf '#!/bin/sh\n' > "$_hook"
+    elif [ -n "$(tail -c1 "$_hook")" ]; then
+        printf '\n' >> "$_hook"
+    fi
+    _llm_init_graphify_post_merge_block >> "$_hook"
+    chmod +x "$_hook"
+    echo "   ✅ post-merge hook added: the graph refreshes after git pull ($_hook)"
+}
+
+# _llm_init_graphify_setup <source_dir> <dry_run>
+#   Personal repos only (work repos: FluenceEnergy, FITDevOps, aeses are skipped).
+#   1. Starter .graphifyignore (templates/.graphifyignore): deployed when absent,
+#      otherwise only missing lines are appended.
+#   2. CLAUDE.md "## graphify" section from llm_settings' CLAUDE.md.
+#   3. git hooks via `graphify hook install` (post-commit + post-checkout; it
+#      follows core.hooksPath and appends to existing hooks; the pre-commit
+#      framework only owns pre-commit, so nothing collides). Only once the repo
+#      has a graph: on a repo without graphify-out/graph.json the hook would
+#      start a first full build on the next commit or checkout.
+#   1b. The repo's .gitignore patterns (no "!" lines) appended to .graphifyignore,
+#      because graphify reads .graphifyignore instead of .gitignore (LLMS-63).
+#   4. post-merge hook that refreshes the graph after git pull (LLMS-63).
+#   The Claude Code PreToolUse hooks need no step here: they live in llm_settings'
+#   .claude/settings.json, and the settings merge keeps llm_settings' hooks.
+#   Installs nothing: without the graphify CLI only step 1 runs.
+_llm_init_graphify_setup() {
+    local _src="$1" _dry="${2:-false}" _tpl
+    echo "🕸️  graphify (knowledge graph, LLMS-61)"
+    if _llm_init_llms_exempt; then
+        echo "   ℹ️  Work repo (FluenceEnergy/FITDevOps/aeses): graphify setup skipped"
+        return 0
+    fi
+    if [ "$(pwd -P)" = "$(cd "$_src" 2>/dev/null && pwd -P)" ]; then
+        echo "   ℹ️  This is llm_settings itself: its graphify setup is maintained by hand"
+        if [ -f graphify-out/graph.json ] && git rev-parse --git-dir >/dev/null 2>&1; then
+            _llm_init_graphify_post_merge "$_dry"
+            _llm_init_graphify_evict_ignored "$_dry"
+        fi
+        return 0
+    fi
+    _tpl="$_src/.llm_settings/templates/.graphifyignore"
+    if [ -f "$_tpl" ]; then
+        if [ -f .graphifyignore ]; then
+            _llm_init_append_missing_lines "$_tpl" .graphifyignore "$_dry" .graphifyignore
+        elif $_dry; then
+            echo "   ℹ️  [dry-run] Would deploy .graphifyignore (starter)"
+        else
+            cp "$_tpl" .graphifyignore && echo "   ✅ .graphifyignore deployed (starter; add your own lines freely)"
+        fi
+    fi
+    # graphify reads .graphifyignore INSTEAD of .gitignore (LLMS-63): without this,
+    # deploying the starter re-admits everything only .gitignore excluded. Negation
+    # lines are skipped so a .gitignore "!" rule cannot pull deployed copies back in.
+    if [ -f .gitignore ] && { [ -f .graphifyignore ] || $_dry; }; then
+        local _gi
+        _gi="$(mktemp "${TMPDIR:-/tmp}/llm-init-gi.XXXXXX")" || return 1
+        grep -v '^[[:space:]]*!' .gitignore > "$_gi" || true
+        if [ -f .graphifyignore ]; then
+            _llm_init_append_missing_lines "$_gi" .graphifyignore "$_dry" ".graphifyignore (patterns from .gitignore)"
+        else
+            echo "   ℹ️  [dry-run] Would append the .gitignore patterns to .graphifyignore"
+        fi
+        rm -f "$_gi"
+    fi
+    if ! command -v graphify >/dev/null 2>&1; then
+        echo "   ⚠️  graphify CLI not on PATH: CLAUDE.md section and git hooks skipped (llm-init installs nothing)"
+        return 0
+    fi
+    if [ -f CLAUDE.md ] && [ -f "$_src/CLAUDE.md" ]; then
+        if $_dry; then
+            echo "   ℹ️  [dry-run] Would write the ## graphify section to CLAUDE.md"
+        elif _llm_init_graphify_section "$_src/CLAUDE.md" CLAUDE.md; then
+            echo "   ✅ CLAUDE.md: ## graphify section in place (llm-init block untouched)"
+        else
+            echo "   ⚠️  llm_settings CLAUDE.md has no ## graphify section; skipped"
+        fi
+    fi
+    if ! git rev-parse --git-dir >/dev/null 2>&1; then
+        echo "   ⚠️  Not a git repository: graphify git hooks skipped"
+    elif [ ! -f graphify-out/graph.json ]; then
+        echo "   💡 No graph yet: run /graphify once, then 'graphify hook install' (or re-run llm-init)"
+    elif $_dry; then
+        echo "   ℹ️  [dry-run] Would run: graphify hook install"
+    elif graphify hook install >/dev/null 2>&1; then
+        echo "   ✅ graphify git hooks (post-commit, post-checkout) in place"
+        _llm_init_graphify_post_merge "$_dry"
+        _llm_init_graphify_evict_ignored "$_dry"
+    else
+        echo "   ⚠️  graphify hook install failed; run it by hand"
+    fi
+}
+
+# _llm_init_doctor_graphify [target_dir]
+#   READ-ONLY check that a repo has every LLMS-61 graphify piece. Prints one
+#   OK/FAIL line per piece and the fix. rc 0 all present (or a work repo),
+#   1 something missing, 2 not a git repository.
+# _llm_init_doctor_guards [target] — read-only (LLMS-65, HK-001..003).
+_LLM_INIT_GUARD_FILES="guard_lib.sh block_main_commits.sh require_impact_analysis.sh protect_guards.sh git_guard.sh block_credential_read.sh block_credential_write.sh"
+_llm_init_doctor_guards() {
+    local _target="${1:-.}" _root _src_ver
+    _root="$(cd "$_target" 2>/dev/null && git rev-parse --show-toplevel 2>/dev/null)" || {
+        echo "❌ doctor: '$_target' is not inside a git repository" >&2
+        return 2
+    }
+    _src_ver="$(sed -n 's/^GUARD_VERSION=\([0-9]*\).*/\1/p' "$(dirname "${BASH_SOURCE[0]}")/../../.claude/scripts/claude-hooks/guard_lib.sh" 2>/dev/null | head -1)"
+    echo "🩺 guards doctor — repo: $_root"
+    (
+        cd "$_root" || exit 2
+        _fail=0
+        _ok()  { echo "OK    $1"; }
+        _bad() { echo "FAIL  $1"; echo "      fix: $2"; _fail=1; }
+        _d=.claude/scripts/claude-hooks
+        if [ ! -d .claude ]; then
+            echo "ℹ️  No .claude/ here (Claude not deployed): nothing to check"
+            exit 0
+        fi
+        _missing=""; _noexec=""
+        for _g in $_LLM_INIT_GUARD_FILES; do
+            if [ ! -f "$_d/$_g" ]; then _missing="$_missing $_g"
+            elif [ "$_g" != guard_lib.sh ] && [ ! -x "$_d/$_g" ]; then _noexec="$_noexec $_g"; fi
+        done
+        if [ -z "$_missing" ]; then _ok "guard hooks present ($_d)"
+        else _bad "guard hooks missing:$_missing" "re-run llm-init"; fi
+        if [ -z "$_noexec" ]; then _ok "guard hooks executable"
+        else _bad "guard hooks not executable:$_noexec" "re-run llm-init (a hook that cannot run is a hook switched off)"; fi
+        _ver="$(sed -n 's/^GUARD_VERSION=\([0-9]*\).*/\1/p' "$_d/guard_lib.sh" 2>/dev/null | head -1)"
+        if [ -n "$_ver" ] && [ -n "$_src_ver" ] && [ "$_ver" -ge "$_src_ver" ] 2>/dev/null; then _ok "guard version $_ver (released $_src_ver)"
+        elif [ -n "$_ver" ] && [ -z "$_src_ver" ]; then _ok "guard version $_ver (released version unknown here)"
+        else _bad "guard version ${_ver:-none} is older than the released ${_src_ver:-version}" "re-run llm-init"; fi
+        if command -v jq >/dev/null 2>&1 && [ -f .claude/settings.json ]; then
+            _bad_allow="$(jq -r --argjson rm "$_LLM_INIT_CLAUDE_REMOVED_ALLOWS" '[(.permissions.allow // [])[] | select(. as $e | any($rm[]; . == $e))] | join(", ")' .claude/settings.json 2>/dev/null)"
+            if [ -z "$_bad_allow" ]; then _ok ".claude/settings.json allow list has no entry that lets a session switch hooks off"
+            else _bad ".claude/settings.json allows: $_bad_allow" "re-run llm-init (removes them), or remove them by hand"; fi
+            _bad_local="$( [ -f .claude/settings.local.json ] && jq -r --argjson rm "$_LLM_INIT_CLAUDE_REMOVED_ALLOWS" '[(.permissions.allow // [])[] | select(. as $e | any($rm[]; . == $e))] | join(", ")' .claude/settings.local.json 2>/dev/null)"
+            if [ -z "$_bad_local" ]; then _ok ".claude/settings.local.json allow list clean"
+            else _bad ".claude/settings.local.json allows: $_bad_local" "remove them by hand (llm-init does not edit your local settings)"; fi
+            _open="$(jq -r '[.hooks.PreToolUse[]? | .hooks[]?.command | select(test("(block_main_commits|require_impact_analysis|protect_guards|block_credential_read|block_credential_write)\\.sh")) | select(test("exit 2") | not)] | length' .claude/settings.json 2>/dev/null || echo 1)"
+            _wired="$(jq -r '[.hooks.PreToolUse[]? | .hooks[]?.command | select(test("protect_guards\\.sh"))] | length' .claude/settings.json 2>/dev/null || echo 0)"
+            if [ "$_open" = 0 ] && [ "${_wired:-0}" -ge 1 ]; then _ok "guard hooks wired to fail closed (missing, crashed or timed-out guard blocks)"
+            else _bad "guard hooks not wired to fail closed, or protect_guards.sh not wired" "re-run llm-init (hooks: llm_settings wins)"; fi
+            _asks="$(jq -r '[(.permissions.ask // [])[] | select(test("^(Edit|Write)\\(\\*\\*/\\.claude/(scripts|settings)"))] | length' .claude/settings.json 2>/dev/null || echo 0)"
+            if [ "${_asks:-0}" -ge 4 ]; then _ok "Edit and Write on guard files and settings ask first"
+            else _bad "no ask rules for Edit/Write on guard files and settings" "re-run llm-init"; fi
+        else
+            _bad "cannot read .claude/settings.json (jq missing or no file)" "install jq, then re-run llm-init"
+        fi
+        _hd="$(_llm_init_git_hooks_dir 2>/dev/null)"
+        _nog=""
+        for _h in pre-commit pre-merge-commit pre-push; do
+            grep -q "llm-init-guard-version: ${_LLM_INIT_GUARD_BLOCK_VERSION}" "$_hd/$_h" 2>/dev/null && [ -x "$_hd/$_h" ] || _nog="$_nog $_h"
+        done
+        if [ -z "$_nog" ]; then _ok "git hooks enforce the default-branch and push rules ($_hd)"
+        else _bad "git hooks lack the current llm-init guard:$_nog" "re-run llm-init"; fi
+        if [ -n "$(git config --get core.hooksPath 2>/dev/null)" ]; then
+            echo "INFO  core.hooksPath is set ($(git config --get core.hooksPath)); the guard is checked there"
+        fi
+        # Worktrees belong under the repo's own .claude/worktrees/ (LLMS-80, decision 59).
+        # Inside the command substitution below: no case statement and no closing
+        # parenthesis in comments, because bash 3.2, the macOS /bin/bash, would end the
+        # substitution there (LLMS-81).
+        _wt_main="$(git rev-parse --show-toplevel 2>/dev/null)"
+        _wt_out="$(git worktree list --porcelain 2>/dev/null | sed -n 's/^worktree //p' \
+            | while IFS= read -r _w; do
+                  [ "$_w" = "$_wt_main" ] && continue
+                  [ "${_w#"$_wt_main"/.claude/worktrees/}" != "$_w" ] || printf ' %s' "$_w"
+              done)"
+        if [ -n "$_wt_out" ]; then
+            echo "WARN  worktrees outside .claude/worktrees/:$_wt_out"
+            echo "      fix: when its branch is merged, remove it (git worktree remove <path>); create new ones under .claude/worktrees/"
+        fi
+        exit "$_fail"
+    )
+}
+
+_llm_init_doctor_graphify() {
+    local _target="${1:-.}" _root _fail=0 _hooks _n _self _miss _p _built _head _cnt _base
+    _root="$(cd "$_target" 2>/dev/null && git rev-parse --show-toplevel 2>/dev/null)" || {
+        echo "❌ doctor: '$_target' is not inside a git repository" >&2
+        return 2
+    }
+    echo "🩺 graphify doctor — repo: $_root"
+    (
+        cd "$_root" || exit 2
+        if _llm_init_llms_exempt; then
+            echo "ℹ️  Work repo (FluenceEnergy/FITDevOps/aeses): graphify standard not applied"
+            exit 0
+        fi
+        _ok()   { echo "OK    $1"; }
+        _bad()  { echo "FAIL  $1"; echo "      fix: $2"; _fail=1; }
+        if command -v graphify >/dev/null 2>&1; then _ok "graphify CLI on PATH"
+        else _bad "graphify CLI not on PATH" "install graphify (uv tool install graphifyy), then re-run llm-init"; fi
+        if [ -f graphify-out/graph.json ]; then _ok "graph built (graphify-out/graph.json)"
+        else _bad "no graph (graphify-out/graph.json)" "run /graphify once in this repo"; fi
+        if [ -f .graphifyignore ]; then _ok ".graphifyignore present"
+        else _bad ".graphifyignore missing" "re-run llm-init (deploys the starter)"; fi
+        if [ -f CLAUDE.md ] && grep -q '^## graphify[[:space:]]*$' CLAUDE.md; then _ok "CLAUDE.md has the ## graphify section"
+        else _bad "CLAUDE.md has no ## graphify section" "re-run llm-init, or: graphify claude install"; fi
+        if [ -f CLAUDE.md ] && grep -q 'Ask the knowledge graph first' CLAUDE.md && grep -q 'Let the graph learn' CLAUDE.md; then
+            _ok "CLAUDE.md llm-init block has rules 8-9 (graph first, affected, save-result)"
+        else _bad "CLAUDE.md llm-init block lacks the graph rules 8-9" "re-run llm-init"; fi
+        if [ -f CLAUDE.md ] && grep -q 'graphify 0.8.40 tool bugs' CLAUDE.md; then
+            _ok "CLAUDE.md llm-init block has rule 10 (graphify 0.8.40 bug workarounds)"
+        else _bad "CLAUDE.md llm-init block lacks rule 10 (graphify 0.8.40 bug workarounds)" "re-run llm-init"; fi
+        _n=0
+        if [ -f .claude/settings.json ] && command -v jq >/dev/null 2>&1; then
+            _n="$(jq '[.hooks.PreToolUse[]? | select((.matcher=="Bash" or .matcher=="Read|Glob") and (tostring|test("graphify-out/graph.json")))] | length' .claude/settings.json 2>/dev/null || echo 0)"
+        elif [ -f .claude/settings.json ]; then
+            _n="$(grep -c 'graphify-out/graph.json' .claude/settings.json || true)"
+        fi
+        if [ "${_n:-0}" -ge 2 ]; then _ok ".claude/settings.json has the graphify PreToolUse hooks (Bash, Read|Glob)"
+        else _bad ".claude/settings.json lacks the graphify PreToolUse hooks" "re-run llm-init, or: graphify claude install"; fi
+        _hooks="$(_llm_init_git_hooks_dir)"
+        if grep -q 'graphify-hook-start' "$_hooks/post-commit" 2>/dev/null && grep -q 'graphify-checkout-hook-start' "$_hooks/post-checkout" 2>/dev/null; then
+            _ok "git hooks post-commit and post-checkout run graphify ($_hooks)"
+        else _bad "graphify git hooks missing in $_hooks" "graphify hook install (after the first /graphify)"; fi
+        if grep -q 'llm-init-graphify-post-merge-start' "$_hooks/post-merge" 2>/dev/null; then
+            _ok "git hook post-merge refreshes the graph after git pull"
+        else _bad "no post-merge graph refresh in $_hooks (git pull leaves the graph stale)" "re-run llm-init"; fi
+        # llm_settings itself graphs its own sources; every other repo must not.
+        _self=false
+        case "$(git config --get remote.origin.url 2>/dev/null | tr '[:upper:]' '[:lower:]')" in
+            */llm_settings|*/llm_settings.git|*:llm_settings|*:llm_settings.git) _self=true ;;
+        esac
+        if $_self; then
+            echo "INFO  llm_settings itself: its own sources belong in its graph (ignore-list and llm-init-node checks skipped)"
+        else
+            _miss=""
+            for _p in $_LLM_INIT_GRAPHIFY_IGNORES; do
+                grep -qxF -e "$_p" -e "/$_p" .graphifyignore 2>/dev/null || _miss="$_miss $_p"
+            done
+            if [ -z "$_miss" ]; then _ok ".graphifyignore lists every llm-init deployed path"
+            else _bad ".graphifyignore misses llm-init paths:$_miss" "re-run llm-init (appends the missing lines)"; fi
+        fi
+        _miss=""
+        set -f   # the patterns are globs: keep the shell from expanding them
+        for _p in $_LLM_INIT_GRAPHIFY_CHANGELOG_IGNORES; do
+            grep -qxF -e "$_p" .graphifyignore 2>/dev/null || _miss="$_miss $_p"
+        done
+        set +f
+        if [ -z "$_miss" ]; then _ok ".graphifyignore skips changelogs (CHANGELOG*, CHANGES*, HISTORY*, any case)"
+        else _bad ".graphifyignore lacks the changelog rule:$_miss" "re-run llm-init (appends the missing lines)"; fi
+        if [ -f graphify-out/graph.json ] && command -v jq >/dev/null 2>&1; then
+            # LLMS-64 bug 1: a semantic --update can empty the graph.
+            _cnt="$(jq '.nodes | length' graphify-out/graph.json 2>/dev/null || echo 0)"
+            if [ "${_cnt:-0}" -gt 0 ] 2>/dev/null; then _ok "graph not empty ($_cnt nodes)"
+            else _bad "graph is empty (0 nodes)" "restore graphify-out from git or a backup, then graphify update . (never commit an emptied graph)"; fi
+            if git ls-files --error-unmatch graphify-out/graph.json >/dev/null 2>&1; then
+                _base="$(git show HEAD:graphify-out/graph.json 2>/dev/null | jq '.nodes | length' 2>/dev/null || echo 0)"
+                if [ "${_base:-0}" -gt 0 ] && [ $(( _cnt * 100 )) -lt $(( _base * 80 )) ]; then
+                    _bad "graph has $_cnt nodes, more than 20% below the committed graph ($_base)" "stop: restore graphify-out/graph.json from git unless an ignore rule changed"
+                else _ok "node count $_cnt against the committed graph ($_base): within 20%"; fi
+            else
+                echo "INFO  graph.json is not committed here: no committed baseline for the node count (compare with your last report)"
+            fi
+            _n="$(jq '[.nodes[]? | (.source_file // "") | select(test("(^|/)(changelog|changes|history)[^/]*$"; "i"))] | length' graphify-out/graph.json 2>/dev/null || echo "?")"
+            if [ "$_n" = "0" ]; then _ok "graph holds no changelog nodes"
+            else _bad "graph holds $_n changelog node(s)" "re-run llm-init (adds the changelog rule and evicts nodes of ignored files; a plain graphify update keeps them)"; fi
+            if ! $_self; then
+                _n="$(jq --arg root "$PWD/" --arg list "$_LLM_INIT_GRAPHIFY_IGNORES" '
+                    ($list | split(" ")) as $l
+                    | [.nodes[]? | (.source_file // "") | ltrimstr($root) | ltrimstr("./")
+                       | select(. as $s | any($l[]; . as $p | if ($p | endswith("/")) then ($s | startswith($p)) else $s == $p end))]
+                    | length' graphify-out/graph.json 2>/dev/null || echo "?")"
+                if [ "$_n" = "0" ]; then _ok "graph holds no nodes from llm-init deployed files"
+                else _bad "graph holds $_n node(s) from llm-init deployed files" "re-run llm-init (adds the ignore lines and evicts nodes of ignored files; a plain graphify update keeps them)"; fi
+            fi
+            _n="$(jq '[(.links // .edges // [])[] | select(.confidence == "AMBIGUOUS")] | length' graphify-out/graph.json 2>/dev/null || echo "?")"
+            if [ "$_n" = "0" ]; then _ok "graph has no AMBIGUOUS edges"
+            else _bad "graph has $_n AMBIGUOUS edge(s)" "fix the source so the relation is explicit, then graphify update . (list them: jq on graphify-out/graph.json)"; fi
+            _built="$(jq -r '.built_at_commit // .graph.built_at_commit // empty' graphify-out/graph.json 2>/dev/null)"
+            _head="$(git rev-parse HEAD 2>/dev/null)"
+            if [ -n "$_built" ] && [ "$_built" = "$_head" ]; then _ok "graph built from HEAD (${_head:0:8})"
+            elif [ -n "$_built" ] && git cat-file -e "$_built^{commit}" 2>/dev/null && git diff --quiet "$_built" HEAD 2>/dev/null; then
+                # graphify 0.8.40 leaves graph.json (and its stamp) untouched when a
+                # rebuild finds the same topology, e.g. after a squash merge of
+                # already-graphed content. Same tree = same graph.
+                _ok "graph built from ${_built:0:8}, which has the same tree as HEAD (${_head:0:8})"
+            else _bad "graph built from ${_built:0:8} but HEAD is ${_head:0:8}" "graphify update . (graphify keeps the old stamp when the code topology is unchanged; the graph is then current)"; fi
+        elif [ -f graphify-out/graph.json ]; then
+            _bad "jq not on PATH: graph content checks skipped" "install jq, then re-run the doctor"
+        fi
+        _n="$(ls graphify-out/memory 2>/dev/null | wc -l | tr -d ' ')"
+        echo "INFO  saved results in graphify-out/memory: ${_n:-0}"
+        # LLMS-64 bug 4: graphify's own hook log is shared and names no repo.
+        if [ -r graphify-out/llm-init-post-merge.log ]; then
+            _ok "per-repo rebuild log readable: graphify-out/llm-init-post-merge.log (last: $(grep -E '^[0-9]{4}-' graphify-out/llm-init-post-merge.log | tail -1 | cut -c1-24))"
+        else
+            echo "INFO  per-repo rebuild log graphify-out/llm-init-post-merge.log not written yet (first git pull writes it)"
+        fi
+        echo "INFO  graphify's commit/checkout log ~/.cache/graphify-rebuild.log is shared by every repo and names none (graphify 0.8.40)"
+        exit "$_fail"
+    )
+}
+
 _llm_init_persona_detect() {
     local _email _url _p _repo _owner _host
     _email="$(git config user.email 2>/dev/null | tr '[:upper:]' '[:lower:]')"
@@ -2537,6 +3120,153 @@ _llm_init_doctor_gemini() {
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
+# _llm_init_doctor_mcp_jobs [target_dir]
+#
+# READ-ONLY check that scheduled (unattended) Claude jobs for this checkout do
+# not depend on the project-server approval dialog (LLMS-52 item 1; the cause of
+# SCRUM-842: a job's .mcp.json servers were unapproved, so `claude -p` ran
+# without them). Invoked via: llm-init doctor --mcp-jobs [target_dir]
+#
+# Finds jobs in launchd (${LLM_INIT_LAUNCHAGENTS_DIR:-~/Library/LaunchAgents}),
+# systemd user units (~/.config/systemd/user/*.service) and `crontab -l` whose
+# working directory, program/script path or command text points into this
+# checkout, and whose command or script runs `claude -p`/`--print`.
+# Per job: OK when it passes --mcp-config (the rule: name your own MCP config);
+# otherwise FAIL when any .mcp.json server is not approved in
+# .claude/settings.local.json / settings.json (enabledMcpjsonServers, or
+# enableAllProjectMcpServers), else WARN (works today, but relies on approval).
+# Prints job labels and script paths only, never full command lines (they can
+# hold secrets). rc 0 healthy or warnings only, 1 a job would run without its
+# MCP servers, 2 usage/not a repo.
+# ─────────────────────────────────────────────────────────────────────────────
+_llm_init_doctor_mcp_jobs() {
+    local _target="${1:-.}"
+    local _root
+    _root="$(cd "$_target" 2>/dev/null && git rev-parse --show-toplevel 2>/dev/null)" || {
+        echo "❌ doctor: '$_target' is not inside a git repository" >&2
+        return 2
+    }
+    echo "🩺 Scheduled-job MCP doctor — repo: $_root"
+    local _cron=""
+    _cron="$(crontab -l 2>/dev/null || true)"
+    LLM_DOC_ROOT="$_root" LLM_DOC_CRON="$_cron" \
+    LLM_DOC_LA="${LLM_INIT_LAUNCHAGENTS_DIR:-$HOME/Library/LaunchAgents}" \
+    LLM_DOC_SD="${LLM_INIT_SYSTEMD_USER_DIR:-$HOME/.config/systemd/user}" \
+    python3 - <<'PY'
+import glob, json, os, plistlib, re, shlex, sys
+
+root = os.path.realpath(os.environ["LLM_DOC_ROOT"])
+CLAUDE_P = re.compile(r'(^|[\s/;&|(`"\'])claude\s+([^\n]*\s)?(-p|--print)(\s|$)', re.M)
+
+def inside(p):
+    try:
+        rp = os.path.realpath(os.path.expanduser(p))
+    except Exception:
+        return False
+    return rp == root or rp.startswith(root + os.sep)
+
+def read(p):
+    try:
+        with open(os.path.expanduser(p), errors="replace") as f:
+            return f.read(200_000)
+    except Exception:
+        return ""
+
+def scripts_in(tokens):
+    return [os.path.expanduser(t) for t in tokens
+            if os.path.isfile(os.path.expanduser(t)) and os.path.getsize(os.path.expanduser(t)) < 2_000_000]
+
+PATH_RE = re.compile(r'(?:"|\'|\s|^)((?:~|/|\$HOME)[^\s"\'`;|&)]+\.(?:sh|bash|zsh|py))', re.M)
+def follow(scripts, depth=2):
+    """Scripts plus the scripts they call (by literal path), up to `depth` levels."""
+    seen, todo = [], list(scripts)
+    for _ in range(depth):
+        nxt = []
+        for s in todo:
+            if s in seen: continue
+            seen.append(s)
+            for m in PATH_RE.findall(read(s)):
+                q = os.path.expanduser(m.replace("$HOME", "~"))
+                if os.path.isfile(q) and q not in seen: nxt.append(q)
+        todo = nxt
+    return seen + [t for t in todo if t not in seen]
+
+jobs = []  # (label, workdir, tokens, text)
+for p in sorted(glob.glob(os.path.join(os.environ["LLM_DOC_LA"], "*.plist"))):
+    try:
+        with open(p, "rb") as f:
+            d = plistlib.load(f)
+    except Exception:
+        continue
+    args = d.get("ProgramArguments") or ([d["Program"]] if d.get("Program") else [])
+    args = [str(a) for a in args]
+    jobs.append((d.get("Label") or os.path.basename(p), d.get("WorkingDirectory", ""), args, " ".join(args)))
+for p in sorted(glob.glob(os.path.join(os.environ["LLM_DOC_SD"], "*.service"))):
+    txt = read(p); wd = ""; cmd = ""
+    for line in txt.splitlines():
+        if line.startswith("WorkingDirectory="): wd = line.split("=", 1)[1].strip()
+        if line.startswith("ExecStart="): cmd = line.split("=", 1)[1].strip().lstrip("-@")
+    try: toks = shlex.split(cmd)
+    except ValueError: toks = cmd.split()
+    jobs.append(("systemd:" + os.path.basename(p), wd, toks, cmd))
+for i, line in enumerate(os.environ.get("LLM_DOC_CRON", "").splitlines(), 1):
+    s = line.strip()
+    if not s or s.startswith("#") or re.match(r"^[A-Za-z_][A-Za-z0-9_]*=", s):
+        continue
+    parts = s.split(None, 1 if s.startswith("@") else 5)
+    cmd = parts[-1] if len(parts) > (1 if s.startswith("@") else 5) else ""
+    try: toks = shlex.split(cmd)
+    except ValueError: toks = cmd.split()
+    jobs.append((f"crontab line {i}", "", toks, cmd))
+
+def servers():
+    try:
+        with open(os.path.join(root, ".mcp.json")) as f:
+            return sorted((json.load(f).get("mcpServers") or {}).keys())
+    except Exception:
+        return []
+
+def approved():
+    ok, allp = set(), False
+    for n in ("settings.local.json", "settings.json"):
+        try:
+            with open(os.path.join(root, ".claude", n)) as f:
+                d = json.load(f)
+        except Exception:
+            continue
+        ok |= set(d.get("enabledMcpjsonServers") or [])
+        allp = allp or d.get("enableAllProjectMcpServers") is True
+    return ok, allp
+
+srv = servers(); ok, allp = approved()
+unapproved = [] if allp else [s for s in srv if s not in ok]
+fails = warns = found = 0
+for label, wd, toks, text in jobs:
+    scr = follow(scripts_in(toks))
+    body = text + "\n" + "\n".join(read(s) for s in scr)
+    touches = (wd and inside(wd)) or any(inside(t) for t in toks if "/" in t) or any(inside(s) for s in scr) or (root in body)
+    if not touches or not CLAUDE_P.search(body):
+        continue
+    found += 1
+    where = ", ".join(s for s in scr if s) or "(inline command)"
+    if "--mcp-config" in body:
+        print(f"   ✅ {label}: names its own MCP config ({where})")
+    elif unapproved:
+        fails += 1
+        print(f"   ❌ {label}: runs claude -p without --mcp-config, and these .mcp.json servers are not approved: {', '.join(unapproved)} ({where})")
+    else:
+        warns += 1
+        print(f"   ⚠️  {label}: runs claude -p without --mcp-config; works only while the project servers stay approved ({where})")
+if not found:
+    print("   ✅ no scheduled Claude job runs in this checkout")
+print(f"   jobs={found} fail={fails} warn={warns} mcp_servers={len(srv)} unapproved={len(unapproved)}")
+if fails:
+    print("   Fix: pass --mcp-config <file> --strict-mcp-config in the launcher (preferred), or approve the servers.")
+sys.exit(1 if fails else 0)
+PY
+}
+
+# ─────────────────────────────────────────────────────────────────────────────
 # _llm_init_doctor_agy [target_dir]
 #
 # READ-ONLY diagnostics for "agy (Antigravity CLI) does not see this repo's
@@ -3612,12 +4342,19 @@ _llm_init_prune_managed() {
 #   - Otherwise merge:
 #       hooks                         llm_settings wins (hook wiring stays current)
 #       permissions.allow/deny/ask    repo entries first, then llm_settings entries
-#                                     the repo lacks; nothing is ever removed
+#                                     the repo lacks; nothing is removed except the
+#                                     allow entries in _LLM_INIT_CLAUDE_REMOVED_ALLOWS
+#                                     (they let a session switch the hooks off, LLMS-65)
 #       every other key (incl.        repo value wins; llm_settings only fills in
 #       permissions.defaultMode)      keys the repo does not have
 # Deterministic, so a second run leaves the file byte-identical. Needs jq; without
 # it the repo's file is kept as-is.
 # ─────────────────────────────────────────────────────────────────────────────
+# Allow entries that let any command run unprompted (an interpreter, chmod): with them a
+# session can switch every hook off on its own. llm-init removes them from repo settings
+# (HK-001, LLMS-65). Keep in step with _llm_init_doctor_guards.
+_LLM_INIT_CLAUDE_REMOVED_ALLOWS='["Bash(chmod:*)","Bash(python:*)","Bash(python3:*)","Bash(conda run:*)","Bash(pytest:*)","Bash(bash:*)","Bash(sh:*)","Bash(zsh:*)","Bash(node:*)","Bash(perl:*)","Bash(ruby:*)","Bash(eval:*)","Bash(env:*)","Bash(xargs:*)","Bash(*)","Bash"]'
+
 _llm_init_merge_claude_settings() {
     local _src="$1" _tgt="$2" _dry_run="${3:-false}"
     [ -f "$_src" ] || return 0
@@ -3640,7 +4377,7 @@ _llm_init_merge_claude_settings() {
     fi
 
     local _merged
-    _merged="$(jq -n --slurpfile r "$_tgt" --slurpfile s "$_src" '
+    _merged="$(jq -n --slurpfile r "$_tgt" --slurpfile s "$_src" --argjson rm "$_LLM_INIT_CLAUDE_REMOVED_ALLOWS" '
         def fill($base; $extra):
             reduce ($extra | keys_unsorted[]) as $k ($base;
                 if has($k) then . else .[$k] = $extra[$k] end);
@@ -3656,6 +4393,9 @@ _llm_init_merge_claude_settings() {
                                                          | select(. as $e | any($mine[]; . == $e) | not) ]
                                                     | reduce .[] as $x ([]; if any(.[]; . == $x) then . else . + [$x] end))
                     end)
+          else . end
+        | if (.permissions.allow | type) == "array"
+          then .permissions.allow |= map(select(. as $e | any($rm[]; . == $e) | not))
           else . end')" || {
         echo "   ⚠️  merge of $_tgt failed — left untouched" >&2
         return 0
@@ -3667,17 +4407,23 @@ _llm_init_merge_claude_settings() {
         echo "   ✅ $_tgt already up to date (repo settings kept)"
         return 0
     fi
-    local _added
+    local _added _removed
     _added="$(jq -n --argjson m "$_merged" --slurpfile r "$_tgt" '
-        [("allow","deny","ask") as $k | (($m.permissions[$k] // []) | length) - (($r[0].permissions[$k] // []) | if type == "array" then length else 0 end)] | add')"
+        [("allow","deny","ask") as $k | ($m.permissions[$k] // []) as $n | (($r[0].permissions[$k] // []) | if type == "array" then . else [] end) as $o
+         | [$n[] | select(. as $e | any($o[]; . == $e) | not)] | length] | add')"
+    _removed="$(jq -n --argjson m "$_merged" --slurpfile r "$_tgt" '
+        (($r[0].permissions.allow // []) | if type == "array" then . else [] end) as $o
+        | [$o[] | select(. as $e | any(($m.permissions.allow // [])[]; . == $e) | not)] | join(", ")')"
     if $_dry_run; then
         echo "   ℹ️  [dry-run] Would merge llm_settings hooks and ${_added} permission entr(y/ies) into $_tgt (repo settings kept)"
+        [ -z "$_removed" ] || echo "   ℹ️  [dry-run] Would remove allow entries that let a session switch hooks off: $_removed"
         return 0
     fi
     local _tmp
     _tmp="$(mktemp "${_tgt}.merge.XXXXXX")" || return 1
     printf '%s\n' "$_merged" > "$_tmp" && \mv -f "$_tmp" "$_tgt" || { rm -f "$_tmp"; return 1; }
     echo "   ✅ $_tgt merged (repo settings kept; hooks refreshed; ${_added} permission entr(y/ies) added)"
+    [ -z "$_removed" ] || echo "   🔒 Removed allow entries that let a session switch hooks off (LLMS-65): $_removed"
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -3769,6 +4515,7 @@ llm-init() {
     local no_agy_setup=false
     local no_gemini_setup=false
     local no_vim=false
+    local want_ci=false   # --ci: deploy templates/ci.yml when the repo has no .github/workflows/ci.yml
     local _mcp_new=""
     # ── Subcommand dispatch (must precede flag parsing — the catch-all
     #    below would otherwise swallow 'doctor' as a target directory) ──
@@ -3779,6 +4526,9 @@ llm-init() {
             case "$1" in
                 --gemini)     _doc_mode=gemini; shift ;;
                 --agy)        _doc_mode=agy; shift ;;
+                --mcp-jobs)   _doc_mode=mcp-jobs; shift ;;
+                --graphify)   _doc_mode=graphify; shift ;;
+                --guards)     _doc_mode=guards; shift ;;
                 --dry-run|-n) _doc_dry=true; shift ;;
                 *)            _doc_target="$1"; shift ;;
             esac
@@ -3786,10 +4536,16 @@ llm-init() {
         case "$_doc_mode" in
             gemini) _llm_init_doctor_gemini "$_doc_dry" "$_doc_target"; return $? ;;
             agy)    _llm_init_doctor_agy "$_doc_target"; return $? ;;   # always read-only
+            mcp-jobs) _llm_init_doctor_mcp_jobs "$_doc_target"; return $? ;;   # always read-only
+            graphify) _llm_init_doctor_graphify "$_doc_target"; return $? ;;   # always read-only
+            guards) _llm_init_doctor_guards "$_doc_target"; return $? ;;   # always read-only
         esac
-        echo "llm-init doctor: specify a mode — currently supported: --gemini, --agy" >&2
+        echo "llm-init doctor: specify a mode — currently supported: --gemini, --agy, --mcp-jobs, --graphify, --guards" >&2
         echo "  usage: llm-init doctor --gemini [--dry-run] [target_dir]" >&2
         echo "         llm-init doctor --agy [target_dir]" >&2
+        echo "         llm-init doctor --mcp-jobs [target_dir]" >&2
+        echo "         llm-init doctor --graphify [target_dir]" >&2
+        echo "         llm-init doctor --guards [target_dir]" >&2
         return 2
     fi
     if [[ "${1:-}" == "--shell-bootstrap" ]]; then
@@ -3835,6 +4591,7 @@ llm-init() {
             --no-agy-setup) no_agy_setup=true; shift ;;
             --no-gemini-setup) no_gemini_setup=true; shift ;;
             --no-vim) no_vim=true; shift ;;
+            --ci) want_ci=true; shift ;;
             --mcp)
                 shift
                 case "${1:-}" in
@@ -4028,6 +4785,23 @@ llm-init() {
                 echo "                         Ends with a fingerprint to diff between hosts."
                 echo "                         Usage: llm-init doctor --agy [target_dir]"
                 echo ""
+                echo "  doctor --mcp-jobs      Read-only: scheduled Claude jobs (launchd, systemd user"
+                echo "                         units, crontab) that run claude -p in this checkout must"
+                echo "                         pass --mcp-config; fails when they don't and .mcp.json"
+                echo "                         servers are unapproved (would run without them)."
+                echo "                         Usage: llm-init doctor --mcp-jobs [target_dir]"
+                echo ""
+                echo "  doctor --graphify      Read-only (LLMS-61): graphify CLI, graph, .graphifyignore,"
+                echo "                         CLAUDE.md ## graphify section and rules 8-9, the Claude"
+                echo "                         PreToolUse hooks and the git hooks. FAIL names the fix."
+                echo "                         Usage: llm-init doctor --graphify [target_dir]"
+                echo ""
+                echo "  doctor --guards        Read-only (LLMS-65): the Claude guard hooks are present,"
+                echo "                         executable, current and wired to fail closed; no allow"
+                echo "                         entry lets a session switch them off; git's own hooks"
+                echo "                         carry the default-branch and push rules."
+                echo "                         Usage: llm-init doctor --guards [target_dir]"
+                echo ""
                 echo "  --shell-bootstrap      OPT-IN user-level setup: installs the gemini/vertex"
                 echo "                         wrapper snippet for YOUR shell (~/.gemini-vertex.zsh"
                 echo "                         or .bash) and adds a guarded source line to your rc."
@@ -4049,6 +4823,10 @@ llm-init() {
                 echo ""
                 echo "  --no-agy-setup         Skip the user-level agy setup that every deploy with agy"
                 echo "                         selected runs (same as LLM_INIT_NO_AGY_SETUP=1)."
+                echo ""
+                echo "  --ci                   Opt-in: add .github/workflows/ci.yml from templates/ci.yml"
+                echo "                         (Jira-key check, code-review-evidence check, gitleaks) when"
+                echo "                         the repo has none. An existing ci.yml is never changed."
                 echo ""
                 echo "  --no-vim               Don't set vim mode as the default prompt editor. Every deploy"
                 echo "                         adds editorMode=vim (+ jj → Esc) to ~/.claude/settings.json and,"
@@ -5077,15 +5855,30 @@ llm-init() {
         fi
 
         echo "   ✅ .llm_settings/ synchronized (secrets preserved, scripts executable)"
+        # Wrapper folders of another persona left by an earlier deploy (rsync never
+        # deletes excluded paths): remove the files llm-init itself ships there (same
+        # path in the source); keep anything else, such as a credential file, and say
+        # so (one-list-handoff row 182, 2026-12-30).
         if [ -n "$_LLM_INIT_PERSONA" ]; then
-            local _lp _left=""
+            local _lp _lf _rel _gone=0 _kept=""
             for _lp in $(_llm_init_persona_forbidden_paths "$_LLM_INIT_PERSONA"); do
-                [ -e ".llm_settings/mcp-servers/$_lp" ] || [ -L ".llm_settings/mcp-servers/$_lp" ] && _left="$_left .llm_settings/mcp-servers/$_lp"
+                [ -d ".llm_settings/mcp-servers/$_lp" ] && [ ! -L ".llm_settings/mcp-servers/$_lp" ] || continue
+                while IFS= read -r _lf; do
+                    _rel="${_lf#.llm_settings/}"
+                    if [ -f "$llm_settings_src/$_rel" ] && [ ! -L "$_lf" ]; then
+                        if $dry_run; then echo "   ℹ️  [dry-run] Would remove $_lf (another persona's wrapper)"
+                        else rm -f "$_lf"; fi
+                        _gone=$((_gone + 1))
+                    else
+                        _kept="$_kept $_lf"
+                    fi
+                done < <(find ".llm_settings/mcp-servers/$_lp" \( -type f -o -type l \) 2>/dev/null | sort)
+                $dry_run || find ".llm_settings/mcp-servers/$_lp" -depth -type d -empty -delete 2>/dev/null || true
             done
-            if [ -n "$_left" ]; then
-                echo "   ⚠️  Wrapper folders of another persona remain from an earlier deploy (not deleted;"
-                echo "      they may hold credential files). Review, then remove them yourself:"
-                echo "      rm -rf$_left"
+            [ "$_gone" -gt 0 ] && ! $dry_run && echo "   🧹 Removed $_gone wrapper file(s) of another persona left by an earlier deploy"
+            if [ -n "$_kept" ]; then
+                echo "   ⚠️  Kept files llm-init does not ship in another persona's wrapper folders (review them):"
+                echo "     $_kept"
             fi
         fi
 
@@ -5203,6 +5996,20 @@ llm-init() {
         echo "   ⚠️  .pre-commit-config.yaml template not found in source"
     fi
 
+    # Deploy the CI template (opt-in, --ci; LLMS-52): only when the repo has no ci.yml
+    if $want_ci; then
+        if [ ! -f "$llm_settings_src/templates/ci.yml" ]; then
+            echo "   ⚠️  ci.yml template not found in source"
+        elif [ -f ".github/workflows/ci.yml" ]; then
+            echo "   ✅ .github/workflows/ci.yml preserved (existing CI kept; --ci never overwrites)"
+        elif $dry_run; then
+            echo "   ℹ️  [dry-run] Would deploy .github/workflows/ci.yml from templates/ci.yml"
+        else
+            mkdir -p .github/workflows && cp "$llm_settings_src/templates/ci.yml" .github/workflows/ci.yml \
+                && echo "   ✅ .github/workflows/ci.yml deployed (add the repo's own lint/test jobs)"
+        fi
+    fi
+
     # Deploy .gitallowed (always augment if exists)
     if [ -f "$llm_settings_src/templates/.gitallowed" ]; then
         if [ -f ".gitallowed" ]; then
@@ -5253,6 +6060,11 @@ llm-init() {
                 echo "   ℹ️  [dry-run] Would install pre-commit hooks"
             else
                 _pc_install_err="$(mktemp)"
+                # LLMS-58: take the run-log shim off first so pre-commit sees its own hook
+                # (otherwise it moves the shim to pre-commit.legacy); wrap again below.
+                if [ -f ".llm_settings/git-hooks/runlog-wrap.sh" ]; then
+                    bash .llm_settings/git-hooks/runlog-wrap.sh unwrap pre-commit >/dev/null 2>&1 || true
+                fi
                 if pre-commit install --install-hooks >"$_pc_install_err" 2>&1 || pre-commit install >"$_pc_install_err" 2>&1; then
                     _pc_installed=true
                 else
@@ -5305,6 +6117,7 @@ llm-init() {
                     fi
 
                     echo "   ✅ Pre-commit hooks installed"
+                    _llm_init_hook_runlog_wrap
 
                     # Optional: Run once to verify
                     if _llm_init_ask_yn "Run pre-commit on all files now?"; then
@@ -5335,6 +6148,7 @@ llm-init() {
                     # Run in current directory context (ensure .git is visible)
                     if (cd "$(pwd)" && .llm_settings/git-hooks/install.sh 2>&1); then
                         echo "   ✅ Fallback git hooks installed"
+                        _llm_init_hook_runlog_wrap
                     else
                         echo "   ⚠️  Fallback hook installation failed (not a git repo)"
                     fi
@@ -5348,10 +6162,15 @@ llm-init() {
                 echo "      pip install pre-commit"
             fi
         fi
+        # LLMS-65: last, so pre-commit install and the run-log shim cannot drop it.
+        _llm_init_guard_git_hooks "$dry_run"
     else
         echo "   ⚠️  Not a git repository - hooks not installed"
         echo "      Run 'pre-commit install' or '.llm_settings/git-hooks/install.sh' after git init"
     fi
+    echo ""
+
+    _llm_init_graphify_setup "$source_dir" "$dry_run"
     echo ""
 
     # 8. Security Scripts & Audit
@@ -5420,6 +6239,7 @@ llm-init() {
     echo "     ├── templates/                (.gitignore, pre-commit, .gitallowed)"
     echo "     └── WORKFLOW.md               (multi-agent workflow guide)"
     echo ""
+    $dry_run || { _llm_init_fanout_stamp "$llm_settings_src"; echo ""; }
     echo "📝 Next steps:"
     echo "   1. 📖 Read: .llm_settings/docs/SECURITY_GUIDE.md"
     echo "   2. 📖 Read: .llm_settings/docs/CONFIGURATION_SUMMARY.md"
@@ -5435,13 +6255,22 @@ llm-init() {
     echo "      - gemini      (SECONDARY agent)"
     echo "      - codex       (TERTIARY agent)"
     echo "      - copilot     (QUATERNARY agent)"
+    echo "   9. 🧪 Tests without a prompt: allow this repo's own test entry point in"
+    echo "      .claude/settings.json → permissions.allow, e.g. \"Bash(make test:*)\" or"
+    echo "      \"Bash(bash tests/run-unit.sh:*)\". llm-init keeps such entries; it removes only"
+    echo "      run-anything entries (python3, pytest, bash, chmod …), which only Isaiah may allow."
+    echo "  10. 🌿 Remove a merged branch: three separate commands (a bare 'git pull' on the"
+    echo "      default branch is refused; use --ff-only):"
+    echo "        git switch main && git pull --ff-only"
+    echo "        git push origin --delete <branch>"
+    echo "        git branch -d <branch>"
     echo ""
     echo "🔌 MCP Servers configured:"
     echo "   - GitHub          (.llm_settings/mcp-servers/github/)"
     echo "   - Atlassian       (.llm_settings/mcp-servers/atlassian/)"
     echo "   - AWS API         (via uvx awslabs.aws-api-mcp-server)"
     echo "   - XMind Generator (via npx xmind-generator-mcp)"
-    echo "   - Safari          (via npx safari-mcp)"
+    echo "   - Safari          (safari-mcp; one shared daemon when installed: mcp-servers/safari/safari-daemon.sh)"
     echo "   - Home Assistant  (.llm_settings/mcp-servers/home-assistant/)"
     echo "   - macuse          (opt-in via --mcp macuse; global user-scope, macOS only)"
     echo "   - twg             (opt-in via --mcp twg; not an MCP server — status check only, see docs/MCP_README.md)"
@@ -5688,6 +6517,16 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
     export -f _llm_init_gemini_excluded
     export -f _llm_init_doctor_gemini
     export -f _llm_init_doctor_agy
+    export -f _llm_init_doctor_graphify
+    export -f _llm_init_graphify_setup
+    export -f _llm_init_graphify_section
+    export -f _llm_init_git_hooks_dir
+    export -f _llm_init_graphify_post_merge
+    export -f _llm_init_graphify_post_merge_block
+    export -f _llm_init_graphify_evict_ignored
+    export -f _llm_init_guard_git_hooks
+    export -f _llm_init_guard_git_block
+    export -f _llm_init_doctor_guards
     export -f _llm_init_shell_bootstrap
     export -f _llm_init_agy_user_setup
     export -f _llm_init_vim_setup

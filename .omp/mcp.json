@@ -1,19 +1,11 @@
 {
   "mcpServers": {
-    "github-labs": {
-      "command": ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh",
-      "args": []
-    },
     "github-agentshroud": {
       "command": ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh",
       "args": []
     },
     "atlassian-agentshroud": {
       "command": ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh",
-      "args": []
-    },
-    "atlassian-labs": {
-      "command": ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh",
       "args": []
     },
     "xmind": {
@@ -29,14 +21,10 @@
       }
     },
     "safari": {
-      "command": "/opt/homebrew/bin/npx",
+      "command": ".llm_settings/mcp-servers/safari/mcp-safari.sh",
       "args": [
-        "-y",
         "safari-mcp@2.25.0"
-      ],
-      "env": {
-        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-      }
+      ]
     },
     "home-assistant": {
       "command": ".llm_settings/mcp-servers/home-assistant/mcp-ha.sh",
@@ -45,6 +33,12 @@
     "devonthink": {
       "command": ".llm_settings/mcp-servers/devonthink/mcp-devonthink.sh",
       "args": []
+    },
+    "gmail-personal": {
+      "command": ".llm_settings/mcp-servers/gmail/mcp-gmail.sh",
+      "args": [
+        "personal"
+      ]
     }
   }
 }

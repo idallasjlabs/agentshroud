@@ -45,26 +45,21 @@ Use this skill when:
 4. Click "Generate token"
 5. **COPY THE TOKEN IMMEDIATELY** (you won't see it again)
 
-#### Step 2: Update .env File
+#### Step 2: Store the token where the account's wrapper reads it
+Each GitHub account has its own wrapper, `.llm_settings/mcp-servers/github/<account>/github-mcp-wrapper.sh` (`labs`, `agentshroud`, `fluence`, `idallasj`, `default`). The wrapper exports `GITHUB_PERSONAL_ACCESS_TOKEN` from the first of:
+1. the account's environment variable (for example `GITHUB_TOKEN_LABS`);
+2. a `.env` file in that account's folder;
+3. `.llm_settings/scripts/security/resolve-cred.sh`, which reads the macOS Keychain (Linux: libsecret) item `GitHub MCP [<account>]`, then 1Password if it can be reached without a prompt.
+
+Recommended: store the new token in the Keychain (it asks for the value; nothing is written to the repo):
 ```bash
-# Navigate to GitHub MCP directory
-cd .llm_settings/mcp-servers/github
-
-# Edit .env file (create if doesn't exist)
-nano .env
+bash .llm_settings/scripts/security/setup-keychain.sh "GitHub MCP [labs]"
 ```
-
-Add or update:
-```bash
-GITHUB_PERSONAL_ACCESS_TOKEN=YOUR_GITHUB_PERSONAL_ACCESS_TOKEN
-```
-
-Save and exit (Ctrl+O, Enter, Ctrl+X)
 
 #### Step 3: Verify Authentication
 ```bash
 # Test the MCP connection
-./.llm_settings/mcp-servers/github/test-mcp.sh
+./.llm_settings/mcp-servers/github/scripts/test-mcp.sh
 
 # Expected output: "✓ GitHub MCP server is working"
 ```
@@ -103,7 +98,7 @@ rm ~/.claude/mcp/atlassian-oauth-token.json 2>/dev/null
 #### Verify Authentication
 ```bash
 # Test Atlassian MCP connection
-echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote https://mcp.atlassian.com/v1/mcp
+echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0.0"}}}' | npx -y mcp-remote@0.19.0 https://mcp.atlassian.com/v1/mcp
 
 # Expected: Initialization response with server capabilities
 ```
@@ -172,7 +167,7 @@ aws sts get-caller-identity --profile your-sso-profile
 **Cause:** GitHub MCP server image not pulled
 **Fix:**
 ```bash
-docker pull ghcr.io/github/github-mcp-server:latest
+docker pull ghcr.io/github/github-mcp-server:v2.3.0
 ```
 
 ### Atlassian: "OAuth flow failed"
@@ -204,7 +199,7 @@ aws sso login --profile your-sso-profile
 - Use **90-day expiration** (not "No expiration")
 - Grant **minimal scopes** needed
 - Create separate tokens for different tools
-- Store tokens in `.env` files (gitignored)
+- Store tokens in the Keychain via `setup-keychain.sh` (a per-account `.env` file is the gitignored fallback)
 - **NEVER** commit tokens to Git
 
 ### Atlassian OAuth
@@ -227,7 +222,7 @@ aws sso login --profile your-sso-profile
 
 ## Verification Checklist
 After re-authentication:
-- [ ] Test connection: `./.llm_settings/mcp-servers/github/test-mcp.sh` (GitHub)
+- [ ] Test connection: `./.llm_settings/mcp-servers/github/scripts/test-mcp.sh` (GitHub)
 - [ ] Verify credentials: `aws sts get-caller-identity` (AWS)
 - [ ] Restart Claude Code session
 - [ ] Confirm MCP operations work (search code, query Jira, etc.)

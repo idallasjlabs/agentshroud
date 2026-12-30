@@ -268,12 +268,7 @@ copilot --allow-tool 'bash'   # Allow command execution
 
 ## Repository Context
 
-This repository implements a **Data Lakehouse platform** for distributed energy storage systems.
-
-### Primary Focus
-- Data pipelines (Central DAS → S3 lakehouse)
-- Schema validation and partitioning
-- Data quality checks
+This guide is the same in every repository that llm-init manages. What this repository is and how its tests run are in `CLAUDE.md` (its project section).
 
 ### Key Testing Requirements
 - ≥80% code coverage

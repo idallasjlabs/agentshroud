@@ -56,6 +56,18 @@ git add test.txt
 git commit -m "test"  # Should be blocked!
 ```
 
+## Run log (LLMS-58)
+
+When llm-init installs the hook it also turns on a run log: one line per run
+(date, repo, hook, result, seconds) in `~/Library/Logs/llm-init-git-hooks.log`,
+capped at 1 MiB plus one older copy (`.1`). Nothing from the commit is logged.
+
+```bash
+tail -20 ~/Library/Logs/llm-init-git-hooks.log
+bash .llm_settings/git-hooks/runlog-wrap.sh status     # wrapped or not
+bash .llm_settings/git-hooks/runlog-wrap.sh unwrap     # turn it off
+```
+
 ## Troubleshooting
 
 **Hook not running?**

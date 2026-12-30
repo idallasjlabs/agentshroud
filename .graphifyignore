@@ -505,3 +505,22 @@ CHANGELOG*.md
 **/CHANGELOG*.md
 **/CHANGES.md
 **/HISTORY.md
+
+# ── added by llm-init ──
+.agent/
+.grok/
+.github/agent-prompts/
+/.github/copilot-instructions.md
+/.github/COPILOT_CLI_SETUP.md
+/.github/mcp.json
+/.crush.json
+/CLAUDE.md
+.claude/settings.local.json*
+*.env
+secrets/
+vendor/
+coverage/
+.obsidian/
+[Cc][Hh][Aa][Nn][Gg][Ee][Ll][Oo][Gg]*
+[Cc][Hh][Aa][Nn][Gg][Ee][Ss]*
+[Hh][Ii][Ss][Tt][Oo][Rr][Yy]*

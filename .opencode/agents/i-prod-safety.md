@@ -18,3 +18,5 @@ The production-safety checks now live in the testing agent suite:
 | Pre/post-deployment gate (backup, smoke) | `/i-ps` (unchanged) |
 
 Invoke `/i-release-gate` and follow its playbook.
+
+Removal: delete this alias once no deployed repo or document still names `/i-prod-safety` (check with `git grep -n i-prod-safety`).

@@ -17,13 +17,8 @@
       "Bash(pip-audit:*)",
       "Bash(cosign:*)",
       "Bash(syft:*)",
-      "Bash(chmod:*)",
-      "Bash(python:*)",
-      "Bash(python3:*)",
-      "Bash(conda run:*)",
       "Bash(ruff:*)",
       "Bash(black:*)",
-      "Bash(pytest:*)",
       "Bash(git:*)",
       "Bash(gh:*)",
       "Bash(gitleaks:*)",
@@ -36,7 +31,6 @@
       "Bash(mypy:*)",
       "Bash(semgrep:*)",
       "Bash(shellcheck:*)",
-      "Bash(node:*)",
       "Bash(npm:*)",
       "Bash(conda:*)",
       "Bash(ls:*)",
@@ -69,7 +63,6 @@
       "Bash(tar:*)",
       "Bash(rsync:*)",
       "Bash(tee:*)",
-      "Bash(xargs:*)",
       "Bash(timeout:*)",
       "Bash(curl:*)",
       "Bash(tmux:*)",
@@ -82,7 +75,8 @@
       "mcp__atlassian__createJiraIssue",
       "mcp__atlassian__addCommentToJiraIssue",
       "mcp__atlassian__getTransitionsForJiraIssue",
-      "mcp__atlassian__transitionJiraIssue"
+      "mcp__atlassian__transitionJiraIssue",
+      "Bash(python3 -m json.tool:*)"
     ],
     "deny": [
       "Read(docker/secrets/**)",
@@ -91,6 +85,16 @@
       "Read(**/history.env)",
       "Read(**/.env)",
       "Read(**/.env.*)"
+    ],
+    "ask": [
+      "Edit(**/.claude/settings.json)",
+      "Edit(**/.claude/settings.local.json)",
+      "Edit(**/.claude/scripts/**)",
+      "Edit(**/.git/hooks/**)",
+      "Write(**/.claude/settings.json)",
+      "Write(**/.claude/settings.local.json)",
+      "Write(**/.claude/scripts/**)",
+      "Write(**/.git/hooks/**)"
     ]
   },
   "model": "sonnet",
@@ -104,19 +108,28 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/warn_dangerous_bash.sh"
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/warn_dangerous_bash.sh",
+            "timeout": 30
           },
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/block_main_commits.sh"
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/block_main_commits.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
           },
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/require_impact_analysis.sh"
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/require_impact_analysis.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
           },
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/block_credential_read.sh"
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/block_credential_read.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
+          },
+          {
+            "type": "command",
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/protect_guards.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
           }
         ]
       },
@@ -125,7 +138,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/block_credential_write.sh"
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/block_credential_write.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
           }
         ]
       },
@@ -134,7 +148,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/scripts/claude-hooks/block_credential_write.sh"
+            "command": "g=\"$CLAUDE_PROJECT_DIR/.claude/scripts/claude-hooks/block_credential_write.sh\"; [ -x \"$g\" ] || { echo \"BLOCKED: guard $g is missing or not executable (re-run llm-init)\" >&2; exit 2; }; if command -v perl >/dev/null 2>&1; then perl -e 'alarm 20; exec @ARGV' \"$g\"; else \"$g\"; fi; rc=$?; [ \"$rc\" -eq 0 ] || { [ \"$rc\" -eq 2 ] || echo \"BLOCKED: guard $g failed (exit $rc), so the call is blocked\" >&2; exit 2; }",
+            "timeout": 30
           }
         ]
       },
@@ -152,7 +167,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "HIT=$(python3 -c \"import json,sys;d=json.load(sys.stdin);t=d.get('tool_input',d);s=(str(t.get('file_path') or '')+' '+str(t.get('pattern') or '')+' '+str(t.get('path') or '')).lower().replace(chr(92),'/');exts=('.py','.js','.ts','.tsx','.jsx','.go','.rs','.java','.rb','.c','.h','.cpp','.hpp','.cc','.cs','.kt','.swift','.php','.scala','.lua','.sh','.md','.rst','.txt','.mdx');sys.stdout.write('1' if 'graphify-out/' not in s and any(e in s for e in exts) else '')\" 2>/dev/null || true); if [ \"$HIT\" = 1 ] && [ -f graphify-out/graph.json ]; then echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"additionalContext\":\"MANDATORY: graphify-out/graph.json exists. You MUST run graphify before reading source files. Use: `graphify query \\\"<question>\\\"` (scoped subgraph), `graphify explain \\\"<concept>\\\"`, or `graphify path \\\"<A>\\\" \\\"<B>\\\"`. Only read raw files after graphify has oriented you, or to modify/debug specific lines. This rule applies to subagents too \u2014 include it in every subagent prompt involving code exploration.\"}}'; fi || true"
+            "command": "HIT=$(python3 -c \"import json,sys;d=json.load(sys.stdin);t=d.get('tool_input',d);s=(str(t.get('file_path') or '')+' '+str(t.get('pattern') or '')+' '+str(t.get('path') or '')).lower().replace(chr(92),'/');exts=('.py','.js','.ts','.tsx','.jsx','.go','.rs','.java','.rb','.c','.h','.cpp','.hpp','.cc','.cs','.kt','.swift','.php','.scala','.lua','.sh','.md','.rst','.txt','.mdx');sys.stdout.write('1' if 'graphify-out/' not in s and any(e in s for e in exts) else '')\" 2>/dev/null || true); if [ \"$HIT\" = 1 ] && [ -f graphify-out/graph.json ]; then echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"additionalContext\":\"MANDATORY: graphify-out/graph.json exists. You MUST run graphify before reading source files. Use: `graphify query \\\"<question>\\\"` (scoped subgraph), `graphify explain \\\"<concept>\\\"`, or `graphify path \\\"<A>\\\" \\\"<B>\\\"`. Only read raw files after graphify has oriented you, or to modify/debug specific lines. This rule applies to subagents too — include it in every subagent prompt involving code exploration.\"}}'; fi || true"
           }
         ]
       }

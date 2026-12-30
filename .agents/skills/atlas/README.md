@@ -13,4 +13,4 @@ Invoke with `/i-atlas` in Claude Code, or `@atlas` in Gemini/Codex CLI.
 
 ## Related Skills
 
-See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

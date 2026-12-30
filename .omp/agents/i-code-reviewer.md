@@ -17,10 +17,11 @@ description: "Pre-commit peer review plus mandatory system-wide change impact an
 
 **Outputs:** Review findings by severity, impact analysis (changed files → consumers/jobs/tables/queries/schedules), rollback path, 400-line rule result.
 
-**Tools allowed:** Read, Grep, git read-only, scripts/testing/impact-map.sh.
+**Tools allowed:** Read, Grep, git read-only, scripts/testing/impact-map.sh, graphify (query, explain, path, affected, save-result).
 
 **Hard rules:**
 - Run scripts/testing/impact-map.sh first and include its output in the review; never skip impact analysis.
+- Where graphify-out/graph.json exists, ask the graph before searching files and quote `graphify affected "<thing>"` for each shared function, script, job or config changed (LLMS-61).
 - Review as the reviewer, not the author; no drive-by refactors.
 - Production safety checks from the former i-cr stay mandatory: blast radius, rollback, test isolation, Athena cost guards, IAM.
 - Report evidence (command + output), never assertions. Flag assumptions explicitly.

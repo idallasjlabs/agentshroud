@@ -23,7 +23,7 @@ model: inherit
 **Hard rules:**
 - Every requirement must map to at least one test or an explicit "not testable" finding.
 - Hand off acceptance criteria to i-unit-tdd; do not write production code.
-- Reuse /i-bdd, /i-pca, /i-architecture-review, /i-sec-defense instead of duplicating them.
+- Reuse /i-pca, /i-architecture-review, /i-sec-defense instead of duplicating them.
 - Report evidence (command + output), never assertions. Flag assumptions explicitly.
 - Gate scripts run in `I_GATE=report` by default; in `block` mode a failure stops the stage.
 - Never write secrets, never touch production data, read-only by default.

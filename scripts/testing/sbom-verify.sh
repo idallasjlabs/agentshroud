@@ -15,8 +15,16 @@ fi
 if [ -z "$sbom" ] || [ ! -f "$sbom" ]; then
     t_skip sbom "no SBOM found (set I_SBOM, or generate one with syft/cdxgen)"
 else
-    if /usr/bin/grep -q -E '"(components|packages)"' "$sbom" && /usr/bin/grep -q '{' <<<"$(head -c1 "$sbom")"; then
-        t_record sbom-valid pass "$sbom has components/packages"
+    # Count CycloneDX components or SPDX packages; an SBOM listing nothing proves nothing.
+    n="$(python3 -c 'import json,sys
+try: d=json.load(open(sys.argv[1]))
+except Exception: print(-1); sys.exit()
+c=d.get("components", d.get("packages")) if isinstance(d,dict) else None
+print(len(c) if isinstance(c,list) else -1)' "$sbom" 2>/dev/null || echo -1)"
+    if [ "${n:--1}" -gt 0 ] 2>/dev/null; then
+        t_record sbom-valid pass "$sbom lists $n components/packages"
+    elif [ "$n" = "0" ]; then
+        t_record sbom-valid fail "$sbom lists 0 components/packages"
     else
         t_record sbom-valid fail "$sbom is not a CycloneDX/SPDX document"
     fi

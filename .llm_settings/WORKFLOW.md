@@ -21,9 +21,9 @@ This repository implements a full lifecycle AI-augmented development system.
 | Idea | `/i-pm`, `/i-agile`, `/i-scrum` |
 | Design | `/i-sad`, `/i-architecture-review` |
 | Development | `/i-unit-tdd` (was `/i-tdd`), `/i-apollo`, `/i-atlas`, `/i-hdev`, `/i-odev` |
-| Testing | `/i-test-architect`, `/i-integration-qa`, `/i-system-nfr`, `/i-bdd`, `/i-code-reviewer` (see Testing Agent Workflow) |
+| Testing | `/i-test-architect`, `/i-integration-qa`, `/i-system-nfr`, `/i-code-reviewer` (see Testing Agent Workflow) |
 | Security | `/i-sec`, `/i-sec-defense`, `i-security-reviewer` (subagent) |
-| Build | `/i-ci`, `/i-cd`, `/i-cicd` |
+| Build | `/i-cicd` |
 | Deploy | `/i-production`, `/i-gitops` |
 | Operate | `/i-sre`, `/i-aws`, `/i-observability` |
 | Improve | `/i-kaizen`, `/i-eightd`, `/i-socrates` |
