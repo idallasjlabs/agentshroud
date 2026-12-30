@@ -9,11 +9,50 @@ set -euo pipefail
 # when the host Docker CLI is newer than the Docker Engine inside the Colima VM.
 export DOCKER_API_VERSION="${DOCKER_API_VERSION:-1.53}"
 
-# Ensure the Colima Docker socket is group-writable (required on macOS with Colima).
+# BEGIN lock-down-docker-sock
+# Keep the Colima Docker socket owner-only (SCRUM-882). asb used to run
+# `chmod g+rw` on it; on macOS the group is staff, which every local account is
+# in, so any account could drive prod Docker. Each user runs their own Colima
+# VM, so nobody else needs it by default. An account that does is listed in
+# $HOME/.agentshroud/docker-sock-readers (one per line, # comments ok) and gets
+# a per-user read/write ACL, never a group or everyone, re-applied every run.
+# Invalid or unknown names are reported and skipped.
+_lock_colima_sock() {
+  local sock="$1" readers_file="$HOME/.agentshroud/docker-sock-readers" line u
+  [ -S "$sock" ] || return 0
+  chmod go-rwx "$sock" || echo "  WARN: could not make $sock owner-only" >&2
+  [ -f "$readers_file" ] || return 0
+  while IFS= read -r line || [ -n "$line" ]; do
+    u="${line%%#*}"
+    u="${u//[[:space:]]/}"
+    [ -n "$u" ] || continue
+    if [[ ! "$u" =~ ^[a-z_][a-z0-9._-]{0,31}$ ]]; then
+      echo "  WARN: docker-sock-readers: skipped invalid reader name" >&2
+      continue
+    fi
+    if ! id -u "$u" >/dev/null 2>&1; then
+      echo "  WARN: docker-sock-readers: skipped unknown reader '$u'" >&2
+      continue
+    fi
+    if [ "$(uname -s)" = "Darwin" ]; then
+      # Remove before add so repeated runs never stack duplicate entries.
+      chmod -a "user:$u allow read,write" "$sock" 2>/dev/null || true
+      chmod +a "user:$u allow read,write" "$sock" \
+        || echo "  WARN: docker-sock-readers: could not grant '$u' on $sock" >&2
+    elif command -v setfacl >/dev/null 2>&1; then
+      setfacl -m "u:$u:rw" "$sock" \
+        || echo "  WARN: docker-sock-readers: could not grant '$u' on $sock" >&2
+    else
+      echo "  WARN: setfacl not found — docker-sock-readers grant for '$u' not applied" >&2
+    fi
+  done <"$readers_file"
+}
+# END lock-down-docker-sock
+
 # Each user runs their own Colima VM; DOCKER_HOST selects the correct socket.
 _COLIMA_SOCK="$HOME/.colima/default/docker.sock"
 if [ -S "$_COLIMA_SOCK" ]; then
-  chmod g+rw "$_COLIMA_SOCK" 2>/dev/null || true
+  _lock_colima_sock "$_COLIMA_SOCK"
   export DOCKER_HOST="unix://$_COLIMA_SOCK"
 fi
 

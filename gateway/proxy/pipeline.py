@@ -1208,31 +1208,81 @@ class SecurityPipeline:
                 except Exception as exc:
                     logger.error("PromptProtection error: %s", exc)
 
-        # Step 1.6: Encoding Bypass Detection
+        # Step 1.6: Encoding Bypass Detection (SCRUM-875).
+        # Decoded text is rescanned by the same PII and outbound filters. If
+        # they redact anything, the encoded segment was hiding it: deliver the
+        # redacted decoded text, never the encoded original. Otherwise deliver
+        # the reply unchanged; benign encoded data is not rewritten (COR-P-002).
+        decoded_for_scan: Optional[str] = None
         if self.encoding_detector:
             encoding_result = self.encoding_detector.analyze(
                 text=result.sanitized_message,
             )
 
-            # Re-scan decoded content with previous filters if encoding was detected
             if encoding_result.detected:
                 encodings_found = [layer.encoding for layer in encoding_result.layers]
                 result.encoding_detections = encodings_found
                 result.encoding_decoded_segments = len(encoding_result.layers)
                 self._stats["encoding_detected"] += 1
-
-                # Update the message to the fully decoded version for further processing
-                result.sanitized_message = encoding_result.cleaned_text
-
                 logger.info(
                     f"Encoding bypass detected: {len(encodings_found)} methods, "
                     f"{len(encoding_result.layers)} segments decoded from {source}"
                 )
 
+                decoded = encoding_result.cleaned_text
+                decoded_for_scan = decoded
+                rescanned = decoded
+                if self.pii_sanitizer:
+                    rescan = await self.pii_sanitizer.sanitize(decoded)
+                    if getattr(rescan, "blocked", False) is True:
+                        result.action = PipelineAction.BLOCK
+                        result.blocked = True
+                        result.block_reason = (
+                            "PII detected in encoded outbound content (DLP block): "
+                            f"{sorted(rescan.entity_types_found)}"
+                        )
+                        self._stats["outbound_blocked"] += 1
+                        entry = await self.audit_chain.append_block(
+                            response, "outbound_encoded_pii_blocked", metadata
+                        )
+                        result.audit_entry_id = entry.id
+                        result.audit_hash = entry.chain_hash
+                        result.processing_time_ms = (time.time() - start) * 1000
+                        return result
+                    if rescan.redactions:
+                        rescanned = rescan.sanitized_content
+                        result.pii_redactions = sorted(
+                            set(result.pii_redactions or []) | set(rescan.entity_types_found)
+                        )
+                        result.pii_redaction_count += len(rescan.redactions)
+                        self._stats["outbound_sanitized"] += 1
+                        self._stats["pii_redactions_total"] += len(rescan.redactions)
+                if self.outbound_filter:
+                    refilter = self.outbound_filter.filter_response(
+                        response_text=rescanned,
+                        user_trust_level=user_trust_level,
+                        source=source,
+                    )
+                    if refilter.matches:
+                        rescanned = refilter.filtered_text
+                        result.info_filter_redaction_count += refilter.redaction_count
+                if rescanned != decoded:
+                    logger.warning(
+                        "Encoded outbound content hid filtered data; delivering the "
+                        f"redacted decoded text (source={source})"
+                    )
+                    result.sanitized_message = rescanned
+                    decoded_for_scan = None
+
         # Step 1.7: Canary Tripwire (Final Defense)
         if self.canary_tripwire:
+            # Also scan the decoded form, so a canary hidden in an encoded
+            # segment is caught even when the reply itself is left encoded.
+            tripwire_text = result.sanitized_message
+            if decoded_for_scan is not None:
+                tripwire_text = f"{tripwire_text}\n{decoded_for_scan}"
             tripwire_result = self.canary_tripwire.scan_response(
-                response_text=result.sanitized_message, source=source
+                response_text=tripwire_text, source=source
             )
 
             if tripwire_result.is_blocked:
