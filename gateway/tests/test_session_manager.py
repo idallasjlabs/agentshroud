@@ -48,6 +48,11 @@ class TestSessionIsolation:
         assert s.workspace_dir.exists()
         assert s.workspace_dir.is_dir()
 
+    def test_private_tmp_directory_created(self, mgr):
+        # SCRUM-871: each session gets its own tmp/ instead of the shared /tmp.
+        s = mgr.get_or_create_session("user-a")
+        assert (s.workspace_dir / "tmp").is_dir()
+
     def test_memory_file_created(self, mgr):
         s = mgr.get_or_create_session("user-a")
         assert s.memory_file.exists()

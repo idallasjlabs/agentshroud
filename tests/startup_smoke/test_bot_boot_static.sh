@@ -499,6 +499,45 @@ check "S28: start-agentshroud.sh cron pass waits >= 600 s for the gateway (got $
     "$([[ "${_s28_limit:-0}" =~ ^[0-9]+$ ]] && (( _s28_limit >= 600 )) && grep -q '_gw_wait}" -lt "${_CRON_GW_WAIT_MAX}"' "$start_sh" && echo true || echo false)" \
     "cron gateway wait is missing, not wired, or under 600 s"
 
+# S29: asb keeps the Colima docker.sock owner-only (SCRUM-882). It used to run
+# `chmod g+rw` on it every time; on macOS the group is staff, so any local
+# account could drive prod Docker. Behavioral: run the real function from
+# scripts/asb on a real socket seeded with the old group-rw mode; a readers
+# file grants named, existing accounts a per-user ACL, never group or everyone.
+_s29_block="$(sed -n '/^# BEGIN lock-down-docker-sock$/,/^# END lock-down-docker-sock$/p' "$asb_sh")"
+_s29_mode() { stat -c '%a' "$1" 2>/dev/null || stat -f '%Lp' "$1"; }
+_s29_dir="$(mktemp -d)"; _s29_home="$(mktemp -d)"; _s29_sock="$_s29_dir/docker.sock"
+python3 -c 'import socket,sys; socket.socket(socket.AF_UNIX).bind(sys.argv[1])' "$_s29_sock"
+chmod 660 "$_s29_sock"
+( eval "$_s29_block"; HOME="$_s29_home" _lock_colima_sock "$_s29_sock" ) >/dev/null 2>&1 || true
+_s29_got="$(_s29_mode "$_s29_sock")"
+check "S29: asb _lock_colima_sock makes docker.sock owner-only (600)" \
+    "$([[ -n "$_s29_block" && -S "$_s29_sock" && "$_s29_got" == "600" ]] && echo true || echo false)" \
+    "expected 600 on a socket, got '${_s29_got}' (block found: $([[ -n "$_s29_block" ]] && echo yes || echo no))"
+check "S29: asb no longer widens docker.sock with chmod g+rw" \
+    "$(grep -qE 'chmod[[:space:]]+g\+rw[^#]*docker\.sock|chmod[[:space:]]+g\+rw[[:space:]]+"\$_COLIMA_SOCK"' "$asb_sh" && echo false || echo true)" \
+    "scripts/asb still runs chmod g+rw on the Colima socket"
+# (b) readers file: per-user rw ACL for the named, existing account only.
+_s29_me="$(id -un)"; mkdir -p "$_s29_home/.agentshroud"
+printf '# comment\n%s\nnot a valid name!\nno-such-user-s29\n' "$_s29_me" > "$_s29_home/.agentshroud/docker-sock-readers"
+_s29_out="$( eval "$_s29_block"; HOME="$_s29_home" _lock_colima_sock "$_s29_sock" 2>&1 )" || true
+_s29_acl=false
+if [[ "$(uname -s)" == "Darwin" ]]; then
+    ls -le "$_s29_sock" | grep -q "user:${_s29_me} allow read,write" \
+        && [[ "$(ls -le "$_s29_sock" | grep -c "user:${_s29_me} allow")" == "1" ]] \
+        && [[ "$(_s29_mode "$_s29_sock")" == "600" ]] && _s29_acl=true
+elif command -v getfacl >/dev/null 2>&1; then
+    _s29_facl="$(getfacl -p "$_s29_sock" 2>/dev/null)"
+    grep -q "^user:${_s29_me}:rw-" <<<"$_s29_facl" && grep -q '^group::---' <<<"$_s29_facl" \
+        && grep -q '^other::---' <<<"$_s29_facl" && _s29_acl=true
+else
+    grep -q 'WARN: setfacl not found' <<<"$_s29_out" && _s29_acl=true
+fi
+grep -q "skipped invalid reader name" <<<"$_s29_out" && grep -q "skipped unknown reader 'no-such-user-s29'" <<<"$_s29_out" || _s29_acl=false
+check "S29: docker-sock-readers grants a per-user ACL only to valid, existing accounts" \
+    "$_s29_acl" "ACL missing/duplicated, socket not 600, or bad names not reported: ${_s29_out//$'\n'/ }"
+rm -rf "$_s29_dir" "$_s29_home"
+
 # ── Summary ────────────────────────────────────────────────────────────────
 echo ""
 total=$(( pass + fail ))

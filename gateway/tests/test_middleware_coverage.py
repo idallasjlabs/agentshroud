@@ -785,22 +785,13 @@ class TestIsPathAllowedForUser:
     # on Linux containers; these cases are exercised in integration tests.
 
     def test_other_user_under_users_base_denied(self, mm, tmp_path):
-        # Use a non-/tmp workspace. _is_path_allowed_for_user treats /tmp as
-        # a system-allowed path, so a fixture-default tempfile.mkdtemp()
-        # workspace returns True on Linux (where mkdtemp lives under /tmp)
-        # before the users-base deny rule is even reached.
-        import os
-
+        # Runs on every OS since SCRUM-871: /tmp no longer pre-empts the deny.
         workspace = tmp_path / "non-tmp-workspace"
         workspace.mkdir()
         mm.bot_workspace_path = str(workspace)
         users = workspace / "users"
         (users / "other").mkdir(parents=True)
         my_ws = str(users / USER_ID)
-        if str(workspace.resolve()).startswith(os.path.realpath("/tmp")):
-            pytest.skip(
-                "tmp_path resolves under /tmp; cross-user deny pre-empted by /tmp allowlist"
-            )
         assert mm._is_path_allowed_for_user(str(users / "other" / "x.txt"), my_ws, USER_ID) is False
 
     def test_users_heuristic_denied(self, mm):
@@ -819,6 +810,57 @@ class TestIsPathAllowedForUser:
 
     def test_exception_fails_secure(self, mm):
         assert mm._is_path_allowed_for_user("/tmp/\x00bad", "/tmp/ws", USER_ID) is False
+
+    # SCRUM-871: containment is by path component, not by string prefix.
+    def test_sibling_workspace_with_shared_prefix_denied(self, mm):
+        # Paths need not exist (resolve is non-strict); kept off /tmp so the
+        # /tmp allowlist cannot decide the case on Linux runners.
+        mm.bot_workspace_path = "/nonexistent/ws"
+        mine = f"/nonexistent/ws/users/{USER_ID}"
+        theirs = f"/nonexistent/ws/users/{USER_ID}2"
+        assert mm._is_path_allowed_for_user(f"{theirs}/secret.txt", mine, USER_ID) is False
+        assert mm._is_path_allowed_for_user(f"{mine}/ok.txt", mine, USER_ID) is True
+
+    def test_other_users_file_under_tmp_denied(self, mm):
+        # The production base workspace lives under /tmp; /tmp itself must not
+        # grant access to another user's files there (SCRUM-871).
+        import os
+
+        base = os.path.realpath("/tmp") + "/agentshroud-test-871/workspace"
+        mm.bot_workspace_path = base
+        mine = f"{base}/users/{USER_ID}/bots/openclaw/workspace"
+        theirs = f"{base}/users/other/bots/openclaw/workspace/notes.txt"
+        assert mm._is_path_allowed_for_user(theirs, mine, USER_ID) is False
+        assert mm._is_path_allowed_for_user("/tmp/anything.txt", mine, USER_ID) is False
+        assert mm._is_path_allowed_for_user(f"{mine}/tmp/scratch.txt", mine, USER_ID) is True
+
+    def test_shared_lookalike_denied(self, mm):
+        mm.bot_workspace_path = "/nonexistent/ws"
+        assert (
+            mm._is_path_allowed_for_user(
+                "/nonexistent/ws/shared-private/x", "/nonexistent/ws/users/me", USER_ID
+            )
+            is False
+        )
+        assert (
+            mm._is_path_allowed_for_user(
+                "/nonexistent/ws/shared/x", "/nonexistent/ws/users/me", USER_ID
+            )
+            is True
+        )
+
+    def test_system_path_lookalikes_denied(self, mm):
+        import os
+
+        tmp_real = os.path.realpath("/tmp")
+        for bad in (tmp_real + "evil/x", "/proc/meminfo-x", "/etc/os-release.d/x"):
+            assert (
+                mm._is_path_allowed_for_user(bad, "/nonexistent/ws/users/me", USER_ID) is False
+            ), bad
+        assert (
+            mm._is_path_allowed_for_user("/etc/os-release", "/nonexistent/ws/users/me", USER_ID)
+            is True
+        )
 
 
 # ── scan_tool_result / filter_outbound_response ──────────────────────────────
