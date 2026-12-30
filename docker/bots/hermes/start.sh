@@ -261,7 +261,7 @@ echo "[hermes-startup] Starting Hermes Agent gateway (Telegram/Discord long-poll
 # so it's visible on every single restart, not just discoverable later via
 # a failed cron run. Keep this key list in sync with run-standalone.sh's
 # HERMES_SECRET_KEYS.
-_HERMES_EXPECTED_SECRETS="hermes_telegram_bot_token slack_bot_token_hermes slack_app_token_hermes brave_api_key anthropic_oauth_token openai_api_key hermes_api_key github_pat hermes_healthchecks_url gateway_password feedbin_email feedbin_password podcastindex_api_key podcastindex_api_secret"  # pragma: allowlist secret -- names of mounted secret files, not values
+_HERMES_EXPECTED_SECRETS="hermes_telegram_bot_token slack_bot_token_hermes slack_app_token_hermes brave_api_key anthropic_oauth_token openai_api_key hermes_api_key github_pat hermes_healthchecks_url gateway_agent_token feedbin_email feedbin_password podcastindex_api_key podcastindex_api_secret"  # pragma: allowlist secret -- names of mounted secret files, not values
 _hermes_missing_secrets=""
 for _key in ${_HERMES_EXPECTED_SECRETS}; do
     if [ -s "/run/secrets/${_key}" ]; then
