@@ -1154,3 +1154,109 @@ async def test_proxy_image_generation_audits_without_prompt_text(monkeypatch):
     assert kwargs["direction"] == "image_generation"
     assert "secret plan" not in json.dumps([args, kwargs], default=str)
     assert kwargs["metadata"]["status"] == 200 and kwargs["metadata"]["user_id"] == "u1"
+
+
+# --- SCRUM-851: no cloud image generation through the LLM proxy ---------------
+# Owner directive 2026-12-25: images are generated locally (FLUX) only. The
+# /v1/images/generations route already goes to FLUX; these cover the other way a
+# cloud image model could be reached through the gateway: a Gemini image model on
+# generateContent (direct, or via the OpenAI→Gemini translation, which would use
+# the gateway's own Google key) and an OpenAI image model on chat/completions.
+
+
+@pytest.mark.parametrize(
+    "path,model,expected",
+    [
+        ("/v1beta/models/gemini-nano-banana-2.1:generateContent", "", True),
+        ("/v1beta/models/gemini-3.1-flash-image-preview:streamGenerateContent", "", True),
+        ("/v1beta/models/imagen-4.0-generate-001:predict", "", True),
+        ("/v1/chat/completions", "gpt-image-2", True),
+        ("/v1/chat/completions", "openai/dall-e-3", True),
+        ("/v1/chat/completions", "google/gemini-2.5-flash-image", True),
+        ("/v1beta/models/gemini-3-flash:generateContent", "", False),
+        ("/v1/chat/completions", "gpt-4o-mini", False),
+        ("/v1/chat/completions", "gemini-3-pro", False),
+    ],
+)
+def test_cloud_image_model_detection(path, model, expected):
+    assert bool(llm_proxy_module.cloud_image_model(path, model)) is expected
+
+
+@pytest.mark.asyncio
+async def test_proxy_messages_refuses_gemini_image_model_on_generate_content(monkeypatch):
+    proxy = LLMProxy(sanitizer=_FakeSanitizer())
+    monkeypatch.setattr(llm_proxy_module, "MODEL_MODE", "cloud")
+    forward = AsyncMock(return_value=(200, {"content-type": "application/json"}, b"{}"))
+    proxy._forward_request = forward  # type: ignore[method-assign]
+
+    status, _, body = await proxy.proxy_messages(
+        "/v1beta/models/gemini-nano-banana-2.1:generateContent",
+        json.dumps({"contents": [{"parts": [{"text": "a cat"}]}]}).encode(),
+        {"content-type": "application/json"},
+    )
+
+    assert status == 403
+    assert "local" in json.loads(body)["error"]["message"].lower()
+    forward.assert_not_awaited()
+
+
+@pytest.mark.asyncio
+async def test_proxy_messages_refuses_gemini_image_model_via_openai_translation(monkeypatch):
+    proxy = LLMProxy(sanitizer=_FakeSanitizer())
+    monkeypatch.setattr(llm_proxy_module, "MODEL_MODE", "cloud")
+    forward = AsyncMock(return_value=(200, {"content-type": "application/json"}, b"{}"))
+    proxy._forward_request = forward  # type: ignore[method-assign]
+
+    status, _, _ = await proxy.proxy_messages(
+        "/v1/chat/completions",
+        json.dumps(
+            {
+                "model": "gemini-3.1-flash-image-preview",
+                "messages": [{"role": "user", "content": "draw a cat"}],
+            }
+        ).encode(),
+        {"content-type": "application/json"},
+    )
+
+    assert status == 403
+    forward.assert_not_awaited()
+
+
+@pytest.mark.asyncio
+async def test_proxy_messages_still_forwards_gemini_text_model(monkeypatch):
+    proxy = LLMProxy(sanitizer=_FakeSanitizer())
+    monkeypatch.setattr(llm_proxy_module, "MODEL_MODE", "cloud")
+    forward = AsyncMock(return_value=(200, {"content-type": "application/json"}, b"{}"))
+    proxy._forward_request = forward  # type: ignore[method-assign]
+
+    status, _, _ = await proxy.proxy_messages(
+        "/v1beta/models/gemini-3-flash:generateContent",
+        json.dumps({"contents": [{"parts": [{"text": "hi"}]}]}).encode(),
+        {"content-type": "application/json"},
+    )
+
+    assert status == 200
+    assert forward.await_args.args[0].startswith("https://generativelanguage.googleapis.com")
+
+
+@pytest.mark.asyncio
+async def test_proxy_messages_streaming_refuses_cloud_image_model(monkeypatch):
+    import httpx
+
+    def _no_client(*_a, **_k):
+        raise AssertionError("must not open an upstream connection")
+
+    monkeypatch.setattr(httpx, "AsyncClient", _no_client)
+    proxy = LLMProxy(sanitizer=_FakeSanitizer())
+
+    stream = await proxy.proxy_messages_streaming(
+        "/v1beta/models/gemini-nano-banana-2.1:streamGenerateContent",
+        json.dumps({"contents": [{"parts": [{"text": "a cat"}]}], "stream": True}).encode(),
+        {"content-type": "application/json"},
+        with_head=True,
+    )
+    items = [item async for item in stream]
+
+    assert isinstance(items[0], llm_proxy_module.StreamHead)
+    assert items[0].status == 403
+    assert b"local" in b"".join(i for i in items[1:] if isinstance(i, bytes)).lower()
