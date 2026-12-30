@@ -181,28 +181,25 @@ if os.path.isfile(_token_file):
 else:
     _GATEWAY_TOKEN = os.environ.get("GATEWAY_AUTH_TOKEN", "")
 if not _GATEWAY_TOKEN:
-    logger.warning(
-        "GATEWAY_AUTH_TOKEN not set — gateway calls may fail authentication."
-    )
+    logger.warning("GATEWAY_AUTH_TOKEN not set — gateway calls may fail authentication.")
 
 # WS auth token the ESP32 must provide as ?token=.
-_vg_token_file = os.environ.get(
-    "VOICE_GW_AUTH_TOKEN_FILE", "/run/secrets/voice_gateway_token"
-)
+_vg_token_file = os.environ.get("VOICE_GW_AUTH_TOKEN_FILE", "/run/secrets/voice_gateway_token")
 if os.path.isfile(_vg_token_file):
     with open(_vg_token_file) as _vfh:
         _VG_AUTH_TOKEN = _vfh.read().strip()
 else:
     _VG_AUTH_TOKEN = os.environ.get("VOICE_GW_AUTH_TOKEN", "")
 if not _VG_AUTH_TOKEN:
-    logger.warning(
-        "VOICE_GW_AUTH_TOKEN not set — /voice WebSocket is unauthenticated. "
-        "Mount docker secret 'voice_gateway_token' or set VOICE_GW_AUTH_TOKEN env var."
+    # Fail closed (SCRUM-881): /voice is public through Funnel and forwards to
+    # the agent as the owner, so no token means no connections, not open access.
+    logger.error(
+        "VOICE_GW_AUTH_TOKEN not set — refusing every /voice connection and every "
+        "firmware pull. Mount docker secret 'voice_gateway_token' or set "
+        "VOICE_GW_AUTH_TOKEN."
     )
 
-_FIRMWARE_BIN_PATH = Path(
-    os.environ.get("FIRMWARE_BIN_PATH", "/firmware/voice_terminal.bin")
-)
+_FIRMWARE_BIN_PATH = Path(os.environ.get("FIRMWARE_BIN_PATH", "/firmware/voice_terminal.bin"))
 _fw_etag: str = ""
 _fw_mtime: float = 0.0
 
@@ -219,10 +216,9 @@ def _load_ota_tokens() -> set[str]:
       3. Fallback to the single WS ``_VG_AUTH_TOKEN`` so existing single-device
          deployments keep serving OTA without extra config.
 
-    An empty allowlist means OTA is un-gated (any token accepted) — the same
-    open-by-default posture the WS uses when no token is configured, and the
-    device still cannot brick itself because a bad download is verified by the
-    ESP-IDF OTA subsystem before boot.
+    An empty allowlist denies every firmware pull (:func:`_ota_token_ok`), the
+    same fail-closed posture /voice takes when no token is configured
+    (SCRUM-881).
     """
     tokens: set[str] = set()
     tokens_file = os.environ.get("FIRMWARE_OTA_TOKENS_FILE", "")
@@ -248,12 +244,12 @@ _OTA_TOKENS: set[str] = _load_ota_tokens()
 def _ota_token_ok(token: str) -> bool:
     """Constant-time allowlist check for an OTA ``?token=`` value.
 
-    Returns True when OTA is un-gated (empty allowlist) or when ``token`` matches
-    an allowlisted value.  Every candidate is compared with hmac.compare_digest
+    Returns True only when ``token`` matches an allowlisted value. An empty
+    allowlist denies every pull (fail closed, SCRUM-881).  Every candidate is compared with hmac.compare_digest
     to keep the check timing-safe regardless of how many tokens are configured.
     """
     if not _OTA_TOKENS:
-        return True
+        return False
     # Compare against every token (no early exit) so a caller cannot learn the
     # allowlist size or a partial match from response timing.
     matched = False
@@ -270,9 +266,7 @@ _LISTEN_MAX_S: float = 15.0  # max seconds to wait for END after LISTEN
 # Per-sentence TTS synthesis budget.  Kokoro takes ~0.2-3 s per sentence when
 # healthy; a synthesis exceeding this is wedged (e.g. blocked voice-pack
 # download) and must not strand the device in THINKING.
-_TTS_SENTENCE_TIMEOUT_S: float = float(
-    os.environ.get("VG_TTS_SENTENCE_TIMEOUT_S", "30")
-)
+_TTS_SENTENCE_TIMEOUT_S: float = float(os.environ.get("VG_TTS_SENTENCE_TIMEOUT_S", "30"))
 
 # Leading silence prepended to the first sentence's PCM (0.8 s at 16 kHz
 # S16LE mono = 12800 samples x 2 bytes; doubled from 0.4s 2026-08-07 as a
@@ -501,9 +495,7 @@ def _parse_volume_command(transcript: str) -> int | None:
         if len(parts) == 2 and parts[0] in _NUMBER_WORDS and parts[1] in _UNIT_WORDS:
             val = _NUMBER_WORDS[parts[0]] + _UNIT_WORDS[parts[1]]
         elif len(parts) == 2 and parts[0] in _NUMBER_WORDS:
-            val = _NUMBER_WORDS[
-                parts[0]
-            ]  # "eighty percent" already stripped; stray word
+            val = _NUMBER_WORDS[parts[0]]  # "eighty percent" already stripped; stray word
         else:
             return None
     return max(0, min(100, val))
@@ -600,9 +592,7 @@ _TELL_AGENT_LABELS: dict[str, str] = {
 # Single alternation over every recognized word (models ∪ agents), longest
 # first so multi-word entries (none currently, but future-proof) win over a
 # shorter prefix match.
-_SWITCH_WORDS = sorted(
-    set(_MODEL_SWITCH_TARGETS) | set(_TELL_AGENT_LABELS), key=len, reverse=True
-)
+_SWITCH_WORDS = sorted(set(_MODEL_SWITCH_TARGETS) | set(_TELL_AGENT_LABELS), key=len, reverse=True)
 _SWITCH_RE = re.compile(
     rf"\b{_SWITCH_VERB}{_SWITCH_FILLER}\s+({'|'.join(_SWITCH_WORDS)})\b",
     re.IGNORECASE,
@@ -669,9 +659,7 @@ def _answer_volume_query() -> str:
     """Spoken answer for a volume READ query: the tracked level, or a
     calibration hint when the server has not set the volume this process."""
     if _last_set_volume is None:
-        return (
-            "Volume is unknown — say 'set volume' followed by a percent to calibrate."
-        )
+        return "Volume is unknown — say 'set volume' followed by a percent to calibrate."
     return f"Volume is at {_last_set_volume} percent."
 
 
@@ -927,8 +915,12 @@ async def voice_endpoint(ws: WebSocket) -> None:
     global _agent_override, _model_override
     await ws.accept()
     token = ws.query_params.get("token", "")
-    if _VG_AUTH_TOKEN and not hmac.compare_digest(token, _VG_AUTH_TOKEN):
-        logger.warning("Rejected WS connection (invalid token) from %s", ws.client)
+    if not _VG_AUTH_TOKEN or not hmac.compare_digest(token, _VG_AUTH_TOKEN):
+        logger.warning(
+            "Rejected WS connection (%s) from %s",
+            "no token configured" if not _VG_AUTH_TOKEN else "invalid token",
+            ws.client,
+        )
         await ws.close(code=1008)
         return
 
@@ -952,9 +944,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
 
     pcm_chunks: List[bytes] = []
     _pcm_bytes_total: int = 0  # running byte count — avoids O(n) sum on each chunk
-    _listen_deadline: float | None = (
-        None  # set when LISTEN fires, cleared on END/timeout
-    )
+    _listen_deadline: float | None = None  # set when LISTEN fires, cleared on END/timeout
     # Define before the try so the finally clause can always reference it safely,
     # even if a dirty-close fires before the task is created.
     heartbeat = None
@@ -1021,9 +1011,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                     message = {"bytes": None, "text": "END"}
                 else:
                     try:
-                        message = await asyncio.wait_for(
-                            ws.receive(), timeout=remaining
-                        )
+                        message = await asyncio.wait_for(ws.receive(), timeout=remaining)
                     except asyncio.TimeoutError:
                         logger.warning(
                             "LISTEN timeout (%.0fs) from %s — finalising utterance",
@@ -1094,8 +1082,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                     if (
                         _offset is not None
                         and _utterance_resume is not None
-                        and (_loop.time() - _utterance_resume["ts"])
-                        <= _RESUME_MAX_AGE_S
+                        and (_loop.time() - _utterance_resume["ts"]) <= _RESUME_MAX_AGE_S
                     ):
                         _cached = bytes(_utterance_resume["pcm"][:_offset])
                         if _cached:
@@ -1138,9 +1125,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                         loop = _loop
                         # Run blocking CPU inference in a thread so the event loop
                         # stays live for WebSocket PING/PONG during STT and TTS.
-                        transcript = await loop.run_in_executor(
-                            None, _stt.transcribe, pcm_bytes
-                        )
+                        transcript = await loop.run_in_executor(None, _stt.transcribe, pcm_bytes)
                         logger.info("Transcript: %r", transcript)
 
                         _words = re.sub(r"[^\w]", "", transcript)
@@ -1164,9 +1149,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                         if _vol is not None:
                             logger.info("Volume command: %d%% → device", _vol)
                             _last_set_volume = _vol
-                            await ws.send_text(
-                                json.dumps({"cmd": "set_volume", "value": _vol})
-                            )
+                            await ws.send_text(json.dumps({"cmd": "set_volume", "value": _vol}))
                             _confirm_prefix = f"Volume set to {_vol} percent. "
                             _rest = _VOLUME_RE.sub(" ", transcript, count=1)
                             if re.sub(r"[^\w]", "", _rest):
@@ -1183,9 +1166,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                             # Claude. What's the weather?") dispatches to the
                             # newly-selected target immediately.
                             _kind, _value, _label = _switch_target
-                            logger.info(
-                                "Switch command (%s) → %r", _kind, _value
-                            )
+                            logger.info("Switch command (%s) → %r", _kind, _value)
                             # Update the device's top-left agent-name display
                             # to match: without this the label stays stuck on
                             # whatever the firmware's own physical-button
@@ -1308,7 +1289,9 @@ async def voice_endpoint(ws: WebSocket) -> None:
                                         )
                                         logger.info(
                                             "TTS synth: %d chars -> %.2fs (%r)",
-                                            len(_s), time.monotonic() - _synth_t0, _s[:40],
+                                            len(_s),
+                                            time.monotonic() - _synth_t0,
+                                            _s[:40],
                                         )
                                         if _first:
                                             _pcm = _lead_pad + _pcm
@@ -1344,9 +1327,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                                 _m = await ws.receive()
                                 _t = (_m.get("text") or "").strip()
                                 if _t == "STOP":
-                                    logger.info(
-                                        "STOP from %s — aborting TTS stream", remote
-                                    )
+                                    logger.info("STOP from %s — aborting TTS stream", remote)
                                     _stop_requested.set()
                                     return
                                 if _t.startswith('{"log":'):
@@ -1493,11 +1474,7 @@ async def voice_endpoint(ws: WebSocket) -> None:
                         logger.error("Pipeline error: %s", exc, exc_info=True)
                         # Roll back the user turn appended for the "direct" path only
                         # (proxied agents don't mutate local history on the call path).
-                        if (
-                            agent == "direct"
-                            and history
-                            and history[-1]["role"] == "user"
-                        ):
+                        if agent == "direct" and history and history[-1]["role"] == "user":
                             history.pop()
                         try:
                             state = _State.IDLE
