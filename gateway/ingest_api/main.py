@@ -56,7 +56,7 @@ from ..ssh_proxy.proxy import SSHProxy
 from ..web.api import router as management_api_router
 from ..web.dashboard_endpoints import router as dashboard_api_router
 from ..web.management import router as management_dashboard_router
-from .auth import create_auth_dependency
+from .auth import PRINCIPAL_AGENT, create_auth_dependency, get_principal
 from .event_bus import make_event
 from .lifespan import _read_secret, lifespan
 from .middleware import MiddlewareManager
@@ -699,12 +699,26 @@ def _normalize_agent_identity(candidate: str) -> str:
     return value
 
 
-def _resolve_effective_agent_id(header_user_id: str, body_agent_id: str) -> str:
-    """Resolve trusted effective identity and prevent owner spoofing via body."""
+def _resolve_effective_agent_id(
+    header_user_id: str, body_agent_id: str, principal: Optional[str] = None
+) -> str:
+    """Resolve trusted effective identity and prevent owner spoofing via body.
+
+    SCRUM-869 (SECP-001): the X-AgentShroud-User-Id header is set by the caller,
+    so it only corroborates an owner claim when the caller authenticated with the
+    owner credential. Under the agent principal any owner claim (header or body)
+    is refused.
+    """
     header_user_id = (header_user_id or "").strip()
     body_agent_id = (body_agent_id or "").strip()
     owner_id = str(RBACConfig().owner_user_id)
 
+    if principal == PRINCIPAL_AGENT and owner_id in (header_user_id, body_agent_id):
+        logger.warning("Owner-identity claim refused for agent principal (SCRUM-869)")
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Agent credential cannot assert the owner identity",
+        )
     if not header_user_id and body_agent_id == owner_id:
         raise HTTPException(
             status_code=400,
@@ -770,7 +784,9 @@ async def mcp_proxy_endpoint(payload: MCPProxyRequest, http_request: Request, au
             header_user_id,
             payload.agent_id,
         )
-    effective_agent_id = _resolve_effective_agent_id(header_user_id, payload.agent_id)
+    effective_agent_id = _resolve_effective_agent_id(
+        header_user_id, payload.agent_id, get_principal(http_request)
+    )
 
     tool_call = MCPToolCall(
         id="",  # auto-generated in __post_init__
@@ -847,7 +863,9 @@ async def mcp_result_endpoint(payload: MCPResultRequest, http_request: Request, 
             header_user_id,
             payload.agent_id,
         )
-    effective_agent_id = _resolve_effective_agent_id(header_user_id, payload.agent_id)
+    effective_agent_id = _resolve_effective_agent_id(
+        header_user_id, payload.agent_id, get_principal(http_request)
+    )
     result = await proxy.process_tool_result(tool_result, agent_id=effective_agent_id)
 
     return {

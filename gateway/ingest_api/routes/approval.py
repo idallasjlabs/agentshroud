@@ -13,7 +13,7 @@ from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, WebSocket
 
-from ..auth import create_auth_dependency
+from ..auth import PRINCIPAL_OWNER, create_auth_dependency, get_principal
 from ..event_bus import make_event
 from ..models import (
     ApprovalDecision,
@@ -71,11 +71,18 @@ async def decide_approval(
 
     Authentication required.
     """
+    # SCRUM-869 (SEC-006): owner credential only — the agent credential is
+    # refused before this handler runs (auth allowlist), and the decision
+    # records the authenticated principal instead of "admin".
+    principal = get_principal(req)
+    if principal != PRINCIPAL_OWNER:
+        raise HTTPException(status_code=403, detail="Only the owner may decide approvals")
     try:
         item = await app_state.approval_queue.decide(
             request_id=request_id,
             approved=decision.approved,
             reason=decision.reason,
+            decided_by=principal,
             mfa_code=decision.mfa_code or None,
         )
         await app_state.event_bus.emit(
@@ -162,6 +169,9 @@ async def approval_websocket(websocket: WebSocket, token: str | None = Query(Non
                         request_id=request_id,
                         approved=approved,
                         reason=message.get("reason", ""),
+                        # Scoped WS tokens are only issued to the owner's
+                        # dashboard cookie session (dashboard.py ws-token).
+                        decided_by=f"{PRINCIPAL_OWNER}:ws",
                         mfa_code=message.get("mfa_code") or None,
                     )
 

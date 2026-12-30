@@ -32,7 +32,7 @@ from fastapi import (
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, Field
 
-from ..ingest_api.auth import verify_token
+from ..ingest_api.auth import PRINCIPAL_AGENT, PRINCIPAL_OWNER, resolve_principal
 from ..ingest_api.config import load_config
 from ..runtime import detect_runtime, get_engine
 from ..runtime.config import RuntimeConfig
@@ -77,9 +77,15 @@ _bearer = HTTPBearer()
 async def require_auth(
     credentials: HTTPAuthorizationCredentials = Depends(_bearer),
 ) -> str:
-    """Require valid Bearer token for all management endpoints."""
+    """Require the OWNER Bearer token for all management endpoints.
+
+    SCRUM-869 (SEC-001): the agent credential is never accepted here (403).
+    """
     config = load_config()
-    if not verify_token(credentials.credentials, config.auth_token):
+    principal = resolve_principal(credentials.credentials, config)
+    if principal == PRINCIPAL_AGENT:
+        raise HTTPException(status_code=403, detail="Agent credential is not permitted")
+    if principal != PRINCIPAL_OWNER:
         raise HTTPException(status_code=401, detail="Invalid token")
     return "authenticated"
 

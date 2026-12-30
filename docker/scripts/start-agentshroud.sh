@@ -409,10 +409,13 @@ fi
 _read_secret_file() { awk 'NF {last=$0} END {printf "%s", last}' "$1"; }
 
 # ---------------------------------------------------------------------------
-# Export Gateway password from secret file
-# Note: OpenClaw CLI expects OPENCLAW_GATEWAY_PASSWORD env var
-if [ -f "/run/secrets/gateway_password" ]; then
-    export OPENCLAW_GATEWAY_PASSWORD="$(_read_secret_file /run/secrets/gateway_password)"
+# Export the gateway credential from its secret file.
+# Note: OpenClaw CLI expects OPENCLAW_GATEWAY_PASSWORD env var.
+# SCRUM-869: this container holds ONLY the agent-scoped credential
+# (gateway_agent_token); the owner credential is never mounted here.
+_GW_AGENT_TOKEN_FILE="${OPENCLAW_GATEWAY_PASSWORD_FILE:-/run/secrets/gateway_agent_token}"
+if [ -f "$_GW_AGENT_TOKEN_FILE" ]; then
+    export OPENCLAW_GATEWAY_PASSWORD="$(_read_secret_file "$_GW_AGENT_TOKEN_FILE")"
     # FINAL: also set GATEWAY_AUTH_TOKEN so op-wrapper.sh routes through gateway
     export GATEWAY_AUTH_TOKEN="$OPENCLAW_GATEWAY_PASSWORD"
     # SECURITY (H3): Strip DNS architecture info from resolv.conf comments

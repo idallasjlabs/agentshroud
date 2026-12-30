@@ -64,7 +64,8 @@ def test_example_config_routes_openclaw_to_chat_completions():
     oc = bots["openclaw"]
     assert oc["chat_path"] == "/v1/chat/completions"
     # A Docker secret name, not a value.
-    assert oc["api_key_secret"] == "gateway_password"  # pragma: allowlist secret
+    # SCRUM-869: OpenClaw holds only the agent-scoped credential.
+    assert oc["api_key_secret"] == "gateway_agent_token"  # pragma: allowlist secret
     assert oc["chat_model"] == "openclaw/main"
 
 
