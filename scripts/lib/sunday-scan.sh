@@ -851,18 +851,33 @@ sunday_move_aside_untracked_collisions() {
 #   One small JSON per account per day in the shared dir, rewritten at launch
 #   and on every exit. "Dev wrote nothing" used to be indistinguishable from
 #   "dev never fired"; now the other account can read how far the launcher got.
+# It is also the run's machine-readable RESULT FILE (PM order sunday-ready,
+# item 8): started, duration_seconds, report and status come from the
+# launcher's SUNDAY_RESULT_STARTED / SUNDAY_RESULT_REPORT / FINISH_STATUS. On
+# the final write it is copied to last-run-<account>.json beside it, so the PM
+# reads one fixed path to see how the latest run ended.
 # <final> is 1 only from the launcher's EXIT trap. A record left at final=false
 # whose pid is gone means the launcher died without reaching its trap (tmux
 # server restart, SIGKILL): sunday_launcher_state reports it as "stale".
 sunday_write_launcher_status() {
-  local dir="$1" today="$2" stage="$3" rc="$4" note="${5:-}" final="${6:-0}" who f
+  local dir="$1" today="$2" stage="$3" rc="$4" note="${5:-}" final="${6:-0}" who f now start dur
   who="$(whoami 2>/dev/null || echo unknown)"
   f="${dir}/launcher-${who}-${today}.json"
   [ -d "$dir" ] && [ -w "$dir" ] || return 0
   [ "$final" = 1 ] && final=true || final=false
-  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "pid": %s,\n  "final": %s,\n  "session_id": "%s",\n  "note": "%s"\n}\n' \
-    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$$" "$final" "${SUNDAY_SESSION_ID:-}" "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
+  now="$(date +%s)"; start="${SUNDAY_RESULT_STARTED:-}"
+  case "$start" in ''|*[!0-9]*) start=""; dur=null ;; *) dur=$((now - start)) ;; esac
+  printf '{\n  "account": "%s",\n  "date": "%s",\n  "updated": "%s",\n  "stage": "%s",\n  "exit_code": %s,\n  "pid": %s,\n  "final": %s,\n  "session_id": "%s",\n  "started": "%s",\n  "duration_seconds": %s,\n  "report": "%s",\n  "status": "%s",\n  "note": "%s"\n}\n' \
+    "$who" "$today" "$(date '+%Y-%m-%dT%H:%M:%S%z')" "$stage" "$rc" "$$" "$final" "${SUNDAY_SESSION_ID:-}" \
+    "$([ -n "$start" ] && date -r "$start" '+%Y-%m-%dT%H:%M:%S%z' 2>/dev/null || { [ -n "$start" ] && date -d "@$start" '+%Y-%m-%dT%H:%M:%S%z' 2>/dev/null; } || true)" \
+    "$dur" "$(printf '%s' "${SUNDAY_RESULT_REPORT:-}" | tr -d '"\\')" "$(printf '%s' "${FINISH_STATUS:-}" | tr -d '"\\' | cut -c1-200)" \
+    "$(printf '%s' "$note" | tr -d '"\\' | cut -c1-300)" \
     > "$f" 2>/dev/null && chmod 664 "$f" 2>/dev/null
+  if [ "$final" = true ]; then
+    cp "$f" "${dir}/last-run-${who}.json.tmp" 2>/dev/null \
+      && mv -f "${dir}/last-run-${who}.json.tmp" "${dir}/last-run-${who}.json" 2>/dev/null \
+      && chmod 664 "${dir}/last-run-${who}.json" 2>/dev/null
+  fi
   return 0
 }
 
@@ -1188,6 +1203,7 @@ sunday_run_summary() {
     7) what="STACK DEGRADED (exit 7): restart and rollback both failed, human required" ;;
     9) what="BLOCKED (exit 9): ${status:-the session reported BLOCKED}; nothing applied, no sentinel, next fire retries" ;;
     10) what="BLOCKED BY A DIALOG (exit 10): ${status:-a Claude Code prompt} was waiting for input at boot; session killed, next fire retries" ;;
+    11) what="PREFLIGHT FAILED (exit 11): ${status:-a need of the run is not met}; nothing started, next fire retries" ;;
     *) what="FAILED (exit ${rc})" ;;
   esac
   printf 'AgentShroud Sunday upgrade %s on %s/%s: %s' \
