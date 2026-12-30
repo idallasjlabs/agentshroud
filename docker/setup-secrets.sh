@@ -629,10 +629,10 @@ cmd_edge_ensure() {
         echo "  [generated] ${name} → ${out} (file only, value not shown; run edge-init to store it)"
     done
     edge_ensure_optional_file obsidian_api_key || rc=1
-    # Same pre-compose contract (compose lists it for the gateway and the
-    # agents in every mode), so every edge-ensure caller (scripts/asb,
-    # sunday-upgrade-apply.sh) also guarantees the agent credential.
-    cmd_agent_token_ensure || rc=1
+    # SCRUM-869: agent-token-ensure is NOT called here until the owner's
+    # going-live (after the 2027-01-03 Sunday run). Called from edge-ensure, the
+    # unattended Sunday apply would generate the agent token and half-enable the
+    # split (PM order 2026-12-30-agentshroud-sunday-ready, option b).
     return "$rc"
 }
 
@@ -1000,7 +1000,6 @@ Usage:
                                              (edge_signing_key EC P-256 PEM, edge_gateway_token)
                                              into secrets/ (mode 600) and the backend; existing
                                              ones are never overwritten; values are never shown
-                                             (also runs agent-token-ensure)
   ./setup-secrets.sh agent-token-ensure      Pre-compose: generate secrets/gateway_agent_token.txt
                                              (agent-scoped gateway credential, SCRUM-869) if
                                              missing; never overwrites, never shows the value

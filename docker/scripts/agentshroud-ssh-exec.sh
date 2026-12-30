@@ -65,11 +65,10 @@ fi
 # NEVER set as GATEWAY_AUTH_TOKEN in either bot container, so the previous curl
 # sent `Authorization: Bearer ` (empty) and the gateway returned HTTP 401
 # "Invalid authentication scheme. Expected 'Bearer <token>'". The token IS present
-# as a Docker secret FILE in BOTH bots. SCRUM-869: that is the agent-scoped
-# credential /run/secrets/gateway_agent_token (never the owner's gateway_password),
-# exposed via different env vars:
-#   OpenClaw: OPENCLAW_GATEWAY_PASSWORD_FILE=/run/secrets/gateway_agent_token
-#   Hermes:   GATEWAY_AUTH_TOKEN (injected from the same file)
+# as a Docker secret FILE at /run/secrets/gateway_password in BOTH bots, exposed
+# via different *_FILE env vars:
+#   OpenClaw: OPENCLAW_GATEWAY_PASSWORD_FILE=/run/secrets/gateway_password
+#   Hermes:   GATEWAY_AUTH_TOKEN_FILE=/run/secrets/gateway_password
 # Resolve in priority order, first non-empty wins. $(cat "$f") strips a trailing
 # newline. Never send an empty Bearer — bail loudly instead.
 _read_token_file() {
@@ -87,11 +86,11 @@ if [ -z "${_gw_token}" ]; then
     _gw_token="$(_read_token_file "${OPENCLAW_GATEWAY_PASSWORD_FILE:-}")"
 fi
 if [ -z "${_gw_token}" ]; then
-    _gw_token="$(_read_token_file "/run/secrets/gateway_agent_token")"
+    _gw_token="$(_read_token_file "/run/secrets/gateway_password")"
 fi
 
 if [ -z "${_gw_token}" ]; then
-    echo "[ssh-exec] ERROR: no gateway auth token (GATEWAY_AUTH_TOKEN / *_FILE / /run/secrets/gateway_agent_token all empty)" >&2
+    echo "[ssh-exec] ERROR: no gateway auth token (GATEWAY_AUTH_TOKEN / *_FILE / /run/secrets/gateway_password all empty)" >&2
     exit 1
 fi
 

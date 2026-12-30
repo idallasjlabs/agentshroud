@@ -21,6 +21,9 @@
 #   F8. without SUNDAY_UPGRADE_AUTON, a missing report Edit rule → FAIL permissions.
 #   F9. checkout on a branch other than main → FAIL checkout.
 #   F10. the preflight stops at the FIRST failure (one FAIL line only).
+#   F11. OpenClaw's compose secret differs from the live yaml's
+#        bots.openclaw.api_key_secret → FAIL credential wiring (SCRUM-869).
+#   F12. the two agree → PASS credential wiring.
 #   R1. the result file carries started, duration_seconds, report and status,
 #       and the final write copies it to last-run-<account>.json.
 #   R2. a non-final write does not touch last-run-<account>.json.
@@ -110,6 +113,17 @@ expect_fail "F9 branch other than main fails" "$D" "checkout"
 D="$TMP/f10"; make_fixture "$D"; : > "$D/.impact-analysis-required"; printf '{"projects":{}}\n' > "$D/claude.json"
 out="$(run_pf "$D" SUNDAY_UPGRADE_AUTON=1)"
 [ "$(printf '%s\n' "$out" | grep -c '^FAIL')" -eq 1 ] && ok "F10 stops at the first failure" || bad "F10 stops at the first failure" "$out"
+
+wire() { # <dir> <compose secret> <yaml secret>
+  mkdir -p "$1/docker"
+  printf 'services:\n  openclaw:\n    environment:\n      - OPENCLAW_GATEWAY_PASSWORD_FILE=/run/%s/%s\n' secrets "$2" > "$1/docker/docker-compose.yml"
+  printf 'gateway:\n  port: 8080\nbots:\n  hermes:\n    api_key_secret: other\n  openclaw:\n    enabled: true\n    api_key_secret: %s  # bearer\n' "$3" > "$1/agentshroud.yaml"
+}
+D="$TMP/f11"; make_fixture "$D"; wire "$D" gateway_agent_token gateway_password
+expect_fail "F11 compose/yaml credential mismatch fails" "$D" "credential wiring"
+D="$TMP/f12"; make_fixture "$D"; wire "$D" gateway_password gateway_password
+out="$(run_pf "$D" SUNDAY_UPGRADE_AUTON=1)"; rc=$?
+{ [ "$rc" -eq 0 ] && printf '%s\n' "$out" | grep -q '^PASS credential wiring: .*(gateway_password)'; } && ok "F12 matching credential wiring passes" || bad "F12 matching credential wiring passes (rc=$rc)" "$out"
 
 # R1/R2: the result file.
 H="$TMP/handoff"; mkdir -p "$H"

@@ -270,7 +270,7 @@ setup_ephemeral_secrets() {
   # compose override. This must happen BEFORE extract so Docker Compose always
   # has valid bind-mount source paths even when a secret was never stored.
   # Real values from the credential backend overwrite these in Step 3.
-  for name in gateway_password gateway_agent_token anthropic_oauth_token openai_api_key google_api_key \
+  for name in gateway_password anthropic_oauth_token openai_api_key google_api_key \
               1password_bot_email 1password_bot_master_password 1password_bot_secret_key \
               telegram_bot_token_production telegram_bot_token_marvin \
               telegram_bot_token_trillian telegram_bot_token_rpi \
@@ -296,10 +296,7 @@ setup_ephemeral_secrets() {
     || echo "  WARN: edge-ensure failed — compose will refuse to start the gateway" >&2
   # obsidian_api_key may live only in docker/secrets/ (owner-written); seed it the
   # same way so a backend without the item cannot blank a working vault key.
-  # gateway_agent_token (SCRUM-869, the agents' gateway credential) is generated
-  # into docker/secrets/ by edge-ensure above and is never in a backend, so the
-  # canonical file is its only source; extract does not touch it.
-  for _edge_secret in edge_signing_key edge_gateway_token obsidian_api_key gateway_agent_token; do
+  for _edge_secret in edge_signing_key edge_gateway_token obsidian_api_key; do
     if [ -s "$REPO_DIR/docker/secrets/${_edge_secret}.txt" ]; then
       cat "$REPO_DIR/docker/secrets/${_edge_secret}.txt" > "$tmpdir/${_edge_secret}.txt"
     fi
@@ -377,8 +374,6 @@ setup_ephemeral_secrets() {
 secrets:
   gateway_password:
     file: ${tmpdir}/gateway_password.txt
-  gateway_agent_token:
-    file: ${tmpdir}/gateway_agent_token.txt
   anthropic_oauth_token:
     file: ${tmpdir}/anthropic_oauth_token.txt
   openai_api_key:
@@ -456,8 +451,6 @@ YAML
 secrets:
   gateway_password:
     file: ${tmpdir}/gateway_password.txt
-  gateway_agent_token:
-    file: ${tmpdir}/gateway_agent_token.txt
   anthropic_oauth_token:
     file: ${tmpdir}/anthropic_oauth_token.txt
   openai_api_key:

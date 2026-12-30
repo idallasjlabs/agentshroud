@@ -48,10 +48,8 @@ else
     inject TELEGRAM_BOT_TOKEN   /run/secrets/hermes_telegram_bot_token
 fi
 
-# Gateway auth token — needed by email_helper.sh to call /email/send-owner.
-# SCRUM-869: agent-scoped credential only; the gateway refuses it on every
-# management/approval route. The owner's gateway_password is never mounted here.
-inject GATEWAY_AUTH_TOKEN   /run/secrets/gateway_agent_token
+# Gateway auth token — needed by email_helper.sh to call /email/send-owner
+inject GATEWAY_AUTH_TOKEN   /run/secrets/gateway_password
 
 # Slack integration (optional — socket mode)
 inject SLACK_BOT_TOKEN      /run/secrets/slack_bot_token_hermes
