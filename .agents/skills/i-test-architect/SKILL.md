@@ -11,7 +11,7 @@ The `i-test-architect` agent is the persona; this skill is the playbook. Follow 
 ## Steps
 1. Read the ticket/PRD and design notes; list each requirement with an ID.
 2. Draft the threat model (assets, trust boundaries, abuse cases); reuse `/i-sec-defense` for STPA-Sec.
-3. Mark each requirement testable or not; write Given/When/Then criteria with `/i-bdd`.
+3. Mark each requirement testable or not; write Given/When/Then acceptance criteria (one scenario per behaviour, concrete example values, no UI steps).
 4. Build the traceability matrix (requirement → test → evidence) in `docs/` or the PR.
 5. Review schema/API changes for backward compatibility; run the privacy checklist.
 6. Hand the criteria to `/i-unit-tdd`. If SQL, pipelines, prompts or OT paths are involved, also invoke `/i-data-ai-ot`.

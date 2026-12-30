@@ -3,12 +3,6 @@
 # NOTE: single-table [mcp_servers.X] form — codex >= 0.154 rejects the
 # array-of-tables [[mcp_servers.X]] form ("invalid type: map, expected a string").
 
-[mcp_servers.github-labs]
-command = ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh"
-args = []
-timeout = 60000
-trust = false
-
 [mcp_servers.github-agentshroud]
 command = ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh"
 args = []
@@ -17,12 +11,6 @@ trust = false
 
 [mcp_servers.atlassian-agentshroud]
 command = ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh"
-args = []
-timeout = 1800000
-trust = false
-
-[mcp_servers.atlassian-labs]
-command = ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh"
 args = []
 timeout = 1800000
 trust = false
@@ -39,13 +27,10 @@ outputPath = "${HOME}/Desktop"
 autoOpenFile = "true"
 
 [mcp_servers.safari]
-command = "/opt/homebrew/bin/npx"
-args = ["-y", "safari-mcp@2.25.0"]
+command = ".llm_settings/mcp-servers/safari/mcp-safari.sh"
+args = ["safari-mcp@2.25.0"]
 timeout = 60000
 trust = false
-
-[mcp_servers.safari.env]
-PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 [mcp_servers.home-assistant]
 command = ".llm_settings/mcp-servers/home-assistant/mcp-ha.sh"
@@ -57,4 +42,10 @@ trust = false
 command = ".llm_settings/mcp-servers/devonthink/mcp-devonthink.sh"
 args = []
 timeout = 30000
+trust = false
+
+[mcp_servers.gmail-personal]
+command = ".llm_settings/mcp-servers/gmail/mcp-gmail.sh"
+args = ["personal"]
+timeout = 60000
 trust = false

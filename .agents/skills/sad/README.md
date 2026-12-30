@@ -11,4 +11,4 @@ Invoke `/i-sad`, then paste your codebase (source files, config files, docker-co
 
 ## Related Skills
 - [[sav]] — Obsidian vault version of the same analysis
-- See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+- See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

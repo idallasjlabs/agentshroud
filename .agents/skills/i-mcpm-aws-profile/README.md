@@ -13,4 +13,4 @@ Invoke with `/i-mcpm-aws-profile` in Claude Code, or `@mcpm-aws-profile` in Gemi
 
 ## Related Skills
 
-See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

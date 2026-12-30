@@ -8,7 +8,9 @@ T_NAME="sec-scan"; T_SUMMARY="SAST, secrets, SCA, IaC and image scanning (i-secu
 T_OPTIONS="Environment: I_IMAGE=<ref> scans a container image; I_STAGING_URL=<url> enables DAST (staging only)."
 t_parse "" "$@"; t_init
 if t_have semgrep sast-semgrep; then t_run sast-semgrep "semgrep scan --config auto --error --quiet ."; fi
-if t_have gitleaks secrets-gitleaks; then t_run secrets-gitleaks "gitleaks detect --no-banner --redact --source ."; fi  # pragma: allowlist secret
+# Same config file name the pre-commit hook passes (templates/.pre-commit-config.yaml), so both scans agree.
+gl_cfg=""; [ -f gitleaks.toml ] && gl_cfg=" --config gitleaks.toml"
+if t_have gitleaks secrets-gitleaks; then t_run secrets-gitleaks "gitleaks detect --no-banner --redact --source .${gl_cfg}"; fi  # pragma: allowlist secret
 if t_have trivy sca-trivy; then t_run sca-trivy "trivy fs --quiet --exit-code 1 --severity HIGH,CRITICAL ."; fi
 if [ -n "$(git ls-files '*.tf' '*.yaml' '*.yml' 'Dockerfile*' 2>/dev/null | head -1)" ]; then
     if t_have checkov iac-checkov; then t_run iac-checkov "checkov -d . --quiet --compact"; fi

@@ -198,6 +198,7 @@ yarn.lock
 .claude/tmp/
 .claude/logs/
 .claude/plans/
+.claude/worktrees/
 
 # Gemini CLI
 .gemini/settings.local.json

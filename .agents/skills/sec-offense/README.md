@@ -13,4 +13,4 @@ Invoke with `/i-sec-offense` in Claude Code, or `@sec-offense` in Gemini/Codex C
 
 ## Related Skills
 
-See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

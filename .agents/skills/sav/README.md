@@ -11,4 +11,4 @@ Invoke `/i-sav`, then paste your codebase (source files, config files, docker-co
 
 ## Related Skills
 - [[sad]] — Linear documentation version (13 sections, no Obsidian structure)
-- See [SKILLS_GUIDE.md](../reference/SKILLS_GUIDE.md) for the complete skill catalog.
+- See [SKILLS_GUIDE.md](../i-reference/SKILLS_GUIDE.md) for the complete skill catalog.

@@ -157,7 +157,7 @@ Isaiah Jefferson is Chief Innovation Engineer for Fluence Energy's Global Servic
 - **Editor:** Neovim (Lua config)
 - **Provisioning:** Nix Flakes + Home Manager (NEVER use apt-get/brew)
 - **Containers:** Multipass Ubuntu, Docker (hardened with gosu)
-- **Version Control:** GitHub (Jira smart commits, branch protection, pre-commit hooks, git-secrets, gitleaks)
+- **Version Control:** GitHub (Jira smart commits, branch protection where the GitHub plan allows it (private repos on the free plan have none; the `block_main_commits` hook enforces branch + PR locally), pre-commit hooks, git-secrets, gitleaks)
 
 ### Programming Languages
 
@@ -383,6 +383,17 @@ All automation must be:
 2. **Least privilege** for all IAM policies
 3. **Track deployments** — no undocumented production changes
 4. **Honest timelines** — never move dates to hide lateness
+5. **Unattended Claude jobs name their own MCP config** — launchd, cron and systemd jobs that run `claude -p` pass `--mcp-config <file> --strict-mcp-config` and never rely on the project-server approval dialog; check with `llm-init doctor --mcp-jobs`
+6. **A PR that changes `.mcp.json` lists the scheduled jobs** that run in that checkout and what they lose or gain
+7. **A PR that only carries an llm-init refresh uses the line llm-init prints** (LLMS key of the deployed llm_settings commit); FluenceEnergy, FITDevOps and aeses repos use their own Jira key instead
+8. **Ask the knowledge graph first** where `graphify-out/graph.json` exists: `graphify query`, `explain` or `path` before searching or reading files; before changing a shared function, script, job or config, run `graphify affected "<thing>"` and quote its output in the PR under "Impact"
+9. **Let the graph learn**: after answering a question from the graph, keep it with `graphify save-result`; at every ticket's closeout save the lessons the same way and run `graphify update .`
+10. **graphify 0.8.40 tool bugs (LLMS-64), until the tool is fixed**:
+    - After any graph update, check the node count before committing. A drop of more than 20% with no ignore-rule change means stop and restore; never commit an emptied graph.
+    - Start every `save-result` question with the ticket key and a short unique tag, and confirm the file count in `graphify-out/memory/` went up by one.
+    - If `graphify explain "<label>"` finds nothing, retry with the node id or with `graphify query`; do not conclude the node is missing.
+    - Lines in `~/.cache/graphify-rebuild.log` name no repo: match them to this repo by path and by the time of your commit; if a line cannot be matched, run `graphify update .` yourself and read that output (llm-init's pull refresh logs per repo in `graphify-out/llm-init-post-merge.log`)
+11. **Worktrees go under the repo's own `.claude/worktrees/`** (kept out of git and the graph by the standard `.gitignore` and `.graphifyignore`); remove your own when its branch is merged. `llm-init doctor --guards` warns on a worktree anywhere else, and the commit guards judge the branch of the repo or worktree being committed, not the session's folder
 
 ### Documentation
 

@@ -1,11 +1,5 @@
 {
   "mcpServers": {
-    "github-labs": {
-      "command": ".llm_settings/mcp-servers/github/labs/github-mcp-wrapper.sh",
-      "args": [],
-      "timeout": 60000,
-      "trust": false
-    },
     "github-agentshroud": {
       "command": ".llm_settings/mcp-servers/github/agentshroud/github-mcp-wrapper.sh",
       "args": [],
@@ -14,12 +8,6 @@
     },
     "atlassian-agentshroud": {
       "command": ".llm_settings/mcp-servers/atlassian/agentshroud/mcp-atlassian.sh",
-      "args": [],
-      "timeout": 1800000,
-      "trust": false
-    },
-    "atlassian-labs": {
-      "command": ".llm_settings/mcp-servers/atlassian/labs/mcp-atlassian.sh",
       "args": [],
       "timeout": 1800000,
       "trust": false

@@ -259,7 +259,7 @@ if await browse.detect_captcha():
 ### 5. Never Extract Credentials
 ```python
 # FORBIDDEN - Will be blocked
-password = await browse.extract_field("#password")
+field_value = await browse.extract_field("#login-field")  # extracting any credential field
 
 # ALLOWED - Use credentials without extracting
 await browse.fill_field("#password", get_credential("password"))

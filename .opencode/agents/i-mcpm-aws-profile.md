@@ -88,16 +88,16 @@ You'll be prompted for:
 **Edit `~/.aws/credentials`:**
 ```ini
 [default]
-aws_access_key_id = AKIAIOSFODNN7EXAMPLE
-aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+aws_access_key_id = <access-key-id>
+aws_secret_access_key = <secret-access-key>
 
 [production]
-aws_access_key_id = AKIAI44QH8DHBEXAMPLE
-aws_secret_access_key = je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY
+aws_access_key_id = <access-key-id>
+aws_secret_access_key = <secret-access-key>
 
 [development]
-aws_access_key_id = AKIAI44QH8DHBEXAMPLE
-aws_secret_access_key = je7MtGbClwBF/2Zp9Utk/h3yCo8nvbEXAMPLEKEY
+aws_access_key_id = <access-key-id>
+aws_secret_access_key = <secret-access-key>
 ```
 
 **Edit `~/.aws/config`:**
@@ -149,7 +149,7 @@ Update `.mcp.json` to set profile for MCP server:
     "awslabs.aws-api-mcp-server": {
       "command": "/opt/homebrew/bin/uvx",
       "args": [
-        "awslabs.aws-api-mcp-server@latest",
+        "awslabs.aws-api-mcp-server@1.6.2",
         "--readonly"
       ],
       "env": {

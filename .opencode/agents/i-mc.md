@@ -33,11 +33,13 @@ mode: subagent
 - [ ] Security: IAM, S3, credentials.
 - [ ] Prod safety: rollback, blast radius, alerts.
 - [ ] `ruff check .` + `mypy .` pass.
+- [ ] Graph first: `graphify affected "<thing>"` run for every shared function, script, job or config changed (where `graphify-out/graph.json` exists).
 
 ## Phase 5 · Pull Request  → `pr/SKILL.md`
 - [ ] Affected systems listed.
 - [ ] Testing evidence attached.
 - [ ] Rollback plan with exact commands.
+- [ ] "Impact" section quotes the `graphify affected` output.
 
 ## Phase 6 · CI  → `cicd/SKILL.md`
 - [ ] All checks pass (lint, type, test, security, build).
@@ -48,6 +50,11 @@ mode: subagent
 - [ ] Blast radius assessed — incremental if > 1 site.
 - [ ] Maintenance window if Zabbix alerts expected.
 - [ ] Post-deploy smoke test passed, 15+ min nominal.
+
+## Phase 8 · Closeout
+- [ ] Ticket comment: PR link, checks, proof.
+- [ ] Lessons kept: `graphify save-result --question "Lessons from <KEY>" --answer "..."` (saved results in `graphify-out/memory/` join the graph at the next `/graphify --update`).
+- [ ] Graph refreshed: `graphify update .`
 
 ---
 

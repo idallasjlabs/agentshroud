@@ -9,11 +9,13 @@ description: "Playbook for the i-code-reviewer agent: mandatory system-wide chan
 The `i-code-reviewer` agent is the persona; this skill is the playbook. Follow the steps in order and show evidence (command and output) for each.
 
 ## Steps
+0. Graph first (LLMS-61): where `graphify-out/graph.json` exists, orient with `graphify query`, `explain` or `path` before reading files, and run `graphify affected "<thing>"` for every shared function, script, job or config the diff changes. Paste that output into the impact section and the PR's "Impact" section. No graph: say so and go on.
 1. Run `scripts/testing/impact-map.sh --base main --json` and, for the write-up, `scripts/testing/impact-map.sh --base main` (markdown). Paste it as section 10 of `.impact-analysis/<branch>.md` ("Change Impact Analysis (i-code-reviewer)").
 2. For each changed file list consumers, jobs, tables, queries and schedules affected; flag SQL/pipeline/prompt/OT paths for `/i-data-ai-ot`.
 3. Review the diff as the reviewer, not the author: correctness, readability, the 400-line rule, lint and complexity.
 4. Production safety: blast radius, rollback path, test isolation, Athena cost guards (LIMIT / partition WHERE), IAM least privilege.
 5. Report findings by severity with concrete fixes.
+6. Keep what you learned: after a question answered from the graph, `graphify save-result --question "..." --answer "..."`.
 
 Output: impact analysis section, review findings, rollback path.
 

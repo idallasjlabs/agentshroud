@@ -11,7 +11,7 @@ The `i-system-nfr` agent is the persona; this skill is the playbook. Follow the 
 ## Steps
 1. Confirm the target environment is staging and the blast radius is documented.
 2. Run end-to-end journeys, then load, stress, soak and spike tests against stated targets (no target = finding).
-3. Resilience and DR: failover drill with `/i-chaos-engineering`; prove backup-restore by restoring.
+3. Resilience and DR: failover drill (controlled fault injection: stop a dependency, add latency, kill a node, with a stated hypothesis and abort condition); prove backup-restore by restoring.
 4. Fuzz, negative and concurrency tests; compatibility matrix; install and upgrade paths; configuration combinations.
 5. Accessibility (WCAG 2.2 AA), i18n and visual-regression review.
 

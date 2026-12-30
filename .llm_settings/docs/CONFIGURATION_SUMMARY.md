@@ -119,7 +119,19 @@ LLM_Settings/
 - **Format:** JSON
 - **Agents:** Subagents (doc-writer, security-reviewer, testrunner)
 - **Skills:** 59 skills — `/agile`, `/apollo`, `/architecture-review`, `/athena`, `/atlas`, `/aws`, `/bdd`, `/browser`, `/bs`, `/cd`, `/chaos-engineering`, `/ci`, `/cicd`, `/cr`, `/daedalus`, `/data`, `/devsecops`, `/eightd`, `/gg`, `/gitops`, `/hdev`, `/hermes`, `/icloud`, `/incident-response`, `/kaizen`, `/kanban`, `/mac`, `/mc`, `/mcpm`, `/mcpm-auth-reset`, `/mcpm-aws-profile`, `/mcpm-doctor`, `/mm`, `/mnemosyne`, `/observability`, `/odev`, `/oracle`, `/pm`, `/pr`, `/production`, `/ps`, `/qa`, `/sad`, `/sav`, `/scrum`, `/sdlc`, `/sec`, `/sec-defense`, `/sec-offense`, `/session-prompt`, `/socrates`, `/sre`, `/tdd`, `/ti`, `/tw`, `/ui`, `/ux`, `/value-stream-mapping`, `/vulcan`
-- **Hooks:** 6 hooks (warn_dangerous_bash, auto_format_python, run_targeted_tests, block_credential_read, block_credential_write, block_main_commits)
+- **Hooks:** wired in `.claude/settings.json`; scripts in `.claude/scripts/claude-hooks/` (LLMS-61 cross-reference):
+
+  | Event | Matcher | Script |
+  |---|---|---|
+  | PreToolUse | Bash | `.claude/scripts/claude-hooks/warn_dangerous_bash.sh` |
+  | PreToolUse | Bash | `.claude/scripts/claude-hooks/block_main_commits.sh` |
+  | PreToolUse | Bash | `.claude/scripts/claude-hooks/require_impact_analysis.sh` |
+  | PreToolUse | Bash | `.claude/scripts/claude-hooks/block_credential_read.sh` |
+  | PreToolUse | Edit, Write | `.claude/scripts/claude-hooks/block_credential_write.sh` |
+  | PreToolUse | Bash, Read\|Glob | inline graphify check (from `graphify claude install`; only when `graphify-out/graph.json` exists) |
+  | PostToolUse | Bash | `.claude/scripts/claude-hooks/auto_format_python.sh` |
+  | PostToolUse | Bash | `.claude/scripts/claude-hooks/run_targeted_tests.sh` |
+  | PostToolUse | Edit, Write | `.claude/scripts/claude-hooks/remind_proposal_review.sh` |
 - **Context:** CLAUDE.md loaded automatically
 - **MCP:** Via .mcp.json (GitHub, Atlassian, AWS API, XMind Generator)
 

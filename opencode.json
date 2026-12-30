@@ -20,7 +20,7 @@
       "command": [
         "/opt/homebrew/bin/npx",
         "-y",
-        "xmind-generator-mcp"
+        "xmind-generator-mcp@0.1.2"
       ],
       "enabled": true,
       "environment": {
@@ -32,14 +32,10 @@
     "safari": {
       "type": "local",
       "command": [
-        "/opt/homebrew/bin/npx",
-        "-y",
-        "safari-mcp"
+        ".llm_settings/mcp-servers/safari/mcp-safari.sh",
+        "safari-mcp@2.25.0"
       ],
-      "enabled": true,
-      "environment": {
-        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
-      }
+      "enabled": true
     },
     "home-assistant": {
       "type": "local",
@@ -52,6 +48,14 @@
       "type": "local",
       "command": [
         ".llm_settings/mcp-servers/devonthink/mcp-devonthink.sh"
+      ],
+      "enabled": true
+    },
+    "gmail-personal": {
+      "type": "local",
+      "command": [
+        ".llm_settings/mcp-servers/gmail/mcp-gmail.sh",
+        "personal"
       ],
       "enabled": true
     }
