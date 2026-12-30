@@ -1398,15 +1398,28 @@ async def list_security_modules(auth: AuthRequired):
         else:
             modules[name] = {"tier": "P3", "status": "unavailable"}
 
+    # SCRUM-876: constructed but never called is not "active".
+    from .state import NOT_WIRED_MODULES
+
+    for name in NOT_WIRED_MODULES:
+        if modules.get(name, {}).get("status") == "active":
+            modules[name] = {
+                **modules[name],
+                "status": "not_wired",
+                "note": "constructed at startup; no production call site",
+            }
+
     active = sum(1 for m in modules.values() if m["status"] == "active")
     loaded = sum(1 for m in modules.values() if m["status"] == "loaded")
     unavailable = sum(1 for m in modules.values() if m["status"] == "unavailable")
+    not_wired = sum(1 for m in modules.values() if m["status"] == "not_wired")
 
     return {
         "total": len(modules),
         "active": active,
         "loaded": loaded,
         "unavailable": unavailable,
+        "not_wired": not_wired,
         "modules": modules,
     }
 
@@ -1623,10 +1636,11 @@ async def security_health_report(auth: AuthRequired):
             "status": "ready",
             "binary": bool(__import__("shutil").which("oscap")),
         }
+    # SCRUM-876: constructed but not called anywhere in production.
     if app_state.drift_detector:
-        report["modules"]["drift_detector"] = {"status": "active"}
+        report["modules"]["drift_detector"] = {"status": "not_wired"}
     if app_state.encrypted_store:
-        report["modules"]["encrypted_store"] = {"status": "active"}
+        report["modules"]["encrypted_store"] = {"status": "not_wired"}
     if app_state.key_vault:
         report["modules"]["key_vault"] = {"status": "active"}
     if app_state.alert_dispatcher:

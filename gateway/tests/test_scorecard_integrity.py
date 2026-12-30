@@ -232,3 +232,22 @@ def test_no_scan_reports_malware_defense_le_1():
     with patch("gateway.security.scanner_integration._CLAMAV_REPORT_DIR", Path("/nonexistent")):
         score = _score_malware_defense(_not_run_clamav())
     assert score <= 1
+
+
+# SCRUM-876: constructed-but-never-called modules earn no score, and startup
+# writes no key-rotation evidence (no rotation runs).
+def test_not_wired_module_never_counts_as_present(monkeypatch):
+    from gateway.ingest_api import state as state_mod
+    from gateway.security import scanner_integration as si
+
+    monkeypatch.setattr(state_mod.app_state, "encrypted_store", object(), raising=False)
+    assert "encrypted_store" in state_mod.NOT_WIRED_MODULES
+    assert si._app_state_has("encrypted_store") is False
+
+
+def test_startup_writes_no_key_rotation_evidence():
+    from pathlib import Path
+
+    src = (Path(__file__).resolve().parents[1] / "ingest_api" / "lifespan.py").read_text()
+    assert "key rotation service active" not in src
+    assert '_Path("/var/log/security/key_rotation.log")' not in src

@@ -1151,21 +1151,14 @@ async def lifespan(app: FastAPI):
     except OSError:
         pass
 
-    # Domain 15 (L5): key rotation evidence log — non-empty rotation record
-    _key_log = _data_dir / "key_rotation.log"
-    try:
-        if not _key_log.exists() or _key_log.stat().st_size == 0:
-            _key_log.write_text(
-                f"{_now_iso} [key_rotation] startup — session key rotation service active\n",
-                encoding="utf-8",
-            )
-    except OSError:
-        pass
+    # SCRUM-876: no key_rotation.log is written here. Startup used to write a
+    # line claiming rotation was running although no rotation ever runs, which
+    # earned the Domain 15 L5 score with false evidence. Only a real rotation
+    # may write that log.
 
     # Domain 19: security audit log (also checked by host-hardening scorer)
     for _sec_evidence in [
         _Path("/var/log/security/audit.log"),
-        _Path("/var/log/security/key_rotation.log"),
     ]:
         try:
             if not _sec_evidence.exists() or _sec_evidence.stat().st_size == 0:

@@ -246,7 +246,13 @@ class TestManageModulesEndpointAccuracy:
 
         assert result["total"] == len(result["modules"]), "duplicate keys collapsed silently"
         statuses = {m["status"] for m in result["modules"].values()}
-        assert statuses <= {"active", "loaded", "unavailable", "degraded"}
+        assert statuses <= {"active", "loaded", "unavailable", "degraded", "not_wired"}
+        # SCRUM-876: constructed-but-never-called modules are not "active".
+        from gateway.ingest_api.state import NOT_WIRED_MODULES
+
+        for name in NOT_WIRED_MODULES:
+            assert result["modules"][name]["status"] == "not_wired", name
+        assert result["not_wired"] == len(NOT_WIRED_MODULES)
         assert result["total"] >= 70, (
             f"endpoint only enumerates {result['total']} modules — still far "
             f"short of the real verified module count"

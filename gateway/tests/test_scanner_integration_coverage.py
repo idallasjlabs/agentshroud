@@ -663,9 +663,15 @@ class TestNetworkSegmentation:
 class TestSecretsManagement:
     def test_full_stack_scores_five(self, fs, flags):
         _w(fs, "run/secrets/api_key", "k")
-        _w(fs, "app/gateway/security/key_rotation.py", "# module")
+        _w(fs, "app/data/key_rotation.log", "rotated\n")
         flags.add("encrypted_store")
         assert si._score_secrets_management() == 5
+
+    def test_module_file_alone_is_not_rotation_evidence(self, fs, flags):
+        # SCRUM-876: a key_rotation.py on disk proves nothing ran.
+        _w(fs, "run/secrets/api_key", "k")
+        _w(fs, "app/gateway/security/key_rotation.py", "# module")
+        assert si._score_secrets_management() == 3
 
     def test_secrets_path_is_file_iterdir_error(self, fs, flags):
         _w(fs, "run/secrets", "not a dir")
