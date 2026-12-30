@@ -2248,6 +2248,70 @@ class LLMProxy:
                 request_data["prompt"], user_id=user_id
             )
 
+        # SCRUM-874: system prompts and tool results reach the provider too.
+        # They get the PII scan (not the user-message middleware checks).
+        await self._redact_non_user_content(request_data)
+
+    async def _redact_non_user_content(self, request_data: dict) -> None:
+        """PII-redact system prompts and tool results across provider formats."""
+        system = request_data.get("system")
+        if isinstance(system, str):
+            request_data["system"] = await self._redact_pii(system)
+        elif isinstance(system, list):
+            await self._redact_text_parts(system)
+
+        for msg in request_data.get("messages") or []:
+            if not isinstance(msg, dict):
+                continue
+            role = msg.get("role")
+            content = msg.get("content")
+            if role in ("system", "developer", "tool"):
+                if isinstance(content, str):
+                    msg["content"] = await self._redact_pii(content)
+                elif isinstance(content, list):
+                    await self._redact_text_parts(content)
+            elif role == "user" and isinstance(content, list):
+                for part in content:
+                    if not isinstance(part, dict) or part.get("type") != "tool_result":
+                        continue
+                    inner = part.get("content")
+                    if isinstance(inner, str):
+                        part["content"] = await self._redact_pii(inner)
+                    elif isinstance(inner, list):
+                        await self._redact_text_parts(inner)
+
+        for content in request_data.get("contents") or []:
+            if not isinstance(content, dict) or content.get("role") == "user":
+                continue
+            for part in content.get("parts", []):
+                if isinstance(part, dict):
+                    fr = part.get("functionResponse")
+                    if isinstance(fr, dict) and isinstance(fr.get("response"), dict):
+                        for k, v in list(fr["response"].items()):
+                            if isinstance(v, str):
+                                fr["response"][k] = await self._redact_pii(v)
+
+    async def _redact_text_parts(self, parts: list) -> None:
+        for part in parts:
+            if isinstance(part, dict) and isinstance(part.get("text"), str):
+                part["text"] = await self._redact_pii(part["text"])
+
+    async def _redact_pii(self, text: str) -> str:
+        """PII-redact one text. Fails closed: a scan error withholds the text."""
+        if not text or not self.sanitizer:
+            return text
+        try:
+            result = await self.sanitizer.sanitize(text)
+        except Exception as e:
+            logger.error(f"LLM proxy PII scan error, content withheld: {e}")
+            self._stats["pii_scan_errors"] = self._stats.get("pii_scan_errors", 0) + 1
+            return "[CONTENT WITHHELD BY AGENTSHROUD: PII scan failed]"
+        if result.entity_types_found:
+            self._stats["pii_redacted"] += 1
+            logger.info(f"LLM proxy: PII redacted from request: {result.entity_types_found}")
+            return result.sanitized_content
+        return text
+
     async def _scan_inbound(self, text: str, user_id: str = "unknown") -> str:
         """Scan inbound user message text for PII and injection."""
         if not text:
@@ -2255,18 +2319,8 @@ class LLMProxy:
 
         self._stats["messages_scanned"] += 1
 
-        # PII Redaction
-        if self.sanitizer:
-            try:
-                result = await self.sanitizer.sanitize(text)
-                if result.entity_types_found:
-                    self._stats["pii_redacted"] += 1
-                    logger.info(
-                        f"LLM proxy: PII redacted from user message: {result.entity_types_found}"
-                    )
-                    text = result.sanitized_content
-            except Exception as e:
-                logger.error(f"LLM proxy PII scan error: {e}")
+        # PII Redaction — fails closed (SCRUM-874).
+        text = await self._redact_pii(text)
 
         # Middleware checks (injection detection, context guard, etc.).
         # Some model-provider calls do not carry end-user identity headers.
@@ -2286,7 +2340,10 @@ class LLMProxy:
                     logger.warning(f"LLM proxy: message blocked by middleware: {result.reason}")
                     return f"[MESSAGE BLOCKED BY AGENTSHROUD: {result.reason}]"
             except Exception as e:
-                logger.error(f"LLM proxy middleware error: {e}")
+                # Fail closed (SCRUM-874): an unchecked message is not forwarded.
+                logger.error(f"LLM proxy middleware error, message blocked: {e}")
+                self._stats["injections_blocked"] += 1
+                return "[MESSAGE BLOCKED BY AGENTSHROUD: security check failed]"
 
         return text
 
