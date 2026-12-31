@@ -34,6 +34,10 @@
 #   10   a Claude Code dialog was waiting for input at boot; session killed
 #   11   preflight failed (scripts/sunday-preflight.sh): a need of the run is
 #        not met; nothing was built and no session was started
+#   12   held: <handoff-dir>/HOLD-<account> is in place and in date (SCRUM-896);
+#        nothing started. Delete the file to release the hold.
+#   13   the hold file has no reason= or no valid until=YYYY-MM-DD; nothing
+#        started. Fix or delete it.
 #   126  colima start failed;  127  a required binary is missing
 # Only 0 writes the day's sentinel; every other exit leaves the next fire to
 # retry.
@@ -304,6 +308,27 @@ if [ "$FORCE" -ne 1 ] && [ "$(date +%u)" != 7 ]; then
     exit 0
   fi
 fi
+
+# ── Hold file (SCRUM-896) ────────────────────────────────────────────────────
+# Checked here, after the read-only catch-up test (so a quiet no-op day stays
+# quiet) and before fetch, Colima network repair, preflight or session. A hold
+# applies to --force runs too: release it by deleting the file. An unloaded
+# launchd job is not a hold; launchd reloads every plist at login (2026-12-31).
+_hold_line="$(sunday_hold_check "$HANDOFF_DIR" "$(whoami)" "$TODAY")" && _hold_rc=0 || _hold_rc=$?
+case "$_hold_rc" in
+  0) ;;
+  1)
+    echo "[sunday-upgrade] ${_hold_line} — not running."
+    LAUNCHER_STAGE=held; LAUNCHER_NOTE="$_hold_line"; FINISH_STATUS="$_hold_line"
+    exit 12 ;;
+  2)
+    echo "[sunday-upgrade] FATAL: ${_hold_line}" >&2
+    LAUNCHER_STAGE=held; LAUNCHER_NOTE="$_hold_line"; FINISH_STATUS="$_hold_line"
+    exit 13 ;;
+  *)
+    echo "[sunday-upgrade] WARN: ${_hold_line}" >&2
+    RUN_REASON="${RUN_REASON}; ${_hold_line}" ;;
+esac
 
 # Idempotency FIRST, before the branch guard: an overlapping fire must skip,
 # not FATAL on the live run's chore branch (2026-10-11 05:00). Guards against
