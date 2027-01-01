@@ -149,15 +149,19 @@ pass "folder trust" "$REPO trusted"
 if [ -f .mcp.json ]; then
   all="$(jq -r '.enableAllProjectMcpServers // false' .claude/settings.local.json 2>/dev/null || echo false)"
   if [ "$all" != true ]; then
-    approved="$( { jq -r '.enabledMcpjsonServers[]?' .claude/settings.local.json 2>/dev/null
-                   jq -r --arg k "$REPO" '.projects[$k].enabledMcpjsonServers[]?' "$CLAUDE_JSON" 2>/dev/null; } | sort -u)"
+    # Answered = enabled OR disabled. The dialog is only for "pending" servers;
+    # a disabledMcpjsonServers entry puts a server in the "Rejected" state
+    # (code.claude.com/docs/en/mcp), so it opens no dialog. 2027-01-01: safari
+    # was disabled and this check falsely failed, which would have stopped Sunday.
+    approved="$( { jq -r '.enabledMcpjsonServers[]?, .disabledMcpjsonServers[]?' .claude/settings.local.json 2>/dev/null
+                   jq -r --arg k "$REPO" '.projects[$k] | (.enabledMcpjsonServers[]?, .disabledMcpjsonServers[]?)' "$CLAUDE_JSON" 2>/dev/null; } | sort -u)"
     unapproved=""
     for s in $(jq -r '.mcpServers | keys[]' .mcp.json); do
       printf '%s\n' "$approved" | grep -qxF "$s" || unapproved="$unapproved $s"
     done
     [ -z "$unapproved" ] || fail "MCP approval" "project servers not approved for $(whoami):$unapproved — the session would open the 'new MCP servers' dialog (12-27 failure)"
   fi
-  pass "MCP approval" "every .mcp.json server approved"
+  pass "MCP approval" "every .mcp.json server answered (enabled or disabled)"
 fi
 
 [ "$SKIP_LIVE" = 1 ] && { echo "OK   preflight: all file checks passed (live checks skipped)"; exit 0; }

@@ -17,6 +17,8 @@
 #   F4. .impact-analysis-required present → FAIL impact gate.
 #   F5. a .mcp.json server not approved → FAIL MCP approval (12-27 dialog).
 #   F6. enableAllProjectMcpServers=true approves every server.
+#   F6b. a server listed in disabledMcpjsonServers has been answered (no dialog)
+#        → PASS; in settings.local.json and in ~/.claude.json (2027-01-01: safari).
 #   F7. folder not trusted in ~/.claude.json → FAIL folder trust.
 #   F8. without SUNDAY_UPGRADE_AUTON, a missing report Edit rule → FAIL permissions.
 #   F9. checkout on a branch other than main → FAIL checkout.
@@ -109,6 +111,12 @@ expect_fail "F5 unapproved MCP server fails" "$D" "MCP approval"
 
 D="$TMP/f6"; make_fixture "$D"; printf '{"enableAllProjectMcpServers":true}\n' > "$D/.claude/settings.local.json"
 out="$(run_pf "$D" SUNDAY_UPGRADE_AUTON=1)" && ok "F6 enableAllProjectMcpServers approves all" || bad "F6 enableAllProjectMcpServers approves all" "$out"
+
+D="$TMP/f6b"; make_fixture "$D"; printf '{"enabledMcpjsonServers":["alpha"],"disabledMcpjsonServers":["beta"]}\n' > "$D/.claude/settings.local.json"
+out="$(run_pf "$D" SUNDAY_UPGRADE_AUTON=1)" && ok "F6b disabled server in settings.local.json counts as answered" || bad "F6b disabled server (settings.local.json) counts as answered" "$out"
+D="$TMP/f6c"; make_fixture "$D"; printf '{"enabledMcpjsonServers":["alpha"]}\n' > "$D/.claude/settings.local.json"
+printf '{"projects":{"%s":{"hasTrustDialogAccepted":true,"disabledMcpjsonServers":["beta"]}}}\n' "$D" > "$D/claude.json"
+out="$(run_pf "$D" SUNDAY_UPGRADE_AUTON=1)" && ok "F6c disabled server in ~/.claude.json counts as answered" || bad "F6c disabled server (~/.claude.json) counts as answered" "$out"
 
 D="$TMP/f7"; make_fixture "$D"; printf '{"projects":{}}\n' > "$D/claude.json"
 expect_fail "F7 untrusted folder fails" "$D" "folder trust"
