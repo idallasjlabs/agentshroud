@@ -823,6 +823,44 @@ sunday_catchup_pending() {
 #   Written by prod ONLY after verify passed on the pins that handoff recorded
 #   (state, not steps: CLAUDE.md §0.0). It is what stops the daily catch-up
 #   re-running a promotion that already happened.
+# ── Hold file (SCRUM-896) ────────────────────────────────────────────────────
+# 2026-12-31: the run was "held" by leaving its launchd job unloaded; a login
+# reloaded every plist in ~/Library/LaunchAgents and prod was promoted two days
+# early. A hold is now a file the launcher reads, so no login or reboot undoes it:
+#   <handoff-dir>/HOLD-<account>, containing
+#     reason=<why, one line>
+#     until=YYYY-MM-DD          (the last day held, inclusive)
+# Release it by deleting the file. A hold must say why and until when, so a
+# forgotten one cannot quietly stop every Sunday after it.
+#
+# sunday_hold_check <handoff-dir> <account> <today YYYY-MM-DD>
+#   Prints one line and returns:
+#     0  no hold file (prints nothing)
+#     1  held: "HELD until <date>: <reason>"
+#     2  invalid: the file lacks a reason or a well-formed until= date
+#     3  lapsed: until= is before today; the run goes on, the line says so
+sunday_hold_check() {
+  local dir="$1" who="$2" today="$3" f reason until
+  f="${dir}/HOLD-${who}"
+  [ -f "$f" ] || return 0
+  reason="$(sed -n 's/^reason=//p' "$f" 2>/dev/null | head -1 | tr -d '"\\' | cut -c1-200)"
+  until="$(sed -n 's/^until=//p' "$f" 2>/dev/null | head -1 | tr -d '[:space:]')"
+  if ! printf '%s' "$until" | grep -Eqx '[0-9]{4}-[0-9]{2}-[0-9]{2}'; then
+    echo "hold file ${f} has no valid until=YYYY-MM-DD line (got '${until}'): fix or delete it"
+    return 2
+  fi
+  if [ -z "$reason" ]; then
+    echo "hold file ${f} has no reason= line: fix or delete it"
+    return 2
+  fi
+  if [[ "$until" < "$today" ]]; then
+    echo "hold until ${until} lapsed (${reason}); running, delete ${f}"
+    return 3
+  fi
+  echo "HELD until ${until}: ${reason}"
+  return 1
+}
+
 sunday_mark_promoted() {
   local dir="$1" d="$2" today="$3"
   printf '{\n  "dev_handoff": "%s",\n  "promoted_on": "%s",\n  "note": "Written by sunday-upgrade-apply.sh (prod) after verify passed on the pins in dev-result-%s.json."\n}\n' \
@@ -1204,6 +1242,8 @@ sunday_run_summary() {
     9) what="BLOCKED (exit 9): ${status:-the session reported BLOCKED}; nothing applied, no sentinel, next fire retries" ;;
     10) what="BLOCKED BY A DIALOG (exit 10): ${status:-a Claude Code prompt} was waiting for input at boot; session killed, next fire retries" ;;
     11) what="PREFLIGHT FAILED (exit 11): ${status:-a need of the run is not met}; nothing started, next fire retries" ;;
+    12) what="HELD (exit 12): ${status:-a hold file is in place}; nothing started, delete the hold file to release" ;;
+    13) what="HOLD FILE INVALID (exit 13): ${status:-the hold file is malformed}; nothing started, fix or delete it" ;;
     *) what="FAILED (exit ${rc})" ;;
   esac
   printf 'AgentShroud Sunday upgrade %s on %s/%s: %s' \

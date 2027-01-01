@@ -29,6 +29,17 @@
 #   R2. a non-final write does not touch last-run-<account>.json.
 #   L1. the launcher runs the preflight before the session and exits 11 on FAIL.
 #   L2. exit 11 has its own owner-notice text.
+#   H1. no hold file → sunday_hold_check returns 0 and prints nothing (SCRUM-896).
+#   H2. a hold with a reason and a future until= date → returns 1, prints both.
+#   H3. a hold whose until= date is today still holds.
+#   H4. a hold whose until= date has passed → returns 3 (lapsed), the run goes on.
+#   H5. a hold with no until= date, or no reason → returns 2 (invalid).
+#   H6. another account's hold file does not hold this account.
+#   L3. the launcher checks the hold after the read-only catch-up test and
+#       before any fetch or session, exiting 12 when held and 13 when invalid.
+#   L4. exits 12 and 13 have their own owner-notice text.
+#   L5. the launcher's own hold block, run under set -euo pipefail, exits 12
+#       when held, 13 when invalid, and falls through (0) with no hold.
 
 set -uo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd -P)"
@@ -146,6 +157,61 @@ if [ -n "$pf_line" ] && [ -n "$sess_line" ] && [ "$pf_line" -lt "$sess_line" ] &
 else bad "L1 launcher runs the preflight before the session, exit 11 on FAIL"; fi
 msg="$(env -i PATH="/usr/bin:/bin" bash -c '. "$1"; sunday_run_summary 11 "" 1 0 "FAIL guard hooks: x"' _ "$LIB")"
 printf '%s' "$msg" | grep -q 'PREFLIGHT FAILED (exit 11): FAIL guard hooks: x' && ok "L2 exit 11 owner notice" || bad "L2 exit 11 owner notice" "$msg"
+
+# H1-H6: the hold file (SCRUM-896). A hold is a file, so a login cannot undo it.
+HD="$TMP/hold"; mkdir -p "$HD"
+hold() { env -i PATH="/usr/bin:/bin" bash -c '. "$1"; sunday_hold_check "$2" "$3" "$4"' _ "$LIB" "$HD" "${2:-me}" "$1"; }
+out="$(hold 2027-01-03)"; rc=$?
+{ [ "$rc" -eq 0 ] && [ -z "$out" ]; } && ok "H1 no hold file: not held" || bad "H1 no hold file: not held (rc=$rc)" "$out"
+printf 'reason=owner wants the run after the CVE review\nuntil=2027-01-05\n' > "$HD/HOLD-me"
+out="$(hold 2027-01-03)"; rc=$?
+{ [ "$rc" -eq 1 ] && printf '%s' "$out" | grep -q 'until 2027-01-05: owner wants the run after the CVE review'; } \
+  && ok "H2 valid hold holds, with reason and date" || bad "H2 valid hold holds (rc=$rc)" "$out"
+out="$(hold 2027-01-05)"; rc=$?
+[ "$rc" -eq 1 ] && ok "H3 hold still holds on its until= date" || bad "H3 hold holds on its until= date (rc=$rc)" "$out"
+out="$(hold 2027-01-06)"; rc=$?
+{ [ "$rc" -eq 3 ] && printf '%s' "$out" | grep -q 'lapsed'; } && ok "H4 lapsed hold lets the run go on" || bad "H4 lapsed hold (rc=$rc)" "$out"
+printf 'reason=no date given\n' > "$HD/HOLD-me"
+out="$(hold 2027-01-03)"; rc=$?
+{ [ "$rc" -eq 2 ] && printf '%s' "$out" | grep -q 'until='; } && ok "H5a hold with no until= date is invalid" || bad "H5a undated hold invalid (rc=$rc)" "$out"
+printf 'until=2027-01-05\n' > "$HD/HOLD-me"
+out="$(hold 2027-01-03)"; rc=$?
+{ [ "$rc" -eq 2 ] && printf '%s' "$out" | grep -q 'reason='; } && ok "H5b hold with no reason is invalid" || bad "H5b reasonless hold invalid (rc=$rc)" "$out"
+printf 'reason=x\nuntil=next week\n' > "$HD/HOLD-me"
+out="$(hold 2027-01-03)"; rc=$?
+[ "$rc" -eq 2 ] && ok "H5c hold with a malformed date is invalid" || bad "H5c malformed date invalid (rc=$rc)" "$out"
+rm -f "$HD/HOLD-me"; printf 'reason=dev only\nuntil=2027-01-05\n' > "$HD/HOLD-agentshroud-bot"
+out="$(hold 2027-01-03 me)"; rc=$?
+[ "$rc" -eq 0 ] && ok "H6 another account's hold does not hold this one" || bad "H6 per-account hold (rc=$rc)" "$out"
+
+# L3/L4: launcher wiring of the hold.
+catch_line="$(grep -n 'sunday_catchup_pending "\$HANDOFF_DIR"' "$LAUNCHER" | head -1 | cut -d: -f1)"
+hold_line="$(grep -n 'sunday_hold_check "\$HANDOFF_DIR"' "$LAUNCHER" | head -1 | cut -d: -f1)"
+fetch_line="$(grep -n 'git fetch' "$LAUNCHER" | grep -v '^[0-9]*:[[:space:]]*#' | head -1 | cut -d: -f1)"
+if [ -n "$hold_line" ] && [ -n "$catch_line" ] && [ -n "$fetch_line" ] && [ -n "$sess_line" ] \
+   && [ "$catch_line" -lt "$hold_line" ] && [ "$hold_line" -lt "$fetch_line" ] && [ "$hold_line" -lt "$sess_line" ] \
+   && grep -q '^    exit 12 ;;$' "$LAUNCHER" && grep -q '^    exit 13 ;;$' "$LAUNCHER"; then
+  ok "L3 launcher checks the hold after catch-up, before fetch and session; exits 12/13"
+else bad "L3 launcher hold wiring (catch=$catch_line hold=$hold_line fetch=$fetch_line session=$sess_line)"; fi
+msg="$(env -i PATH="/usr/bin:/bin" bash -c '. "$1"; sunday_run_summary 12 "" 0 0 "HELD until 2027-01-05: x"' _ "$LIB")"
+printf '%s' "$msg" | grep -q 'HELD (exit 12): HELD until 2027-01-05: x' && ok "L4a exit 12 owner notice" || bad "L4a exit 12 owner notice" "$msg"
+msg="$(env -i PATH="/usr/bin:/bin" bash -c '. "$1"; sunday_run_summary 13 "" 0 0 "bad hold"' _ "$LIB")"
+printf '%s' "$msg" | grep -q 'HOLD FILE INVALID (exit 13): bad hold' && ok "L4b exit 13 owner notice" || bad "L4b exit 13 owner notice" "$msg"
+
+# L5: run the launcher's hold block itself (not a copy of its logic).
+blk="$TMP/holdblock.sh"
+sed -n '/^_hold_line="\$(sunday_hold_check/,/^esac$/p' "$LAUNCHER" > "$blk"
+run_blk() { env -i PATH="/usr/bin:/bin" HANDOFF_DIR="$HD" TODAY=2027-01-03 RUN_REASON=test \
+  bash -c 'set -euo pipefail; . "$1"; whoami() { echo me; }; . "$2"; echo "fell through: $RUN_REASON"' _ "$LIB" "$blk" 2>&1; }
+rm -f "$HD"/HOLD-*
+out="$(run_blk)"; r0=$?
+printf 'reason=after review\nuntil=2027-01-05\n' > "$HD/HOLD-me"; out1="$(run_blk)"; r1=$?
+printf 'reason=x\n' > "$HD/HOLD-me"; out2="$(run_blk)"; r2=$?
+printf 'reason=old\nuntil=2027-01-01\n' > "$HD/HOLD-me"; out3="$(run_blk)"; r3=$?
+if [ -s "$blk" ] && [ "$r0" -eq 0 ] && [ "$r1" -eq 12 ] && [ "$r2" -eq 13 ] && [ "$r3" -eq 0 ] \
+   && printf '%s' "$out3" | grep -q 'lapsed'; then
+  ok "L5 launcher hold block: none 0, held 12, invalid 13, lapsed runs on"
+else bad "L5 launcher hold block (none=$r0 held=$r1 invalid=$r2 lapsed=$r3)" "$out$out1$out2$out3"; fi
 
 echo
 echo "== $pass passed, $fail failed"
