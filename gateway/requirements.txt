@@ -35,7 +35,7 @@ starlette>=1.7.0
 # CVE-2026-144333..144404 (lock-directory races) — fixed in 4.3.0
 filelock>=4.3.0
 # opentelemetry-api (via fastapi/mcp): CVE-2026-126360 (traceparent ReDoS) — fixed in 1.45.2
-opentelemetry-api>=1.45.2
+opentelemetry-api>=1.46.2
 # certifi (via httpx/requests): 2 advisories — fixed in 2026.10.18
 certifi>=2026.11.20
 
